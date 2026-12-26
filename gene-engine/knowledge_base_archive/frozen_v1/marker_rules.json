@@ -1,0 +1,540 @@
+{
+  "models": [
+    {
+      "pgs_id": "PDF_MISOPHONIA_RS2937573",
+      "source_endpoint": "Self-reported anger at chewing sounds",
+      "display_label": "咀嚼声敏感关联位点指数",
+      "source_sha256": "f99f3038cd328603c2b9ea47426aec64297664ef068f54ef385aa87bf14e35df",
+      "source_url": "https://permalinks.23andme.com/pdf/23-08_genetic_associations_with_traits.pdf",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "PDF_MISOPHONIA_RS2937573:rs2937573",
+          "rsid": "rs2937573",
+          "effect_allele": "G",
+          "other_allele": "A",
+          "weight_text": "0",
+          "weight_origin": "source_OR",
+          "direction_source": "https://permalinks.23andme.com/pdf/23-08_genetic_associations_with_traits.pdf",
+          "chromosome": "5",
+          "position": 167044193,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs2937573",
+          "coordinate_response_mapping": {
+            "coord_system": "chromosome",
+            "location": "5:167044193-167044193",
+            "end": 167044193,
+            "start": 167044193,
+            "seq_region_name": "5",
+            "strand": 1,
+            "assembly_name": "GRCh38",
+            "allele_string": "G/A",
+            "ancestral_allele": "G"
+          },
+          "reported_ratio": "1.189"
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "source_OR"
+    },
+    {
+      "pgs_id": "PDF_AVOIDANCE_ANKK1",
+      "source_endpoint": "Negative-feedback avoidance learning ANKK1 A1 carrier contrast",
+      "display_label": "避错学习分组指标",
+      "source_sha256": "ba554721243b53a3d569aba95bf300d7b5ca8892dd795692bdbe8ca7e716e54d",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6605390/",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "PDF_AVOIDANCE_ANKK1:rs1800497",
+          "rsid": "rs1800497",
+          "effect_allele": "A",
+          "other_allele": "G",
+          "weight_text": "1",
+          "weight_origin": "specified_allele_count_unit",
+          "direction_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6605390/",
+          "chromosome": "11",
+          "position": 113400106,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs1800497",
+          "coordinate_response_mapping": {
+            "location": "11:113400106-113400106",
+            "strand": 1,
+            "assembly_name": "GRCh38",
+            "ancestral_allele": "A",
+            "coord_system": "chromosome",
+            "start": 113400106,
+            "end": 113400106,
+            "allele_string": "G/A",
+            "seq_region_name": "11"
+          },
+          "count_rule_id": "VB_OBSERVED_SPECIFIED_ALLELE_COPY_COUNT_V1",
+          "specified_forward_reference_alt": true
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "specified_allele_count_unit",
+      "custom_table": {
+        "0": 100,
+        "1": 0,
+        "2": 0
+      }
+    },
+    {
+      "pgs_id": "PDF_PPARG_EXERCISE",
+      "source_endpoint": "PPARG Ala12 carrier contrast for glucose tolerance response to training",
+      "display_label": "运动后葡萄糖耐受改善关联分组指标",
+      "source_sha256": "2c8e5a9e4296716d3d56ee9abb83204890f6b54310a0bc157d576bec23ab7c48",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2840709/",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "PDF_PPARG_EXERCISE:rs1801282",
+          "rsid": "rs1801282",
+          "effect_allele": "G",
+          "other_allele": "C",
+          "weight_text": "1",
+          "weight_origin": "specified_allele_count_unit",
+          "direction_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2840709/",
+          "chromosome": "3",
+          "position": 12351626,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs1801282",
+          "coordinate_response_mapping": {
+            "allele_string": "C/G/T",
+            "ancestral_allele": "C",
+            "strand": 1,
+            "seq_region_name": "3",
+            "assembly_name": "GRCh38",
+            "end": 12351626,
+            "start": 12351626,
+            "coord_system": "chromosome",
+            "location": "3:12351626-12351626"
+          },
+          "count_rule_id": "VB_OBSERVED_SPECIFIED_ALLELE_COPY_COUNT_V1",
+          "specified_forward_reference_alt": true
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "specified_allele_count_unit",
+      "custom_table": {
+        "0": 0,
+        "1": 100,
+        "2": 100
+      }
+    },
+    {
+      "pgs_id": "PDF_LIPC_EXERCISE",
+      "source_endpoint": "LIPC genotype ordering for insulin sensitivity response to exercise",
+      "display_label": "运动后胰岛素敏感性改善关联位点指数",
+      "source_sha256": "a5316a48def0aa552560bdad700a1ebc04761881ed26498f4982be2b79598fd8",
+      "source_url": "https://doi.org/10.2337/diabetes.54.7.2251",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "PDF_LIPC_EXERCISE:rs1800588",
+          "rsid": "rs1800588",
+          "effect_allele": "C",
+          "other_allele": "T",
+          "weight_text": "1",
+          "weight_origin": "custom_equal_direction",
+          "direction_source": "https://doi.org/10.2337/diabetes.54.7.2251",
+          "chromosome": "15",
+          "position": 58431476,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs1800588",
+          "coordinate_response_mapping": {
+            "assembly_name": "GRCh38",
+            "ancestral_allele": "C",
+            "allele_string": "C/A/G/T",
+            "strand": 1,
+            "seq_region_name": "15",
+            "location": "15:58431476-58431476",
+            "end": 58431476,
+            "coord_system": "chromosome",
+            "start": 58431476
+          },
+          "direction": "increase",
+          "custom_rule_id": "VB_EQUAL_DIRECTION_V1"
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "custom_equal_direction"
+    },
+    {
+      "pgs_id": "PDF_PDE10A_SPLEEN",
+      "source_endpoint": "PDE10A association with spleen size in Bajau",
+      "display_label": "PDE10A脾脏大小关联位点指数",
+      "source_sha256": "8824ecf0fd684920814554c77b3a4aba65b12b7f2416a6c61f7376aa9a1a3fcf",
+      "source_url": "https://doi.org/10.1016/j.cell.2018.03.054",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "PDF_PDE10A_SPLEEN:rs3008052",
+          "rsid": "rs3008052",
+          "effect_allele": "T",
+          "other_allele": "C",
+          "weight_text": "1",
+          "weight_origin": "custom_equal_direction",
+          "direction_source": "https://doi.org/10.1016/j.cell.2018.03.054",
+          "chromosome": "6",
+          "position": 165653494,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs3008052",
+          "coordinate_response_mapping": {
+            "seq_region_name": "6",
+            "allele_string": "C/T",
+            "end": 165653494,
+            "start": 165653494,
+            "coord_system": "chromosome",
+            "ancestral_allele": "C",
+            "assembly_name": "GRCh38",
+            "strand": 1,
+            "location": "6:165653494-165653494"
+          },
+          "direction": "increase",
+          "custom_rule_id": "VB_EQUAL_DIRECTION_V1"
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "custom_equal_direction"
+    },
+    {
+      "pgs_id": "PDF_GAP_EMOTIONAL_2026",
+      "source_endpoint": "Inverse of emotional eating association from 2026 TFEQ GWAS",
+      "display_label": "较低情绪性进食方向关联位点指数",
+      "source_sha256": "036a705285d840f22f546beffc5d9fef5f3e36c6825796b2074645580beef97e",
+      "source_url": "https://www.nature.com/articles/s41380-026-03889-6",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "PDF_GAP_EMOTIONAL_2026:rs6897090",
+          "rsid": "rs6897090",
+          "effect_allele": "C",
+          "other_allele": "T",
+          "weight_text": "-0.093",
+          "weight_origin": "source_effect_weight",
+          "direction_source": "https://www.nature.com/articles/s41380-026-03889-6",
+          "chromosome": "5",
+          "position": 2265817,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs6897090",
+          "coordinate_response_mapping": {
+            "end": 2265817,
+            "ancestral_allele": "T",
+            "coord_system": "chromosome",
+            "allele_string": "T/C",
+            "seq_region_name": "5",
+            "location": "5:2265817-2265817",
+            "assembly_name": "GRCh38",
+            "start": 2265817,
+            "strand": 1
+          }
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "source_effect_weight",
+      "weight_transform": "原研究C效应+0.093；本条目是抗情绪化方向，乘以-1；该反向转换由本项目定义。"
+    },
+    {
+      "pgs_id": "GAP_IRIS_rs10235789",
+      "source_endpoint": "Iris crypts",
+      "display_label": "虹膜隐窝关联位点指数",
+      "source_sha256": "98baa7e11aca102ccd950d5789a325624b635e5a1653ce18ec52f372bb052115",
+      "source_url": "https://genepi.qimr.edu.au/contents/publications/staff/LarssonMedland_Aug11334-343.pdf",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "GAP_IRIS_rs10235789:rs10235789",
+          "rsid": "rs10235789",
+          "effect_allele": "C",
+          "other_allele": "T",
+          "weight_text": "0.12",
+          "weight_origin": "source_effect_weight",
+          "direction_source": "https://genepi.qimr.edu.au/contents/publications/staff/LarssonMedland_Aug11334-343.pdf",
+          "chromosome": "7",
+          "position": 84027484,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs10235789",
+          "coordinate_response_mapping": {
+            "allele_string": "T/C",
+            "ancestral_allele": "T",
+            "coord_system": "chromosome",
+            "seq_region_name": "7",
+            "location": "7:84027484-84027484",
+            "end": 84027484,
+            "strand": 1,
+            "assembly_name": "GRCh38",
+            "start": 84027484
+          }
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "source_effect_weight"
+    },
+    {
+      "pgs_id": "GAP_IRIS_rs3739070",
+      "source_endpoint": "Iris furrows",
+      "display_label": "虹膜收缩沟关联位点指数",
+      "source_sha256": "98baa7e11aca102ccd950d5789a325624b635e5a1653ce18ec52f372bb052115",
+      "source_url": "https://genepi.qimr.edu.au/contents/publications/staff/LarssonMedland_Aug11334-343.pdf",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "GAP_IRIS_rs3739070:rs3739070",
+          "rsid": "rs3739070",
+          "effect_allele": "A",
+          "other_allele": "C",
+          "weight_text": "0.25",
+          "weight_origin": "source_effect_weight",
+          "direction_source": "https://genepi.qimr.edu.au/contents/publications/staff/LarssonMedland_Aug11334-343.pdf",
+          "chromosome": "2",
+          "position": 238397627,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs3739070",
+          "coordinate_response_mapping": {
+            "strand": 1,
+            "location": "2:238397627-238397627",
+            "coord_system": "chromosome",
+            "assembly_name": "GRCh38",
+            "ancestral_allele": "C",
+            "start": 238397627,
+            "end": 238397627,
+            "seq_region_name": "2",
+            "allele_string": "A/C/T"
+          }
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "source_effect_weight"
+    },
+    {
+      "pgs_id": "GAP_IRIS_rs4900109",
+      "source_endpoint": "Iris pigmented ring",
+      "display_label": "虹膜色素环关联位点指数",
+      "source_sha256": "98baa7e11aca102ccd950d5789a325624b635e5a1653ce18ec52f372bb052115",
+      "source_url": "https://genepi.qimr.edu.au/contents/publications/staff/LarssonMedland_Aug11334-343.pdf",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "GAP_IRIS_rs4900109:rs4900109",
+          "rsid": "rs4900109",
+          "effect_allele": "G",
+          "other_allele": "T",
+          "weight_text": "0.17",
+          "weight_origin": "source_effect_weight",
+          "direction_source": "https://genepi.qimr.edu.au/contents/publications/staff/LarssonMedland_Aug11334-343.pdf",
+          "chromosome": "14",
+          "position": 92297047,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs4900109",
+          "coordinate_response_mapping": {
+            "strand": 1,
+            "seq_region_name": "14",
+            "assembly_name": "GRCh38",
+            "allele_string": "G/T",
+            "ancestral_allele": "G",
+            "coord_system": "chromosome",
+            "location": "14:92297047-92297047",
+            "end": 92297047,
+            "start": 92297047
+          }
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "source_effect_weight"
+    },
+    {
+      "pgs_id": "GAP_BELL_PEPPER",
+      "source_endpoint": "Bell pepper liking standardized trait",
+      "display_label": "甜椒偏好关联位点指数",
+      "source_sha256": "852be857cac4b46d196521c2218080e34c305588e2e7a069c604680e21934e98",
+      "source_url": "https://www.nature.com/articles/s41467-022-30187-w",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "GAP_BELL_PEPPER:rs111688645",
+          "rsid": "rs111688645",
+          "effect_allele": "T",
+          "other_allele": "C",
+          "weight_text": "0.0469",
+          "weight_origin": "source_effect_weight",
+          "direction_source": "https://www.nature.com/articles/s41467-022-30187-w",
+          "chromosome": "1",
+          "position": 248576085,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs111688645",
+          "coordinate_response_mapping": {
+            "end": 248576085,
+            "start": 248576085,
+            "coord_system": "chromosome",
+            "location": "1:248576085-248576085",
+            "allele_string": "C/A/T",
+            "ancestral_allele": null,
+            "seq_region_name": "1",
+            "strand": 1,
+            "assembly_name": "GRCh38"
+          }
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "source_effect_weight"
+    },
+    {
+      "pgs_id": "PDF_ALDOB_SPECIFIED_COUNT",
+      "source_endpoint": "Observed copies of NC_000009.12:g.101427574C>G",
+      "display_label": "ALDOB指定变异实测份数",
+      "source_sha256": "4319501a1ca9f4e50fc57e74d8420045c2c585e185f6e7a39fb822f1784e03cc",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/464/",
+      "source_row_count": 1,
+      "loci": [
+        {
+          "key": "PDF_ALDOB_SPECIFIED_COUNT:rs1800546",
+          "rsid": "rs1800546",
+          "effect_allele": "G",
+          "other_allele": "C",
+          "weight_text": "1",
+          "weight_origin": "specified_allele_count_unit",
+          "direction_source": "https://www.ncbi.nlm.nih.gov/clinvar/variation/464/",
+          "chromosome": "9",
+          "position": 101427574,
+          "coordinate_source": "https://rest.ensembl.org/variation/human/rs1800546",
+          "coordinate_response_mapping": {
+            "seq_region_name": "9",
+            "allele_string": "C/G/T",
+            "coord_system": "chromosome",
+            "start": 101427574,
+            "assembly_name": "GRCh38",
+            "location": "9:101427574-101427574",
+            "ancestral_allele": "C",
+            "end": 101427574,
+            "strand": 1
+          },
+          "count_rule_id": "VB_OBSERVED_SPECIFIED_ALLELE_COPY_COUNT_V1",
+          "specified_forward_reference_alt": true
+        }
+      ],
+      "clinical_risk_generated": false,
+      "complete_whole_item_model": false,
+      "weight_type": "specified_allele_count_unit"
+    }
+  ],
+  "bindings": [
+    {
+      "item_id": "研究项目#/genetic_traits_categories/categories/1/traits/1/items/1",
+      "item_name": "恐音症",
+      "template_name": "研究项目",
+      "model_id": "PDF_MISOPHONIA_RS2937573",
+      "source_relation": "PDF对应位点与白皮书相同；只计算咀嚼声敏感研究分量，不是恐音症诊断或发病概率。",
+      "score_transform": "identity",
+      "primary_component": true
+    },
+    {
+      "item_id": "遗传特征#/genetic_profile/categories/2/traits/1",
+      "item_name": "避错倾向",
+      "template_name": "遗传特征",
+      "model_id": "PDF_AVOIDANCE_ANKK1",
+      "source_relation": "原研究比较GG与AG/AA；本项目给两组编码100与0，不代表本人学习能力的百分位。",
+      "score_transform": "avoidance_carrier_contrast",
+      "primary_component": true
+    },
+    {
+      "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/10",
+      "item_name": "运动后血糖平稳能力",
+      "template_name": "运动基因",
+      "model_id": "PDF_PPARG_EXERCISE",
+      "source_relation": "只表示是否携带原研究中改善更明显的Ala12等位基因；0不等于运动无效，未估计个人血糖。",
+      "score_transform": "pparg_carrier_contrast",
+      "primary_component": true
+    },
+    {
+      "item_id": "生活指导#/lifestyle_gene_interaction/categories/2/traits/0",
+      "item_name": "运动对 2 型糖尿病的保护作用",
+      "template_name": "生活指导",
+      "model_id": "PDF_PPARG_EXERCISE",
+      "source_relation": "仅复用运动后葡萄糖耐受改善这一遗传分量；没有计算糖尿病保护率，运动情况暂留空。",
+      "score_transform": "pparg_carrier_contrast",
+      "primary_component": true
+    },
+    {
+      "item_id": "生活指导#/lifestyle_gene_interaction/categories/2/traits/8",
+      "item_name": "运动对提高胰岛素敏感性的实际获益",
+      "template_name": "生活指导",
+      "model_id": "PDF_LIPC_EXERCISE",
+      "source_relation": "原论文报告CC改善较多、CT居中、TT较少。本项目按C份数等距编码0/50/100，不沿用PDF的有效/无效说法，也不估计实际获益。",
+      "score_transform": "identity",
+      "primary_component": true
+    },
+    {
+      "item_id": "研究项目#/genetic_traits_categories/categories/4/traits/1/items/1",
+      "item_name": "低氧耐受",
+      "template_name": "研究项目",
+      "model_id": "PDF_PDE10A_SPLEEN",
+      "source_relation": "PDF线索原文实际测量脾脏大小。仅保存研究分量，未测定低氧耐受、血氧或潜水能力。",
+      "score_transform": "identity",
+      "primary_component": true
+    },
+    {
+      "item_id": "心理特质#/psychological_profile/categories/1/traits/2",
+      "item_name": "抗情绪化暴食能力",
+      "template_name": "心理特质",
+      "model_id": "PDF_GAP_EMOTIONAL_2026",
+      "source_relation": "PDF仅列OPRM1，没有完整赋分规则；改用同测量方向的2026年情绪性进食研究，只取一个领先位点，避免两个高相关位点重复计权；不等同临床暴食症。",
+      "score_transform": "identity",
+      "primary_component": true
+    },
+    {
+      "item_id": "遗传特征#/genetic_profile/categories/0/traits/12",
+      "item_name": "虹膜纹路",
+      "template_name": "遗传特征",
+      "model_id": "GAP_IRIS_rs10235789",
+      "source_relation": "三个纹路特征分别保留；主显示只用隐窝分量，不把三者相加伪装成单一虹膜好坏等级。",
+      "score_transform": "identity",
+      "primary_component": true
+    },
+    {
+      "item_id": "遗传特征#/genetic_profile/categories/0/traits/12",
+      "item_name": "虹膜纹路",
+      "template_name": "遗传特征",
+      "model_id": "GAP_IRIS_rs3739070",
+      "source_relation": "三个纹路特征分别保留；主显示只用隐窝分量，不把三者相加伪装成单一虹膜好坏等级。",
+      "score_transform": "identity",
+      "primary_component": false
+    },
+    {
+      "item_id": "遗传特征#/genetic_profile/categories/0/traits/12",
+      "item_name": "虹膜纹路",
+      "template_name": "遗传特征",
+      "model_id": "GAP_IRIS_rs4900109",
+      "source_relation": "三个纹路特征分别保留；主显示只用隐窝分量，不把三者相加伪装成单一虹膜好坏等级。",
+      "score_transform": "identity",
+      "primary_component": false
+    },
+    {
+      "item_id": "饮食偏好#/food_preferences/categories/3/traits/3",
+      "item_name": "甜椒偏好",
+      "template_name": "饮食偏好",
+      "model_id": "GAP_BELL_PEPPER",
+      "source_relation": "补充表原β；本轮只用SNV分量，另一indel尚未合格调用；不是食物健康风险。",
+      "score_transform": "identity",
+      "primary_component": true
+    },
+    {
+      "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/2/items/2",
+      "item_name": "果糖耐受",
+      "template_name": "营养代谢",
+      "model_id": "PDF_ALDOB_SPECIFIED_COUNT",
+      "source_relation": "只计PDF所列ALDOB rs1800546的指定G等位基因；不是完整ALDOB检查，不把0份解释为没有果糖不耐受。",
+      "score_transform": "allele_copy_count",
+      "primary_component": true
+    }
+  ],
+  "selection_before_patient_results": true,
+  "minimum_observed_loci": 1,
+  "forced_low_risk": false,
+  "target_risk_distribution": null,
+  "clinical_risk_generated": false,
+  "background_used": false,
+  "execution_round": "PDF_FIRST_20261010",
+  "source_selection_policy": "PDF anchor first; exact endpoint external source next; no phenotype substitution or missing dosage imputation"
+}

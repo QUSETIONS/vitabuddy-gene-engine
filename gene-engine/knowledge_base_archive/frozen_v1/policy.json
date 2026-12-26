@@ -1,0 +1,36 @@
+{
+  "version": "VB_RESEARCH_1.0.0_20261010",
+  "release_kind": "research_scoring_and_presentation_freeze",
+  "primary_key": "template_name + JSON_pointer",
+  "genome_build": "GRCh38_explicit_per_model",
+  "qc": {
+    "min_depth": 10,
+    "min_gq": 20,
+    "strict_kernel_filter": "PASS",
+    "association_source_call_filter": "PASS_or_dot_with_documented_caller_QC",
+    "ploidy": "explicit_model_diploid_only_no_sex_inference"
+  },
+  "missing": "null; no invented genotype; observed_subset requires explicit declaration",
+  "grade": {
+    "low": "[0,50)",
+    "medium": "[50,70)",
+    "high": "[70,100]",
+    "meaning": "numeric_component_band_not_clinical_risk",
+    "exclude": [
+      "genotype_group_codes",
+      "relative_odds",
+      "repeat_counts",
+      "drug_dose_recommendations"
+    ]
+  },
+  "normalization": "VB_PRESENTATION_MINMAX_V1",
+  "background": "empty_not_zero_not_inferred",
+  "model_selection": "exact_item_id_endpoint_assembly_allele_and_source_hash_binding",
+  "disabled_legacy": [
+    "missing_aware_score_v1 midpoint or frequency imputation in observed-only release",
+    "unverified gnomAD source",
+    "corrupt full dbSNP"
+  ],
+  "release_update": "new version and regression; no silent score or source replacement",
+  "clinical_probability": null
+}

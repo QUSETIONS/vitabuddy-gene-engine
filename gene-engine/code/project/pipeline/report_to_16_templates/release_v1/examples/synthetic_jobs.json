@@ -1,0 +1,81 @@
+[
+  {
+    "kind": "pgs_additive",
+    "model": {
+      "schema_version": "disease-algorithm-model-v1",
+      "condition_id": "synthetic",
+      "model_id": "synthetic",
+      "model_version": "1",
+      "result_type": "research_raw_score",
+      "model_kind": "research_pgs",
+      "model_status": "research_only",
+      "outcome": "synthetic",
+      "population_label": "synthetic",
+      "genome_build": "GRCh38",
+      "use_status": "research_only_not_for_personal_tiering",
+      "weight_semantics": "additive_diploid",
+      "missing_policy": "require_all",
+      "input_qc_policy": {
+        "min_gq": 20,
+        "min_depth": 10,
+        "filter": "PASS"
+      },
+      "evidence": {
+        "external_validation": false,
+        "calibration": false,
+        "population_applicability": false,
+        "threshold_review": false,
+        "license_cleared": true
+      },
+      "loci": [
+        {
+          "variant_id": "1:100:A:G",
+          "reference_allele": "A",
+          "alternate_allele": "G",
+          "effect_allele": "G",
+          "weight": 0.5
+        },
+        {
+          "variant_id": "1:200:C:T",
+          "reference_allele": "C",
+          "alternate_allele": "T",
+          "effect_allele": "C",
+          "weight": -0.25
+        }
+      ]
+    },
+    "sample": {
+      "sample_id": "SYNTHETIC",
+      "callset_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "genome_build": "GRCh38",
+      "calls": [
+        {
+          "variant_id": "1:100:A:G",
+          "reference_allele": "A",
+          "alternate_allele": "G",
+          "genotype_alleles": [
+            "A",
+            "G"
+          ],
+          "filter": "PASS",
+          "gq": 60,
+          "depth": 30,
+          "qc_pass": true
+        },
+        {
+          "variant_id": "1:200:C:T",
+          "reference_allele": "C",
+          "alternate_allele": "T",
+          "genotype_alleles": [
+            "C",
+            "C"
+          ],
+          "filter": "PASS",
+          "gq": 60,
+          "depth": 30,
+          "qc_pass": true
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,38 @@
+--- a/src/features/gene/model/researchReportTemplate.ts
++++ b/src/features/gene/model/researchReportTemplate.ts
+@@ -231,8 +231,8 @@
+       if (row.level !== 'VB_RESEARCH_LOW' || obj(obj(raw)?.research_band_v1)?.band !== band ||
+           !Number.isSafeInteger(panel.used) || panel.used < 1 || panel.top.some(r => r[3] === '命中')) return unknown()
+       return {
+-        ...body(`您的${copy.title}遗传风险偏低。`),
+-        locusNote: `本次可判读${panel.read}个位点，未检出与${copy.title}相关的致病或可能致病变异。`,
++        ...body(`本次未检出与${copy.title}相关的致病或可能致病变异。`),
++        locusNote: panel.total > panel.read ? `有${panel.total - panel.read}个位点未能判读，不计入本次结果。` : undefined,
+       }
+     }
+     return body(`在本次可判读的${panel.read}个位点中，未检出${copy.title}相关的致病或可能致病变异。`)
+--- a/tests/gene/research-report-display.node.test.mjs
++++ b/tests/gene/research-report-display.node.test.mjs
+@@ -319,15 +319,19 @@
+       research_loci_v1: { schema: 'VB_RESEARCH_LOCI_V1', sample, project: row.indexId, template: reportType, listed: 10, rows: [] } }
+     const detail = (change = {}) => template.buildResearchTemplateDetail(project, { ...raw, ...change })
+     const result = detail()
+-    assert.equal(result.riskMeaning, '您的多囊肾遗传风险偏低。')
+-    assert.equal(result.variantSummary.at(-1).text, '本次可判读8个位点，未检出与多囊肾相关的致病或可能致病变异。')
++    assert.equal(result.riskMeaning, '本次未检出与多囊肾相关的致病或可能致病变异。')
++    assert.equal(result.variantSummary.at(-1).text, '有2个位点未能判读，不计入本次结果。')
+     assert.equal(result.locusTables[0].rows.length, 5)
++    assert.match(result.locusTables[0].title, /可判读 8 \/ 10/)
++    const complete = detail({ review_v1: { ...panel, read: 10, evaluated: 10 } })
++    assert.equal(complete.riskMeaning, result.riskMeaning)
++    assert.ok(!complete.variantSummary.some(v => v.text.includes('未能判读')))
+     assert.equal(display.asFinalReportRow({ ...project, rawDataJson: JSON.stringify(raw) }).finalDisplay.searchFields.at(-1).text, result.riskMeaning)
+     for (const change of [{ hits: 1 }, { evaluated: 7 }, { other: 1 }, { item: 9 }, { sample: 'other' },
+       { positive: 1 }, { key: 'other' }, { read: 0 }, { used: 0 }, { category: 'other' }]) {
+       const d = detail({ review_v1: { ...panel, ...change } })
+       assert.notEqual(d.riskMeaning, result.riskMeaning)
+-      assert.ok(!d.variantSummary.some(v => v.text.includes('未检出与')))
++      assert.ok(!d.variantSummary.some(v => v.text.includes('不计入本次结果')))
+     }
+     for (const change of [{ report65: false }, { singleReading: false }, { review_v1: undefined }])
+       assert.notEqual(detail(change).riskMeaning, result.riskMeaning)

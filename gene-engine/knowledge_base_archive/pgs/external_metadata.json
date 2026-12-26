@@ -1,0 +1,282 @@
+[
+  {
+    "name": "PGS000701.txt",
+    "bytes": 12445,
+    "sha256": "fbb5a08f50f166b31b6697b9560752d1af44ef056df3cb641feb45a61e64c444"
+  },
+  {
+    "name": "PGS001138.txt",
+    "bytes": 11894,
+    "sha256": "9377bebfc5abac625483d5185537792e961899e4dce5e5b4077ccabdef59866b"
+  },
+  {
+    "name": "PGS002880.txt",
+    "bytes": 11806,
+    "sha256": "ce67e11b2593ba5a49b1fef16d9db1e92e1b1d7934d05ad05df6c3d529195018"
+  },
+  {
+    "name": "PGS004909.txt",
+    "bytes": 4726,
+    "sha256": "7d18b4e1efe9205cc68e99606cc2c0a13429a2b12dd3d23194315c66abf19a7c"
+  },
+  {
+    "name": "PGS002294_INDEL_PUBLIC_PREFLIGHT_20261001.tsv",
+    "bytes": 1441,
+    "sha256": "b3b2f3cea2f24cb5e6f385974d899265882c09d03e598fd267e3e7c93285ce89"
+  },
+  {
+    "name": "pgs_all_metadata_efo_traits.csv",
+    "bytes": 200793,
+    "sha256": "d27e55f5b60c530e61060f5c4a214bbb3c797970dd827b38f8bfb0d9db27b0cb"
+  },
+  {
+    "name": "pgs_all_metadata_evaluation_sample_sets.csv",
+    "bytes": 1686847,
+    "sha256": "78992f614de360657f9ab4d20b0809dc73e2d0b187c95ad70860e2edb67dea00"
+  },
+  {
+    "name": "pgs_all_metadata_performance_metrics.csv",
+    "bytes": 5325260,
+    "sha256": "5301a9a70eaba6357e47531bd8ffe0902546649dc9c7ce914241ba69b7fecab0"
+  },
+  {
+    "name": "pgs_all_metadata_publications.csv",
+    "bytes": 452836,
+    "sha256": "7865b14b85f2593e55eb0d17ee08a1163b687e3e0dd3b2565660a66646ad919f"
+  },
+  {
+    "name": "pgs_all_metadata_score_development_samples.csv",
+    "bytes": 2697420,
+    "sha256": "f14874147c0cca690189ff25aed774ebe0d8ffffdb26d7ebda51b778796f50b6"
+  },
+  {
+    "name": "pgs_all_metadata_scores.csv",
+    "bytes": 4299489,
+    "sha256": "1f0b5528db25ca08929e82122ce046675c5d775e02d65eae5e458e628bbc61c2"
+  },
+  {
+    "name": "pgs_by_disease.json",
+    "bytes": 3234918,
+    "sha256": "b7f8ba2a388551e021420f1d1a0836fdbed287993e280dbedec5cf36c14f8138"
+  },
+  {
+    "name": "pgs_license_audit.csv",
+    "bytes": 41135,
+    "sha256": "cb9052f7a171746200bad4efe694b8cb5cd3b2eabf2b02be4986dc552417ec90"
+  },
+  {
+    "name": "pgs_license_audit.json",
+    "bytes": 71198,
+    "sha256": "08b6c900d8578ef21ffcfc8d3e897492092163ca0a9692afa63c6e46d0197f34"
+  },
+  {
+    "name": "pgs_license_audit.jsonl",
+    "bytes": 65161,
+    "sha256": "9476e9e07ba00a0c2d44d5b9f57dae2a8d14555761ec2a8849f60e1408dafe9d"
+  },
+  {
+    "name": "pgs_license_audit.md",
+    "bytes": 14965,
+    "sha256": "67192350401c842a2433d9b3c6f220042515630cfb9f0d1914db3047c8fc06be"
+  },
+  {
+    "name": "pgs_match_log.json",
+    "bytes": 10184,
+    "sha256": "5bf440397e55b69c253df45a111ef01f74c27b7fc7f35481309305080a70252f"
+  },
+  {
+    "name": "scoring_file_registry.json",
+    "bytes": 167960,
+    "sha256": "52e3b68081746f064fece7f7a612aadfd3168c482972f92c3991e8045b7125e7"
+  },
+  {
+    "name": "scoring_file_registry.jsonl",
+    "bytes": 248821,
+    "sha256": "7327c875403810e097018138b12ba9e649c78f6f232ea00f7ca34dc003ff3895"
+  },
+  {
+    "name": "scoring_file_registry.md",
+    "bytes": 10309,
+    "sha256": "088c11be52e7b0c2d474d19cb5ced9547ad54ddcda473e0b585d5b444ce48af8"
+  },
+  {
+    "name": "trait_map.json",
+    "bytes": 81180,
+    "sha256": "41cfa9355c31aef77701a7f8a22a6375b530bbbf4d0f5f4eb45bc60ff64e3b9a"
+  },
+  {
+    "name": "traits_adhd.json",
+    "bytes": 2544,
+    "sha256": "c3f6b66893e251b4d552bf593ed08d02d6877961d14bd2c53a7374f47db607ed"
+  },
+  {
+    "name": "traits_als.json",
+    "bytes": 1148,
+    "sha256": "1034d43b702cd9d982ab7732afdab322ca5bd33f8c26a40129886da16711cf97"
+  },
+  {
+    "name": "traits_alzheimers_disease.json",
+    "bytes": 10215,
+    "sha256": "917cffed15d3a9085e632bbdf9c8ab56d78aebceac6dab75f5c87d75517e5e8a"
+  },
+  {
+    "name": "traits_anxiety_disorder.json",
+    "bytes": 7546,
+    "sha256": "36f4aaf995be2ba4ea9fdc0fb19ade115ad9af3c8dbb4247e1de501553d116f2"
+  },
+  {
+    "name": "traits_autism.json",
+    "bytes": 3500,
+    "sha256": "f6044cfdad16af9a58ce702540c8bd0293b14d424adeaf4fb093a0948be42409"
+  },
+  {
+    "name": "traits_bipolar_disorder.json",
+    "bytes": 4163,
+    "sha256": "99914ec89e1c5307a2dfc3ed5b5fccbe49185190a1467ae4c799fcb044846adf"
+  },
+  {
+    "name": "traits_bladder_cancer.json",
+    "bytes": 10044,
+    "sha256": "b235bd5198e4bca9ad7f483d94943e60d3d4be6c050f114f026f734873031ebd"
+  },
+  {
+    "name": "traits_breast_cancer.json",
+    "bytes": 38086,
+    "sha256": "e5fc754712af852e39ead50d086cb29e5a59778c2418e3e423997e2a673e870e"
+  },
+  {
+    "name": "traits_colorectal_cancer.json",
+    "bytes": 29955,
+    "sha256": "30a318e5804e5b5faa5fa2eb407874e621ed871115a5fe4707df8e3e43ed87da"
+  },
+  {
+    "name": "traits_dyslexia.json",
+    "bytes": 301,
+    "sha256": "2af67c86f7f77f448fa82ac6a8ce7d404befc77233489a8a94fa37785eedef9d"
+  },
+  {
+    "name": "traits_epilepsy.json",
+    "bytes": 1130,
+    "sha256": "179b9c1296310d73f3a8b3909a15a48c665e809b5575dbf9699bba92b99db5f7"
+  },
+  {
+    "name": "traits_esophageal_cancer.json",
+    "bytes": 15103,
+    "sha256": "a43c9a941bf38d5ef3605a353426a8757dbfd61d5473576d12d9a144b7db6ce9"
+  },
+  {
+    "name": "traits_gallbladder_cancer.json",
+    "bytes": 436,
+    "sha256": "5bf4ec2708876a2e4f95a5efe6f23c1247aba888d7cd3224a91442888b8c3a1e"
+  },
+  {
+    "name": "traits_gastric_cancer.json",
+    "bytes": 4169,
+    "sha256": "e9d7705ea9d7cba932ad76b1a87be3f443fdfd7a3140a9ee7908aa9b5662993f"
+  },
+  {
+    "name": "traits_laryngeal_cancer.json",
+    "bytes": 1363,
+    "sha256": "a5d137362e53acbc21b9cbc9229aa1ea5ce1af168788b06128c05e3047b368c3"
+  },
+  {
+    "name": "traits_leukemia.json",
+    "bytes": 26035,
+    "sha256": "4e322885cd1ecff526a0fb625e78ae4c51f9088b3682a3f2cccf4ef09a18b79d"
+  },
+  {
+    "name": "traits_liver_cancer.json",
+    "bytes": 1610,
+    "sha256": "2fa206db39c3a3245922abf5fec51842501c2f920ae3cf99926220b17d4112ef"
+  },
+  {
+    "name": "traits_lung_cancer.json",
+    "bytes": 24094,
+    "sha256": "458d288d0aa24cccb463e440d5e0cf5c9db88a1dbd43f2f7b3acecec61f9e0b8"
+  },
+  {
+    "name": "traits_lymphoma.json",
+    "bytes": 52959,
+    "sha256": "77f2883747f060a9e44e5f65851a3c2f2b141ddd64e12e2eeb7a143bdb289091"
+  },
+  {
+    "name": "traits_major_depressive_disorder.json",
+    "bytes": 15601,
+    "sha256": "d6f4d6ea4e83d4db6760448470f313927e782068e19e9ae0a31c60697e54f0a8"
+  },
+  {
+    "name": "traits_melanoma.json",
+    "bytes": 16305,
+    "sha256": "8ee4a968166514d18486575be904ed2dd05df190f578fcdff7e043feacf84f1e"
+  },
+  {
+    "name": "traits_migraine.json",
+    "bytes": 2194,
+    "sha256": "e50558b856305e6866405961005681dc39c3fb2c378e7c60f8db51e9997c5f24"
+  },
+  {
+    "name": "traits_multiple_myeloma.json",
+    "bytes": 6863,
+    "sha256": "cfd599024279beb80ef6d21cbafbd8e184695c971c00516734033969ceb1376c"
+  },
+  {
+    "name": "traits_narcolepsy.json",
+    "bytes": 3433,
+    "sha256": "8ea8761ed4fbb270d176bfebc5b0363a734b4f15881b5382f2a25e9a903f1ebf"
+  },
+  {
+    "name": "traits_nasopharyngeal_cancer.json",
+    "bytes": 1285,
+    "sha256": "4d12660665fb1b14cfc2f89261c5a7e1a12138d50e7cf02c0706d412833f766a"
+  },
+  {
+    "name": "traits_neuroblastoma.json",
+    "bytes": 981,
+    "sha256": "60d860c4b0870de1bf39a6f7f0f2777a68a2165190993fbf4407ade642ba3a2d"
+  },
+  {
+    "name": "traits_ocd.json",
+    "bytes": 271,
+    "sha256": "2414773bd85833c1dde99cef0b412c57f0baea272b3de78be055ca65c8f300ef"
+  },
+  {
+    "name": "traits_oral_cancer.json",
+    "bytes": 6226,
+    "sha256": "0eef5163fb10d40f79a6c00a187f8483aa024ef3e673e7201f70b6654cad0e72"
+  },
+  {
+    "name": "traits_pancreatic_cancer.json",
+    "bytes": 9209,
+    "sha256": "04411b125c27b7a69ff1c18c930f315b4097b33f3bd66e9f4afe48e58abca247"
+  },
+  {
+    "name": "traits_parkinsons_disease.json",
+    "bytes": 3115,
+    "sha256": "cbc0ae0d9eb439167f46bcc9c292799d7c66d662222bbeb7473f39a280d88406"
+  },
+  {
+    "name": "traits_prostate_cancer.json",
+    "bytes": 18607,
+    "sha256": "87bc7c348fb40b408359f33d7e44f29b8ca7ee5f196d84bf716188f57ff87ccb"
+  },
+  {
+    "name": "traits_renal_cancer.json",
+    "bytes": 7212,
+    "sha256": "2fddcc0253b2f250b1a5182036a0f2fa227056dbfd9e6df4eff76ae14cecaba6"
+  },
+  {
+    "name": "traits_restless_legs_syndrome.json",
+    "bytes": 287,
+    "sha256": "9b3b39b04e12c141e947b0d30d81924c31609375a5a577f718a5d4f9ff469b15"
+  },
+  {
+    "name": "traits_schizophrenia.json",
+    "bytes": 1418,
+    "sha256": "dfc263e4aa965f94a2da1264c9759111d0da120fa414076a877ed81d8f04bad1"
+  },
+  {
+    "name": "traits_thyroid_cancer.json",
+    "bytes": 6700,
+    "sha256": "e4fddd959f0c7afeae12d8403ce97e700626d098de6253b886ae7a34d5408b9b"
+  }
+]

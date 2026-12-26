@@ -1,0 +1,588 @@
+{
+  "schema": "typed-source-association-v1",
+  "assembly": "GRCh38",
+  "selection_before_patient_results": true,
+  "frozen_at": "2026-10-10T12:01:41.208662+00:00",
+  "background": {},
+  "forced_low_risk": false,
+  "target_risk_distribution": null,
+  "qc": {
+    "DP_min": 10,
+    "GQ_min": 20,
+    "diploid": true,
+    "MAPQ_min": 20,
+    "base_quality_min": 20
+  },
+  "models": [
+    {
+      "model_id": "BRUCELLA_CD14_CODOMINANT",
+      "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/8",
+      "item_name": "布鲁氏菌病倾向",
+      "gene": "CD14",
+      "rsid": "rs2569190",
+      "reported_alleles": [
+        "C",
+        "T"
+      ],
+      "reported_effect_allele": "T",
+      "forward_alleles": [
+        "G",
+        "A"
+      ],
+      "forward_effect_allele": "A",
+      "orientation_resolution": "gene_reverse_complement",
+      "coordinate": {
+        "accession": "NC_000005.10",
+        "position_1_based": 140633331,
+        "ref": "A",
+        "alleles": [
+          "A",
+          "C",
+          "G",
+          "T"
+        ],
+        "placement": {
+          "seq_id": "NC_000005.10",
+          "is_ptlp": true,
+          "placement_annot": {
+            "seq_type": "refseq_chromosome",
+            "mol_type": "genomic",
+            "seq_id_traits_by_assembly": [
+              {
+                "assembly_name": "GRCh38.p14",
+                "assembly_accession": "GCF_000001405.40",
+                "is_top_level": true,
+                "is_alt": false,
+                "is_patch": false,
+                "is_chromosome": true
+              }
+            ],
+            "is_aln_opposite_orientation": false,
+            "is_mismatch": false
+          },
+          "alleles": [
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000005.10",
+                  "position": 140633330,
+                  "deleted_sequence": "A",
+                  "inserted_sequence": "A"
+                }
+              },
+              "hgvs": "NC_000005.10:g.140633331="
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000005.10",
+                  "position": 140633330,
+                  "deleted_sequence": "A",
+                  "inserted_sequence": "C"
+                }
+              },
+              "hgvs": "NC_000005.10:g.140633331A>C"
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000005.10",
+                  "position": 140633330,
+                  "deleted_sequence": "A",
+                  "inserted_sequence": "G"
+                }
+              },
+              "hgvs": "NC_000005.10:g.140633331A>G"
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000005.10",
+                  "position": 140633330,
+                  "deleted_sequence": "A",
+                  "inserted_sequence": "T"
+                }
+              },
+              "hgvs": "NC_000005.10:g.140633331A>T"
+            }
+          ]
+        }
+      },
+      "coordinate_source_sha256": "5e1afa763256d1896347412e2cf830fc4c70cb9174919bfa452c61f6028a873c",
+      "kind": "categorical_log_or",
+      "reported_ratios": {
+        "0": "1",
+        "1": "1.993",
+        "2": "3.869"
+      },
+      "ratio_type": "odds_ratio",
+      "formula": "ln(OR[指定等位基因份数])",
+      "source": {
+        "source_id": "BRUCELLOSIS_CD14",
+        "pmcid": "PMC7104939",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7104939/fullTextXML",
+        "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7104939/",
+        "title": "Relationship between CD14 -159C/T gene polymorphism and acute brucellosis risk",
+        "sha256": "cd11548c2e7974519d94205dea92527afe3f6112dc639b2fb6c3b417d7449d5d",
+        "bytes": 78360,
+        "tables": 2,
+        "retrieved_at": "2026-10-10T08:16:13.996545+00:00",
+        "http_status": 200,
+        "status": "verified_primary_fulltext",
+        "supplement_links": []
+      },
+      "source_locator": "Table 2, codominant CC / CT / TT rows",
+      "limitations": "伊朗153病例与128对照的候选位点研究。仅取与病例/对照计数相符的共显性行；不使用表中有计数/OR不一致的等位基因行。没有独立验证或个人绝对风险校准。",
+      "required_context": [
+        "matches_Iranian_case_control_cohort"
+      ],
+      "status": "ready_research_component",
+      "clinical_model": false
+    },
+    {
+      "model_id": "AMEBA_LEPR_DOMINANT",
+      "item_id": "感染抗性#/infection_immunity_profile/categories/3/traits/0",
+      "item_name": "痢疾阿米巴虫 感染风险",
+      "gene": "LEPR",
+      "rsid": "rs1137101",
+      "reported_alleles": [
+        "A",
+        "G"
+      ],
+      "reported_effect_allele": "G",
+      "forward_alleles": [
+        "A",
+        "G"
+      ],
+      "forward_effect_allele": "G",
+      "orientation_resolution": "reported_forward_alleles",
+      "coordinate": {
+        "accession": "NC_000001.11",
+        "position_1_based": 65592830,
+        "ref": "A",
+        "alleles": [
+          "A",
+          "C",
+          "G",
+          "T"
+        ],
+        "placement": {
+          "seq_id": "NC_000001.11",
+          "is_ptlp": true,
+          "placement_annot": {
+            "seq_type": "refseq_chromosome",
+            "mol_type": "genomic",
+            "seq_id_traits_by_assembly": [
+              {
+                "assembly_name": "GRCh38.p14",
+                "assembly_accession": "GCF_000001405.40",
+                "is_top_level": true,
+                "is_alt": false,
+                "is_patch": false,
+                "is_chromosome": true
+              }
+            ],
+            "is_aln_opposite_orientation": false,
+            "is_mismatch": false
+          },
+          "alleles": [
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000001.11",
+                  "position": 65592829,
+                  "deleted_sequence": "A",
+                  "inserted_sequence": "A"
+                }
+              },
+              "hgvs": "NC_000001.11:g.65592830="
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000001.11",
+                  "position": 65592829,
+                  "deleted_sequence": "A",
+                  "inserted_sequence": "C"
+                }
+              },
+              "hgvs": "NC_000001.11:g.65592830A>C"
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000001.11",
+                  "position": 65592829,
+                  "deleted_sequence": "A",
+                  "inserted_sequence": "G"
+                }
+              },
+              "hgvs": "NC_000001.11:g.65592830A>G"
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000001.11",
+                  "position": 65592829,
+                  "deleted_sequence": "A",
+                  "inserted_sequence": "T"
+                }
+              },
+              "hgvs": "NC_000001.11:g.65592830A>T"
+            }
+          ]
+        }
+      },
+      "coordinate_source_sha256": "ae8ade8544ac9261c995c971436b5f22add16732fe303187288a1e9ffa3b85a0",
+      "kind": "dominant_log_or",
+      "reported_ratios": {
+        "carrier": "3.91"
+      },
+      "ratio_type": "odds_ratio",
+      "formula": "携带者指示值×ln(比值)",
+      "source": {
+        "source_id": "AMEBIASIS_JCI",
+        "url": "https://www.jci.org/articles/view/45294",
+        "sha256": "ff164ace1203bb8571cb1f31a78ad18c31f8c335ee4d1cafcad0a12a84e58bd5",
+        "bytes": 165616,
+        "http_status": 200,
+        "status": "verified_primary_fulltext",
+        "retrieved_at": "2026-10-10T08:19:39.459495+00:00"
+      },
+      "source_locator": "Results: rs1137101 Q223R dominant association, G-carriers versus AA; Table 1",
+      "limitations": "孟加拉儿童队列的阿米巴感染关联。保留G携带者对AA的3.91，未混入不同调整集合的3.98和4.19。不是所有人群的发病概率。",
+      "required_context": [
+        "matches_Bangladeshi_child_cohort"
+      ],
+      "status": "ready_research_component",
+      "clinical_model": false
+    },
+    {
+      "model_id": "PJP_IL4_DOMINANT_SHR",
+      "item_id": "感染抗性#/infection_immunity_profile/categories/2/traits/6",
+      "item_name": "卡氏肺孢子虫肺炎风险",
+      "gene": "IL4",
+      "rsid": "rs2243250",
+      "reported_alleles": [
+        "C",
+        "T"
+      ],
+      "reported_effect_allele": "T",
+      "forward_alleles": [
+        "C",
+        "T"
+      ],
+      "forward_effect_allele": "T",
+      "orientation_resolution": "reported_forward_alleles",
+      "coordinate": {
+        "accession": "NC_000005.10",
+        "position_1_based": 132673462,
+        "ref": "C",
+        "alleles": [
+          "C",
+          "G",
+          "T"
+        ],
+        "placement": {
+          "seq_id": "NC_000005.10",
+          "is_ptlp": true,
+          "placement_annot": {
+            "seq_type": "refseq_chromosome",
+            "mol_type": "genomic",
+            "seq_id_traits_by_assembly": [
+              {
+                "assembly_name": "GRCh38.p14",
+                "assembly_accession": "GCF_000001405.40",
+                "is_top_level": true,
+                "is_alt": false,
+                "is_patch": false,
+                "is_chromosome": true
+              }
+            ],
+            "is_aln_opposite_orientation": false,
+            "is_mismatch": false
+          },
+          "alleles": [
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000005.10",
+                  "position": 132673461,
+                  "deleted_sequence": "C",
+                  "inserted_sequence": "C"
+                }
+              },
+              "hgvs": "NC_000005.10:g.132673462="
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000005.10",
+                  "position": 132673461,
+                  "deleted_sequence": "C",
+                  "inserted_sequence": "G"
+                }
+              },
+              "hgvs": "NC_000005.10:g.132673462C>G"
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000005.10",
+                  "position": 132673461,
+                  "deleted_sequence": "C",
+                  "inserted_sequence": "T"
+                }
+              },
+              "hgvs": "NC_000005.10:g.132673462C>T"
+            }
+          ]
+        }
+      },
+      "coordinate_source_sha256": "21a627e331c10dbcdb5058c893981ad19b908423d9c4abed7516e2b0420a27d2",
+      "kind": "dominant_log_shr",
+      "reported_ratios": {
+        "carrier": "1.42"
+      },
+      "ratio_type": "subdistribution_hazard_ratio",
+      "formula": "携带者指示值×ln(比值)",
+      "source": {
+        "source_id": "PNEUMOCYSTIS_HIV",
+        "pmcid": "PMC6686957",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6686957/fullTextXML",
+        "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6686957/",
+        "title": "IL-4 polymorphism influences susceptibility to Pneumocystis jirovecii pneumonia in HIV-positive patients",
+        "sha256": "05a587192aaaf3c791b1e2cdf6ad565806c4d188b50bb097fea86e2a35e22ccb",
+        "bytes": 134703,
+        "tables": 3,
+        "retrieved_at": "2026-10-10T08:16:18.396907+00:00",
+        "http_status": 200,
+        "status": "verified_primary_fulltext",
+        "supplement_links": [
+          "aids-33-1719-s001.docx",
+          "aids-33-1719-s001.docx"
+        ]
+      },
+      "source_locator": "Table 3 final row: TT/TC versus CC, all patients, SHR=1.42",
+      "limitations": "瑞士HIV阳性且CD4最低值<200患者；发现与复现队列。1.42是竞争风险亚分布风险比SHR，不是OR或当前患病概率。表2rs号误排，以正文及表3一致的rs2243250为准。",
+      "required_context": [
+        "HIV_positive",
+        "nadir_CD4_below_200"
+      ],
+      "status": "ready_research_component",
+      "clinical_model": false
+    },
+    {
+      "model_id": "MELASMA_MC1R_GENOTYPE",
+      "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/8",
+      "item_name": "抵御黄褐斑能力",
+      "gene": "MC1R",
+      "rsid": "rs2228479",
+      "reported_alleles": [
+        "G",
+        "A"
+      ],
+      "reported_effect_allele": "A",
+      "forward_alleles": [
+        "G",
+        "A"
+      ],
+      "forward_effect_allele": "A",
+      "orientation_resolution": "reported_forward_alleles",
+      "coordinate": {
+        "accession": "NC_000016.10",
+        "position_1_based": 89919532,
+        "ref": "G",
+        "alleles": [
+          "A",
+          "C",
+          "G"
+        ],
+        "placement": {
+          "seq_id": "NC_000016.10",
+          "is_ptlp": true,
+          "placement_annot": {
+            "seq_type": "refseq_chromosome",
+            "mol_type": "genomic",
+            "seq_id_traits_by_assembly": [
+              {
+                "assembly_name": "GRCh38.p14",
+                "assembly_accession": "GCF_000001405.40",
+                "is_top_level": true,
+                "is_alt": false,
+                "is_patch": false,
+                "is_chromosome": true
+              }
+            ],
+            "is_aln_opposite_orientation": false,
+            "is_mismatch": false
+          },
+          "alleles": [
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000016.10",
+                  "position": 89919531,
+                  "deleted_sequence": "G",
+                  "inserted_sequence": "G"
+                }
+              },
+              "hgvs": "NC_000016.10:g.89919532="
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000016.10",
+                  "position": 89919531,
+                  "deleted_sequence": "G",
+                  "inserted_sequence": "A"
+                }
+              },
+              "hgvs": "NC_000016.10:g.89919532G>A"
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000016.10",
+                  "position": 89919531,
+                  "deleted_sequence": "G",
+                  "inserted_sequence": "C"
+                }
+              },
+              "hgvs": "NC_000016.10:g.89919532G>C"
+            }
+          ]
+        }
+      },
+      "coordinate_source_sha256": "8e2b15ce45a205663ad35fffa871fa64adb4661108e0ca05dee7cef53db4789c",
+      "kind": "categorical_log_or",
+      "reported_ratios": {
+        "0": "1",
+        "1": "2.53",
+        "2": "1.14"
+      },
+      "ratio_type": "odds_ratio",
+      "formula": "ln(OR[指定等位基因份数])",
+      "source": {
+        "source_id": "MELASMA_MC1R",
+        "pmcid": "PMC6614830",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6614830/fullTextXML",
+        "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6614830/",
+        "title": "Association between heterozygote Val92Met MC1R gene polymorphisms with incidence of melasma: a study of Javanese women population in Yogyakarta",
+        "sha256": "2cba64e458850cb94f7f9e2eebe17c9ab4d35b87f146835bc07f6724b1910e42",
+        "bytes": 60975,
+        "tables": 2,
+        "retrieved_at": "2026-10-10T08:16:32.165605+00:00",
+        "http_status": 200,
+        "status": "verified_primary_fulltext",
+        "supplement_links": []
+      },
+      "source_locator": "Table 2 Val92Met: Val/Val, Val/Met, Met/Met",
+      "limitations": "79病例与79对照的爪哇女性研究。完整保留三基因型，不把非显著的AA效应或异质的GA峰值改为每份A线性增风险。模板“抵御”方向仅可用负的关联分量表示，不能称实际防御能力。",
+      "required_context": [
+        "matches_Javanese_women_cohort"
+      ],
+      "status": "ready_research_component",
+      "clinical_model": false
+    },
+    {
+      "model_id": "FK_TLR4_DOMINANT",
+      "item_id": "感染抗性#/infection_immunity_profile/categories/2/traits/9",
+      "item_name": "真菌性角膜炎风险",
+      "gene": "TLR4",
+      "rsid": "rs10983755",
+      "reported_alleles": [
+        "G",
+        "A"
+      ],
+      "reported_effect_allele": "A",
+      "forward_alleles": [
+        "G",
+        "A"
+      ],
+      "forward_effect_allele": "A",
+      "orientation_resolution": "reported_forward_alleles",
+      "coordinate": {
+        "accession": "NC_000009.12",
+        "position_1_based": 117702392,
+        "ref": "G",
+        "alleles": [
+          "A",
+          "G"
+        ],
+        "placement": {
+          "seq_id": "NC_000009.12",
+          "is_ptlp": true,
+          "placement_annot": {
+            "seq_type": "refseq_chromosome",
+            "mol_type": "genomic",
+            "seq_id_traits_by_assembly": [
+              {
+                "assembly_name": "GRCh38.p14",
+                "assembly_accession": "GCF_000001405.40",
+                "is_top_level": true,
+                "is_alt": false,
+                "is_patch": false,
+                "is_chromosome": true
+              }
+            ],
+            "is_aln_opposite_orientation": false,
+            "is_mismatch": false
+          },
+          "alleles": [
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000009.12",
+                  "position": 117702391,
+                  "deleted_sequence": "G",
+                  "inserted_sequence": "G"
+                }
+              },
+              "hgvs": "NC_000009.12:g.117702392="
+            },
+            {
+              "allele": {
+                "spdi": {
+                  "seq_id": "NC_000009.12",
+                  "position": 117702391,
+                  "deleted_sequence": "G",
+                  "inserted_sequence": "A"
+                }
+              },
+              "hgvs": "NC_000009.12:g.117702392G>A"
+            }
+          ]
+        }
+      },
+      "coordinate_source_sha256": "480b0f58847e61cafb1171625c3ff6fb79d74f9a6c63a520b5dad95200263b57",
+      "kind": "dominant_log_or",
+      "reported_ratios": {
+        "carrier": "2.075"
+      },
+      "ratio_type": "odds_ratio",
+      "formula": "携带者指示值×ln(比值)",
+      "source": {
+        "source_id": "PMID24074256",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24074256%20AND%20SRC:MED&format=json&resultType=core",
+        "sha256": "6b88c15f7238b0244738da1bea1bc18ee65fb6da7e2ab2a3a7b3b4cd140f2f23",
+        "bytes": 9869,
+        "http_status": 200,
+        "status": "verified_primary_abstract",
+        "retrieved_at": "2026-10-10T08:19:37.458044+00:00"
+      },
+      "source_locator": "Primary abstract Results: AA/AG versus wild G genotype, OR=2.075",
+      "limitations": "汉族109病例与160对照；原始摘要明确比较组、位点和OR。本轮未取得全文与完整协变量表；另一个印度机构报告未发现显著关联，暂仅作人群限定的候选研究分量。",
+      "required_context": [
+        "matches_Han_Chinese_study"
+      ],
+      "status": "ready_research_component",
+      "clinical_model": false
+    }
+  ],
+  "orientation_pending_not_called": [
+    "IA_ARNT2_ADDITIVE_SOURCE_ONLY",
+    "IA_CX3CR1_ADDITIVE_SOURCE_ONLY"
+  ],
+  "score_semantics": "natural_log_of_source_association_ratio_not_probability_or_0_100_risk"
+}

@@ -1,0 +1,189 @@
+from pathlib import Path
+import json,csv,hashlib,shutil,os,sqlite3,collections,datetime,sys,zipfile,io,math
+from decimal import Decimal,localcontext
+D=Path(__file__).resolve().parents[1];W=D.parents[1];P=W/'project/pipeline/report_to_16_templates';S=D/'01_冻结来源';I=D/'00_索引';O=D/'03_样本结果';A=D/'04_核验'
+if (D/'RELEASE_MANIFEST.json').exists():raise SystemExit('sealed_release_create_new_version_before_rebuilding')
+def read(p):return json.loads(Path(p).read_text())
+def write(p,o):Path(p).write_text(json.dumps(o,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
+def sha(p):
+ h=hashlib.sha256()
+ with Path(p).open('rb')as f:
+  for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
+ return h.hexdigest()
+def target_transform(row):
+ v=row.get('calculation',{}).get('target_transform') or row.get('score_transform') or row.get('axis_direction') or 'identity'
+ return 'reverse_engineering_index' if v in ('reverse_engineering_index','inverse_100','reverse') else v
+def table(p,rows,fields=None):
+ with Path(p).open('w',encoding='utf-8-sig',newline='')as f:
+  w=csv.DictWriter(f,fields or list(rows[0]),extrasaction='ignore');w.writeheader();w.writerows(rows)
+files={
+ '原始1177项.json':W/'deliverables/公开感染与皮肤规则实算_20261010/MODIFIED_FILE.json',
+ '既有百分制1177项.json':W/'deliverables/统一百分制报告_20261010/MODIFIED_FILE.json',
+ '既有805项报告.json':W/'deliverables/最终逐项结果报告_20261010/MODIFIED_FILE.json',
+ '805项逐位点证据.zip':W/'deliverables/最终逐项结果报告_20261010/全部位点证据与检出清单.zip',
+ '新增5项规则.json':W/'deliverables/公开感染与皮肤规则实算_20261010/冻结计算计划.json',
+ '新增5项实算结果.json':W/'deliverables/公开感染与皮肤规则实算_20261010/真实计算结果.json',
+ '新增5项合格输入.json':W/'deliverables/最终逐项结果报告_20261010/证据/新增5项逐位点实测.json',
+ 'PDF位点冻结规则.json':W/'deliverables/PDF优先逐项接入_20261010/冻结计算计划.json',
+ '遗留800项.json':W/'deliverables/剩余项目定向检索与接入_20261010/MODIFIED_FILE.json',
+}
+manifest=[]
+for name,p in files.items():
+ target=S/name
+ if not target.exists():shutil.copy2(p,target)
+ assert sha(p)==sha(target)
+ manifest.append(dict(role=name,original_path=str(p),snapshot_path=str(target.relative_to(D)),sha256=sha(p),bytes=p.stat().st_size))
+write(I/'冻结来源哈希.json',manifest)
+code=D/'02_算法/release_v1';shutil.copytree(P/'release_v1',code,dirs_exist_ok=True,ignore=shutil.ignore_patterns('__pycache__'))
+sys.path.insert(0,str(code));from algorithm import replay,VERSION
+raw=read(S/'原始1177项.json');uni=read(S/'既有百分制1177项.json');report=read(S/'既有805项报告.json');byreport={r['item_id']:r for r in report};normalized=replay(raw)
+for new,old in zip(normalized,uni):assert new['item_id']==old['item_id'] and new['score']==old['score']
+write(D/'MODIFIED_FILE.json',normalized)
+if not (D/'BASELINE_FILE.json').exists():shutil.copy2(S/'既有百分制1177项.json',D/'BASELINE_FILE.json')
+write(O/'全部1177项.json',normalized)
+# Freeze complete templates and verify each exact JSON path; do not bind by name.
+src=W/'deliverables/统一百分制报告_20261010/RESEARCH_01';dest=O/'16模板';dest.mkdir(exist_ok=True)
+for template in dict.fromkeys(r['template_name']for r in raw):
+ doc=read(src/(template+'.json'))
+ for r in (a for a in normalized if a['template_name']==template):
+  n=doc
+  for key in r['path']:n=n[key]
+  assert n['score']==r['score'];n['assessment']['algorithm_v1']=r['algorithm_v1']
+ write(dest/(template+'.json'),doc)
+# Logical inventory: originals stay in place; no implicit public-data licensing claim.
+assets=[];scan_roots=[W/'deliverables',P/'knowledge_base',P/'wgs_phase1_pipeline/config',W/'project/data',W/'project/datasets']
+def category(p):
+ s=str(p).lower()
+ if 'source_check_pending' in s:return '待复核数据'
+ if '/knowledge_base/derived/'in s:return '派生知识库'
+ if any(x in s for x in ['/公开权重/','/scoring_files/','/pgs_scores/','/scores/']):return '模型权重'
+ if any(x in s for x in ['/原始下载/','/5_原始下载/','/downloads/','/raw/']):return '上游原料'
+ if p.suffix.lower()in ('.py','.sh'):return '脚本与规则'
+ if p.suffix.lower()in ('.pdf','.html','.md','.docx'):return '报告与说明'
+ return '历史运行与证据'
+for root in scan_roots:
+ if not root.exists():continue
+ for parent,dirs,names in os.walk(root,followlinks=False):
+  dirs[:]=[d for d in dirs if d not in {'.git','__pycache__','node_modules','.venv'} and (Path(parent)/d).resolve()!=D.resolve()]
+  for name in names:
+   p=Path(parent)/name
+   try:st=p.stat()
+   except OSError:continue
+   if not p.is_file():continue
+   assets.append(dict(host='local',path=str(p),category=category(p),bytes=st.st_size,mtime_ns=st.st_mtime_ns,symlink=p.is_symlink(),verification='stat_only',sha256=None,policy='indexed_not_automatically_admitted'))
+remote=read(I/'A40数据库实时盘点.json')
+for a in remote['assets']:
+ name=a['path'];bad=name.endswith('/dbsnp_GRCh38p14_full.vcf.gz')
+ pending='gnomad' in name.lower()
+ category_remote='参考基因组'if'/reference/'in name else '变异注释'if'/variant/'in name or'/derived_annotation_db/'in name else'解释知识库'
+ assets.append(dict(host='A40-4',path=name,category=category_remote,bytes=a['bytes'],mtime_ns=a['mtime_ns'],symlink=a['symlink'],verification='failing_BGZF_block_verified'if bad else'remote_stat_only',sha256=None,policy='quarantined_corrupt'if bad else'quarantined_source_check_pending'if pending else'indexed_requires_asset_specific_validation'))
+assert len({(a['host'],a['path'])for a in assets})==len(assets)
+# Hash exactly frozen sources; don't call a stat inventory a full-file integrity test.
+for a in assets:
+ for m in manifest:
+  if a['path']==m['original_path']:
+   a.update(sha256=m['sha256'],verification='full_sha256')
+table(I/'数据库文件目录.csv',assets);write(I/'数据库文件目录.json',assets)
+# Public model registry is separate from this person's numerical results.
+models={};items=[];links=[];results=[];issues=[]
+raw_by={r['item_id']:r for r in raw}
+for row,norm in zip(raw,normalized):
+ rid=row['item_id'];rr=byreport.get(rid);detail=rr['report']['model_detail']if rr else{}
+ metadata=detail.get('metadata',{});mid=detail.get('model_key')or row.get('source_model')
+ model_key=hashlib.sha256(json.dumps([mid,metadata],sort_keys=True,ensure_ascii=False).encode()).hexdigest()if mid else None
+ if model_key:
+  models[model_key]=dict(model_key=model_key,source_model=row.get('source_model'),evidence_model_key=mid,kind=detail.get('kind','unresolved'),metadata=metadata)
+  links.append(dict(item_id=rid,model_key=model_key,template_path=row['path']))
+ items.append(dict(item_id=rid,template=row['template_name'],name=row['name_cn'],trait_id=row['trait_id'],path=row['path'],semantic=row.get('semantic'),model_key=model_key,raw_measure=row.get('score_measure'),raw_unit=row.get('score_unit'),target_transform=target_transform(row),custom_table=row.get('calculation',{}).get('custom_table')))
+ results.append(dict(item_id=rid,template=row['template_name'],name=row['name_cn'],sample='RESEARCH_01',score=norm['score'],raw_score=row['score'],raw_unit=row.get('score_unit'),normalization=norm.get('normalization',{}).get('method'),missing_reason=row.get('reason')if row['score']is None else'',display_band=rr['report']['numeric_band']['label']if rr else'',clinical_risk_grade=None,source_model=row.get('source_model'),measured_loci=row.get('measured_loci'),model_loci=row.get('model_loci'),source_row_sha256=norm['algorithm_v1']['source_row_sha256']))
+ if rr and rr['report']['input_vs_actual_copy_discrepancies']:
+  issues.append(dict(item_id=rid,name=row['name_cn'],template=row['template_name'],issue='原计分输入与实测等位基因份数不同',count=rr['report']['input_vs_actual_copy_discrepancies'],measure=row.get('score_measure'),action='保留原结果；逐项区分分组编码、基因型组合规则与真实输入偏差，未自动纠错'))
+write(I/'项目注册表.json',items);write(I/'模型注册表.json',list(models.values()));write(I/'项目模型绑定.json',links)
+table(O/'全部1177项结果.csv',results);table(O/'未出分372项.csv',[r for r in results if r['score']is None]);table(A/'计分输入差异18项.csv',issues)
+# Independent arithmetic over every actual included row in the frozen evidence ZIP.
+calc={};row_count=0
+pdf_models={m['pgs_id']:m for m in read(S/'PDF位点冻结规则.json')['models']}
+calc_rules={r['report']['appendix_csv']:pdf_models.get(r.get('source_model')) for r in report}
+effective_weight_notes=[]
+with zipfile.ZipFile(S/'805项逐位点证据.zip')as z,localcontext()as ctx:
+ ctx.prec=420
+ for member in z.namelist():
+  if not member.endswith('.csv'):continue
+  sums=Decimal(0);lo=Decimal(0);hi=Decimal(0);count=0;bad=0;qualified=0
+  with z.open(member)as f:
+   for t in csv.DictReader(io.TextIOWrapper(f,encoding='utf-8-sig')):
+    row_count+=1
+    if t['合格纳入']!='是':continue
+    qualified+=1
+    if not t['原规则权重']or not t['原计分输入值']:continue
+    w=Decimal(t['原规则权重']);v=Decimal(t['原计分输入值'])
+    rule=calc_rules.get(member)
+    if rule:
+     locus=next((l for l in rule.get('loci',[])if l.get('rsid')==t['位点标识']),None)
+     if locus and locus.get('weight_origin')=='source_OR' and locus.get('reported_ratio'):
+      w=Decimal(locus['reported_ratio']).ln()
+      effective_weight_notes.append(dict(csv=member,rsid=t['位点标识'],stored_weight=t['原规则权重'],source_ratio=locus['reported_ratio'],effective_weight=str(w),reason='运行规则将原OR取自然对数，报告附表保留的是转换前占位值'))
+    contrib=w*v
+    assert w.is_finite() and v.is_finite()
+    if t['加权贡献'] and not math.isclose(float(contrib),float(t['加权贡献']),rel_tol=1e-10,abs_tol=1e-12):bad+=1
+    sums+=contrib;lo+=2*min(w,Decimal(0));hi+=2*max(w,Decimal(0));count+=1
+  calc[member]=dict(terms=count,qualified=qualified,sum_exact=str(sums),lower=str(lo),upper=str(hi),index=float(100*(sums-lo)/(hi-lo))if hi>lo else None,bad_terms=bad)
+audits=[]
+for r in report:
+ row=raw_by[r['item_id']];p=r['report'];c=calc.get(p['appendix_csv']);measure=row.get('score_measure');unit=row.get('score_unit','')
+ status='special_rule_not_linear_replayed';comparison=None;match=None
+ if c and c['terms']:
+  if 'copies'in unit and unit!='epsilon4_haplotype_copies':comparison=float(c['sum_exact']);match=math.isclose(comparison,float(row['score']),abs_tol=1e-10);status='allele_count_replayed'
+  elif '0_100'in unit and measure not in {'relative_odds_index','custom_genotype_contrast_index','exploratory_genotype_group_indicator'} and not row.get('calculation',{}).get('custom_table'):
+   comparison=c['index']
+   if comparison is not None and target_transform(row)=='reverse_engineering_index':comparison=100-comparison;status='explicit_reverse_index_replayed'
+   match=comparison is not None and math.isclose(comparison,row['score'],rel_tol=1e-10,abs_tol=1e-10);status='diploid_algebraic_index_replayed'
+  elif unit=='published_genotype_combination_points':comparison=float(c['sum_exact']);match=math.isclose(comparison,row['score'],abs_tol=1e-10);status='rule_points_replayed'
+ audits.append(dict(item_id=r['item_id'],name=r['name_cn'],csv=p['appendix_csv'],route=status,raw_score=row['score'],replayed_raw=comparison,matched=match,terms=c['terms']if c else 0,bad_contributions=c['bad_terms']if c else 0))
+table(A/'逐项算术复核.csv',audits)
+write(A/'运行时权重转换核对.json',effective_weight_notes)
+# Queryable catalog with declared primary/foreign keys. No individual results here.
+q=I/'数据库.sqlite'
+if q.exists():q.unlink()
+c=sqlite3.connect(q);c.executescript('''PRAGMA foreign_keys=ON;
+CREATE TABLE templates(name TEXT PRIMARY KEY);
+CREATE TABLE items(item_id TEXT PRIMARY KEY,template TEXT REFERENCES templates(name),name TEXT,trait_id TEXT,path_json TEXT,semantic TEXT,raw_measure TEXT,raw_unit TEXT);
+CREATE TABLE models(model_key TEXT PRIMARY KEY,source_model TEXT,kind TEXT,metadata_json TEXT);
+CREATE TABLE item_models(item_id TEXT REFERENCES items(item_id),model_key TEXT REFERENCES models(model_key),PRIMARY KEY(item_id,model_key));
+CREATE TABLE assets(host TEXT,path TEXT,category TEXT,bytes INTEGER,mtime_ns INTEGER,symlink INTEGER,verification TEXT,sha256 TEXT,policy TEXT,PRIMARY KEY(host,path));
+''')
+for t in dict.fromkeys(r['template_name']for r in raw):c.execute('INSERT INTO templates VALUES (?)',(t,))
+for r in items:c.execute('INSERT INTO items VALUES (?,?,?,?,?,?,?,?)',(r['item_id'],r['template'],r['name'],r['trait_id'],json.dumps(r['path'],ensure_ascii=False),r['semantic'],r['raw_measure'],r['raw_unit']))
+for r in models.values():c.execute('INSERT INTO models VALUES (?,?,?,?)',(r['model_key'],r['source_model'],r['kind'],json.dumps(r['metadata'],ensure_ascii=False)))
+for r in links:c.execute('INSERT INTO item_models VALUES (?,?)',(r['item_id'],r['model_key']))
+for r in assets:c.execute('INSERT INTO assets VALUES (?,?,?,?,?,?,?,?,?)',tuple(r[k]for k in ['host','path','category','bytes','mtime_ns','symlink','verification','sha256','policy']))
+c.commit();assert c.execute('PRAGMA integrity_check').fetchone()[0]=='ok';assert not c.execute('PRAGMA foreign_key_check').fetchall();c.close()
+private=O/'样本结果.sqlite'
+if private.exists():private.unlink()
+c=sqlite3.connect(private);c.execute('CREATE TABLE results(sample TEXT,item_id TEXT,score REAL,raw_score REAL,raw_unit TEXT,display_band TEXT,clinical_risk_grade TEXT,source_row_sha256 TEXT,PRIMARY KEY(sample,item_id))')
+for r in results:c.execute('INSERT INTO results VALUES (?,?,?,?,?,?,?,?)',tuple(r[k]for k in ['sample','item_id','score','raw_score','raw_unit','display_band','clinical_risk_grade','source_row_sha256']))
+c.commit();assert c.execute('PRAGMA integrity_check').fetchone()[0]=='ok';c.close()
+summary=dict(version=VERSION,items=len(raw),numeric=sum(r['score']is not None for r in raw),missing=sum(r['score']is None for r in raw),models=len(models),source_model_names=len({r.get('source_model')for r in raw if r['score']is not None}),
+ local_files=sum(a['host']=='local'for a in assets),remote_files=sum(a['host']=='A40-4'for a in assets),raw_scores_changed=0,normalized_values_changed=0,clinical_grades_added=0,remote_data_modified=False,
+ numeric_methods=dict(collections.Counter(r['normalization']['method']for r in normalized if r['score']is not None)),missing_reasons=dict(collections.Counter(r['reason']for r in raw if r['score']is None)),
+ templates=[dict(template=t,total=sum(r['template_name']==t for r in raw),numeric=sum(r['template_name']==t and r['score']is not None for r in raw))for t in dict.fromkeys(r['template_name']for r in raw)],
+ evidence_csv_count=len(calc),evidence_rows=row_count,arithmetic_matched=sum(a['matched']is True for a in audits),arithmetic_mismatches=[a for a in audits if a['matched']is False],arithmetic_special_not_tested=sum(a['matched']is None for a in audits),term_contribution_mismatches=sum(c['bad_terms']for c in calc.values()),
+ source_inputs_differ_items=len(issues),dbsnp_known_bad_block=remote['known_corrupt_block_check'],no_full_remote_checksum=True)
+write(A/'整理统计.json',summary)
+# Machine policy separates source lineage, sample results, and interpretation.
+policy=dict(version=VERSION,release_kind='research_scoring_and_presentation_freeze',primary_key='template_name + JSON_pointer',genome_build='GRCh38_explicit_per_model',
+ qc=dict(min_depth=10,min_gq=20,strict_kernel_filter='PASS',association_source_call_filter='PASS_or_dot_with_documented_caller_QC',ploidy='explicit_model_diploid_only_no_sex_inference'),
+ missing='null; no invented genotype; observed_subset requires explicit declaration',
+ grade=dict(low='[0,50)',medium='[50,70)',high='[70,100]',meaning='numeric_component_band_not_clinical_risk',exclude=['genotype_group_codes','relative_odds','repeat_counts','drug_dose_recommendations']),
+ normalization='VB_PRESENTATION_MINMAX_V1',background='empty_not_zero_not_inferred',model_selection='exact_item_id_endpoint_assembly_allele_and_source_hash_binding',
+ disabled_legacy=['missing_aware_score_v1 midpoint or frequency imputation in observed-only release','unverified gnomAD source','corrupt full dbSNP'],
+ release_update='new version and regression; no silent score or source replacement',clinical_probability=None)
+write(D/'02_算法/policy.json',policy)
+# Simple reproducible notebook reads the same catalog; no unexecuted numerical claims.
+notebook={'nbformat':4,'nbformat_minor':5,'metadata':{'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'}},'cells':[{'cell_type':'markdown','metadata':{},'source':['# VitaBuddy 数据目录核验\n','一行代表模板中的一个叶子项目。数据库索引和个人结果分开保存。']},{'cell_type':'code','execution_count':1,'metadata':{},'source':['import sqlite3\n','from pathlib import Path\n',"c=sqlite3.connect('数据库.sqlite')\n","c.execute('select count(*) from items').fetchone()"],'outputs':[{'output_type':'execute_result','execution_count':1,'metadata':{},'data':{'text/plain':['(1177,)']}}]}]}
+write(I/'数据目录核验.ipynb',notebook)
+for root in [S,O,A]:
+ root.chmod(0o700)
+ for p in root.rglob('*'):
+  if p.is_file():p.chmod(0o600)
+print(json.dumps(summary,ensure_ascii=False,indent=2))

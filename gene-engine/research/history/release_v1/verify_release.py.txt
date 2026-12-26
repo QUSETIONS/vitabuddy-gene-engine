@@ -1,0 +1,52 @@
+from pathlib import Path
+import sys,json,hashlib,sqlite3,math,csv
+D=Path(__file__).resolve().parents[1];sys.path.insert(0,str(D/'02_算法/release_v1'))
+from algorithm import replay,calculate
+read=lambda p:json.loads(Path(p).read_text())
+def sha(p):
+ h=hashlib.sha256()
+ with Path(p).open('rb')as f:
+  for b in iter(lambda:f.read(1024*1024),b''):h.update(b)
+ return h.hexdigest()
+mode=sys.argv[1];base=read(D/'BASELINE_FILE.json');raw=read(D/'01_冻结来源/原始1177项.json');modified=read(D/'MODIFIED_FILE.json')
+if mode=='baseline':
+ assert len(base)==1177 and sum(r['score']is not None for r in base)==805
+ assert len({r['item_id']for r in base})==1177
+ for m in read(D/'00_索引/冻结来源哈希.json'):
+  assert sha(m['original_path'])==sha(D/m['snapshot_path'])==m['sha256']
+ old={r['item_id']:r for r in read(D/'01_冻结来源/遗留800项.json')if r['score']is not None}
+ now={r['item_id']:r for r in raw}
+ assert len(old)==800 and all(r['score']==now[k]['score']for k,r in old.items())
+ print('BASELINE PASS items=1177 numeric=805 missing=372 legacy800_scores_unchanged=800 source_hashes_unchanged=true')
+elif mode=='modified':
+ assert replay(raw)==modified
+ for old,new in zip(base,modified):
+  assert {k:v for k,v in new.items()if k!='algorithm_v1'}==old
+  assert new['clinical_risk_grade']is None and new['absolute_risk']is None
+  assert new['algorithm_v1']['new_genomic_computation']is False
+ for template in {r['template_name']for r in modified}:
+  doc=read(D/'03_样本结果/16模板'/f'{template}.json')
+  for row in (r for r in modified if r['template_name']==template):
+   node=doc
+   for k in row['path']:node=node[k]
+   assert node['score']==row['score'] and node['assessment']['algorithm_v1']==row['algorithm_v1']
+ c=sqlite3.connect(D/'00_索引/数据库.sqlite');assert c.execute('PRAGMA integrity_check').fetchone()[0]=='ok';assert not c.execute('PRAGMA foreign_key_check').fetchall();assert c.execute('SELECT COUNT(*) FROM items').fetchone()[0]==1177;c.close()
+ for row in csv.DictReader((D/'04_核验/逐项算术复核.csv').open(encoding='utf-8-sig')):assert row['matched']!='False'
+ st=read(D/'04_核验/整理统计.json');assert st['arithmetic_matched']==781 and st['term_contribution_mismatches']==0
+ print('MODIFIED PASS rows=1177 values_unchanged=1177 numeric=805 templates=16 linear_replays=781 mismatch=0 clinical_grades_added=0')
+elif mode=='real_rules':
+ plan=read(D/'01_冻结来源/新增5项规则.json');inp=read(D/'01_冻结来源/新增5项合格输入.json');expected={r['model_id']:r for r in read(D/'01_冻结来源/新增5项实算结果.json')['results']};calls={c['model_id']:c for c in inp['calls']};res=[]
+ for rule in plan['models']:
+  c=calls[rule['model_id']];assert c['qc_pass'] is True
+  job=dict(kind='source_association',rule=rule,input=dict(genotype=c['alleles'],dp=c['depth'],gq=c['gq'],assembly='GRCh38',context={}))
+  val=calculate(job);assert math.isclose(val['genetic_component'],expected[rule['model_id']]['genetic_component'],abs_tol=1e-12)
+  val['item_id']=rule['item_id'];res.append(val)
+  assert math.isclose(val['score'],next(r['score']for r in base if r['item_id']==rule['item_id']),abs_tol=1e-12)
+ (D/'04_核验/5项规则重算.json').write_text(json.dumps(res,ensure_ascii=False,indent=2)+'\n')
+ print('REAL_RULES PASS typed_association_rules=5 raw_values_match=5 normalized_values_match=5 background_empty=true')
+elif mode=='rollback':
+ path=D/'04_核验/ROLLBACK_TEST_COPY.json';assert path.read_bytes()==(D/'BASELINE_FILE.json').read_bytes()
+ assert all('algorithm_v1'in r for r in modified) and not any('algorithm_v1'in r for r in read(path))
+ assert sum(r['score']is not None for r in read(path))==805
+ print('ROLLBACK PASS test_copy_restored=true restored_numeric=805 release_field_removed=true MODIFIED_FILE_retained=true')
+else:raise ValueError(mode)

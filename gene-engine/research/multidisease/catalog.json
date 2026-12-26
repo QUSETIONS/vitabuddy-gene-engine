@@ -1,0 +1,704 @@
+{
+  "schema": "multidisease-research-catalog-1",
+  "source_template_sha256": {
+    "健康风险": "67b93fe0550894c2f8afb125a778d9033957b3977bd576aba02617384f66df22",
+    "遗传性疾病": "91038f6f8269d4c8c43b1f6a57296577ec5df2bc7393fbf71ea09f35cefcefd7",
+    "感染抗性": "9c87af27bdfe3bef0cceeee1306dd643e5bd29f94753cade428660960842e1a7"
+  },
+  "conditions": {
+    "lung_cancer": {
+      "name": "肺癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility",
+      "asset": {
+        "id": "PGS005163",
+        "trait": "Lung cancer",
+        "n": 42,
+        "weight": "beta",
+        "sha256": "95683dea1a6e751c383d4474b149afb297a7420bc17a0f54cf7d84b483214fe9"
+      }
+    },
+    "gastric_cancer": {
+      "name": "胃癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility",
+      "asset": {
+        "id": "PGS005161",
+        "trait": "Stomach cancer",
+        "n": 12,
+        "weight": "beta",
+        "sha256": "f757faedbbece5347a18e4dcd427bd147bf0d55cccc11c642c38e19e6677f7b3"
+      }
+    },
+    "liver_cancer": {
+      "name": "肝癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "colorectal_cancer": {
+      "name": "结直肠癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility",
+      "asset": {
+        "id": "PGS004240",
+        "trait": "Colorectal cancer",
+        "n": 89,
+        "weight": "log(OR)",
+        "sha256": "dc17583ebcce422afec5f3ffe014ccbd3b4538cecb4896a20311a70c5fc943fe"
+      }
+    },
+    "esophageal_cancer": {
+      "name": "食管癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility",
+      "asset": {
+        "id": "PGS005160",
+        "trait": "Esophageal cancer",
+        "n": 11,
+        "weight": "beta",
+        "sha256": "ee29f444370104b93c06a3b4bee4689c718b8ca2e4b81e0afbda44e1920a7de6"
+      }
+    },
+    "pancreatic_cancer": {
+      "name": "胰腺癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "thyroid_cancer": {
+      "name": "甲状腺癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "breast_cancer": {
+      "name": "乳腺癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "prostate_cancer": {
+      "name": "前列腺癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "nasopharyngeal_cancer": {
+      "name": "鼻咽癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "laryngeal_cancer": {
+      "name": "喉癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "oral_cancer": {
+      "name": "口腔癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "renal_cancer": {
+      "name": "肾癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "bladder_cancer": {
+      "name": "膀胱癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "melanoma": {
+      "name": "黑色素瘤",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "neuroblastoma": {
+      "name": "神经母细胞瘤",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility",
+      "asset": {
+        "id": "PGS002261",
+        "trait": "Neuroblastoma",
+        "n": 22,
+        "weight": "log(OR)",
+        "sha256": "30561a56a462ad551ac1067596169ae12dd0c735fcb05886cc28e9347eb46928"
+      }
+    },
+    "lymphoma": {
+      "name": "淋巴瘤",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "leukemia": {
+      "name": "白血病",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "multiple_myeloma": {
+      "name": "多发性骨髓瘤",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility",
+      "asset": {
+        "id": "PGS003450",
+        "trait": "Multiple myeloma",
+        "n": 24,
+        "weight": "log(OR)",
+        "sha256": "42b437f2c8bb2fc25c5f558da67658ce3d0a1fba0763c218e031382a8b62e45f"
+      }
+    },
+    "gallbladder_cancer": {
+      "name": "胆囊癌",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "alzheimers_disease": {
+      "name": "阿尔茨海默病",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility",
+      "asset": {
+        "id": "PGS004863",
+        "trait": "Alzheimer's disease",
+        "n": 74,
+        "weight": "log(OR)",
+        "sha256": "792a83d9a396a5f8672b06b7891f82b6cff9a53dc87b82ab59f6fd4a38155c63"
+      }
+    },
+    "parkinsons_disease": {
+      "name": "帕金森病",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "schizophrenia": {
+      "name": "精神分裂症",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "bipolar_disorder": {
+      "name": "双相情感障碍",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "major_depressive_disorder": {
+      "name": "重度抑郁症",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "anxiety_disorder": {
+      "name": "焦虑症",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "ocd": {
+      "name": "强迫症",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "autism": {
+      "name": "自闭症",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "adhd": {
+      "name": "多动症",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "epilepsy": {
+      "name": "癫痫",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "migraine": {
+      "name": "偏头痛",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "dyslexia": {
+      "name": "阅读障碍",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "narcolepsy": {
+      "name": "发作性睡病",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "restless_legs_syndrome": {
+      "name": "不宁腿综合征",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "als": {
+      "name": "ALS(渐冻症)",
+      "template": "健康风险",
+      "target": "polygenic_susceptibility"
+    },
+    "dmd": {
+      "name": "杜氏肌营养不良",
+      "template": "遗传性疾病",
+      "target": "germline_finding",
+      "assay_required": "DMD_SNV_indel_and_exon_CNV"
+    },
+    "sma": {
+      "name": "脊髓性肌萎缩症",
+      "template": "遗传性疾病",
+      "target": "germline_finding",
+      "assay_required": "SMN1_copy_number"
+    },
+    "autosomal_dominant_spastic_ataxia": {
+      "name": "常染色体显性痉挛性共济失调",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "emery_dreifuss_muscular_dystrophy": {
+      "name": "Emery-Dreifuss 肌营养不良",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "huntingtons_disease": {
+      "name": "亨廷顿舞蹈症",
+      "template": "遗传性疾病",
+      "target": "germline_finding",
+      "assay_required": "HTT_repeat"
+    },
+    "mcc2d": {
+      "name": "3-甲基巴豆酰基辅酶A羧化酶缺乏症",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "cpt_deficiency": {
+      "name": "肉碱棕榈酰转移酶缺乏症",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "pku": {
+      "name": "苯丙酮尿症",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "maple_syrup_urine_disease": {
+      "name": "枫糖尿病",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "glycogen_storage_disease": {
+      "name": "糖原累积病",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "thalassemia": {
+      "name": "地中海贫血",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "hemophilia": {
+      "name": "血友病",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "sickle_cell_anemia": {
+      "name": "镰状细胞贫血",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "scid": {
+      "name": "严重联合免疫缺陷病",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "albinism": {
+      "name": "白化病",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "epidermolysis_bullosa": {
+      "name": "大疱性表皮松解症",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "ectodermal_dysplasia": {
+      "name": "少汗型外胚层异常",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "marfan_syndrome": {
+      "name": "马凡综合征",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "osteogenesis_imperfecta": {
+      "name": "成骨不全症",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "congenital_deafness": {
+      "name": "先天性耳聋",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "retinitis_pigmentosa": {
+      "name": "视网膜色素变性",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "usher_syndrome": {
+      "name": "Usher 综合征",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "leber_congenital_amaurosis": {
+      "name": "Leber 先天性黑蒙",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "21_hydroxylase_deficiency": {
+      "name": "21-羟化酶缺乏症",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "17_alpha_hydroxylase_deficiency": {
+      "name": "17-α-羟化酶缺乏症",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "congenital_hypothyroidism": {
+      "name": "先天性甲状腺功能减退",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "pkd": {
+      "name": "多囊肾",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "congenital_diarrhea": {
+      "name": "先天性腹泻",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "cystic_fibrosis": {
+      "name": "囊性纤维化",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "tufting_enteropathy": {
+      "name": "簇绒肠病",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "wilson_disease": {
+      "name": "Wilson 病",
+      "template": "遗传性疾病",
+      "target": "germline_finding"
+    },
+    "hepatitis_virus_susceptibility": {
+      "name": "肝炎病毒 (乙肝/丙肝) 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "norovirus_risk": {
+      "name": "诺如病毒 感染风险 (FUT2基因相关)",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "hiv_infection_risk": {
+      "name": "人类免疫缺陷病毒 (HIV) 感染风险 (CCR5-Δ32)",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "hpv_persistence_risk": {
+      "name": "人类乳头瘤病毒 (HPV) 持续感染风险 (男/女)",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "influenza_susceptibility": {
+      "name": "流感病毒 易感性及严重程度倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "covid_severity_risk": {
+      "name": "新型冠状病毒 重症风险倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "herpes_simplex_susceptibility": {
+      "name": "单纯疱疹病毒 (HSV) 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "shingles_susceptibility": {
+      "name": "带状疱疹病毒 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "ebv_disease_risk": {
+      "name": "EB 病毒 相关疾病风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "dengue_severity_risk": {
+      "name": "登革热病毒 重症倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "zika_susceptibility": {
+      "name": "塞卡病毒易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "rotavirus_enteritis": {
+      "name": "轮状病毒肠炎风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "rs_vsusceptibility": {
+      "name": "呼吸道合胞病毒 (RSV) 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "hantavirus_risk": {
+      "name": "汉坦病毒风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "polio_resistance": {
+      "name": "脊髓灰质炎病毒抗性基础",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "viral_myocarditis_risk": {
+      "name": "病毒性心肌炎遗传风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "viral_encephalitis_susceptibility": {
+      "name": "病毒性脑炎易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "chronic_viral_carrier_tendency": {
+      "name": "慢性病毒携带倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "interferon_synthesis": {
+      "name": "干扰素合成能力 (对病毒的通用防御)",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "vaccine_response_level": {
+      "name": "疫苗诱导的抗体产生水平 (如乙肝疫苗接种效果预测)",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "tb_susceptibility": {
+      "name": "结核分枝杆菌 (结核病) 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "leprosy_susceptibility": {
+      "name": "麻风分枝杆菌 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "h_pylori_risk": {
+      "name": "幽门螺杆菌 感染及胃炎风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "pneumococcus_susceptibility": {
+      "name": "肺炎链球菌 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "meningococcus_risk": {
+      "name": "脑膜炎奈瑟菌 (流脑) 风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "staphylococcus_colonization": {
+      "name": "金黄色葡萄球菌定植倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "typhoid_susceptibility": {
+      "name": "伤寒沙门氏菌易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "cholera_sensitivity": {
+      "name": "霍乱弧菌感染敏感度",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "brucellosis_tendency": {
+      "name": "布鲁氏菌病倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "periodontal_pathogen_sensitivity": {
+      "name": "牙周致病菌敏感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "uti_recurrence_risk": {
+      "name": "尿路感染 (大肠杆菌) 重复发生风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "bacillary_dysentery_susceptibility": {
+      "name": "细菌性痢疾易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "lyme_disease_susceptibility": {
+      "name": "莱姆病 (伯氏疏螺旋体) 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "anthrax_toxin_sensitivity": {
+      "name": "炭疽杆菌毒素敏感度",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "sepsis_evolution_tendency": {
+      "name": "细菌性败血症演变倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "candida_susceptibility": {
+      "name": "念珠菌 (鹅口疮/阴道炎) 易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "cryptococcus_risk": {
+      "name": "隐球菌 感染风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "aspergillosis_susceptibility": {
+      "name": "曲霉菌易感性 (呼吸道真菌)",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "athlete_foot_recurrence": {
+      "name": "足癣（脚气）重复感染倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "onychomycosis_risk": {
+      "name": "甲真菌病（灰指甲）遗传风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "sporotrichosis_tendency": {
+      "name": "孢子丝菌病倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "pcp_risk": {
+      "name": "卡氏肺孢子虫肺炎风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "histoplasmosis_sensitivity": {
+      "name": "组织胞浆菌病敏感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "fungal_skin_barrier": {
+      "name": "皮肤真菌屏障强度",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "fungal_keratitis_risk": {
+      "name": "真菌性角膜炎风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "amebiasis_risk": {
+      "name": "痢疾阿米巴虫 感染风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "malaria_risk": {
+      "name": "疟原虫 (疟疾) 感染风险 (与达菲抗原相关)",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "toxoplasma_persistence": {
+      "name": "弓形虫感染及慢性化倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "schistosomiasis_susceptibility": {
+      "name": "血吸虫病易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "giardia_risk": {
+      "name": "贾第鞭毛虫风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "intestinal_parasite_tendency": {
+      "name": "钩虫/蛔虫等肠道寄生虫感染倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "leishmania_susceptibility": {
+      "name": "利什曼原虫易感性",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "trypanosomiasis_risk": {
+      "name": "锥虫病风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "parasite_allergy_intensity": {
+      "name": "寄生虫诱发的过敏反应强度",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "cutaneous_leishmania_healing": {
+      "name": "皮肤利什曼病愈合能力",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "sepsis_organ_failure_risk": {
+      "name": "败血症相关的器官衰竭风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "cytokine_storm_risk": {
+      "name": "细胞因子风暴 (Cytokine Storm) 遗传风险",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "post_infectious_autoimmunity": {
+      "name": "感染诱发的自身免疫反应倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "iga_base_level": {
+      "name": "粘膜免疫球蛋白 (IgA) 基础水平",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "macrophage_bactericidal_efficiency": {
+      "name": "巨噬细胞杀菌效率倾向",
+      "template": "感染抗性",
+      "target": "infection_or_host_response_requires_endpoint_review"
+    },
+    "type_2_diabetes_mellitus": {
+      "name": "2 型糖尿病",
+      "template": "补充研究候选",
+      "target": "polygenic_susceptibility",
+      "asset": {
+        "id": "PGS004225",
+        "trait": "Type 2 diabetes",
+        "n": 46,
+        "weight": "beta",
+        "sha256": "9336cf3c6747494ec8be887d61ceec9b8390d35a7d7039cfe3333814a68cc7b1"
+      }
+    }
+  }
+}
