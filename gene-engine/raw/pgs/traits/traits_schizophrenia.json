@@ -1,0 +1,55 @@
+{
+ "trait_id": "schizophrenia",
+ "name_cn": "精神分裂症",
+ "synonyms_queried": [
+  "schizophrenia",
+  "schizophrenia, susceptibility to"
+ ],
+ "raw_search_results": {
+  "schizophrenia": [
+   {
+    "id": "MONDO_0005090",
+    "label": "schizophrenia",
+    "description": "A major psychotic disorder characterized by abnormalities in the perception or expression of reality. It affects the cognitive and psychomotor functions. Common clinical signs and symptoms include delusions, hallucinations, disorganized thinking, and retreat from reality. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005090",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "SCZD",
+     "schizophrenia",
+     "schizophrenia (disease)",
+     "schizophrenia 12"
+    ],
+    "trait_mapped_terms": [
+     "DOID:5419",
+     "HP:0100753",
+     "ICD9:295",
+     "ICD9:295.8",
+     "ICD9:295.80",
+     "ICD9:295.85",
+     "ICD9:295.9",
+     "ICD9:295.90",
+     "MEDGEN:48574",
+     "NCIT:C3362",
+     "NIFSTD:birnlex_2104",
+     "OMIM:181500",
+     "Orphanet:3140",
+     "SCTID:58214004",
+     "UMLS:C0036341",
+     "icd11.foundation:1683919430"
+    ],
+    "associated_pgs_ids": [
+     "PGS000133",
+     "PGS000134",
+     "PGS000135",
+     "PGS000136",
+     "PGS002785"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "schizophrenia, susceptibility to": []
+ }
+}

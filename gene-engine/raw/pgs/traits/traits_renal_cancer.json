@@ -1,0 +1,265 @@
+{
+ "trait_id": "renal_cancer",
+ "name_cn": "肾癌",
+ "synonyms_queried": [
+  "renal cancer",
+  "kidney cancer",
+  "renal cell carcinoma",
+  "kidney carcinoma",
+  "renal carcinoma",
+  "clear cell renal cell carcinoma"
+ ],
+ "raw_search_results": {
+  "renal cancer": [
+   {
+    "id": "MONDO_0005206",
+    "label": "renal carcinoma",
+    "description": "A carcinoma arising from the epithelium of the renal parenchyma or the renal pelvis. The majority are renal cell carcinomas. Kidney carcinomas usually affect middle aged and elderly adults. Hematuria, abdominal pain, and a palpable mass are common symptoms. [NCIT: C9384]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005206",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "carcinoma of kidney",
+     "kidney (including renal cell) cancer",
+     "kidney (renal) cancer",
+     "kidney cancer",
+     "kidney carcinoma",
+     "renal cancer",
+     "renal carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000161",
+     "PGS000722",
+     "PGS003744",
+     "PGS004690",
+     "PGS004908"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000076",
+     "PGS000787",
+     "PGS004245"
+    ]
+   }
+  ],
+  "kidney cancer": [
+   {
+    "id": "MONDO_0002367",
+    "label": "kidney cancer",
+    "description": "Primary or metastatic malignant neoplasm involving the kidney. [NCIT: C7548]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002367",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of kidney",
+     "kidney cancer",
+     "malignant kidney neoplasm",
+     "malignant kidney tumor",
+     "malignant kidney tumour",
+     "malignant neoplasm of kidney",
+     "malignant neoplasm of the kidney",
+     "malignant renal neoplasm",
+     "malignant renal tumor",
+     "malignant renal tumour",
+     "malignant tumor of kidney",
+     "malignant tumor of the kidney",
+     "malignant tumour of the kidney"
+    ],
+    "trait_mapped_terms": [
+     "DOID:263",
+     "ICD9:189.0",
+     "MEDGEN:149263",
+     "MESH:D007680",
+     "NCIT:C7548",
+     "SCTID:363518003",
+     "UMLS:C0740457"
+    ],
+    "associated_pgs_ids": [
+     "PGS000605",
+     "PGS000606"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000076",
+     "PGS000161",
+     "PGS000722",
+     "PGS000787",
+     "PGS003744",
+     "PGS004245",
+     "PGS004690",
+     "PGS004908"
+    ]
+   },
+   {
+    "id": "MONDO_0005206",
+    "label": "renal carcinoma",
+    "description": "A carcinoma arising from the epithelium of the renal parenchyma or the renal pelvis. The majority are renal cell carcinomas. Kidney carcinomas usually affect middle aged and elderly adults. Hematuria, abdominal pain, and a palpable mass are common symptoms. [NCIT: C9384]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005206",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "carcinoma of kidney",
+     "kidney (including renal cell) cancer",
+     "kidney (renal) cancer",
+     "kidney cancer",
+     "kidney carcinoma",
+     "renal cancer",
+     "renal carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000161",
+     "PGS000722",
+     "PGS003744",
+     "PGS004690",
+     "PGS004908"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000076",
+     "PGS000787",
+     "PGS004245"
+    ]
+   },
+   {
+    "id": "MONDO_0005086",
+    "label": "renal cell carcinoma",
+    "description": "A carcinoma that arises from glandular epithelial cells of the kidney",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005086",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "RCC",
+     "kidney adenocarcinoma",
+     "renal cell adenocarcinoma",
+     "renal cell carcinoma",
+     "renal cell carcinoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000076",
+     "PGS000787",
+     "PGS004245"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "renal cell carcinoma": [
+   {
+    "id": "MONDO_0005086",
+    "label": "renal cell carcinoma",
+    "description": "A carcinoma that arises from glandular epithelial cells of the kidney",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005086",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "RCC",
+     "kidney adenocarcinoma",
+     "renal cell adenocarcinoma",
+     "renal cell carcinoma",
+     "renal cell carcinoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000076",
+     "PGS000787",
+     "PGS004245"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "kidney carcinoma": [
+   {
+    "id": "MONDO_0005206",
+    "label": "renal carcinoma",
+    "description": "A carcinoma arising from the epithelium of the renal parenchyma or the renal pelvis. The majority are renal cell carcinomas. Kidney carcinomas usually affect middle aged and elderly adults. Hematuria, abdominal pain, and a palpable mass are common symptoms. [NCIT: C9384]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005206",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "carcinoma of kidney",
+     "kidney (including renal cell) cancer",
+     "kidney (renal) cancer",
+     "kidney cancer",
+     "kidney carcinoma",
+     "renal cancer",
+     "renal carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000161",
+     "PGS000722",
+     "PGS003744",
+     "PGS004690",
+     "PGS004908"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000076",
+     "PGS000787",
+     "PGS004245"
+    ]
+   }
+  ],
+  "renal carcinoma": [
+   {
+    "id": "MONDO_0005206",
+    "label": "renal carcinoma",
+    "description": "A carcinoma arising from the epithelium of the renal parenchyma or the renal pelvis. The majority are renal cell carcinomas. Kidney carcinomas usually affect middle aged and elderly adults. Hematuria, abdominal pain, and a palpable mass are common symptoms. [NCIT: C9384]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005206",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "carcinoma of kidney",
+     "kidney (including renal cell) cancer",
+     "kidney (renal) cancer",
+     "kidney cancer",
+     "kidney carcinoma",
+     "renal cancer",
+     "renal carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000161",
+     "PGS000722",
+     "PGS003744",
+     "PGS004690",
+     "PGS004908"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000076",
+     "PGS000787",
+     "PGS004245"
+    ]
+   },
+   {
+    "id": "MONDO_0005086",
+    "label": "renal cell carcinoma",
+    "description": "A carcinoma that arises from glandular epithelial cells of the kidney",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005086",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "RCC",
+     "kidney adenocarcinoma",
+     "renal cell adenocarcinoma",
+     "renal cell carcinoma",
+     "renal cell carcinoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000076",
+     "PGS000787",
+     "PGS004245"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "clear cell renal cell carcinoma": []
+ }
+}

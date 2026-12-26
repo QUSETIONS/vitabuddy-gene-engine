@@ -1,0 +1,94 @@
+{
+ "trait_id": "migraine",
+ "name_cn": "偏头痛",
+ "synonyms_queried": [
+  "migraine",
+  "migraine disorder",
+  "migraine with aura",
+  "migraine without aura"
+ ],
+ "raw_search_results": {
+  "migraine": [
+   {
+    "id": "MONDO_0005277",
+    "label": "migraine disorder",
+    "description": "A common, severe type of vascular headache often associated with increased sympathetic activity, resulting in nausea, vomiting, and light sensitivity. [NCIT: C89715]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005277",
+    "trait_categories": [
+     "Cardiovascular disease",
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "migraine",
+     "migraine headache"
+    ],
+    "trait_mapped_terms": [
+     "DOID:6364",
+     "ICD9:346",
+     "ICD9:346.9",
+     "MEDGEN:57451",
+     "MESH:D008881",
+     "NCIT:C89715",
+     "UMLS:C0149931"
+    ],
+    "associated_pgs_ids": [
+     "PGS001281",
+     "PGS001282",
+     "PGS004797",
+     "PGS004798",
+     "PGS004799",
+     "PGS004800",
+     "PGS018986",
+     "PGS018987",
+     "PGS018988",
+     "PGS018989",
+     "PGS018990"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "migraine disorder": [
+   {
+    "id": "MONDO_0005277",
+    "label": "migraine disorder",
+    "description": "A common, severe type of vascular headache often associated with increased sympathetic activity, resulting in nausea, vomiting, and light sensitivity. [NCIT: C89715]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005277",
+    "trait_categories": [
+     "Cardiovascular disease",
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "migraine",
+     "migraine headache"
+    ],
+    "trait_mapped_terms": [
+     "DOID:6364",
+     "ICD9:346",
+     "ICD9:346.9",
+     "MEDGEN:57451",
+     "MESH:D008881",
+     "NCIT:C89715",
+     "UMLS:C0149931"
+    ],
+    "associated_pgs_ids": [
+     "PGS001281",
+     "PGS001282",
+     "PGS004797",
+     "PGS004798",
+     "PGS004799",
+     "PGS004800",
+     "PGS018986",
+     "PGS018987",
+     "PGS018988",
+     "PGS018989",
+     "PGS018990"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "migraine with aura": [],
+  "migraine without aura": []
+ }
+}

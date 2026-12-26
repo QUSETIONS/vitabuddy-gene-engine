@@ -1,0 +1,122 @@
+{
+ "trait_id": "narcolepsy",
+ "name_cn": "发作性睡病",
+ "synonyms_queried": [
+  "narcolepsy",
+  "narcolepsy with cataplexy",
+  "narcolepsy, susceptibility to"
+ ],
+ "raw_search_results": {
+  "narcolepsy": [
+   {
+    "id": "MONDO_0021107",
+    "label": "narcolepsy",
+    "description": "A sleep disorder characterized by a tendency for excessive sleepiness during the day which occurs even after adequate sleep in the nighttime. The persons who suffer from this condition experience fatigue and may fall asleep at inappropriate times during the day. [NCIT: C84489]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0021107",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "narcolepsy with or without cataplexy",
+     "narcolepsy, without cataplexy",
+     "paroxysmal sleep"
+    ],
+    "trait_mapped_terms": [
+     "DOID:8986",
+     "GARD:22460",
+     "MEDGEN:45001",
+     "MESH:D009290",
+     "NCIT:C84489",
+     "Orphanet:619284",
+     "SCTID:60380001",
+     "UMLS:C0027404",
+     "icd11.foundation:1201727099"
+    ],
+    "associated_pgs_ids": [
+     "PGS000926",
+     "PGS001995",
+     "PGS002212"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000756",
+     "PGS000757"
+    ]
+   },
+   {
+    "id": "MONDO_0016158",
+    "label": "narcolepsy-cataplexy syndrome",
+    "description": "A type of narcolepsy characterized by excessive day-time sleepiness associated with uncontrollable sleep urges and cataplexy (loss of muscle tone often triggered by pleasant emotions). [Orphanet: 2073]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0016158",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Gelineau disease",
+     "Gelineau syndrome",
+     "Gelineau's syndrome",
+     "Gélineau disease",
+     "narcolepsy type 1",
+     "narcolepsy with cataplexy",
+     "narcolepsy-cataplexy syndrome",
+     "narcoleptic syndrome"
+    ],
+    "trait_mapped_terms": [
+     "GARD:7162",
+     "ICD10CM:G47.4",
+     "ICD10CM:G47.419",
+     "ICD9:347.0",
+     "MEDGEN:199638",
+     "MedDRA:10028713",
+     "Orphanet:2073",
+     "UMLS:C0751362",
+     "icd11.foundation:1851015159"
+    ],
+    "associated_pgs_ids": [
+     "PGS000756",
+     "PGS000757"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "narcolepsy with cataplexy": [
+   {
+    "id": "MONDO_0016158",
+    "label": "narcolepsy-cataplexy syndrome",
+    "description": "A type of narcolepsy characterized by excessive day-time sleepiness associated with uncontrollable sleep urges and cataplexy (loss of muscle tone often triggered by pleasant emotions). [Orphanet: 2073]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0016158",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Gelineau disease",
+     "Gelineau syndrome",
+     "Gelineau's syndrome",
+     "Gélineau disease",
+     "narcolepsy type 1",
+     "narcolepsy with cataplexy",
+     "narcolepsy-cataplexy syndrome",
+     "narcoleptic syndrome"
+    ],
+    "trait_mapped_terms": [
+     "GARD:7162",
+     "ICD10CM:G47.4",
+     "ICD10CM:G47.419",
+     "ICD9:347.0",
+     "MEDGEN:199638",
+     "MedDRA:10028713",
+     "Orphanet:2073",
+     "UMLS:C0751362",
+     "icd11.foundation:1851015159"
+    ],
+    "associated_pgs_ids": [
+     "PGS000756",
+     "PGS000757"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "narcolepsy, susceptibility to": []
+ }
+}

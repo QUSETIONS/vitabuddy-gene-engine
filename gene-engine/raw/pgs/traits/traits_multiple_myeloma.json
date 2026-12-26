@@ -1,0 +1,211 @@
+{
+ "trait_id": "multiple_myeloma",
+ "name_cn": "多发性骨髓瘤",
+ "synonyms_queried": [
+  "multiple myeloma",
+  "plasma cell myeloma",
+  "myeloma"
+ ],
+ "raw_search_results": {
+  "multiple myeloma": [
+   {
+    "id": "MONDO_0009693",
+    "label": "plasma cell myeloma",
+    "description": "A bone marrow-based plasma cell neoplasm characterized by a serum monoclonal protein and skeletal destruction with osteolytic lesions, pathological fractures, bone pain, hypercalcemia, and anemia. Clinical variants include non-secretory myeloma, smoldering myeloma, indolent myeloma, and plasma cell leukemia. (WHO, 2001) [NCIT: C3242]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0009693",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Kahler disease",
+     "Kahler's disease",
+     "Multiple Myeloma",
+     "medullary plasmacytoma",
+     "multiple myeloma",
+     "multiple myeloma, resistance to, Somatic mutation",
+     "multiple myeloma, susceptibility to, Somatic mutation",
+     "multiple myeloma/plasma cell myeloma",
+     "myeloid neoplasm of plasma cell",
+     "myeloma",
+     "myeloma - multiple",
+     "myeloma, multiple",
+     "myeloma, plasma cell, malignant",
+     "myelomatosis",
+     "plasma cell myeloid neoplasm",
+     "plasma cell myeloma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS002281",
+     "PGS002306",
+     "PGS003450"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "plasma cell myeloma": [
+   {
+    "id": "MONDO_0009693",
+    "label": "plasma cell myeloma",
+    "description": "A bone marrow-based plasma cell neoplasm characterized by a serum monoclonal protein and skeletal destruction with osteolytic lesions, pathological fractures, bone pain, hypercalcemia, and anemia. Clinical variants include non-secretory myeloma, smoldering myeloma, indolent myeloma, and plasma cell leukemia. (WHO, 2001) [NCIT: C3242]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0009693",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Kahler disease",
+     "Kahler's disease",
+     "Multiple Myeloma",
+     "medullary plasmacytoma",
+     "multiple myeloma",
+     "multiple myeloma, resistance to, Somatic mutation",
+     "multiple myeloma, susceptibility to, Somatic mutation",
+     "multiple myeloma/plasma cell myeloma",
+     "myeloid neoplasm of plasma cell",
+     "myeloma",
+     "myeloma - multiple",
+     "myeloma, multiple",
+     "myeloma, plasma cell, malignant",
+     "myelomatosis",
+     "plasma cell myeloid neoplasm",
+     "plasma cell myeloma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS002281",
+     "PGS002306",
+     "PGS003450"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "myeloma": [
+   {
+    "id": "MONDO_0044881",
+    "label": "hematopoietic and lymphoid cell neoplasm",
+    "description": "A neoplasm arising from hematopoietic cells found in the bone marrow, peripheral blood, lymph nodes and spleen (organs of the hematopoietic system). Hematopoietic cell neoplasms can also involve other anatomic sites (e.g. central nervous system, gastrointestinal tract), either by metastasis, direct tumor infiltration, or neoplastic transformation of extranodal lymphoid tissues. The commonest forms are the various types of leukemia, Hodgkin and non-Hodgkin lymphomas, myeloproliferative neoplasms, and myelodysplastic syndromes. [NCIT: C27134]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0044881",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "HEMOLYMPHORETICULAR tumor, malignant",
+     "haematological neoplasm",
+     "haematological tumour",
+     "haematopoietic and lymphoid neoplasms",
+     "haematopoietic cancer",
+     "haematopoietic cell tumour",
+     "haematopoietic malignancy, NOS",
+     "haematopoietic neoplasm",
+     "haematopoietic neoplasms including lymphomas",
+     "haematopoietic tumour",
+     "hematologic cancer",
+     "hematologic malignancy",
+     "hematologic neoplasm",
+     "hematological neoplasm",
+     "hematological tumor",
+     "hematopoietic and lymphoid cell neoplasm",
+     "hematopoietic and lymphoid neoplasms",
+     "hematopoietic cancer",
+     "hematopoietic cell tumor",
+     "hematopoietic malignancy, NOS",
+     "hematopoietic neoplasm",
+     "hematopoietic neoplasms including lymphomas",
+     "hematopoietic tumor",
+     "hematopoietic, Including myeloma",
+     "malignant haematopoietic neoplasm",
+     "malignant hematologic neoplasm",
+     "malignant hematopoietic neoplasm"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000077",
+     "PGS000080",
+     "PGS000637",
+     "PGS000638",
+     "PGS000639",
+     "PGS000640",
+     "PGS000641",
+     "PGS000642",
+     "PGS000643",
+     "PGS000644",
+     "PGS000645",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS000788",
+     "PGS000791",
+     "PGS000874",
+     "PGS001810",
+     "PGS002281",
+     "PGS002303",
+     "PGS002304",
+     "PGS002305",
+     "PGS002306",
+     "PGS003448",
+     "PGS003449",
+     "PGS003450",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455",
+     "PGS004248"
+    ]
+   },
+   {
+    "id": "MONDO_0009693",
+    "label": "plasma cell myeloma",
+    "description": "A bone marrow-based plasma cell neoplasm characterized by a serum monoclonal protein and skeletal destruction with osteolytic lesions, pathological fractures, bone pain, hypercalcemia, and anemia. Clinical variants include non-secretory myeloma, smoldering myeloma, indolent myeloma, and plasma cell leukemia. (WHO, 2001) [NCIT: C3242]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0009693",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Kahler disease",
+     "Kahler's disease",
+     "Multiple Myeloma",
+     "medullary plasmacytoma",
+     "multiple myeloma",
+     "multiple myeloma, resistance to, Somatic mutation",
+     "multiple myeloma, susceptibility to, Somatic mutation",
+     "multiple myeloma/plasma cell myeloma",
+     "myeloid neoplasm of plasma cell",
+     "myeloma",
+     "myeloma - multiple",
+     "myeloma, multiple",
+     "myeloma, plasma cell, malignant",
+     "myelomatosis",
+     "plasma cell myeloid neoplasm",
+     "plasma cell myeloma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS002281",
+     "PGS002306",
+     "PGS003450"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ]
+ }
+}

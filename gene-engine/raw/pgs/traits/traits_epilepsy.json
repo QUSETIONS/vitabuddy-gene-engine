@@ -1,0 +1,42 @@
+{
+ "trait_id": "epilepsy",
+ "name_cn": "癫痫",
+ "synonyms_queried": [
+  "epilepsy",
+  "generalized epilepsy",
+  "focal epilepsy",
+  "epilepsy, idiopathic generalized"
+ ],
+ "raw_search_results": {
+  "epilepsy": [
+   {
+    "id": "MONDO_0005027",
+    "label": "epilepsy",
+    "description": "A brain disorder characterized by episodes of abnormally increased neuronal discharge resulting in transient episodes of sensory or motor neurological dysfunction, or psychic dysfunction. These episodes may or may not be associated with loss of consciousness or convulsions. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005027",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "epilepsy",
+     "seizure disorder"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002760",
+     "PGS004881",
+     "PGS018991",
+     "PGS018992",
+     "PGS018993",
+     "PGS018994",
+     "PGS018995"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "generalized epilepsy": [],
+  "focal epilepsy": [],
+  "epilepsy, idiopathic generalized": []
+ }
+}

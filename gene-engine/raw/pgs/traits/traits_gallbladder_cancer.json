@@ -1,0 +1,20 @@
+{
+ "trait_id": "gallbladder_cancer",
+ "name_cn": "胆囊癌",
+ "synonyms_queried": [
+  "gallbladder cancer",
+  "gallbladder carcinoma",
+  "gall bladder cancer",
+  "biliary tract cancer",
+  "cholangiocarcinoma",
+  "bile duct cancer"
+ ],
+ "raw_search_results": {
+  "gallbladder cancer": [],
+  "gallbladder carcinoma": [],
+  "gall bladder cancer": [],
+  "biliary tract cancer": [],
+  "cholangiocarcinoma": [],
+  "bile duct cancer": []
+ }
+}

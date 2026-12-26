@@ -1,0 +1,231 @@
+{
+ "trait_id": "anxiety_disorder",
+ "name_cn": "焦虑症",
+ "synonyms_queried": [
+  "anxiety disorder",
+  "anxiety",
+  "generalized anxiety disorder",
+  "anxiety disorders"
+ ],
+ "raw_search_results": {
+  "anxiety disorder": [
+   {
+    "id": "MONDO_0005618",
+    "label": "anxiety disorder",
+    "description": "A category of psychiatric disorders which are characterized by anxious feelings or fear often accompanied by physical symptoms associated with anxiety. [NCIT: C2878]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005618",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "anxiety",
+     "anxiety disorder"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS004451",
+     "PGS004521"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS005393",
+     "PGS018941",
+     "PGS018942",
+     "PGS018943",
+     "PGS018944",
+     "PGS018945"
+    ]
+   },
+   {
+    "id": "MONDO_0001942",
+    "label": "generalized anxiety disorder",
+    "description": "An anxiety disorder characterized by excessive and difficult-to-control worry about a number of life situations. The worry is accompanied by restlessness, fatigue, inability to concentrate, irritability, muscle tension, and/or sleep disturbance and lasts for at least 6 months. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0001942",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "GAD"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS018941",
+     "PGS018942",
+     "PGS018943",
+     "PGS018944",
+     "PGS018945"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005146",
+    "label": "post-traumatic stress disorder",
+    "description": "An anxiety disorder precipitated by an experience of intense fear or horror while exposed to a traumatic (especially life-threatening) event. The disorder is characterized by intrusive recurring thoughts or images of the traumatic event; avoidance of anything associated with the event; a state of hyperarousal and diminished emotional responsiveness. These symptoms are present for at least one month and the disorder is usually long-term. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005146",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "PTSD",
+     "combat neurosis",
+     "post-traumatic stress disorder",
+     "traumatic neurosis"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS005393"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "anxiety": [
+   {
+    "id": "MONDO_0005618",
+    "label": "anxiety disorder",
+    "description": "A category of psychiatric disorders which are characterized by anxious feelings or fear often accompanied by physical symptoms associated with anxiety. [NCIT: C2878]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005618",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "anxiety",
+     "anxiety disorder"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS004451",
+     "PGS004521"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS005393",
+     "PGS018941",
+     "PGS018942",
+     "PGS018943",
+     "PGS018944",
+     "PGS018945"
+    ]
+   },
+   {
+    "id": "EFO_0009863",
+    "label": "anxiety measurement",
+    "description": "Quantification of the level of a generalised feeling of anxiety experienced by an individual, typically measured via a questionnaire.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0009863",
+    "trait_categories": [
+     "Other measurement"
+    ],
+    "trait_synonyms": [],
+    "trait_mapped_terms": [
+     "PMID:30867560"
+    ],
+    "associated_pgs_ids": [
+     "PGS001021"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0001942",
+    "label": "generalized anxiety disorder",
+    "description": "An anxiety disorder characterized by excessive and difficult-to-control worry about a number of life situations. The worry is accompanied by restlessness, fatigue, inability to concentrate, irritability, muscle tension, and/or sleep disturbance and lasts for at least 6 months. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0001942",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "GAD"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS018941",
+     "PGS018942",
+     "PGS018943",
+     "PGS018944",
+     "PGS018945"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005146",
+    "label": "post-traumatic stress disorder",
+    "description": "An anxiety disorder precipitated by an experience of intense fear or horror while exposed to a traumatic (especially life-threatening) event. The disorder is characterized by intrusive recurring thoughts or images of the traumatic event; avoidance of anything associated with the event; a state of hyperarousal and diminished emotional responsiveness. These symptoms are present for at least one month and the disorder is usually long-term. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005146",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "PTSD",
+     "combat neurosis",
+     "post-traumatic stress disorder",
+     "traumatic neurosis"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS005393"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "EFO_0009820",
+    "label": "seeing a general practitioner for nerves, anxiety, tension or depression, self-reported",
+    "description": "Seeing a general practitioner for nerves, anxiety, tension or depression, as reported by an individual.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0009820",
+    "trait_categories": [
+     "Other trait"
+    ],
+    "trait_synonyms": [],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000140",
+     "PGS000142",
+     "PGS000143"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "EFO_0009821",
+    "label": "seeing a psychiatrist for nerves, anxiety, tension or depression, self-reported",
+    "description": "Seeing a psychiatrist for nerves, anxiety, tension or depression, as reported by an individual.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0009821",
+    "trait_categories": [
+     "Other trait"
+    ],
+    "trait_synonyms": [],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000141",
+     "PGS000142"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "generalized anxiety disorder": [
+   {
+    "id": "MONDO_0001942",
+    "label": "generalized anxiety disorder",
+    "description": "An anxiety disorder characterized by excessive and difficult-to-control worry about a number of life situations. The worry is accompanied by restlessness, fatigue, inability to concentrate, irritability, muscle tension, and/or sleep disturbance and lasts for at least 6 months. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0001942",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "GAD"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS018941",
+     "PGS018942",
+     "PGS018943",
+     "PGS018944",
+     "PGS018945"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "anxiety disorders": []
+ }
+}

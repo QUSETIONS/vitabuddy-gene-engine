@@ -1,0 +1,445 @@
+{
+ "trait_id": "esophageal_cancer",
+ "name_cn": "食管癌",
+ "synonyms_queried": [
+  "esophageal cancer",
+  "esophageal carcinoma",
+  "oesophageal cancer",
+  "esophageal squamous cell carcinoma",
+  "esophageal adenocarcinoma"
+ ],
+ "raw_search_results": {
+  "esophageal cancer": [
+   {
+    "id": "MONDO_0019086",
+    "label": "carcinoma of esophagus",
+    "description": "Esophageal carcinoma (EC) is a tumor arising in the epithelial cells lining the esophagus and can be divided into two subtypes: esophageal squamous cell carcinoma (ESCC) and esophageal adenocarcinoma (EAC). [Orphanet: 70482]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0019086",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of esophagus",
+     "cancer of oesophagus",
+     "cancer of the esophagus",
+     "cancer of the oesophagus",
+     "carcinoma of esophagus",
+     "carcinoma of the esophagus",
+     "carcinoma of the oesophagus",
+     "esophageal cancer",
+     "esophageal cancer, NOS",
+     "esophageal carcinoma",
+     "esophagus carcinoma",
+     "oesophagus carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002298",
+     "PGS005160"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS003387",
+     "PGS003388"
+    ]
+   },
+   {
+    "id": "MONDO_0005028",
+    "label": "esophageal adenocarcinoma",
+    "description": "A malignant tumor with glandular differentiation arising predominantly from Barrett mucosa in the lower third of the esophagus. Rare examples of esophageal adenocarcinoma deriving from ectopic gastric mucosa in the upper esophagus have also been reported. Grossly, esophageal adenocarcinomas are similar to esophageal squamous cell carcinomas. Microscopically, adenocarcinomas arising in the setting of Barrett esophagus are typically papillary and/or tubular. The prognosis is poor. [NCIT: C4025]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005028",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma - esophagus",
+     "adenocarcinoma - oesophagus",
+     "adenocarcinoma of esophagus",
+     "adenocarcinoma of oesophagus",
+     "adenocarcinoma of the esophagus",
+     "adenocarcinoma of the oesophagus",
+     "esophageal adenocarcinoma",
+     "esophagus adenocarcinoma",
+     "oesophageal adenocarcinoma",
+     "oesophagus adenocarcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003387",
+     "PGS003388"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0007576",
+    "label": "esophageal cancer",
+    "description": "A primary or metastatic malignant neoplasm involving the esophagus. [NCIT: C7478]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0007576",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Ca lower third esophagus",
+     "Ca lower third oesophagus",
+     "Ca middle third esophagus",
+     "Ca middle third oesophagus",
+     "cancer of esophagus",
+     "cancer of oesophagus",
+     "esophageal cancer",
+     "esophageal cancer, somatic",
+     "esophageal carcinoma, somatic",
+     "esophageal squamous cell carcinoma, somatic",
+     "esophagus cancer",
+     "malignant esophageal neoplasm",
+     "malignant esophageal tumor",
+     "malignant esophageal tumour",
+     "malignant esophagus neoplasm",
+     "malignant esophagus tumor",
+     "malignant neoplasm of distal third of esophagus",
+     "malignant neoplasm of distal third of oesophagus",
+     "malignant neoplasm of esophagus",
+     "malignant neoplasm of lower third of esophagus",
+     "malignant neoplasm of lower third of oesophagus",
+     "malignant neoplasm of middle third of esophagus",
+     "malignant neoplasm of middle third of oesophagus",
+     "malignant neoplasm of oesophagus",
+     "malignant neoplasm of proximal third of esophagus",
+     "malignant neoplasm of proximal third of oesophagus",
+     "malignant neoplasm of the esophagus",
+     "malignant neoplasm of the oesophagus",
+     "malignant neoplasm of upper third esophagus",
+     "malignant neoplasm of upper third oesophagus",
+     "malignant oesophagus neoplasm",
+     "malignant oesophagus tumour",
+     "malignant tumor of abdominal esophagus",
+     "malignant tumor of distal third of esophagus",
+     "malignant tumor of esophagus",
+     "malignant tumor of proximal third of esophagus",
+     "malignant tumor of the esophagus",
+     "malignant tumor of the middle third of the esophagus",
+     "malignant tumour of abdominal oesophagus",
+     "malignant tumour of distal third of oesophagus",
+     "malignant tumour of oesophagus",
+     "malignant tumour of proximal third of oesophagus",
+     "malignant tumour of the middle third of the oesophagus",
+     "malignant tumour of the oesophagus",
+     "oesophagus cancer"
+    ],
+    "trait_mapped_terms": [
+     "DOID:5041",
+     "ICD9:150.2",
+     "ICD9:150.3",
+     "ICD9:150.4",
+     "ICD9:150.5",
+     "ICD9:150.8",
+     "ICD9:150.9",
+     "MEDGEN:107792",
+     "NCIT:C4764",
+     "NCIT:C7478",
+     "OMIM:133239",
+     "SCTID:187724003",
+     "SCTID:363402007",
+     "UMLS:C0546837"
+    ],
+    "associated_pgs_ids": [
+     "PGS000363",
+     "PGS000364",
+     "PGS000365",
+     "PGS000366",
+     "PGS018475",
+     "PGS018476",
+     "PGS018477",
+     "PGS018478",
+     "PGS018479"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002298",
+     "PGS003387",
+     "PGS003388",
+     "PGS005160"
+    ]
+   }
+  ],
+  "esophageal carcinoma": [
+   {
+    "id": "MONDO_0019086",
+    "label": "carcinoma of esophagus",
+    "description": "Esophageal carcinoma (EC) is a tumor arising in the epithelial cells lining the esophagus and can be divided into two subtypes: esophageal squamous cell carcinoma (ESCC) and esophageal adenocarcinoma (EAC). [Orphanet: 70482]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0019086",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of esophagus",
+     "cancer of oesophagus",
+     "cancer of the esophagus",
+     "cancer of the oesophagus",
+     "carcinoma of esophagus",
+     "carcinoma of the esophagus",
+     "carcinoma of the oesophagus",
+     "esophageal cancer",
+     "esophageal cancer, NOS",
+     "esophageal carcinoma",
+     "esophagus carcinoma",
+     "oesophagus carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002298",
+     "PGS005160"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS003387",
+     "PGS003388"
+    ]
+   },
+   {
+    "id": "MONDO_0007576",
+    "label": "esophageal cancer",
+    "description": "A primary or metastatic malignant neoplasm involving the esophagus. [NCIT: C7478]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0007576",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Ca lower third esophagus",
+     "Ca lower third oesophagus",
+     "Ca middle third esophagus",
+     "Ca middle third oesophagus",
+     "cancer of esophagus",
+     "cancer of oesophagus",
+     "esophageal cancer",
+     "esophageal cancer, somatic",
+     "esophageal carcinoma, somatic",
+     "esophageal squamous cell carcinoma, somatic",
+     "esophagus cancer",
+     "malignant esophageal neoplasm",
+     "malignant esophageal tumor",
+     "malignant esophageal tumour",
+     "malignant esophagus neoplasm",
+     "malignant esophagus tumor",
+     "malignant neoplasm of distal third of esophagus",
+     "malignant neoplasm of distal third of oesophagus",
+     "malignant neoplasm of esophagus",
+     "malignant neoplasm of lower third of esophagus",
+     "malignant neoplasm of lower third of oesophagus",
+     "malignant neoplasm of middle third of esophagus",
+     "malignant neoplasm of middle third of oesophagus",
+     "malignant neoplasm of oesophagus",
+     "malignant neoplasm of proximal third of esophagus",
+     "malignant neoplasm of proximal third of oesophagus",
+     "malignant neoplasm of the esophagus",
+     "malignant neoplasm of the oesophagus",
+     "malignant neoplasm of upper third esophagus",
+     "malignant neoplasm of upper third oesophagus",
+     "malignant oesophagus neoplasm",
+     "malignant oesophagus tumour",
+     "malignant tumor of abdominal esophagus",
+     "malignant tumor of distal third of esophagus",
+     "malignant tumor of esophagus",
+     "malignant tumor of proximal third of esophagus",
+     "malignant tumor of the esophagus",
+     "malignant tumor of the middle third of the esophagus",
+     "malignant tumour of abdominal oesophagus",
+     "malignant tumour of distal third of oesophagus",
+     "malignant tumour of oesophagus",
+     "malignant tumour of proximal third of oesophagus",
+     "malignant tumour of the middle third of the oesophagus",
+     "malignant tumour of the oesophagus",
+     "oesophagus cancer"
+    ],
+    "trait_mapped_terms": [
+     "DOID:5041",
+     "ICD9:150.2",
+     "ICD9:150.3",
+     "ICD9:150.4",
+     "ICD9:150.5",
+     "ICD9:150.8",
+     "ICD9:150.9",
+     "MEDGEN:107792",
+     "NCIT:C4764",
+     "NCIT:C7478",
+     "OMIM:133239",
+     "SCTID:187724003",
+     "SCTID:363402007",
+     "UMLS:C0546837"
+    ],
+    "associated_pgs_ids": [
+     "PGS000363",
+     "PGS000364",
+     "PGS000365",
+     "PGS000366",
+     "PGS018475",
+     "PGS018476",
+     "PGS018477",
+     "PGS018478",
+     "PGS018479"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002298",
+     "PGS003387",
+     "PGS003388",
+     "PGS005160"
+    ]
+   }
+  ],
+  "oesophageal cancer": [],
+  "esophageal squamous cell carcinoma": [
+   {
+    "id": "MONDO_0007576",
+    "label": "esophageal cancer",
+    "description": "A primary or metastatic malignant neoplasm involving the esophagus. [NCIT: C7478]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0007576",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Ca lower third esophagus",
+     "Ca lower third oesophagus",
+     "Ca middle third esophagus",
+     "Ca middle third oesophagus",
+     "cancer of esophagus",
+     "cancer of oesophagus",
+     "esophageal cancer",
+     "esophageal cancer, somatic",
+     "esophageal carcinoma, somatic",
+     "esophageal squamous cell carcinoma, somatic",
+     "esophagus cancer",
+     "malignant esophageal neoplasm",
+     "malignant esophageal tumor",
+     "malignant esophageal tumour",
+     "malignant esophagus neoplasm",
+     "malignant esophagus tumor",
+     "malignant neoplasm of distal third of esophagus",
+     "malignant neoplasm of distal third of oesophagus",
+     "malignant neoplasm of esophagus",
+     "malignant neoplasm of lower third of esophagus",
+     "malignant neoplasm of lower third of oesophagus",
+     "malignant neoplasm of middle third of esophagus",
+     "malignant neoplasm of middle third of oesophagus",
+     "malignant neoplasm of oesophagus",
+     "malignant neoplasm of proximal third of esophagus",
+     "malignant neoplasm of proximal third of oesophagus",
+     "malignant neoplasm of the esophagus",
+     "malignant neoplasm of the oesophagus",
+     "malignant neoplasm of upper third esophagus",
+     "malignant neoplasm of upper third oesophagus",
+     "malignant oesophagus neoplasm",
+     "malignant oesophagus tumour",
+     "malignant tumor of abdominal esophagus",
+     "malignant tumor of distal third of esophagus",
+     "malignant tumor of esophagus",
+     "malignant tumor of proximal third of esophagus",
+     "malignant tumor of the esophagus",
+     "malignant tumor of the middle third of the esophagus",
+     "malignant tumour of abdominal oesophagus",
+     "malignant tumour of distal third of oesophagus",
+     "malignant tumour of oesophagus",
+     "malignant tumour of proximal third of oesophagus",
+     "malignant tumour of the middle third of the oesophagus",
+     "malignant tumour of the oesophagus",
+     "oesophagus cancer"
+    ],
+    "trait_mapped_terms": [
+     "DOID:5041",
+     "ICD9:150.2",
+     "ICD9:150.3",
+     "ICD9:150.4",
+     "ICD9:150.5",
+     "ICD9:150.8",
+     "ICD9:150.9",
+     "MEDGEN:107792",
+     "NCIT:C4764",
+     "NCIT:C7478",
+     "OMIM:133239",
+     "SCTID:187724003",
+     "SCTID:363402007",
+     "UMLS:C0546837"
+    ],
+    "associated_pgs_ids": [
+     "PGS000363",
+     "PGS000364",
+     "PGS000365",
+     "PGS000366",
+     "PGS018475",
+     "PGS018476",
+     "PGS018477",
+     "PGS018478",
+     "PGS018479"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002298",
+     "PGS003387",
+     "PGS003388",
+     "PGS005160"
+    ]
+   }
+  ],
+  "esophageal adenocarcinoma": [
+   {
+    "id": "MONDO_0013662",
+    "label": "Barrett esophagus",
+    "description": "Esophageal lesion lined with columnar metaplastic epithelium which is flat or villiform. Barrett epithelium is characterized by two different types of cells: goblet cells and columnar cells. The symptomatology of Barrett esophagus is that of gastro-esophageal reflux. It is the precursor of most esophageal adenocarcinomas. (WHO) [NCIT: C2891]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0013662",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "BE",
+     "Barrett esophagus",
+     "Barrett esophagus/esophageal adenocarcinoma",
+     "Barrett's esophagus",
+     "Barrett's oesophagus with esophagitis",
+     "Barrett's ulcer of oesophagus",
+     "CELLO",
+     "CLE",
+     "adenocarcinoma of oesophagus",
+     "cello",
+     "columnar epithelial-lined Lower esophagus",
+     "columnar epithelial-lined Lower oesophagus",
+     "columnar-lined esophagus",
+     "columnar-lined oesophagus"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003387"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005028",
+    "label": "esophageal adenocarcinoma",
+    "description": "A malignant tumor with glandular differentiation arising predominantly from Barrett mucosa in the lower third of the esophagus. Rare examples of esophageal adenocarcinoma deriving from ectopic gastric mucosa in the upper esophagus have also been reported. Grossly, esophageal adenocarcinomas are similar to esophageal squamous cell carcinomas. Microscopically, adenocarcinomas arising in the setting of Barrett esophagus are typically papillary and/or tubular. The prognosis is poor. [NCIT: C4025]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005028",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma - esophagus",
+     "adenocarcinoma - oesophagus",
+     "adenocarcinoma of esophagus",
+     "adenocarcinoma of oesophagus",
+     "adenocarcinoma of the esophagus",
+     "adenocarcinoma of the oesophagus",
+     "esophageal adenocarcinoma",
+     "esophagus adenocarcinoma",
+     "oesophageal adenocarcinoma",
+     "oesophagus adenocarcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003387",
+     "PGS003388"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "trait_id": "adhd",
+ "name_cn": "多动症",
+ "synonyms_queried": [
+  "attention deficit hyperactivity disorder",
+  "attention-deficit/hyperactivity disorder",
+  "ADHD",
+  "hyperkinetic disorder"
+ ],
+ "raw_search_results": {
+  "attention deficit hyperactivity disorder": [
+   {
+    "id": "MONDO_0007743",
+    "label": "attention deficit-hyperactivity disorder",
+    "description": "A disorder characterized by a marked pattern of inattention and/or hyperactivity-impulsivity that is inconsistent with developmental level and clearly interferes with functioning in at least two settings (e.g. at home and at school). When present, the symptoms of hyperactivity are most often present before the age of 7 years. There are three recognized presentations or subtypes from most to least common: combined type, inattentive/distractible type, hyperactive/impulsive type. [NCIT: C97160]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0007743",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ADHD",
+     "attention deficit hyperactivity disorder",
+     "attention deficit-hyperactivity disorder",
+     "attention deficit/hyperactivity disorder"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002746",
+     "PGS003753"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "attention-deficit/hyperactivity disorder": [],
+  "ADHD": [
+   {
+    "id": "MONDO_0007743",
+    "label": "attention deficit-hyperactivity disorder",
+    "description": "A disorder characterized by a marked pattern of inattention and/or hyperactivity-impulsivity that is inconsistent with developmental level and clearly interferes with functioning in at least two settings (e.g. at home and at school). When present, the symptoms of hyperactivity are most often present before the age of 7 years. There are three recognized presentations or subtypes from most to least common: combined type, inattentive/distractible type, hyperactive/impulsive type. [NCIT: C97160]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0007743",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ADHD",
+     "attention deficit hyperactivity disorder",
+     "attention deficit-hyperactivity disorder",
+     "attention deficit/hyperactivity disorder"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002746",
+     "PGS003753"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "hyperkinetic disorder": []
+ }
+}

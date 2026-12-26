@@ -1,0 +1,317 @@
+{
+ "trait_id": "pancreatic_cancer",
+ "name_cn": "胰腺癌",
+ "synonyms_queried": [
+  "pancreatic cancer",
+  "pancreatic carcinoma",
+  "pancreatic ductal adenocarcinoma",
+  "pancreas cancer"
+ ],
+ "raw_search_results": {
+  "pancreatic cancer": [
+   {
+    "id": "MONDO_0005192",
+    "label": "exocrine pancreatic carcinoma",
+    "description": "A carcinoma that arises from epithelial cells of the exocrine pancreas",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005192",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of pancreas",
+     "cancer of the pancreas",
+     "carcinoma of exocrine pancreas",
+     "carcinoma of the pancreas",
+     "exocrine cancer",
+     "exocrine pancreas carcinoma",
+     "pancreas cancer",
+     "pancreas carcinoma",
+     "pancreatic cancer",
+     "pancreatic cancer (not islets)",
+     "pancreatic carcinoma, familial"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000083",
+     "PGS000159",
+     "PGS000385",
+     "PGS000386",
+     "PGS000663",
+     "PGS000725",
+     "PGS000794",
+     "PGS002740",
+     "PGS004250",
+     "PGS004693"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002264"
+    ]
+   },
+   {
+    "id": "MONDO_0009831",
+    "label": "malignant pancreatic neoplasm",
+    "description": "A malignant neoplasm involving the pancreas.",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0009831",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of pancreas",
+     "malignant neoplasm of pancreas",
+     "malignant neoplasm of the pancreas",
+     "malignant pancreas neoplasm",
+     "malignant pancreatic neoplasm",
+     "pancreas cancer",
+     "pancreas neoplasm",
+     "pancreatic cancer",
+     "pancreatic tumour"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000083",
+     "PGS000159",
+     "PGS000385",
+     "PGS000386",
+     "PGS000663",
+     "PGS000725",
+     "PGS000794",
+     "PGS002264",
+     "PGS002740",
+     "PGS004250",
+     "PGS004693"
+    ]
+   }
+  ],
+  "pancreatic carcinoma": [
+   {
+    "id": "MONDO_0005192",
+    "label": "exocrine pancreatic carcinoma",
+    "description": "A carcinoma that arises from epithelial cells of the exocrine pancreas",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005192",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of pancreas",
+     "cancer of the pancreas",
+     "carcinoma of exocrine pancreas",
+     "carcinoma of the pancreas",
+     "exocrine cancer",
+     "exocrine pancreas carcinoma",
+     "pancreas cancer",
+     "pancreas carcinoma",
+     "pancreatic cancer",
+     "pancreatic cancer (not islets)",
+     "pancreatic carcinoma, familial"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000083",
+     "PGS000159",
+     "PGS000385",
+     "PGS000386",
+     "PGS000663",
+     "PGS000725",
+     "PGS000794",
+     "PGS002740",
+     "PGS004250",
+     "PGS004693"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002264"
+    ]
+   },
+   {
+    "id": "MONDO_0005184",
+    "label": "pancreatic ductal adenocarcinoma",
+    "description": "An infiltrating adenocarcinoma that arises from the epithelial cells of the pancreas. It affects males more often than females and the patients are usually over 50 years of age. Microscopically it is characterized by the presence of glandular (ductal) differentiation and desmoplastic stroma formation. Signs and symptoms include pain, loss of weight, and jaundice. It grows rapidly and is usually detected after it has metastasized to other anatomic sites. The prognosis is usually poor. [NCIT: C9120]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005184",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ductal adenocarcinoma of pancreas",
+     "ductal adenocarcinoma of the pancreas",
+     "pancreas ductal adenocarcinoma",
+     "pancreas tubular adenocarcinoma",
+     "pancreatic duct adenocarcinoma",
+     "pancreatic ductal adenocarcinoma",
+     "pancreatic ductal carcinoma",
+     "pancreatic tubular adenocarcinoma"
+    ],
+    "trait_mapped_terms": [
+     "DOID:3498",
+     "DOID:3587",
+     "EFO:0002517",
+     "ICD9:157.3",
+     "MEDGEN:277490",
+     "MESH:D021441",
+     "NCIT:C9120",
+     "UMLS:C1335302"
+    ],
+    "associated_pgs_ids": [
+     "PGS002264"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "pancreatic ductal adenocarcinoma": [
+   {
+    "id": "MONDO_0005184",
+    "label": "pancreatic ductal adenocarcinoma",
+    "description": "An infiltrating adenocarcinoma that arises from the epithelial cells of the pancreas. It affects males more often than females and the patients are usually over 50 years of age. Microscopically it is characterized by the presence of glandular (ductal) differentiation and desmoplastic stroma formation. Signs and symptoms include pain, loss of weight, and jaundice. It grows rapidly and is usually detected after it has metastasized to other anatomic sites. The prognosis is usually poor. [NCIT: C9120]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005184",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ductal adenocarcinoma of pancreas",
+     "ductal adenocarcinoma of the pancreas",
+     "pancreas ductal adenocarcinoma",
+     "pancreas tubular adenocarcinoma",
+     "pancreatic duct adenocarcinoma",
+     "pancreatic ductal adenocarcinoma",
+     "pancreatic ductal carcinoma",
+     "pancreatic tubular adenocarcinoma"
+    ],
+    "trait_mapped_terms": [
+     "DOID:3498",
+     "DOID:3587",
+     "EFO:0002517",
+     "ICD9:157.3",
+     "MEDGEN:277490",
+     "MESH:D021441",
+     "NCIT:C9120",
+     "UMLS:C1335302"
+    ],
+    "associated_pgs_ids": [
+     "PGS002264"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "pancreas cancer": [
+   {
+    "id": "MONDO_0005192",
+    "label": "exocrine pancreatic carcinoma",
+    "description": "A carcinoma that arises from epithelial cells of the exocrine pancreas",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005192",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of pancreas",
+     "cancer of the pancreas",
+     "carcinoma of exocrine pancreas",
+     "carcinoma of the pancreas",
+     "exocrine cancer",
+     "exocrine pancreas carcinoma",
+     "pancreas cancer",
+     "pancreas carcinoma",
+     "pancreatic cancer",
+     "pancreatic cancer (not islets)",
+     "pancreatic carcinoma, familial"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000083",
+     "PGS000159",
+     "PGS000385",
+     "PGS000386",
+     "PGS000663",
+     "PGS000725",
+     "PGS000794",
+     "PGS002740",
+     "PGS004250",
+     "PGS004693"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002264"
+    ]
+   },
+   {
+    "id": "MONDO_0002116",
+    "label": "malignant exocrine pancreas neoplasm",
+    "description": "A malignant neoplasm that arises from the epithelial cells of the exocrine pancreatic tissue. [NCIT: C7430]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002116",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of exocrine pancreas",
+     "exocrine pancreas cancer",
+     "malignant exocrine pancreas neoplasm",
+     "malignant exocrine pancreas tumor",
+     "malignant exocrine pancreas tumour",
+     "malignant neoplasm of exocrine pancreas",
+     "malignant neoplasm of the exocrine pancreas",
+     "malignant tumor of exocrine pancreas",
+     "malignant tumor of the exocrine pancreas",
+     "malignant tumour of the exocrine pancreas",
+     "pancreatic exocrine tumor",
+     "pancreatic exocrine tumour",
+     "tumour of exocrine pancreas"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000083",
+     "PGS000159",
+     "PGS000385",
+     "PGS000386",
+     "PGS000663",
+     "PGS000725",
+     "PGS000794",
+     "PGS002264",
+     "PGS002740",
+     "PGS004250",
+     "PGS004693"
+    ]
+   },
+   {
+    "id": "MONDO_0009831",
+    "label": "malignant pancreatic neoplasm",
+    "description": "A malignant neoplasm involving the pancreas.",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0009831",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of pancreas",
+     "malignant neoplasm of pancreas",
+     "malignant neoplasm of the pancreas",
+     "malignant pancreas neoplasm",
+     "malignant pancreatic neoplasm",
+     "pancreas cancer",
+     "pancreas neoplasm",
+     "pancreatic cancer",
+     "pancreatic tumour"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000083",
+     "PGS000159",
+     "PGS000385",
+     "PGS000386",
+     "PGS000663",
+     "PGS000725",
+     "PGS000794",
+     "PGS002264",
+     "PGS002740",
+     "PGS004250",
+     "PGS004693"
+    ]
+   }
+  ]
+ }
+}

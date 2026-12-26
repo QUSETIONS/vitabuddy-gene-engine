@@ -1,0 +1,747 @@
+{
+ "trait_id": "lung_cancer",
+ "name_cn": "肺癌",
+ "synonyms_queried": [
+  "lung cancer",
+  "lung carcinoma",
+  "lung adenocarcinoma",
+  "non-small cell lung carcinoma",
+  "small cell lung carcinoma",
+  "lung neoplasm"
+ ],
+ "raw_search_results": {
+  "lung cancer": [
+   {
+    "id": "EFO_0006953",
+    "label": "family history of lung cancer",
+    "description": "A reported family history of lung cancer in one or more family members.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0006953",
+    "trait_categories": [
+     "Other measurement"
+    ],
+    "trait_synonyms": [
+     "family history of lung carcinoma",
+     "lung cancer family history"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS001392"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005061",
+    "label": "lung adenocarcinoma",
+    "description": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells. There is a male predilection with a male to female ratio of 2:1. Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding. If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever. Tobacco smoke is a known risk factor. [NCIT: C3512]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005061",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma of lung",
+     "adenocarcinoma of the lung",
+     "lung adenocarcinoma",
+     "non-small cell lung adenocarcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0008903",
+    "label": "lung cancer",
+    "description": "A malignant neoplasm involving the lung.",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0008903",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma of lung, response to tyrosine kinase inhibitor in, autosomal dominant, somatic mutation",
+     "adenocarcinoma of lung, somatic",
+     "cancer of lung",
+     "lung cancer",
+     "lung cancer, protection against, autosomal dominant, somatic mutation",
+     "lung cancer, resistance to, autosomal dominant, somatic mutation",
+     "lung cancer, somatic",
+     "lung cancer, susceptibility to, autosomal dominant, somatic mutation",
+     "malignant lung neoplasm",
+     "malignant lung tumor",
+     "malignant lung tumour",
+     "malignant neoplasm of lung",
+     "malignant neoplasm of the lung",
+     "malignant tumor of lung",
+     "malignant tumor of the lung",
+     "malignant tumour of lung",
+     "malignant tumour of the lung",
+     "nonsmall cell lung cancer, response to tyrosine kinase inhibitor in, autosomal dominant, somatic mutation",
+     "nonsmall cell lung cancer, somatic",
+     "nonsmall cell lung cancer, susceptibility to, autosomal dominant, somatic mutation"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1324",
+     "ICD9:162.3",
+     "ICD9:162.4",
+     "ICD9:162.5",
+     "ICD9:162.8",
+     "ICD9:162.9",
+     "MEDGEN:66885",
+     "NCIT:C7377",
+     "OMIM:211980",
+     "SCTID:363358000",
+     "UMLS:C0242379"
+    ],
+    "associated_pgs_ids": [
+     "PGS000388",
+     "PGS000389",
+     "PGS000390",
+     "PGS000391",
+     "PGS000392",
+     "PGS000393",
+     "PGS000394",
+     "PGS000395",
+     "PGS000396",
+     "PGS000397",
+     "PGS005397"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS000078",
+     "PGS000156",
+     "PGS000721",
+     "PGS000740",
+     "PGS000789",
+     "PGS000880",
+     "PGS002270",
+     "PGS002808",
+     "PGS003391",
+     "PGS003392",
+     "PGS003393",
+     "PGS004164",
+     "PGS004165",
+     "PGS004246",
+     "PGS004325",
+     "PGS004442",
+     "PGS004512",
+     "PGS004691",
+     "PGS004860",
+     "PGS004884",
+     "PGS004955",
+     "PGS005163",
+     "PGS005169"
+    ]
+   },
+   {
+    "id": "MONDO_0005138",
+    "label": "lung carcinoma",
+    "description": "A carcinoma that arises from epithelial cells of the lung",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005138",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of lung",
+     "cancer of the lung",
+     "carcinoma of lung",
+     "carcinoma of the lung",
+     "lung cancer",
+     "lung cancer, NOS",
+     "lung carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000078",
+     "PGS000156",
+     "PGS000721",
+     "PGS000740",
+     "PGS000789",
+     "PGS000880",
+     "PGS002270",
+     "PGS002808",
+     "PGS003391",
+     "PGS004164",
+     "PGS004165",
+     "PGS004246",
+     "PGS004325",
+     "PGS004442",
+     "PGS004512",
+     "PGS004691",
+     "PGS004860",
+     "PGS004884",
+     "PGS004955",
+     "PGS005163"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS003392",
+     "PGS003393",
+     "PGS005169"
+    ]
+   },
+   {
+    "id": "MONDO_0005233",
+    "label": "non-small cell lung carcinoma",
+    "description": "A group of at least three distinct histological types of lung cancer, including non-small cell squamous cell carcinoma, adenocarcinoma, and large cell carcinoma. Non-small cell lung carcinomas have a poor response to conventional chemotherapy. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005233",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "NSCLC",
+     "NSCLC - non-small cell lung cancer",
+     "non-small cell cancer of lung",
+     "non-small cell cancer of the lung",
+     "non-small cell carcinoma of lung",
+     "non-small cell carcinoma of the lung",
+     "non-small cell lung cancer",
+     "non-small cell lung carcinoma",
+     "non-small cell lung carcinoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ]
+   },
+   {
+    "id": "MONDO_0005097",
+    "label": "squamous cell lung carcinoma",
+    "description": "A carcinoma arising from squamous bronchial epithelial cells. It may be keratinizing or non-keratinizing. Keratinizing squamous cell carcinoma is characterized by the presence of keratinization, pearl formation, and/or intercellular bridges. Non-keratinizing squamous cell carcinoma is characterized by the absence of keratinization, pearl formation, and intercellular bridges. Cigarette smoking and arsenic exposure are strongly associated with squamous cell lung carcinoma. [NCIT: C3493]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005097",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "epidermoid cell carcinoma of lung",
+     "epidermoid cell carcinoma of the lung",
+     "epidermoid cell lung carcinoma",
+     "lung squamous cell carcinoma",
+     "squamous cell carcinoma of lung",
+     "squamous cell carcinoma of the lung",
+     "squamous cell lung cancer",
+     "squamous cell lung carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003392"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "lung carcinoma": [
+   {
+    "id": "EFO_0006953",
+    "label": "family history of lung cancer",
+    "description": "A reported family history of lung cancer in one or more family members.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0006953",
+    "trait_categories": [
+     "Other measurement"
+    ],
+    "trait_synonyms": [
+     "family history of lung carcinoma",
+     "lung cancer family history"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS001392"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005061",
+    "label": "lung adenocarcinoma",
+    "description": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells. There is a male predilection with a male to female ratio of 2:1. Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding. If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever. Tobacco smoke is a known risk factor. [NCIT: C3512]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005061",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma of lung",
+     "adenocarcinoma of the lung",
+     "lung adenocarcinoma",
+     "non-small cell lung adenocarcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005138",
+    "label": "lung carcinoma",
+    "description": "A carcinoma that arises from epithelial cells of the lung",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005138",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of lung",
+     "cancer of the lung",
+     "carcinoma of lung",
+     "carcinoma of the lung",
+     "lung cancer",
+     "lung cancer, NOS",
+     "lung carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000078",
+     "PGS000156",
+     "PGS000721",
+     "PGS000740",
+     "PGS000789",
+     "PGS000880",
+     "PGS002270",
+     "PGS002808",
+     "PGS003391",
+     "PGS004164",
+     "PGS004165",
+     "PGS004246",
+     "PGS004325",
+     "PGS004442",
+     "PGS004512",
+     "PGS004691",
+     "PGS004860",
+     "PGS004884",
+     "PGS004955",
+     "PGS005163"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS003392",
+     "PGS003393",
+     "PGS005169"
+    ]
+   },
+   {
+    "id": "MONDO_0005233",
+    "label": "non-small cell lung carcinoma",
+    "description": "A group of at least three distinct histological types of lung cancer, including non-small cell squamous cell carcinoma, adenocarcinoma, and large cell carcinoma. Non-small cell lung carcinomas have a poor response to conventional chemotherapy. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005233",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "NSCLC",
+     "NSCLC - non-small cell lung cancer",
+     "non-small cell cancer of lung",
+     "non-small cell cancer of the lung",
+     "non-small cell carcinoma of lung",
+     "non-small cell carcinoma of the lung",
+     "non-small cell lung cancer",
+     "non-small cell lung carcinoma",
+     "non-small cell lung carcinoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ]
+   },
+   {
+    "id": "MONDO_0005097",
+    "label": "squamous cell lung carcinoma",
+    "description": "A carcinoma arising from squamous bronchial epithelial cells. It may be keratinizing or non-keratinizing. Keratinizing squamous cell carcinoma is characterized by the presence of keratinization, pearl formation, and/or intercellular bridges. Non-keratinizing squamous cell carcinoma is characterized by the absence of keratinization, pearl formation, and intercellular bridges. Cigarette smoking and arsenic exposure are strongly associated with squamous cell lung carcinoma. [NCIT: C3493]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005097",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "epidermoid cell carcinoma of lung",
+     "epidermoid cell carcinoma of the lung",
+     "epidermoid cell lung carcinoma",
+     "lung squamous cell carcinoma",
+     "squamous cell carcinoma of lung",
+     "squamous cell carcinoma of the lung",
+     "squamous cell lung cancer",
+     "squamous cell lung carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003392"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "lung adenocarcinoma": [
+   {
+    "id": "MONDO_0005061",
+    "label": "lung adenocarcinoma",
+    "description": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells. There is a male predilection with a male to female ratio of 2:1. Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding. If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever. Tobacco smoke is a known risk factor. [NCIT: C3512]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005061",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma of lung",
+     "adenocarcinoma of the lung",
+     "lung adenocarcinoma",
+     "non-small cell lung adenocarcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "non-small cell lung carcinoma": [
+   {
+    "id": "MONDO_0005061",
+    "label": "lung adenocarcinoma",
+    "description": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells. There is a male predilection with a male to female ratio of 2:1. Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding. If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever. Tobacco smoke is a known risk factor. [NCIT: C3512]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005061",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma of lung",
+     "adenocarcinoma of the lung",
+     "lung adenocarcinoma",
+     "non-small cell lung adenocarcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005233",
+    "label": "non-small cell lung carcinoma",
+    "description": "A group of at least three distinct histological types of lung cancer, including non-small cell squamous cell carcinoma, adenocarcinoma, and large cell carcinoma. Non-small cell lung carcinomas have a poor response to conventional chemotherapy. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005233",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "NSCLC",
+     "NSCLC - non-small cell lung cancer",
+     "non-small cell cancer of lung",
+     "non-small cell cancer of the lung",
+     "non-small cell carcinoma of lung",
+     "non-small cell carcinoma of the lung",
+     "non-small cell lung cancer",
+     "non-small cell lung carcinoma",
+     "non-small cell lung carcinoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ]
+   }
+  ],
+  "small cell lung carcinoma": [
+   {
+    "id": "MONDO_0005061",
+    "label": "lung adenocarcinoma",
+    "description": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells. There is a male predilection with a male to female ratio of 2:1. Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding. If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever. Tobacco smoke is a known risk factor. [NCIT: C3512]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005061",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma of lung",
+     "adenocarcinoma of the lung",
+     "lung adenocarcinoma",
+     "non-small cell lung adenocarcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005233",
+    "label": "non-small cell lung carcinoma",
+    "description": "A group of at least three distinct histological types of lung cancer, including non-small cell squamous cell carcinoma, adenocarcinoma, and large cell carcinoma. Non-small cell lung carcinomas have a poor response to conventional chemotherapy. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005233",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "NSCLC",
+     "NSCLC - non-small cell lung cancer",
+     "non-small cell cancer of lung",
+     "non-small cell cancer of the lung",
+     "non-small cell carcinoma of lung",
+     "non-small cell carcinoma of the lung",
+     "non-small cell lung cancer",
+     "non-small cell lung carcinoma",
+     "non-small cell lung carcinoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ]
+   }
+  ],
+  "lung neoplasm": [
+   {
+    "id": "MONDO_0005061",
+    "label": "lung adenocarcinoma",
+    "description": "A carcinoma that arises from the lung and is characterized by the presence of malignant glandular epithelial cells. There is a male predilection with a male to female ratio of 2:1. Usually lung adenocarcinoma is asymptomatic and is identified through screening studies or as an incidental radiologic finding. If clinical symptoms are present they include shortness of breath, cough, hemoptysis, chest pain, and fever. Tobacco smoke is a known risk factor. [NCIT: C3512]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005061",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma of lung",
+     "adenocarcinoma of the lung",
+     "lung adenocarcinoma",
+     "non-small cell lung adenocarcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000070",
+     "PGS003393",
+     "PGS005169"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0008903",
+    "label": "lung cancer",
+    "description": "A malignant neoplasm involving the lung.",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0008903",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adenocarcinoma of lung, response to tyrosine kinase inhibitor in, autosomal dominant, somatic mutation",
+     "adenocarcinoma of lung, somatic",
+     "cancer of lung",
+     "lung cancer",
+     "lung cancer, protection against, autosomal dominant, somatic mutation",
+     "lung cancer, resistance to, autosomal dominant, somatic mutation",
+     "lung cancer, somatic",
+     "lung cancer, susceptibility to, autosomal dominant, somatic mutation",
+     "malignant lung neoplasm",
+     "malignant lung tumor",
+     "malignant lung tumour",
+     "malignant neoplasm of lung",
+     "malignant neoplasm of the lung",
+     "malignant tumor of lung",
+     "malignant tumor of the lung",
+     "malignant tumour of lung",
+     "malignant tumour of the lung",
+     "nonsmall cell lung cancer, response to tyrosine kinase inhibitor in, autosomal dominant, somatic mutation",
+     "nonsmall cell lung cancer, somatic",
+     "nonsmall cell lung cancer, susceptibility to, autosomal dominant, somatic mutation"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1324",
+     "ICD9:162.3",
+     "ICD9:162.4",
+     "ICD9:162.5",
+     "ICD9:162.8",
+     "ICD9:162.9",
+     "MEDGEN:66885",
+     "NCIT:C7377",
+     "OMIM:211980",
+     "SCTID:363358000",
+     "UMLS:C0242379"
+    ],
+    "associated_pgs_ids": [
+     "PGS000388",
+     "PGS000389",
+     "PGS000390",
+     "PGS000391",
+     "PGS000392",
+     "PGS000393",
+     "PGS000394",
+     "PGS000395",
+     "PGS000396",
+     "PGS000397",
+     "PGS005397"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS000078",
+     "PGS000156",
+     "PGS000721",
+     "PGS000740",
+     "PGS000789",
+     "PGS000880",
+     "PGS002270",
+     "PGS002808",
+     "PGS003391",
+     "PGS003392",
+     "PGS003393",
+     "PGS004164",
+     "PGS004165",
+     "PGS004246",
+     "PGS004325",
+     "PGS004442",
+     "PGS004512",
+     "PGS004691",
+     "PGS004860",
+     "PGS004884",
+     "PGS004955",
+     "PGS005163",
+     "PGS005169"
+    ]
+   },
+   {
+    "id": "MONDO_0005138",
+    "label": "lung carcinoma",
+    "description": "A carcinoma that arises from epithelial cells of the lung",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005138",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of lung",
+     "cancer of the lung",
+     "carcinoma of lung",
+     "carcinoma of the lung",
+     "lung cancer",
+     "lung cancer, NOS",
+     "lung carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000078",
+     "PGS000156",
+     "PGS000721",
+     "PGS000740",
+     "PGS000789",
+     "PGS000880",
+     "PGS002270",
+     "PGS002808",
+     "PGS003391",
+     "PGS004164",
+     "PGS004165",
+     "PGS004246",
+     "PGS004325",
+     "PGS004442",
+     "PGS004512",
+     "PGS004691",
+     "PGS004860",
+     "PGS004884",
+     "PGS004955",
+     "PGS005163"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS003392",
+     "PGS003393",
+     "PGS005169"
+    ]
+   },
+   {
+    "id": "MONDO_0021117",
+    "label": "lung neoplasm",
+    "description": "A benign or malignant, primary or metastatic neoplasm involving the lungs. Representative examples of benign neoplasms include adenoma, papilloma, chondroma, and endobronchial lipoma. Representative examples of malignant neoplasms include carcinoma, carcinoid tumor, sarcoma, and lymphoma. [NCIT: C3200]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0021117",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "lung",
+     "lung neoplasm",
+     "lung neoplasm (disease)",
+     "lung neoplasms",
+     "lung tumor",
+     "lung tumour",
+     "neoplasm of lung",
+     "neoplasm of the lung",
+     "neoplasm, lung",
+     "neoplasm, pulmonary",
+     "neoplasms, lung",
+     "neoplasms, pulmonary",
+     "tumor of lung",
+     "tumor of the lung",
+     "tumour of lung",
+     "tumour of the lung"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000070",
+     "PGS000078",
+     "PGS000156",
+     "PGS000388",
+     "PGS000389",
+     "PGS000390",
+     "PGS000391",
+     "PGS000392",
+     "PGS000393",
+     "PGS000394",
+     "PGS000395",
+     "PGS000396",
+     "PGS000397",
+     "PGS000721",
+     "PGS000740",
+     "PGS000789",
+     "PGS000880",
+     "PGS002270",
+     "PGS002808",
+     "PGS003391",
+     "PGS003392",
+     "PGS003393",
+     "PGS004164",
+     "PGS004165",
+     "PGS004246",
+     "PGS004325",
+     "PGS004442",
+     "PGS004512",
+     "PGS004691",
+     "PGS004860",
+     "PGS004884",
+     "PGS004955",
+     "PGS005163",
+     "PGS005169",
+     "PGS005397"
+    ]
+   },
+   {
+    "id": "MONDO_0005097",
+    "label": "squamous cell lung carcinoma",
+    "description": "A carcinoma arising from squamous bronchial epithelial cells. It may be keratinizing or non-keratinizing. Keratinizing squamous cell carcinoma is characterized by the presence of keratinization, pearl formation, and/or intercellular bridges. Non-keratinizing squamous cell carcinoma is characterized by the absence of keratinization, pearl formation, and intercellular bridges. Cigarette smoking and arsenic exposure are strongly associated with squamous cell lung carcinoma. [NCIT: C3493]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005097",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "epidermoid cell carcinoma of lung",
+     "epidermoid cell carcinoma of the lung",
+     "epidermoid cell lung carcinoma",
+     "lung squamous cell carcinoma",
+     "squamous cell carcinoma of lung",
+     "squamous cell carcinoma of the lung",
+     "squamous cell lung cancer",
+     "squamous cell lung carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003392"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ]
+ }
+}

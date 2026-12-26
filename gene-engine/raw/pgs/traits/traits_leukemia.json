@@ -1,0 +1,688 @@
+{
+ "trait_id": "leukemia",
+ "name_cn": "白血病",
+ "synonyms_queried": [
+  "leukemia",
+  "leukaemia",
+  "acute lymphoblastic leukemia",
+  "acute myeloid leukemia",
+  "chronic lymphocytic leukemia",
+  "chronic myeloid leukemia"
+ ],
+ "raw_search_results": {
+  "leukemia": [
+   {
+    "id": "MONDO_0010643",
+    "label": "acute leukemia",
+    "description": "A clonal (malignant) hematopoietic disorder with an acute onset, affecting the bone marrow and the peripheral blood. The malignant cells show minimal differentiation and are called blasts, either myeloid blasts (myeloblasts) or lymphoid blasts (lymphoblasts). [NCIT: C9300]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0010643",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "acute leukaemia (disease)",
+     "acute leukemia",
+     "acute leukemia (disease)",
+     "stem cell leukaemia",
+     "stem cell leukaemia (disease)",
+     "stem cell leukemia (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003448",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0004967",
+    "label": "acute lymphoblastic leukemia",
+    "description": "Leukemia with an acute onset, characterized by the presence of lymphoblasts in the bone marrow and the peripheral blood. It includes the acute B lymphoblastic leukemia and acute T lymphoblastic leukemia. [NCIT: C3167]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004967",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ALL",
+     "ALL - acute lymphocytic leukaemia",
+     "ALL - acute lymphocytic leukemia",
+     "acute lymphoblastic leukaemia (ALL)",
+     "acute lymphoblastic leukaemia (disease)",
+     "acute lymphoblastic leukemia",
+     "acute lymphoblastic leukemia (ALL)",
+     "acute lymphoblastic leukemia (disease)",
+     "acute lymphoblastic leukemia/lymphoma",
+     "acute lymphocytic leukaemia",
+     "acute lymphocytic leukemia",
+     "acute lymphocytic leukemias",
+     "acute lymphogenous leukaemia",
+     "acute lymphogenous leukemia",
+     "acute lymphoid leukaemia",
+     "acute lymphoid leukemia",
+     "leukemia, lymphoblastic, malignant",
+     "lymphoblastic leukaemia",
+     "lymphoblastic leukemia",
+     "lymphoblastic leukemia, acute",
+     "precursor Lymphoblasic leukaemia",
+     "precursor Lymphoblasic leukemia",
+     "precursor cell lymphoblastic leukaemia",
+     "precursor cell lymphoblastic leukemia",
+     "precursor lymphoblastic leukaemia",
+     "precursor lymphoblastic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003448"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0004948",
+    "label": "B-cell chronic lymphocytic leukemia",
+    "description": "B-cell chronic lymphocytic leukemia (B-CLL) is a type of B-cell non-Hodgkin lymphoma, and the most common form of leukemia in Western countries, affecting elderly adults (mean age of 67 and 72 years) with a slight male predominance (1.7:1), and characterized by a highly variable clinical presentation that can include asymptomatic disease or non-specific B-symptoms such as unintentional weight loss, severe fatigue, fever (without evidence of infection), and night sweats as well as cervical lymphadenopathy, splenomegaly and frequent infections. Some patients can also develop autoimmune complications such as autoimmune hemolytic anemia or immune thrombocytopenia. The clinical course is extremely heterogeneous with survival ranging from a few months to several decades. [Orphanet: 67038]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004948",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell CLL",
+     "B cell chronic lymphocytic leukaemia",
+     "B cell chronic lymphocytic leukemia",
+     "B cell lymphocytic leukaemia",
+     "B cell lymphocytic leukemia",
+     "B-CLL",
+     "B-cell CLL",
+     "B-cell chronic lymphocytic leukemia",
+     "B-cell chronic lymphogenous leukaemia",
+     "B-cell chronic lymphogenous leukemia",
+     "B-cell chronic lymphoid leukaemia",
+     "B-cell chronic lymphoid leukemia",
+     "B-cell lymphocytic leukaemia",
+     "B-cell lymphocytic leukemia",
+     "BCLL",
+     "CLL",
+     "Chronic Lymphocytic Leukemia",
+     "chronic B-cell lymphocytic leukaemia",
+     "chronic B-cell lymphocytic leukemia",
+     "chronic lymphatic leukemia",
+     "chronic lymphocytic leukaemia (CLL)",
+     "chronic lymphocytic leukemia",
+     "chronic lymphocytic leukemia (CLL)",
+     "chronic lymphogenous leukaemia",
+     "chronic lymphogenous leukemia",
+     "hematopoeitic - chronic lymphocytic leukaemia (CLL)",
+     "hematopoeitic - chronic lymphocytic leukemia (CLL)",
+     "leukemia, chronic LYMPHOCYTIC",
+     "leukemia, lymphocytic, chronic",
+     "lymphoplasmacytic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0001014",
+    "label": "chronic leukemia",
+    "description": "A slowly progressing leukemia characterized by a clonal (malignant) proliferation of maturing and mature myeloid cells or mature lymphocytes. When the clonal cellular population is composed of myeloid cells, the process is called chronic myelogenous leukemia. When the clonal cellular population is composed of lymphocytes, it is classified as chronic lymphocytic leukemia, hairy cell leukemia, or T-cell large granular lymphocyte leukemia. [NCIT: C3483]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0001014",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adult chronic leukaemia",
+     "chronic leukaemia (disease)",
+     "chronic leukemia",
+     "chronic leukemia (disease)",
+     "leukaemia (disease), chronic",
+     "leukemia (disease), chronic"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0005059",
+    "label": "leukemia",
+    "description": "A malignant (clonal) hematologic disorder, involving hematopoietic stem cells and characterized by the presence of primitive or atypical myeloid or lymphoid cells in the bone marrow and the blood. Leukemias are classified as acute or chronic based on the degree of cellular differentiation and the predominant cell type present. Leukemia is usually associated with anemia, fever, hemorrhagic episodes, and splenomegaly. Common leukemias include acute myeloid leukemia, chronic myelogenous leukemia, acute lymphoblastic or precursor lymphoblastic leukemia, and chronic lymphocytic leukemia. Treatment is vital to patient survival; untreated, the natural course of acute leukemias is normally measured in weeks or months, while that of chronic leukemias is more often measured in months or years. [NCIT: C3161]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005059",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "blood (leukemia)",
+     "leukaemia (disease)",
+     "leukaemia NOS",
+     "leukemia",
+     "leukemia (disease)",
+     "leukemia, disease",
+     "leukemia, malignant",
+     "leukemias",
+     "leukemias, general"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000077",
+     "PGS000645",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000788",
+     "PGS000874",
+     "PGS002305",
+     "PGS003448",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0005402",
+    "label": "lymphoid leukemia",
+    "description": "A malignant lymphocytic neoplasm of B-cell or T-cell lineage involving primarily the bone marrow and the peripheral blood. This category includes precursor or acute lymphoblastic leukemias and chronic leukemias. [NCIT: C7539]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005402",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "leukemia, LYMPHOCYTIC, malignant",
+     "lymphocytic leukemia",
+     "lymphogenous leukaemia",
+     "lymphogenous leukemia",
+     "lymphoid leukaemia (disease)",
+     "lymphoid leukemia",
+     "lymphoid leukemia (disease)",
+     "subacute lymphoid leukaemia",
+     "subacute lymphoid leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000077",
+     "PGS000645",
+     "PGS000788",
+     "PGS002305"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003448",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0003538",
+    "label": "precursor lymphoblastic lymphoma/leukemia",
+    "description": "A neoplasm of immature malignant lymphocytes (lymphoblasts) committed to the B-cell or T-cell lineage. Neoplasms involving the bone marrow and the peripheral blood are called precursor lymphoblastic leukemias or acute lymphoblastic leukemias. Neoplasms involving primarily lymph nodes or extranodal sites are called lymphoblastic lymphomas. -- 2003 [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0003538",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "precursor lymphoblastic leukemia/lymphoma",
+     "precursor lymphoblastic lymphoma/leukemia",
+     "precursor lymphoid neoplasm"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003448",
+     "PGS003453"
+    ]
+   }
+  ],
+  "leukaemia": [
+   {
+    "id": "MONDO_0010643",
+    "label": "acute leukemia",
+    "description": "A clonal (malignant) hematopoietic disorder with an acute onset, affecting the bone marrow and the peripheral blood. The malignant cells show minimal differentiation and are called blasts, either myeloid blasts (myeloblasts) or lymphoid blasts (lymphoblasts). [NCIT: C9300]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0010643",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "acute leukaemia (disease)",
+     "acute leukemia",
+     "acute leukemia (disease)",
+     "stem cell leukaemia",
+     "stem cell leukaemia (disease)",
+     "stem cell leukemia (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003448",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0004967",
+    "label": "acute lymphoblastic leukemia",
+    "description": "Leukemia with an acute onset, characterized by the presence of lymphoblasts in the bone marrow and the peripheral blood. It includes the acute B lymphoblastic leukemia and acute T lymphoblastic leukemia. [NCIT: C3167]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004967",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ALL",
+     "ALL - acute lymphocytic leukaemia",
+     "ALL - acute lymphocytic leukemia",
+     "acute lymphoblastic leukaemia (ALL)",
+     "acute lymphoblastic leukaemia (disease)",
+     "acute lymphoblastic leukemia",
+     "acute lymphoblastic leukemia (ALL)",
+     "acute lymphoblastic leukemia (disease)",
+     "acute lymphoblastic leukemia/lymphoma",
+     "acute lymphocytic leukaemia",
+     "acute lymphocytic leukemia",
+     "acute lymphocytic leukemias",
+     "acute lymphogenous leukaemia",
+     "acute lymphogenous leukemia",
+     "acute lymphoid leukaemia",
+     "acute lymphoid leukemia",
+     "leukemia, lymphoblastic, malignant",
+     "lymphoblastic leukaemia",
+     "lymphoblastic leukemia",
+     "lymphoblastic leukemia, acute",
+     "precursor Lymphoblasic leukaemia",
+     "precursor Lymphoblasic leukemia",
+     "precursor cell lymphoblastic leukaemia",
+     "precursor cell lymphoblastic leukemia",
+     "precursor lymphoblastic leukaemia",
+     "precursor lymphoblastic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003448"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0004948",
+    "label": "B-cell chronic lymphocytic leukemia",
+    "description": "B-cell chronic lymphocytic leukemia (B-CLL) is a type of B-cell non-Hodgkin lymphoma, and the most common form of leukemia in Western countries, affecting elderly adults (mean age of 67 and 72 years) with a slight male predominance (1.7:1), and characterized by a highly variable clinical presentation that can include asymptomatic disease or non-specific B-symptoms such as unintentional weight loss, severe fatigue, fever (without evidence of infection), and night sweats as well as cervical lymphadenopathy, splenomegaly and frequent infections. Some patients can also develop autoimmune complications such as autoimmune hemolytic anemia or immune thrombocytopenia. The clinical course is extremely heterogeneous with survival ranging from a few months to several decades. [Orphanet: 67038]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004948",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell CLL",
+     "B cell chronic lymphocytic leukaemia",
+     "B cell chronic lymphocytic leukemia",
+     "B cell lymphocytic leukaemia",
+     "B cell lymphocytic leukemia",
+     "B-CLL",
+     "B-cell CLL",
+     "B-cell chronic lymphocytic leukemia",
+     "B-cell chronic lymphogenous leukaemia",
+     "B-cell chronic lymphogenous leukemia",
+     "B-cell chronic lymphoid leukaemia",
+     "B-cell chronic lymphoid leukemia",
+     "B-cell lymphocytic leukaemia",
+     "B-cell lymphocytic leukemia",
+     "BCLL",
+     "CLL",
+     "Chronic Lymphocytic Leukemia",
+     "chronic B-cell lymphocytic leukaemia",
+     "chronic B-cell lymphocytic leukemia",
+     "chronic lymphatic leukemia",
+     "chronic lymphocytic leukaemia (CLL)",
+     "chronic lymphocytic leukemia",
+     "chronic lymphocytic leukemia (CLL)",
+     "chronic lymphogenous leukaemia",
+     "chronic lymphogenous leukemia",
+     "hematopoeitic - chronic lymphocytic leukaemia (CLL)",
+     "hematopoeitic - chronic lymphocytic leukemia (CLL)",
+     "leukemia, chronic LYMPHOCYTIC",
+     "leukemia, lymphocytic, chronic",
+     "lymphoplasmacytic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0001014",
+    "label": "chronic leukemia",
+    "description": "A slowly progressing leukemia characterized by a clonal (malignant) proliferation of maturing and mature myeloid cells or mature lymphocytes. When the clonal cellular population is composed of myeloid cells, the process is called chronic myelogenous leukemia. When the clonal cellular population is composed of lymphocytes, it is classified as chronic lymphocytic leukemia, hairy cell leukemia, or T-cell large granular lymphocyte leukemia. [NCIT: C3483]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0001014",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "adult chronic leukaemia",
+     "chronic leukaemia (disease)",
+     "chronic leukemia",
+     "chronic leukemia (disease)",
+     "leukaemia (disease), chronic",
+     "leukemia (disease), chronic"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0005059",
+    "label": "leukemia",
+    "description": "A malignant (clonal) hematologic disorder, involving hematopoietic stem cells and characterized by the presence of primitive or atypical myeloid or lymphoid cells in the bone marrow and the blood. Leukemias are classified as acute or chronic based on the degree of cellular differentiation and the predominant cell type present. Leukemia is usually associated with anemia, fever, hemorrhagic episodes, and splenomegaly. Common leukemias include acute myeloid leukemia, chronic myelogenous leukemia, acute lymphoblastic or precursor lymphoblastic leukemia, and chronic lymphocytic leukemia. Treatment is vital to patient survival; untreated, the natural course of acute leukemias is normally measured in weeks or months, while that of chronic leukemias is more often measured in months or years. [NCIT: C3161]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005059",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "blood (leukemia)",
+     "leukaemia (disease)",
+     "leukaemia NOS",
+     "leukemia",
+     "leukemia (disease)",
+     "leukemia, disease",
+     "leukemia, malignant",
+     "leukemias",
+     "leukemias, general"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000077",
+     "PGS000645",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000788",
+     "PGS000874",
+     "PGS002305",
+     "PGS003448",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0005402",
+    "label": "lymphoid leukemia",
+    "description": "A malignant lymphocytic neoplasm of B-cell or T-cell lineage involving primarily the bone marrow and the peripheral blood. This category includes precursor or acute lymphoblastic leukemias and chronic leukemias. [NCIT: C7539]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005402",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "leukemia, LYMPHOCYTIC, malignant",
+     "lymphocytic leukemia",
+     "lymphogenous leukaemia",
+     "lymphogenous leukemia",
+     "lymphoid leukaemia (disease)",
+     "lymphoid leukemia",
+     "lymphoid leukemia (disease)",
+     "subacute lymphoid leukaemia",
+     "subacute lymphoid leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000077",
+     "PGS000645",
+     "PGS000788",
+     "PGS002305"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003448",
+     "PGS003453"
+    ]
+   }
+  ],
+  "acute lymphoblastic leukemia": [
+   {
+    "id": "MONDO_0004967",
+    "label": "acute lymphoblastic leukemia",
+    "description": "Leukemia with an acute onset, characterized by the presence of lymphoblasts in the bone marrow and the peripheral blood. It includes the acute B lymphoblastic leukemia and acute T lymphoblastic leukemia. [NCIT: C3167]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004967",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ALL",
+     "ALL - acute lymphocytic leukaemia",
+     "ALL - acute lymphocytic leukemia",
+     "acute lymphoblastic leukaemia (ALL)",
+     "acute lymphoblastic leukaemia (disease)",
+     "acute lymphoblastic leukemia",
+     "acute lymphoblastic leukemia (ALL)",
+     "acute lymphoblastic leukemia (disease)",
+     "acute lymphoblastic leukemia/lymphoma",
+     "acute lymphocytic leukaemia",
+     "acute lymphocytic leukemia",
+     "acute lymphocytic leukemias",
+     "acute lymphogenous leukaemia",
+     "acute lymphogenous leukemia",
+     "acute lymphoid leukaemia",
+     "acute lymphoid leukemia",
+     "leukemia, lymphoblastic, malignant",
+     "lymphoblastic leukaemia",
+     "lymphoblastic leukemia",
+     "lymphoblastic leukemia, acute",
+     "precursor Lymphoblasic leukaemia",
+     "precursor Lymphoblasic leukemia",
+     "precursor cell lymphoblastic leukaemia",
+     "precursor cell lymphoblastic leukemia",
+     "precursor lymphoblastic leukaemia",
+     "precursor lymphoblastic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003448"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0004948",
+    "label": "B-cell chronic lymphocytic leukemia",
+    "description": "B-cell chronic lymphocytic leukemia (B-CLL) is a type of B-cell non-Hodgkin lymphoma, and the most common form of leukemia in Western countries, affecting elderly adults (mean age of 67 and 72 years) with a slight male predominance (1.7:1), and characterized by a highly variable clinical presentation that can include asymptomatic disease or non-specific B-symptoms such as unintentional weight loss, severe fatigue, fever (without evidence of infection), and night sweats as well as cervical lymphadenopathy, splenomegaly and frequent infections. Some patients can also develop autoimmune complications such as autoimmune hemolytic anemia or immune thrombocytopenia. The clinical course is extremely heterogeneous with survival ranging from a few months to several decades. [Orphanet: 67038]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004948",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell CLL",
+     "B cell chronic lymphocytic leukaemia",
+     "B cell chronic lymphocytic leukemia",
+     "B cell lymphocytic leukaemia",
+     "B cell lymphocytic leukemia",
+     "B-CLL",
+     "B-cell CLL",
+     "B-cell chronic lymphocytic leukemia",
+     "B-cell chronic lymphogenous leukaemia",
+     "B-cell chronic lymphogenous leukemia",
+     "B-cell chronic lymphoid leukaemia",
+     "B-cell chronic lymphoid leukemia",
+     "B-cell lymphocytic leukaemia",
+     "B-cell lymphocytic leukemia",
+     "BCLL",
+     "CLL",
+     "Chronic Lymphocytic Leukemia",
+     "chronic B-cell lymphocytic leukaemia",
+     "chronic B-cell lymphocytic leukemia",
+     "chronic lymphatic leukemia",
+     "chronic lymphocytic leukaemia (CLL)",
+     "chronic lymphocytic leukemia",
+     "chronic lymphocytic leukemia (CLL)",
+     "chronic lymphogenous leukaemia",
+     "chronic lymphogenous leukemia",
+     "hematopoeitic - chronic lymphocytic leukaemia (CLL)",
+     "hematopoeitic - chronic lymphocytic leukemia (CLL)",
+     "leukemia, chronic LYMPHOCYTIC",
+     "leukemia, lymphocytic, chronic",
+     "lymphoplasmacytic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "acute myeloid leukemia": [],
+  "chronic lymphocytic leukemia": [
+   {
+    "id": "MONDO_0004948",
+    "label": "B-cell chronic lymphocytic leukemia",
+    "description": "B-cell chronic lymphocytic leukemia (B-CLL) is a type of B-cell non-Hodgkin lymphoma, and the most common form of leukemia in Western countries, affecting elderly adults (mean age of 67 and 72 years) with a slight male predominance (1.7:1), and characterized by a highly variable clinical presentation that can include asymptomatic disease or non-specific B-symptoms such as unintentional weight loss, severe fatigue, fever (without evidence of infection), and night sweats as well as cervical lymphadenopathy, splenomegaly and frequent infections. Some patients can also develop autoimmune complications such as autoimmune hemolytic anemia or immune thrombocytopenia. The clinical course is extremely heterogeneous with survival ranging from a few months to several decades. [Orphanet: 67038]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004948",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell CLL",
+     "B cell chronic lymphocytic leukaemia",
+     "B cell chronic lymphocytic leukemia",
+     "B cell lymphocytic leukaemia",
+     "B cell lymphocytic leukemia",
+     "B-CLL",
+     "B-cell CLL",
+     "B-cell chronic lymphocytic leukemia",
+     "B-cell chronic lymphogenous leukaemia",
+     "B-cell chronic lymphogenous leukemia",
+     "B-cell chronic lymphoid leukaemia",
+     "B-cell chronic lymphoid leukemia",
+     "B-cell lymphocytic leukaemia",
+     "B-cell lymphocytic leukemia",
+     "BCLL",
+     "CLL",
+     "Chronic Lymphocytic Leukemia",
+     "chronic B-cell lymphocytic leukaemia",
+     "chronic B-cell lymphocytic leukemia",
+     "chronic lymphatic leukemia",
+     "chronic lymphocytic leukaemia (CLL)",
+     "chronic lymphocytic leukemia",
+     "chronic lymphocytic leukemia (CLL)",
+     "chronic lymphogenous leukaemia",
+     "chronic lymphogenous leukemia",
+     "hematopoeitic - chronic lymphocytic leukaemia (CLL)",
+     "hematopoeitic - chronic lymphocytic leukemia (CLL)",
+     "leukemia, chronic LYMPHOCYTIC",
+     "leukemia, lymphocytic, chronic",
+     "lymphoplasmacytic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "chronic myeloid leukemia": []
+ }
+}

@@ -1,0 +1,629 @@
+{
+ "trait_id": "major_depressive_disorder",
+ "name_cn": "重度抑郁症",
+ "synonyms_queried": [
+  "major depressive disorder",
+  "major depression",
+  "unipolar depression",
+  "depressive disorder",
+  "depression"
+ ],
+ "raw_search_results": {
+  "major depressive disorder": [
+   {
+    "id": "MONDO_0002009",
+    "label": "major depressive disorder",
+    "description": "An episode of depression lasting two or more weeks without an intervening episode of mania. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002009",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MDD",
+     "major depression",
+     "major depressive disorder",
+     "major depressive disorder 1",
+     "major depressive disorder 2",
+     "major depressive disorder and accelerated response to antidepressant drug treatment",
+     "major depressive disorder, response to citalopram therapy in",
+     "unipolar depression",
+     "unipolar depression, susceptibility to"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1470",
+     "EFO:0003761",
+     "ICD9:296.2",
+     "ICD9:296.20",
+     "ICD9:296.3",
+     "ICD9:296.30",
+     "MEDGEN:266123",
+     "MESH:D003865",
+     "MFOMD:0000143",
+     "NCIT:C35094",
+     "OMIM:608516",
+     "SCTID:300706003",
+     "SCTID:370143000",
+     "UMLS:C1269683"
+    ],
+    "associated_pgs_ids": [
+     "PGS000138",
+     "PGS000139",
+     "PGS000145",
+     "PGS000193",
+     "PGS000767",
+     "PGS000907",
+     "PGS002759",
+     "PGS002789",
+     "PGS003333",
+     "PGS003442",
+     "PGS003576",
+     "PGS003577",
+     "PGS003578",
+     "PGS003579",
+     "PGS003580",
+     "PGS003581",
+     "PGS003582",
+     "PGS003583",
+     "PGS003584",
+     "PGS003585",
+     "PGS004591",
+     "PGS004759",
+     "PGS004760",
+     "PGS004885"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "major depression": [
+   {
+    "id": "MONDO_0002009",
+    "label": "major depressive disorder",
+    "description": "An episode of depression lasting two or more weeks without an intervening episode of mania. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002009",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MDD",
+     "major depression",
+     "major depressive disorder",
+     "major depressive disorder 1",
+     "major depressive disorder 2",
+     "major depressive disorder and accelerated response to antidepressant drug treatment",
+     "major depressive disorder, response to citalopram therapy in",
+     "unipolar depression",
+     "unipolar depression, susceptibility to"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1470",
+     "EFO:0003761",
+     "ICD9:296.2",
+     "ICD9:296.20",
+     "ICD9:296.3",
+     "ICD9:296.30",
+     "MEDGEN:266123",
+     "MESH:D003865",
+     "MFOMD:0000143",
+     "NCIT:C35094",
+     "OMIM:608516",
+     "SCTID:300706003",
+     "SCTID:370143000",
+     "UMLS:C1269683"
+    ],
+    "associated_pgs_ids": [
+     "PGS000138",
+     "PGS000139",
+     "PGS000145",
+     "PGS000193",
+     "PGS000767",
+     "PGS000907",
+     "PGS002759",
+     "PGS002789",
+     "PGS003333",
+     "PGS003442",
+     "PGS003576",
+     "PGS003577",
+     "PGS003578",
+     "PGS003579",
+     "PGS003580",
+     "PGS003581",
+     "PGS003582",
+     "PGS003583",
+     "PGS003584",
+     "PGS003585",
+     "PGS004591",
+     "PGS004759",
+     "PGS004760",
+     "PGS004885"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "unipolar depression": [
+   {
+    "id": "MONDO_0002009",
+    "label": "major depressive disorder",
+    "description": "An episode of depression lasting two or more weeks without an intervening episode of mania. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002009",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MDD",
+     "major depression",
+     "major depressive disorder",
+     "major depressive disorder 1",
+     "major depressive disorder 2",
+     "major depressive disorder and accelerated response to antidepressant drug treatment",
+     "major depressive disorder, response to citalopram therapy in",
+     "unipolar depression",
+     "unipolar depression, susceptibility to"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1470",
+     "EFO:0003761",
+     "ICD9:296.2",
+     "ICD9:296.20",
+     "ICD9:296.3",
+     "ICD9:296.30",
+     "MEDGEN:266123",
+     "MESH:D003865",
+     "MFOMD:0000143",
+     "NCIT:C35094",
+     "OMIM:608516",
+     "SCTID:300706003",
+     "SCTID:370143000",
+     "UMLS:C1269683"
+    ],
+    "associated_pgs_ids": [
+     "PGS000138",
+     "PGS000139",
+     "PGS000145",
+     "PGS000193",
+     "PGS000767",
+     "PGS000907",
+     "PGS002759",
+     "PGS002789",
+     "PGS003333",
+     "PGS003442",
+     "PGS003576",
+     "PGS003577",
+     "PGS003578",
+     "PGS003579",
+     "PGS003580",
+     "PGS003581",
+     "PGS003582",
+     "PGS003583",
+     "PGS003584",
+     "PGS003585",
+     "PGS004591",
+     "PGS004759",
+     "PGS004760",
+     "PGS004885"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "depressive disorder": [
+   {
+    "id": "MONDO_0004985",
+    "label": "bipolar disorder",
+    "description": "A disorder of the brain that causes unusual shifts in mood, energy, activity levels and the ability to carry out day-to-day tasks. Often these moods range and shift from periods of elation and energized behavior to those of hopelessness and depression. [NCIT: C34423]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004985",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MAFD",
+     "bipolar depression",
+     "bipolar disorder",
+     "bipolar disorder manic phase",
+     "major affective disorder",
+     "manic bipolar I disorder",
+     "manic bipolar affective disorder",
+     "manic depression",
+     "manic depressive disorder",
+     "manic disorder",
+     "manic-depression",
+     "mixed bipolar disorder"
+    ],
+    "trait_mapped_terms": [
+     "DOID:3312",
+     "ICD10CM:F31",
+     "ICD10WHO:F31",
+     "ICD9:296.40",
+     "ICD9:296.60",
+     "ICD9:296.80",
+     "ICD9:296.89",
+     "MEDGEN:2649",
+     "MESH:D001714",
+     "NCIT:C34423",
+     "NIFSTD:birnlex_12754",
+     "SCTID:13746004",
+     "UMLS:C0005586"
+    ],
+    "associated_pgs_ids": [
+     "PGS002786"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002787",
+     "PGS002788"
+    ]
+   },
+   {
+    "id": "MONDO_0002050",
+    "label": "depressive disorder",
+    "description": "A melancholy feeling of sadness and despair. [NCIT: C2982]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002050",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "depression",
+     "melancholia",
+     "melancholias",
+     "syndrome, depressive",
+     "syndromes, depressive"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1596",
+     "ICD10CM:F32",
+     "ICD9:311",
+     "MEDGEN:4229",
+     "MESH:D003866",
+     "MFOMD:0000013",
+     "NCIT:C2982",
+     "SCTID:35489007",
+     "UMLS:C0011581"
+    ],
+    "associated_pgs_ids": [
+     "PGS000140",
+     "PGS000141",
+     "PGS000142",
+     "PGS001829",
+     "PGS002036",
+     "PGS018936",
+     "PGS018937",
+     "PGS018938",
+     "PGS018939",
+     "PGS018940"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000138",
+     "PGS000139",
+     "PGS000145",
+     "PGS000193",
+     "PGS000767",
+     "PGS000907",
+     "PGS002759",
+     "PGS002789",
+     "PGS003333",
+     "PGS003442",
+     "PGS003576",
+     "PGS003577",
+     "PGS003578",
+     "PGS003579",
+     "PGS003580",
+     "PGS003581",
+     "PGS003582",
+     "PGS003583",
+     "PGS003584",
+     "PGS003585",
+     "PGS004591",
+     "PGS004759",
+     "PGS004760",
+     "PGS004885"
+    ]
+   },
+   {
+    "id": "MONDO_0002009",
+    "label": "major depressive disorder",
+    "description": "An episode of depression lasting two or more weeks without an intervening episode of mania. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002009",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MDD",
+     "major depression",
+     "major depressive disorder",
+     "major depressive disorder 1",
+     "major depressive disorder 2",
+     "major depressive disorder and accelerated response to antidepressant drug treatment",
+     "major depressive disorder, response to citalopram therapy in",
+     "unipolar depression",
+     "unipolar depression, susceptibility to"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1470",
+     "EFO:0003761",
+     "ICD9:296.2",
+     "ICD9:296.20",
+     "ICD9:296.3",
+     "ICD9:296.30",
+     "MEDGEN:266123",
+     "MESH:D003865",
+     "MFOMD:0000143",
+     "NCIT:C35094",
+     "OMIM:608516",
+     "SCTID:300706003",
+     "SCTID:370143000",
+     "UMLS:C1269683"
+    ],
+    "associated_pgs_ids": [
+     "PGS000138",
+     "PGS000139",
+     "PGS000145",
+     "PGS000193",
+     "PGS000767",
+     "PGS000907",
+     "PGS002759",
+     "PGS002789",
+     "PGS003333",
+     "PGS003442",
+     "PGS003576",
+     "PGS003577",
+     "PGS003578",
+     "PGS003579",
+     "PGS003580",
+     "PGS003581",
+     "PGS003582",
+     "PGS003583",
+     "PGS003584",
+     "PGS003585",
+     "PGS004591",
+     "PGS004759",
+     "PGS004760",
+     "PGS004885"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "depression": [
+   {
+    "id": "MONDO_0004985",
+    "label": "bipolar disorder",
+    "description": "A disorder of the brain that causes unusual shifts in mood, energy, activity levels and the ability to carry out day-to-day tasks. Often these moods range and shift from periods of elation and energized behavior to those of hopelessness and depression. [NCIT: C34423]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004985",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MAFD",
+     "bipolar depression",
+     "bipolar disorder",
+     "bipolar disorder manic phase",
+     "major affective disorder",
+     "manic bipolar I disorder",
+     "manic bipolar affective disorder",
+     "manic depression",
+     "manic depressive disorder",
+     "manic disorder",
+     "manic-depression",
+     "mixed bipolar disorder"
+    ],
+    "trait_mapped_terms": [
+     "DOID:3312",
+     "ICD10CM:F31",
+     "ICD10WHO:F31",
+     "ICD9:296.40",
+     "ICD9:296.60",
+     "ICD9:296.80",
+     "ICD9:296.89",
+     "MEDGEN:2649",
+     "MESH:D001714",
+     "NCIT:C34423",
+     "NIFSTD:birnlex_12754",
+     "SCTID:13746004",
+     "UMLS:C0005586"
+    ],
+    "associated_pgs_ids": [
+     "PGS002786"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002787",
+     "PGS002788"
+    ]
+   },
+   {
+    "id": "MONDO_0002050",
+    "label": "depressive disorder",
+    "description": "A melancholy feeling of sadness and despair. [NCIT: C2982]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002050",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "depression",
+     "melancholia",
+     "melancholias",
+     "syndrome, depressive",
+     "syndromes, depressive"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1596",
+     "ICD10CM:F32",
+     "ICD9:311",
+     "MEDGEN:4229",
+     "MESH:D003866",
+     "MFOMD:0000013",
+     "NCIT:C2982",
+     "SCTID:35489007",
+     "UMLS:C0011581"
+    ],
+    "associated_pgs_ids": [
+     "PGS000140",
+     "PGS000141",
+     "PGS000142",
+     "PGS001829",
+     "PGS002036",
+     "PGS018936",
+     "PGS018937",
+     "PGS018938",
+     "PGS018939",
+     "PGS018940"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000138",
+     "PGS000139",
+     "PGS000145",
+     "PGS000193",
+     "PGS000767",
+     "PGS000907",
+     "PGS002759",
+     "PGS002789",
+     "PGS003333",
+     "PGS003442",
+     "PGS003576",
+     "PGS003577",
+     "PGS003578",
+     "PGS003579",
+     "PGS003580",
+     "PGS003581",
+     "PGS003582",
+     "PGS003583",
+     "PGS003584",
+     "PGS003585",
+     "PGS004591",
+     "PGS004759",
+     "PGS004760",
+     "PGS004885"
+    ]
+   },
+   {
+    "id": "MONDO_0002009",
+    "label": "major depressive disorder",
+    "description": "An episode of depression lasting two or more weeks without an intervening episode of mania. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002009",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MDD",
+     "major depression",
+     "major depressive disorder",
+     "major depressive disorder 1",
+     "major depressive disorder 2",
+     "major depressive disorder and accelerated response to antidepressant drug treatment",
+     "major depressive disorder, response to citalopram therapy in",
+     "unipolar depression",
+     "unipolar depression, susceptibility to"
+    ],
+    "trait_mapped_terms": [
+     "DOID:1470",
+     "EFO:0003761",
+     "ICD9:296.2",
+     "ICD9:296.20",
+     "ICD9:296.3",
+     "ICD9:296.30",
+     "MEDGEN:266123",
+     "MESH:D003865",
+     "MFOMD:0000143",
+     "NCIT:C35094",
+     "OMIM:608516",
+     "SCTID:300706003",
+     "SCTID:370143000",
+     "UMLS:C1269683"
+    ],
+    "associated_pgs_ids": [
+     "PGS000138",
+     "PGS000139",
+     "PGS000145",
+     "PGS000193",
+     "PGS000767",
+     "PGS000907",
+     "PGS002759",
+     "PGS002789",
+     "PGS003333",
+     "PGS003442",
+     "PGS003576",
+     "PGS003577",
+     "PGS003578",
+     "PGS003579",
+     "PGS003580",
+     "PGS003581",
+     "PGS003582",
+     "PGS003583",
+     "PGS003584",
+     "PGS003585",
+     "PGS004591",
+     "PGS004759",
+     "PGS004760",
+     "PGS004885"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005379",
+    "label": "neurotic disorder",
+    "description": "A form of functional mental illness that manifests in distressed emotional reactions such as anxiety, obsessive thoughts, compulsive behaviors, or irrational fears. [NCIT: C34848]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005379",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Psychoneuroses",
+     "depressive neurosis",
+     "disorder, neurotic",
+     "disorders, neurotic",
+     "neuroses",
+     "neurosis",
+     "neurotic depression",
+     "neurotic depression reactive type",
+     "neurotic depressive state",
+     "neurotic disorder",
+     "psychoneurosis NOS",
+     "reactive depression"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS005393"
+    ]
+   },
+   {
+    "id": "EFO_0009820",
+    "label": "seeing a general practitioner for nerves, anxiety, tension or depression, self-reported",
+    "description": "Seeing a general practitioner for nerves, anxiety, tension or depression, as reported by an individual.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0009820",
+    "trait_categories": [
+     "Other trait"
+    ],
+    "trait_synonyms": [],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000140",
+     "PGS000142",
+     "PGS000143"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "EFO_0009821",
+    "label": "seeing a psychiatrist for nerves, anxiety, tension or depression, self-reported",
+    "description": "Seeing a psychiatrist for nerves, anxiety, tension or depression, as reported by an individual.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0009821",
+    "trait_categories": [
+     "Other trait"
+    ],
+    "trait_synonyms": [],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000141",
+     "PGS000142"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ]
+ }
+}

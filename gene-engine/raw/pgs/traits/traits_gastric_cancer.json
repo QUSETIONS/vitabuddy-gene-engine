@@ -1,0 +1,150 @@
+{
+ "trait_id": "gastric_cancer",
+ "name_cn": "胃癌",
+ "synonyms_queried": [
+  "gastric cancer",
+  "stomach cancer",
+  "gastric carcinoma",
+  "stomach carcinoma",
+  "gastric adenocarcinoma",
+  "gastric cardia adenocarcinoma"
+ ],
+ "raw_search_results": {
+  "gastric cancer": [
+   {
+    "id": "MONDO_0001056",
+    "label": "gastric cancer",
+    "description": "A primary or metastatic malignant neoplasm involving the stomach. [NCIT: C9331]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0001056",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Ca body - stomach",
+     "Ca lesser curvature - stomach",
+     "GC",
+     "ca greater curvature of stomach",
+     "cancer of stomach",
+     "gastric cancer",
+     "gastric cancer risk after h. pylori infection",
+     "gastric cancer, somatic",
+     "gastric neoplasm",
+     "malignant gastric neoplasm",
+     "malignant gastric tumor",
+     "malignant gastric tumour",
+     "malignant neoplasm of body of stomach",
+     "malignant neoplasm of lesser curve of stomach",
+     "malignant neoplasm of stomach",
+     "malignant neoplasm of the stomach",
+     "malignant stomach neoplasm",
+     "malignant tumor of body of stomach",
+     "malignant tumor of greater curve of stomach",
+     "malignant tumor of lesser curve of stomach",
+     "malignant tumor of stomach",
+     "malignant tumor of the stomach",
+     "malignant tumour of body of stomach",
+     "malignant tumour of greater curve of stomach",
+     "malignant tumour of lesser curve of stomach",
+     "malignant tumour of stomach",
+     "malignant tumour of the stomach",
+     "stomach cancer"
+    ],
+    "trait_mapped_terms": [
+     "DOID:10534",
+     "ICD10CM:C16",
+     "ICD9:151",
+     "ICD9:151.4",
+     "ICD9:151.5",
+     "ICD9:151.6",
+     "ICD9:151.9",
+     "MEDGEN:44264",
+     "NCIT:C9331",
+     "OMIM:613659",
+     "UMLS:C0024623"
+    ],
+    "associated_pgs_ids": [
+     "PGS002299",
+     "PGS005161",
+     "PGS018480",
+     "PGS018481",
+     "PGS018482",
+     "PGS018483",
+     "PGS018484",
+     "PGS019954"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "stomach cancer": [
+   {
+    "id": "MONDO_0001056",
+    "label": "gastric cancer",
+    "description": "A primary or metastatic malignant neoplasm involving the stomach. [NCIT: C9331]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0001056",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Ca body - stomach",
+     "Ca lesser curvature - stomach",
+     "GC",
+     "ca greater curvature of stomach",
+     "cancer of stomach",
+     "gastric cancer",
+     "gastric cancer risk after h. pylori infection",
+     "gastric cancer, somatic",
+     "gastric neoplasm",
+     "malignant gastric neoplasm",
+     "malignant gastric tumor",
+     "malignant gastric tumour",
+     "malignant neoplasm of body of stomach",
+     "malignant neoplasm of lesser curve of stomach",
+     "malignant neoplasm of stomach",
+     "malignant neoplasm of the stomach",
+     "malignant stomach neoplasm",
+     "malignant tumor of body of stomach",
+     "malignant tumor of greater curve of stomach",
+     "malignant tumor of lesser curve of stomach",
+     "malignant tumor of stomach",
+     "malignant tumor of the stomach",
+     "malignant tumour of body of stomach",
+     "malignant tumour of greater curve of stomach",
+     "malignant tumour of lesser curve of stomach",
+     "malignant tumour of stomach",
+     "malignant tumour of the stomach",
+     "stomach cancer"
+    ],
+    "trait_mapped_terms": [
+     "DOID:10534",
+     "ICD10CM:C16",
+     "ICD9:151",
+     "ICD9:151.4",
+     "ICD9:151.5",
+     "ICD9:151.6",
+     "ICD9:151.9",
+     "MEDGEN:44264",
+     "NCIT:C9331",
+     "OMIM:613659",
+     "UMLS:C0024623"
+    ],
+    "associated_pgs_ids": [
+     "PGS002299",
+     "PGS005161",
+     "PGS018480",
+     "PGS018481",
+     "PGS018482",
+     "PGS018483",
+     "PGS018484",
+     "PGS019954"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "gastric carcinoma": [],
+  "stomach carcinoma": [],
+  "gastric adenocarcinoma": [],
+  "gastric cardia adenocarcinoma": []
+ }
+}

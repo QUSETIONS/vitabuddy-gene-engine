@@ -1,0 +1,35 @@
+{
+ "trait_id": "neuroblastoma",
+ "name_cn": "神经母细胞瘤",
+ "synonyms_queried": [
+  "neuroblastoma",
+  "neuroblastoma, susceptibility to"
+ ],
+ "raw_search_results": {
+  "neuroblastoma": [
+   {
+    "id": "MONDO_0005072",
+    "label": "neuroblastoma",
+    "description": "Neuroblastoma (NB) is the most common solid, extracranial childhood tumor. It is an aggressive pediatric cancer that originates from neural crest tissues of the sympathetic nervous system. [PMID: 32903387]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005072",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "NB",
+     "neural Crest tumor, malignant",
+     "neuroblastoma",
+     "neuroblastoma (Schwannian Stroma-poor)",
+     "neuroblastoma, malignant"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002261"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "neuroblastoma, susceptibility to": []
+ }
+}

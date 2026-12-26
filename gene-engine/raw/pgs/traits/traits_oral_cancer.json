@@ -1,0 +1,179 @@
+{
+ "trait_id": "oral_cancer",
+ "name_cn": "口腔癌",
+ "synonyms_queried": [
+  "oral cancer",
+  "oral cavity cancer",
+  "oral cavity carcinoma",
+  "mouth cancer",
+  "oral squamous cell carcinoma",
+  "head and neck squamous cell carcinoma"
+ ],
+ "raw_search_results": {
+  "oral cancer": [],
+  "oral cavity cancer": [
+   {
+    "id": "MONDO_0005515",
+    "label": "oral cavity cancer",
+    "description": "A primary or metastatic malignant neoplasm involving the oral cavity. The majority are squamous cell carcinomas. [NCIT: C9314]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005515",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of oral cavity",
+     "malignant mouth neoplasm",
+     "malignant mouth tumor",
+     "malignant mouth tumour",
+     "malignant neoplasm of anterior portion of floor of mouth",
+     "malignant neoplasm of floor of mouth",
+     "malignant neoplasm of lateral floor of mouth",
+     "malignant neoplasm of lateral portion of floor of mouth",
+     "malignant neoplasm of mouth",
+     "malignant neoplasm of oral cavity",
+     "malignant neoplasm of the mouth",
+     "malignant oral cavity neoplasm",
+     "malignant oral cavity tumor",
+     "malignant oral cavity tumour",
+     "malignant tumor of anterior floor of mouth",
+     "malignant tumor of lateral floor of mouth",
+     "malignant tumor of mouth",
+     "malignant tumor of oral cavity",
+     "malignant tumor of the floor of the mouth",
+     "malignant tumor of the mouth",
+     "malignant tumour of anterior floor of mouth",
+     "malignant tumour of lateral floor of mouth",
+     "malignant tumour of mouth",
+     "malignant tumour of oral cavity",
+     "malignant tumour of the floor of the mouth",
+     "malignant tumour of the mouth",
+     "oral cavity cancer"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000081",
+     "PGS000357",
+     "PGS000358",
+     "PGS000792",
+     "PGS012587",
+     "PGS018455",
+     "PGS018456",
+     "PGS018457",
+     "PGS018458",
+     "PGS018459"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS018460",
+     "PGS018461",
+     "PGS018462",
+     "PGS018463",
+     "PGS018464"
+    ]
+   },
+   {
+    "id": "MONDO_0004631",
+    "label": "tongue cancer",
+    "description": "A malignant neoplasm affecting the tongue. The vast majority of cases are carcinomas. [NCIT: C9345]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004631",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of tongue",
+     "malignant neoplasm of anterior 2/3 of tongue",
+     "malignant neoplasm of anterior two-thirds of tongue",
+     "malignant neoplasm of anterior two-thirds of tongue, part unspecified",
+     "malignant neoplasm of base of tongue",
+     "malignant neoplasm of border of tongue",
+     "malignant neoplasm of dorsal surface of tongue",
+     "malignant neoplasm of dorsal tongue",
+     "malignant neoplasm of dorsal tongue NOS",
+     "malignant neoplasm of dorsum of tongue",
+     "malignant neoplasm of fixed part of tongue",
+     "malignant neoplasm of fixed part of tongue NOS",
+     "malignant neoplasm of junctional zone of tongue",
+     "malignant neoplasm of lingual tonsil",
+     "malignant neoplasm of mobile part of tongue",
+     "malignant neoplasm of mobile part of tongue NOS",
+     "malignant neoplasm of other sites of tongue",
+     "malignant neoplasm of the tongue",
+     "malignant neoplasm of tip and lateral border of tongue",
+     "malignant neoplasm of tip and/or lateral border of tongue",
+     "malignant neoplasm of tongue",
+     "malignant neoplasm of tongue NOS",
+     "malignant neoplasm of tongue, NOS",
+     "malignant neoplasm of tongue, tip and lateral border",
+     "malignant neoplasm of ventral surface of tongue",
+     "malignant neoplasm of ventral tongue surface",
+     "malignant tongue neoplasm",
+     "malignant tongue tumor",
+     "malignant tongue tumour",
+     "malignant tumor of anterior two-thirds of tongue",
+     "malignant tumor of base of tongue",
+     "malignant tumor of lingual tonsil",
+     "malignant tumor of lingual tonsil (disorder)",
+     "malignant tumor of mobile part of tongue",
+     "malignant tumor of posterior tongue",
+     "malignant tumor of the tongue",
+     "malignant tumor of tongue",
+     "malignant tumour of anterior two-thirds of tongue",
+     "malignant tumour of base of tongue",
+     "malignant tumour of lingual tonsil",
+     "malignant tumour of lingual tonsil (disorder)",
+     "malignant tumour of mobile part of tongue",
+     "malignant tumour of posterior tongue",
+     "malignant tumour of the tongue",
+     "malignant tumour of tongue",
+     "tongue cancer",
+     "tongue carcinoma",
+     "tongue neoplasm malignant",
+     "tongue neoplasm malignant stage unspecified",
+     "tongue neoplasm, malignant"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS018460",
+     "PGS018461",
+     "PGS018462",
+     "PGS018463",
+     "PGS018464"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "oral cavity carcinoma": [],
+  "mouth cancer": [],
+  "oral squamous cell carcinoma": [],
+  "head and neck squamous cell carcinoma": [
+   {
+    "id": "MONDO_0010150",
+    "label": "head and neck squamous cell carcinoma",
+    "description": "A squamous cell carcinoma that arises from any of the following anatomic sites: lip and oral cavity, nasal cavity, paranasal sinuses, pharynx, larynx, and salivary glands. [NCIT: C34447]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0010150",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "HNSCC",
+     "SCCHN",
+     "carcinoma of the head and neck",
+     "craniocervical region squamous cell carcinoma",
+     "head and neck squamous cell carcinoma",
+     "squamous cell carcinoma of head and neck",
+     "squamous cell carcinoma of the head and neck",
+     "squamous cell carcinoma, head and neck",
+     "squamous cell carcinoma, head and neck, somatic"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003390",
+     "PGS012586"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ]
+ }
+}

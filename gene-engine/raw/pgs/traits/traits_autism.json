@@ -1,0 +1,105 @@
+{
+ "trait_id": "autism",
+ "name_cn": "自闭症",
+ "synonyms_queried": [
+  "autism spectrum disorder",
+  "autism",
+  "autistic disorder",
+  "pervasive developmental disorder"
+ ],
+ "raw_search_results": {
+  "autism spectrum disorder": [
+   {
+    "id": "MONDO_0005258",
+    "label": "autism spectrum disorder",
+    "description": "A spectrum of developmental disorders that includes autism, and Asperger syndrome. Signs and symptoms include poor communication skills, defective social interactions, and repetitive behaviors. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005258",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "autism spectrum disorder",
+     "autistic spectrum disorder",
+     "pervasive developmental disorder - not otherwise specified",
+     "pervasive developmental disorders"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000327",
+     "PGS002790"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "autism": [
+   {
+    "id": "MONDO_0005258",
+    "label": "autism spectrum disorder",
+    "description": "A spectrum of developmental disorders that includes autism, and Asperger syndrome. Signs and symptoms include poor communication skills, defective social interactions, and repetitive behaviors. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005258",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "autism spectrum disorder",
+     "autistic spectrum disorder",
+     "pervasive developmental disorder - not otherwise specified",
+     "pervasive developmental disorders"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000327",
+     "PGS002790"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "autistic disorder": [],
+  "pervasive developmental disorder": [
+   {
+    "id": "MONDO_0005258",
+    "label": "autism spectrum disorder",
+    "description": "A spectrum of developmental disorders that includes autism, and Asperger syndrome. Signs and symptoms include poor communication skills, defective social interactions, and repetitive behaviors. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005258",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "autism spectrum disorder",
+     "autistic spectrum disorder",
+     "pervasive developmental disorder - not otherwise specified",
+     "pervasive developmental disorders"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000327",
+     "PGS002790"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0000594",
+    "label": "pervasive developmental disorder",
+    "description": "A category of developmental disorders characterized by impaired communication and socialization skills. The impairments are incongruent with the individual's developmental level or mental age. These disorders can be associated with general medical or genetic conditions. [NCIT: C97179]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0000594",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "pervasive child development disorders",
+     "pervasive development disorders"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000327",
+     "PGS002790"
+    ]
+   }
+  ]
+ }
+}

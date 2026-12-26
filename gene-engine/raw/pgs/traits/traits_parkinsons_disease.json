@@ -1,0 +1,110 @@
+{
+ "trait_id": "parkinsons_disease",
+ "name_cn": "帕金森病",
+ "synonyms_queried": [
+  "Parkinson's disease",
+  "Parkinson disease",
+  "parkinsonism",
+  "Parkinson disease, late-onset"
+ ],
+ "raw_search_results": {
+  "Parkinson's disease": [
+   {
+    "id": "MONDO_0005180",
+    "label": "Parkinson disease",
+    "description": "A progressive degenerative disorder of the central nervous system characterized by loss of dopamine producing neurons in the substantia nigra and the presence of Lewy bodies in the substantia nigra and locus coeruleus. Signs and symptoms include tremor which is most pronounced during rest, muscle rigidity, slowing of the voluntary movements, a tendency to fall back, and a mask-like facial expression. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005180",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "PD",
+     "Parkinson disease",
+     "Parkinson's disease",
+     "paralysis agitans"
+    ],
+    "trait_mapped_terms": [
+     "DOID:14330",
+     "ICD9:332",
+     "ICD9:332.0",
+     "MEDGEN:10590",
+     "MESH:D010300",
+     "NANDO:1200010",
+     "NCIT:C26845",
+     "NIFSTD:birnlex_2098",
+     "OMIMPS:168600",
+     "Orphanet:319705",
+     "SCTID:49049000",
+     "UMLS:C0030567",
+     "icd11.foundation:296066191"
+    ],
+    "associated_pgs_ids": [
+     "PGS000056",
+     "PGS000123",
+     "PGS000211",
+     "PGS000750",
+     "PGS000777",
+     "PGS000902",
+     "PGS000903",
+     "PGS001353",
+     "PGS001774",
+     "PGS003763",
+     "PGS004924",
+     "PGS012584"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "Parkinson disease": [
+   {
+    "id": "MONDO_0005180",
+    "label": "Parkinson disease",
+    "description": "A progressive degenerative disorder of the central nervous system characterized by loss of dopamine producing neurons in the substantia nigra and the presence of Lewy bodies in the substantia nigra and locus coeruleus. Signs and symptoms include tremor which is most pronounced during rest, muscle rigidity, slowing of the voluntary movements, a tendency to fall back, and a mask-like facial expression. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005180",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "PD",
+     "Parkinson disease",
+     "Parkinson's disease",
+     "paralysis agitans"
+    ],
+    "trait_mapped_terms": [
+     "DOID:14330",
+     "ICD9:332",
+     "ICD9:332.0",
+     "MEDGEN:10590",
+     "MESH:D010300",
+     "NANDO:1200010",
+     "NCIT:C26845",
+     "NIFSTD:birnlex_2098",
+     "OMIMPS:168600",
+     "Orphanet:319705",
+     "SCTID:49049000",
+     "UMLS:C0030567",
+     "icd11.foundation:296066191"
+    ],
+    "associated_pgs_ids": [
+     "PGS000056",
+     "PGS000123",
+     "PGS000211",
+     "PGS000750",
+     "PGS000777",
+     "PGS000902",
+     "PGS000903",
+     "PGS001353",
+     "PGS001774",
+     "PGS003763",
+     "PGS004924",
+     "PGS012584"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "parkinsonism": [],
+  "Parkinson disease, late-onset": []
+ }
+}

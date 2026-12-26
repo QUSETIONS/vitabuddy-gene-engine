@@ -1,0 +1,1576 @@
+{
+ "trait_id": "lymphoma",
+ "name_cn": "淋巴瘤",
+ "synonyms_queried": [
+  "lymphoma",
+  "non-Hodgkin lymphoma",
+  "Hodgkin lymphoma",
+  "diffuse large B-cell lymphoma",
+  "follicular lymphoma",
+  "malignant lymphoma"
+ ],
+ "raw_search_results": {
+  "lymphoma": [
+   {
+    "id": "MONDO_0004967",
+    "label": "acute lymphoblastic leukemia",
+    "description": "Leukemia with an acute onset, characterized by the presence of lymphoblasts in the bone marrow and the peripheral blood. It includes the acute B lymphoblastic leukemia and acute T lymphoblastic leukemia. [NCIT: C3167]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004967",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ALL",
+     "ALL - acute lymphocytic leukaemia",
+     "ALL - acute lymphocytic leukemia",
+     "acute lymphoblastic leukaemia (ALL)",
+     "acute lymphoblastic leukaemia (disease)",
+     "acute lymphoblastic leukemia",
+     "acute lymphoblastic leukemia (ALL)",
+     "acute lymphoblastic leukemia (disease)",
+     "acute lymphoblastic leukemia/lymphoma",
+     "acute lymphocytic leukaemia",
+     "acute lymphocytic leukemia",
+     "acute lymphocytic leukemias",
+     "acute lymphogenous leukaemia",
+     "acute lymphogenous leukemia",
+     "acute lymphoid leukaemia",
+     "acute lymphoid leukemia",
+     "leukemia, lymphoblastic, malignant",
+     "lymphoblastic leukaemia",
+     "lymphoblastic leukemia",
+     "lymphoblastic leukemia, acute",
+     "precursor Lymphoblasic leukaemia",
+     "precursor Lymphoblasic leukemia",
+     "precursor cell lymphoblastic leukaemia",
+     "precursor cell lymphoblastic leukemia",
+     "precursor lymphoblastic leukaemia",
+     "precursor lymphoblastic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003448"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0017595",
+    "label": "aggressive B-cell non-Hodgkin lymphoma",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017595",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "aggressive B-cell NHL"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS002303",
+     "PGS003454"
+    ]
+   },
+   {
+    "id": "MONDO_0005623",
+    "label": "autoimmune thyroid disease",
+    "description": "Inflammatory disease of the thyroid gland due to autoimmune responses leading to lymphocytic infiltration of the gland. It is characterized by the presence of circulating thyroid antigen-specific T-cells and thyroid autoantibodies. The clinical signs can range from hypothyroidism to thyrotoxicosis depending on the type of autoimmune thyroiditis. [MESH: D013967]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005623",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "autoimmune thyroid gland inflammation",
+     "autoimmune thyroiditides",
+     "autoimmune thyroiditis",
+     "lymphocytic thyroiditides",
+     "lymphocytic thyroiditis",
+     "lymphomatous thyroiditides",
+     "lymphomatous thyroiditis",
+     "thyroiditides, autoimmune",
+     "thyroiditides, lymphocytic",
+     "thyroiditides, lymphomatous",
+     "thyroiditis, lymphocytic",
+     "thyroiditis, lymphomatous"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS005264",
+     "PGS005265",
+     "PGS005266",
+     "PGS005270",
+     "PGS005271",
+     "PGS005272",
+     "PGS018671",
+     "PGS018672",
+     "PGS018673",
+     "PGS018674",
+     "PGS018675",
+     "PGS018676",
+     "PGS018695",
+     "PGS018696",
+     "PGS018697",
+     "PGS018698",
+     "PGS018699",
+     "PGS018700",
+     "PGS018701",
+     "PGS018702",
+     "PGS018703",
+     "PGS018704",
+     "PGS018705",
+     "PGS018706"
+    ]
+   },
+   {
+    "id": "MONDO_0004948",
+    "label": "B-cell chronic lymphocytic leukemia",
+    "description": "B-cell chronic lymphocytic leukemia (B-CLL) is a type of B-cell non-Hodgkin lymphoma, and the most common form of leukemia in Western countries, affecting elderly adults (mean age of 67 and 72 years) with a slight male predominance (1.7:1), and characterized by a highly variable clinical presentation that can include asymptomatic disease or non-specific B-symptoms such as unintentional weight loss, severe fatigue, fever (without evidence of infection), and night sweats as well as cervical lymphadenopathy, splenomegaly and frequent infections. Some patients can also develop autoimmune complications such as autoimmune hemolytic anemia or immune thrombocytopenia. The clinical course is extremely heterogeneous with survival ranging from a few months to several decades. [Orphanet: 67038]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004948",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell CLL",
+     "B cell chronic lymphocytic leukaemia",
+     "B cell chronic lymphocytic leukemia",
+     "B cell lymphocytic leukaemia",
+     "B cell lymphocytic leukemia",
+     "B-CLL",
+     "B-cell CLL",
+     "B-cell chronic lymphocytic leukemia",
+     "B-cell chronic lymphogenous leukaemia",
+     "B-cell chronic lymphogenous leukemia",
+     "B-cell chronic lymphoid leukaemia",
+     "B-cell chronic lymphoid leukemia",
+     "B-cell lymphocytic leukaemia",
+     "B-cell lymphocytic leukemia",
+     "BCLL",
+     "CLL",
+     "Chronic Lymphocytic Leukemia",
+     "chronic B-cell lymphocytic leukaemia",
+     "chronic B-cell lymphocytic leukemia",
+     "chronic lymphatic leukemia",
+     "chronic lymphocytic leukaemia (CLL)",
+     "chronic lymphocytic leukemia",
+     "chronic lymphocytic leukemia (CLL)",
+     "chronic lymphogenous leukaemia",
+     "chronic lymphogenous leukemia",
+     "hematopoeitic - chronic lymphocytic leukaemia (CLL)",
+     "hematopoeitic - chronic lymphocytic leukemia (CLL)",
+     "leukemia, chronic LYMPHOCYTIC",
+     "leukemia, lymphocytic, chronic",
+     "lymphoplasmacytic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0004095",
+    "label": "B-cell neoplasm",
+    "description": "A group of heterogeneous lymphoid tumors generally expressing one or more B-cell antigens or representing malignant transformations of B-lymphocytes. [MESH: D016393]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004095",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B-cell neoplasm",
+     "lymphoma, B-cell"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS000874",
+     "PGS002281",
+     "PGS002303",
+     "PGS002304",
+     "PGS002306",
+     "PGS003450",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0015759",
+    "label": "B-cell non-Hodgkin lymphoma",
+    "description": "The most common type of non-Hodgkin lymphoma. It includes the most frequently seen morphologic variants which are: diffuse large B-cell lymphoma, follicular lymphoma, small lymphocytic lymphoma and marginal zone B-cell lymphoma. -- 2003 [NCIT: C3457]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0015759",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B-cell NHL",
+     "B-cell lymphoma",
+     "B-cell non Hodgkin's lymphoma",
+     "B-cell non-Hodgkin lymphoma",
+     "B-cell non-Hodgkin's lymphoma",
+     "lymphomas non-Hodgkin's B-cell",
+     "non-Hodgkin's B-cell lymphoma",
+     "non-Hodgkin's lymphoma B-cell"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002303",
+     "PGS002304",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0018905",
+    "label": "diffuse large B-cell lymphoma",
+    "description": "Diffuse large B-cell lymphoma is the most common subtype of non-Hodgkin lymphoma (NHL) in adults characterized by a median age of presentation in the sixth decade of life (but also rarely occurring in adolescents and children) with the initial presentation being single or multiple rapidly growing masses (that may or may not be painful) in nodal or extranodal sites (such as thyroid, skin, breast, gastrointestinal tract, testes, bone, or brain) and that can be accompanied by symptoms of fever, night sweats and weight loss. DLBCL has an aggressive disease course, with the elderly having a poorer prognosis than younger patients, and with relapses being common. [Orphanet: 544]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018905",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "DLBCL",
+     "diffuse large B-cell lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002303",
+     "PGS003454"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0018906",
+    "label": "follicular lymphoma",
+    "description": "Follicular lymphoma is a form of non-Hodgkin lymphoma characterized by a proliferation of B cells whose nodular structure of follicular architecture is preserved. [Orphanet: 545]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018906",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "follicle center lymphoma",
+     "follicle centre lymphoma",
+     "follicular center cell lymphoma",
+     "follicular centre cell lymphoma",
+     "follicular non-Hodgkin lymphoma",
+     "follicular non-Hodgkin's lymphoma",
+     "lymphoma, follicular",
+     "lymphoma, follicular center cell",
+     "lymphoma, follicular centre cell",
+     "lymphoma, follicular, malignant"
+    ],
+    "trait_mapped_terms": [
+     "DOID:0050873",
+     "GARD:2356",
+     "HGNC:990",
+     "ICDO:9690/3",
+     "MEDGEN:7417",
+     "MESH:D008224",
+     "NCIT:C3209",
+     "NORD:1983",
+     "ONCOTREE:FL",
+     "Orphanet:545",
+     "SCTID:308121000",
+     "UMLS:C0024301",
+     "icd11.foundation:797822185"
+    ],
+    "associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS002304",
+     "PGS003455"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0044881",
+    "label": "hematopoietic and lymphoid cell neoplasm",
+    "description": "A neoplasm arising from hematopoietic cells found in the bone marrow, peripheral blood, lymph nodes and spleen (organs of the hematopoietic system). Hematopoietic cell neoplasms can also involve other anatomic sites (e.g. central nervous system, gastrointestinal tract), either by metastasis, direct tumor infiltration, or neoplastic transformation of extranodal lymphoid tissues. The commonest forms are the various types of leukemia, Hodgkin and non-Hodgkin lymphomas, myeloproliferative neoplasms, and myelodysplastic syndromes. [NCIT: C27134]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0044881",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "HEMOLYMPHORETICULAR tumor, malignant",
+     "haematological neoplasm",
+     "haematological tumour",
+     "haematopoietic and lymphoid neoplasms",
+     "haematopoietic cancer",
+     "haematopoietic cell tumour",
+     "haematopoietic malignancy, NOS",
+     "haematopoietic neoplasm",
+     "haematopoietic neoplasms including lymphomas",
+     "haematopoietic tumour",
+     "hematologic cancer",
+     "hematologic malignancy",
+     "hematologic neoplasm",
+     "hematological neoplasm",
+     "hematological tumor",
+     "hematopoietic and lymphoid cell neoplasm",
+     "hematopoietic and lymphoid neoplasms",
+     "hematopoietic cancer",
+     "hematopoietic cell tumor",
+     "hematopoietic malignancy, NOS",
+     "hematopoietic neoplasm",
+     "hematopoietic neoplasms including lymphomas",
+     "hematopoietic tumor",
+     "hematopoietic, Including myeloma",
+     "malignant haematopoietic neoplasm",
+     "malignant hematologic neoplasm",
+     "malignant hematopoietic neoplasm"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000077",
+     "PGS000080",
+     "PGS000637",
+     "PGS000638",
+     "PGS000639",
+     "PGS000640",
+     "PGS000641",
+     "PGS000642",
+     "PGS000643",
+     "PGS000644",
+     "PGS000645",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS000788",
+     "PGS000791",
+     "PGS000874",
+     "PGS001810",
+     "PGS002281",
+     "PGS002303",
+     "PGS002304",
+     "PGS002305",
+     "PGS002306",
+     "PGS003448",
+     "PGS003449",
+     "PGS003450",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455",
+     "PGS004248"
+    ]
+   },
+   {
+    "id": "MONDO_0004952",
+    "label": "Hodgkins lymphoma",
+    "description": "A heterogeneous group of malignant lymphoid neoplasms of B-cell origin characterized histologically by the presence of Hodgkin and Reed-Sternberg (HRS) cells in the vast majority of cases. There are two distinct subtypes: nodular lymphocyte predominant Hodgkin lymphoma and classical Hodgkin lymphoma. Hodgkin lymphoma involves primarily lymph nodes. [NCIT: C9357] [Orphanet: 98293]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004952",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "HL",
+     "Hodgkin disease",
+     "Hodgkin lymphoma",
+     "Hodgkin's Disease",
+     "Hodgkin's disease",
+     "Hodgkin's lymphoma",
+     "Hodgkin's sarcoma",
+     "lymphoma, Hodgkin's",
+     "stage I subdiaphragmatic Hodgkin lymphoma",
+     "stage II subdiaphragmatic Hodgkin lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000637",
+     "PGS000638",
+     "PGS000639",
+     "PGS000640",
+     "PGS003449"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0017594",
+    "label": "indolent B-cell non-Hodgkin lymphoma",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017594",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell lymphoma, indolent",
+     "indolent B cell lymphoma",
+     "indolent B-cell NHL"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002304",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0005062",
+    "label": "lymphoma",
+    "description": "A malignant (clonal) proliferation of B- lymphocytes or T- lymphocytes which involves the lymph nodes, bone marrow and/or extranodal sites. This category includes Non-Hodgkin lymphomas and Hodgkin lymphomas. [NCIT: C3208]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005062",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MLYM",
+     "lymphoma",
+     "lymphoma (Hodgkin and non-Hodgkin)",
+     "lymphoma (Hodgkin's and non-Hodgkin's)",
+     "lymphoma, malignant",
+     "lymphomatous",
+     "malignant lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000080",
+     "PGS000637",
+     "PGS000638",
+     "PGS000639",
+     "PGS000640",
+     "PGS000641",
+     "PGS000642",
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS000791",
+     "PGS000874",
+     "PGS002281",
+     "PGS002303",
+     "PGS002304",
+     "PGS002306",
+     "PGS003448",
+     "PGS003449",
+     "PGS003450",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455",
+     "PGS004248"
+    ]
+   },
+   {
+    "id": "MONDO_0000432",
+    "label": "lymphoplasmacytic lymphoma",
+    "description": "A clonal neoplasm of small B-lymphocytes, lymphoplasmacytoid cells, and plasma cells involving the bone marrow, lymph nodes, and the spleen. The majority of patients have a serum IgM paraprotein. [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0000432",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Immunocytoma, lymphoplasmacytic type",
+     "lymphoma, lymphoplasmacytic, malignant",
+     "lymphoma, plasmacytic",
+     "lymphoplasmacytic lymphoma",
+     "lymphoplasmacytic lymphoma (Waldenstrom macroglobulinemia)",
+     "lymphoplasmacytoid lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS003452"
+    ]
+   },
+   {
+    "id": "MONDO_0017604",
+    "label": "marginal zone lymphoma",
+    "description": "A usually indolent mature B-cell lymphoma, arising from the marginal zone of lymphoid tissues. It is characterized by the presence of small to medium sized atypical lymphocytes. It comprises three entities, according to the anatomic sites involved: extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue, which affects extranodal sites (most often stomach, lung, skin, and ocular adnexa); nodal marginal zone B-cell lymphoma, which affects lymph nodes without evidence of extranodal disease; and splenic marginal zone B-cell lymphoma, which affects the spleen and splenic hilar lymph nodes, bone marrow, and often the peripheral blood. [NCIT: C4341]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017604",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MZBCL",
+     "MZL",
+     "lymphoma of marginal zone B cell",
+     "marginal zone B cell lymphoma",
+     "marginal zone B-cell lymphoma",
+     "marginal zone lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003451"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0018908",
+    "label": "non-Hodgkin lymphoma",
+    "description": "Distinct from Hodgkin lymphoma both morphologically and biologically, non-Hodgkin lymphoma (NHL) is characterized by the absence of Reed-Sternberg cells, can occur at any age, and usually presents as a localized or generalized lymphadenopathy associated with fever and weight loss. The clinical course varies according to the morphologic type. NHL is clinically classified as indolent, aggressive, or having a variable clinical course. NHL can be of B-or T-/NK-cell lineage. [NCIT: C3211]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018908",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "NHL",
+     "non-Hodgkin lymphoma",
+     "non-Hodgkin's lymphoma",
+     "non-Hodgkin's lymphoma (NHL)",
+     "non-Hodgkins lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000080",
+     "PGS000641",
+     "PGS000642",
+     "PGS000791",
+     "PGS004248"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002303",
+     "PGS002304",
+     "PGS003448",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0009693",
+    "label": "plasma cell myeloma",
+    "description": "A bone marrow-based plasma cell neoplasm characterized by a serum monoclonal protein and skeletal destruction with osteolytic lesions, pathological fractures, bone pain, hypercalcemia, and anemia. Clinical variants include non-secretory myeloma, smoldering myeloma, indolent myeloma, and plasma cell leukemia. (WHO, 2001) [NCIT: C3242]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0009693",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Kahler disease",
+     "Kahler's disease",
+     "Multiple Myeloma",
+     "medullary plasmacytoma",
+     "multiple myeloma",
+     "multiple myeloma, resistance to, Somatic mutation",
+     "multiple myeloma, susceptibility to, Somatic mutation",
+     "multiple myeloma/plasma cell myeloma",
+     "myeloid neoplasm of plasma cell",
+     "myeloma",
+     "myeloma - multiple",
+     "myeloma, multiple",
+     "myeloma, plasma cell, malignant",
+     "myelomatosis",
+     "plasma cell myeloid neoplasm",
+     "plasma cell myeloma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS002281",
+     "PGS002306",
+     "PGS003450"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0003538",
+    "label": "precursor lymphoblastic lymphoma/leukemia",
+    "description": "A neoplasm of immature malignant lymphocytes (lymphoblasts) committed to the B-cell or T-cell lineage. Neoplasms involving the bone marrow and the peripheral blood are called precursor lymphoblastic leukemias or acute lymphoblastic leukemias. Neoplasms involving primarily lymph nodes or extranodal sites are called lymphoblastic lymphomas. -- 2003 [NCIT: P378]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0003538",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "precursor lymphoblastic leukemia/lymphoma",
+     "precursor lymphoblastic lymphoma/leukemia",
+     "precursor lymphoid neoplasm"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003448",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0100280",
+    "label": "Waldenstrom macroglobulinemia",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0100280",
+    "trait_categories": [
+     "Immune system disorder",
+     "Metabolic disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Waldenstrom macroglobulinemia",
+     "Waldenstrom's macroglobulinaemia",
+     "Waldenstrom's macroglobulinemia",
+     "Waldenstrom's syndrome",
+     "Waldenström Macroglobulinemia",
+     "Waldenström macroglobulinemia",
+     "macroglobulinemia of Waldenstrom"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003452"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "non-Hodgkin lymphoma": [
+   {
+    "id": "MONDO_0004967",
+    "label": "acute lymphoblastic leukemia",
+    "description": "Leukemia with an acute onset, characterized by the presence of lymphoblasts in the bone marrow and the peripheral blood. It includes the acute B lymphoblastic leukemia and acute T lymphoblastic leukemia. [NCIT: C3167]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004967",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ALL",
+     "ALL - acute lymphocytic leukaemia",
+     "ALL - acute lymphocytic leukemia",
+     "acute lymphoblastic leukaemia (ALL)",
+     "acute lymphoblastic leukaemia (disease)",
+     "acute lymphoblastic leukemia",
+     "acute lymphoblastic leukemia (ALL)",
+     "acute lymphoblastic leukemia (disease)",
+     "acute lymphoblastic leukemia/lymphoma",
+     "acute lymphocytic leukaemia",
+     "acute lymphocytic leukemia",
+     "acute lymphocytic leukemias",
+     "acute lymphogenous leukaemia",
+     "acute lymphogenous leukemia",
+     "acute lymphoid leukaemia",
+     "acute lymphoid leukemia",
+     "leukemia, lymphoblastic, malignant",
+     "lymphoblastic leukaemia",
+     "lymphoblastic leukemia",
+     "lymphoblastic leukemia, acute",
+     "precursor Lymphoblasic leukaemia",
+     "precursor Lymphoblasic leukemia",
+     "precursor cell lymphoblastic leukaemia",
+     "precursor cell lymphoblastic leukemia",
+     "precursor lymphoblastic leukaemia",
+     "precursor lymphoblastic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003448"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0017595",
+    "label": "aggressive B-cell non-Hodgkin lymphoma",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017595",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "aggressive B-cell NHL"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS002303",
+     "PGS003454"
+    ]
+   },
+   {
+    "id": "MONDO_0004948",
+    "label": "B-cell chronic lymphocytic leukemia",
+    "description": "B-cell chronic lymphocytic leukemia (B-CLL) is a type of B-cell non-Hodgkin lymphoma, and the most common form of leukemia in Western countries, affecting elderly adults (mean age of 67 and 72 years) with a slight male predominance (1.7:1), and characterized by a highly variable clinical presentation that can include asymptomatic disease or non-specific B-symptoms such as unintentional weight loss, severe fatigue, fever (without evidence of infection), and night sweats as well as cervical lymphadenopathy, splenomegaly and frequent infections. Some patients can also develop autoimmune complications such as autoimmune hemolytic anemia or immune thrombocytopenia. The clinical course is extremely heterogeneous with survival ranging from a few months to several decades. [Orphanet: 67038]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004948",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell CLL",
+     "B cell chronic lymphocytic leukaemia",
+     "B cell chronic lymphocytic leukemia",
+     "B cell lymphocytic leukaemia",
+     "B cell lymphocytic leukemia",
+     "B-CLL",
+     "B-cell CLL",
+     "B-cell chronic lymphocytic leukemia",
+     "B-cell chronic lymphogenous leukaemia",
+     "B-cell chronic lymphogenous leukemia",
+     "B-cell chronic lymphoid leukaemia",
+     "B-cell chronic lymphoid leukemia",
+     "B-cell lymphocytic leukaemia",
+     "B-cell lymphocytic leukemia",
+     "BCLL",
+     "CLL",
+     "Chronic Lymphocytic Leukemia",
+     "chronic B-cell lymphocytic leukaemia",
+     "chronic B-cell lymphocytic leukemia",
+     "chronic lymphatic leukemia",
+     "chronic lymphocytic leukaemia (CLL)",
+     "chronic lymphocytic leukemia",
+     "chronic lymphocytic leukemia (CLL)",
+     "chronic lymphogenous leukaemia",
+     "chronic lymphogenous leukemia",
+     "hematopoeitic - chronic lymphocytic leukaemia (CLL)",
+     "hematopoeitic - chronic lymphocytic leukemia (CLL)",
+     "leukemia, chronic LYMPHOCYTIC",
+     "leukemia, lymphocytic, chronic",
+     "lymphoplasmacytic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0015759",
+    "label": "B-cell non-Hodgkin lymphoma",
+    "description": "The most common type of non-Hodgkin lymphoma. It includes the most frequently seen morphologic variants which are: diffuse large B-cell lymphoma, follicular lymphoma, small lymphocytic lymphoma and marginal zone B-cell lymphoma. -- 2003 [NCIT: C3457]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0015759",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B-cell NHL",
+     "B-cell lymphoma",
+     "B-cell non Hodgkin's lymphoma",
+     "B-cell non-Hodgkin lymphoma",
+     "B-cell non-Hodgkin's lymphoma",
+     "lymphomas non-Hodgkin's B-cell",
+     "non-Hodgkin's B-cell lymphoma",
+     "non-Hodgkin's lymphoma B-cell"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002303",
+     "PGS002304",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0018905",
+    "label": "diffuse large B-cell lymphoma",
+    "description": "Diffuse large B-cell lymphoma is the most common subtype of non-Hodgkin lymphoma (NHL) in adults characterized by a median age of presentation in the sixth decade of life (but also rarely occurring in adolescents and children) with the initial presentation being single or multiple rapidly growing masses (that may or may not be painful) in nodal or extranodal sites (such as thyroid, skin, breast, gastrointestinal tract, testes, bone, or brain) and that can be accompanied by symptoms of fever, night sweats and weight loss. DLBCL has an aggressive disease course, with the elderly having a poorer prognosis than younger patients, and with relapses being common. [Orphanet: 544]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018905",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "DLBCL",
+     "diffuse large B-cell lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002303",
+     "PGS003454"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0018906",
+    "label": "follicular lymphoma",
+    "description": "Follicular lymphoma is a form of non-Hodgkin lymphoma characterized by a proliferation of B cells whose nodular structure of follicular architecture is preserved. [Orphanet: 545]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018906",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "follicle center lymphoma",
+     "follicle centre lymphoma",
+     "follicular center cell lymphoma",
+     "follicular centre cell lymphoma",
+     "follicular non-Hodgkin lymphoma",
+     "follicular non-Hodgkin's lymphoma",
+     "lymphoma, follicular",
+     "lymphoma, follicular center cell",
+     "lymphoma, follicular centre cell",
+     "lymphoma, follicular, malignant"
+    ],
+    "trait_mapped_terms": [
+     "DOID:0050873",
+     "GARD:2356",
+     "HGNC:990",
+     "ICDO:9690/3",
+     "MEDGEN:7417",
+     "MESH:D008224",
+     "NCIT:C3209",
+     "NORD:1983",
+     "ONCOTREE:FL",
+     "Orphanet:545",
+     "SCTID:308121000",
+     "UMLS:C0024301",
+     "icd11.foundation:797822185"
+    ],
+    "associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS002304",
+     "PGS003455"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0017594",
+    "label": "indolent B-cell non-Hodgkin lymphoma",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017594",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell lymphoma, indolent",
+     "indolent B cell lymphoma",
+     "indolent B-cell NHL"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002304",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0017604",
+    "label": "marginal zone lymphoma",
+    "description": "A usually indolent mature B-cell lymphoma, arising from the marginal zone of lymphoid tissues. It is characterized by the presence of small to medium sized atypical lymphocytes. It comprises three entities, according to the anatomic sites involved: extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue, which affects extranodal sites (most often stomach, lung, skin, and ocular adnexa); nodal marginal zone B-cell lymphoma, which affects lymph nodes without evidence of extranodal disease; and splenic marginal zone B-cell lymphoma, which affects the spleen and splenic hilar lymph nodes, bone marrow, and often the peripheral blood. [NCIT: C4341]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017604",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MZBCL",
+     "MZL",
+     "lymphoma of marginal zone B cell",
+     "marginal zone B cell lymphoma",
+     "marginal zone B-cell lymphoma",
+     "marginal zone lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003451"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0018908",
+    "label": "non-Hodgkin lymphoma",
+    "description": "Distinct from Hodgkin lymphoma both morphologically and biologically, non-Hodgkin lymphoma (NHL) is characterized by the absence of Reed-Sternberg cells, can occur at any age, and usually presents as a localized or generalized lymphadenopathy associated with fever and weight loss. The clinical course varies according to the morphologic type. NHL is clinically classified as indolent, aggressive, or having a variable clinical course. NHL can be of B-or T-/NK-cell lineage. [NCIT: C3211]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018908",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "NHL",
+     "non-Hodgkin lymphoma",
+     "non-Hodgkin's lymphoma",
+     "non-Hodgkin's lymphoma (NHL)",
+     "non-Hodgkins lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000080",
+     "PGS000641",
+     "PGS000642",
+     "PGS000791",
+     "PGS004248"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002303",
+     "PGS002304",
+     "PGS003448",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0100280",
+    "label": "Waldenstrom macroglobulinemia",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0100280",
+    "trait_categories": [
+     "Immune system disorder",
+     "Metabolic disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Waldenstrom macroglobulinemia",
+     "Waldenstrom's macroglobulinaemia",
+     "Waldenstrom's macroglobulinemia",
+     "Waldenstrom's syndrome",
+     "Waldenström Macroglobulinemia",
+     "Waldenström macroglobulinemia",
+     "macroglobulinemia of Waldenstrom"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003452"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "Hodgkin lymphoma": [
+   {
+    "id": "MONDO_0004967",
+    "label": "acute lymphoblastic leukemia",
+    "description": "Leukemia with an acute onset, characterized by the presence of lymphoblasts in the bone marrow and the peripheral blood. It includes the acute B lymphoblastic leukemia and acute T lymphoblastic leukemia. [NCIT: C3167]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004967",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "ALL",
+     "ALL - acute lymphocytic leukaemia",
+     "ALL - acute lymphocytic leukemia",
+     "acute lymphoblastic leukaemia (ALL)",
+     "acute lymphoblastic leukaemia (disease)",
+     "acute lymphoblastic leukemia",
+     "acute lymphoblastic leukemia (ALL)",
+     "acute lymphoblastic leukemia (disease)",
+     "acute lymphoblastic leukemia/lymphoma",
+     "acute lymphocytic leukaemia",
+     "acute lymphocytic leukemia",
+     "acute lymphocytic leukemias",
+     "acute lymphogenous leukaemia",
+     "acute lymphogenous leukemia",
+     "acute lymphoid leukaemia",
+     "acute lymphoid leukemia",
+     "leukemia, lymphoblastic, malignant",
+     "lymphoblastic leukaemia",
+     "lymphoblastic leukemia",
+     "lymphoblastic leukemia, acute",
+     "precursor Lymphoblasic leukaemia",
+     "precursor Lymphoblasic leukemia",
+     "precursor cell lymphoblastic leukaemia",
+     "precursor cell lymphoblastic leukemia",
+     "precursor lymphoblastic leukaemia",
+     "precursor lymphoblastic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003448"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ]
+   },
+   {
+    "id": "MONDO_0017595",
+    "label": "aggressive B-cell non-Hodgkin lymphoma",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017595",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "aggressive B-cell NHL"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS002303",
+     "PGS003454"
+    ]
+   },
+   {
+    "id": "MONDO_0004948",
+    "label": "B-cell chronic lymphocytic leukemia",
+    "description": "B-cell chronic lymphocytic leukemia (B-CLL) is a type of B-cell non-Hodgkin lymphoma, and the most common form of leukemia in Western countries, affecting elderly adults (mean age of 67 and 72 years) with a slight male predominance (1.7:1), and characterized by a highly variable clinical presentation that can include asymptomatic disease or non-specific B-symptoms such as unintentional weight loss, severe fatigue, fever (without evidence of infection), and night sweats as well as cervical lymphadenopathy, splenomegaly and frequent infections. Some patients can also develop autoimmune complications such as autoimmune hemolytic anemia or immune thrombocytopenia. The clinical course is extremely heterogeneous with survival ranging from a few months to several decades. [Orphanet: 67038]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004948",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell CLL",
+     "B cell chronic lymphocytic leukaemia",
+     "B cell chronic lymphocytic leukemia",
+     "B cell lymphocytic leukaemia",
+     "B cell lymphocytic leukemia",
+     "B-CLL",
+     "B-cell CLL",
+     "B-cell chronic lymphocytic leukemia",
+     "B-cell chronic lymphogenous leukaemia",
+     "B-cell chronic lymphogenous leukemia",
+     "B-cell chronic lymphoid leukaemia",
+     "B-cell chronic lymphoid leukemia",
+     "B-cell lymphocytic leukaemia",
+     "B-cell lymphocytic leukemia",
+     "BCLL",
+     "CLL",
+     "Chronic Lymphocytic Leukemia",
+     "chronic B-cell lymphocytic leukaemia",
+     "chronic B-cell lymphocytic leukemia",
+     "chronic lymphatic leukemia",
+     "chronic lymphocytic leukaemia (CLL)",
+     "chronic lymphocytic leukemia",
+     "chronic lymphocytic leukemia (CLL)",
+     "chronic lymphogenous leukaemia",
+     "chronic lymphogenous leukemia",
+     "hematopoeitic - chronic lymphocytic leukaemia (CLL)",
+     "hematopoeitic - chronic lymphocytic leukemia (CLL)",
+     "leukemia, chronic LYMPHOCYTIC",
+     "leukemia, lymphocytic, chronic",
+     "lymphoplasmacytic leukemia"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS003453"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0015759",
+    "label": "B-cell non-Hodgkin lymphoma",
+    "description": "The most common type of non-Hodgkin lymphoma. It includes the most frequently seen morphologic variants which are: diffuse large B-cell lymphoma, follicular lymphoma, small lymphocytic lymphoma and marginal zone B-cell lymphoma. -- 2003 [NCIT: C3457]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0015759",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B-cell NHL",
+     "B-cell lymphoma",
+     "B-cell non Hodgkin's lymphoma",
+     "B-cell non-Hodgkin lymphoma",
+     "B-cell non-Hodgkin's lymphoma",
+     "lymphomas non-Hodgkin's B-cell",
+     "non-Hodgkin's B-cell lymphoma",
+     "non-Hodgkin's lymphoma B-cell"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002303",
+     "PGS002304",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0018905",
+    "label": "diffuse large B-cell lymphoma",
+    "description": "Diffuse large B-cell lymphoma is the most common subtype of non-Hodgkin lymphoma (NHL) in adults characterized by a median age of presentation in the sixth decade of life (but also rarely occurring in adolescents and children) with the initial presentation being single or multiple rapidly growing masses (that may or may not be painful) in nodal or extranodal sites (such as thyroid, skin, breast, gastrointestinal tract, testes, bone, or brain) and that can be accompanied by symptoms of fever, night sweats and weight loss. DLBCL has an aggressive disease course, with the elderly having a poorer prognosis than younger patients, and with relapses being common. [Orphanet: 544]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018905",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "DLBCL",
+     "diffuse large B-cell lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002303",
+     "PGS003454"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0018906",
+    "label": "follicular lymphoma",
+    "description": "Follicular lymphoma is a form of non-Hodgkin lymphoma characterized by a proliferation of B cells whose nodular structure of follicular architecture is preserved. [Orphanet: 545]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018906",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "follicle center lymphoma",
+     "follicle centre lymphoma",
+     "follicular center cell lymphoma",
+     "follicular centre cell lymphoma",
+     "follicular non-Hodgkin lymphoma",
+     "follicular non-Hodgkin's lymphoma",
+     "lymphoma, follicular",
+     "lymphoma, follicular center cell",
+     "lymphoma, follicular centre cell",
+     "lymphoma, follicular, malignant"
+    ],
+    "trait_mapped_terms": [
+     "DOID:0050873",
+     "GARD:2356",
+     "HGNC:990",
+     "ICDO:9690/3",
+     "MEDGEN:7417",
+     "MESH:D008224",
+     "NCIT:C3209",
+     "NORD:1983",
+     "ONCOTREE:FL",
+     "Orphanet:545",
+     "SCTID:308121000",
+     "UMLS:C0024301",
+     "icd11.foundation:797822185"
+    ],
+    "associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS002304",
+     "PGS003455"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0004952",
+    "label": "Hodgkins lymphoma",
+    "description": "A heterogeneous group of malignant lymphoid neoplasms of B-cell origin characterized histologically by the presence of Hodgkin and Reed-Sternberg (HRS) cells in the vast majority of cases. There are two distinct subtypes: nodular lymphocyte predominant Hodgkin lymphoma and classical Hodgkin lymphoma. Hodgkin lymphoma involves primarily lymph nodes. [NCIT: C9357] [Orphanet: 98293]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004952",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "HL",
+     "Hodgkin disease",
+     "Hodgkin lymphoma",
+     "Hodgkin's Disease",
+     "Hodgkin's disease",
+     "Hodgkin's lymphoma",
+     "Hodgkin's sarcoma",
+     "lymphoma, Hodgkin's",
+     "stage I subdiaphragmatic Hodgkin lymphoma",
+     "stage II subdiaphragmatic Hodgkin lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000637",
+     "PGS000638",
+     "PGS000639",
+     "PGS000640",
+     "PGS003449"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0017594",
+    "label": "indolent B-cell non-Hodgkin lymphoma",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017594",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "B cell lymphoma, indolent",
+     "indolent B cell lymphoma",
+     "indolent B-cell NHL"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002304",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0017604",
+    "label": "marginal zone lymphoma",
+    "description": "A usually indolent mature B-cell lymphoma, arising from the marginal zone of lymphoid tissues. It is characterized by the presence of small to medium sized atypical lymphocytes. It comprises three entities, according to the anatomic sites involved: extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue, which affects extranodal sites (most often stomach, lung, skin, and ocular adnexa); nodal marginal zone B-cell lymphoma, which affects lymph nodes without evidence of extranodal disease; and splenic marginal zone B-cell lymphoma, which affects the spleen and splenic hilar lymph nodes, bone marrow, and often the peripheral blood. [NCIT: C4341]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0017604",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MZBCL",
+     "MZL",
+     "lymphoma of marginal zone B cell",
+     "marginal zone B cell lymphoma",
+     "marginal zone B-cell lymphoma",
+     "marginal zone lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003451"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0018908",
+    "label": "non-Hodgkin lymphoma",
+    "description": "Distinct from Hodgkin lymphoma both morphologically and biologically, non-Hodgkin lymphoma (NHL) is characterized by the absence of Reed-Sternberg cells, can occur at any age, and usually presents as a localized or generalized lymphadenopathy associated with fever and weight loss. The clinical course varies according to the morphologic type. NHL is clinically classified as indolent, aggressive, or having a variable clinical course. NHL can be of B-or T-/NK-cell lineage. [NCIT: C3211]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018908",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "NHL",
+     "non-Hodgkin lymphoma",
+     "non-Hodgkin's lymphoma",
+     "non-Hodgkin's lymphoma (NHL)",
+     "non-Hodgkins lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000080",
+     "PGS000641",
+     "PGS000642",
+     "PGS000791",
+     "PGS004248"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000874",
+     "PGS002303",
+     "PGS002304",
+     "PGS003448",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455"
+    ]
+   },
+   {
+    "id": "MONDO_0100280",
+    "label": "Waldenstrom macroglobulinemia",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0100280",
+    "trait_categories": [
+     "Immune system disorder",
+     "Metabolic disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "Waldenstrom macroglobulinemia",
+     "Waldenstrom's macroglobulinaemia",
+     "Waldenstrom's macroglobulinemia",
+     "Waldenstrom's syndrome",
+     "Waldenström Macroglobulinemia",
+     "Waldenström macroglobulinemia",
+     "macroglobulinemia of Waldenstrom"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS003452"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "diffuse large B-cell lymphoma": [
+   {
+    "id": "MONDO_0018905",
+    "label": "diffuse large B-cell lymphoma",
+    "description": "Diffuse large B-cell lymphoma is the most common subtype of non-Hodgkin lymphoma (NHL) in adults characterized by a median age of presentation in the sixth decade of life (but also rarely occurring in adolescents and children) with the initial presentation being single or multiple rapidly growing masses (that may or may not be painful) in nodal or extranodal sites (such as thyroid, skin, breast, gastrointestinal tract, testes, bone, or brain) and that can be accompanied by symptoms of fever, night sweats and weight loss. DLBCL has an aggressive disease course, with the elderly having a poorer prognosis than younger patients, and with relapses being common. [Orphanet: 544]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018905",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "DLBCL",
+     "diffuse large B-cell lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS002303",
+     "PGS003454"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "follicular lymphoma": [
+   {
+    "id": "MONDO_0018906",
+    "label": "follicular lymphoma",
+    "description": "Follicular lymphoma is a form of non-Hodgkin lymphoma characterized by a proliferation of B cells whose nodular structure of follicular architecture is preserved. [Orphanet: 545]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0018906",
+    "trait_categories": [
+     "Immune system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "follicle center lymphoma",
+     "follicle centre lymphoma",
+     "follicular center cell lymphoma",
+     "follicular centre cell lymphoma",
+     "follicular non-Hodgkin lymphoma",
+     "follicular non-Hodgkin's lymphoma",
+     "lymphoma, follicular",
+     "lymphoma, follicular center cell",
+     "lymphoma, follicular centre cell",
+     "lymphoma, follicular, malignant"
+    ],
+    "trait_mapped_terms": [
+     "DOID:0050873",
+     "GARD:2356",
+     "HGNC:990",
+     "ICDO:9690/3",
+     "MEDGEN:7417",
+     "MESH:D008224",
+     "NCIT:C3209",
+     "NORD:1983",
+     "ONCOTREE:FL",
+     "Orphanet:545",
+     "SCTID:308121000",
+     "UMLS:C0024301",
+     "icd11.foundation:797822185"
+    ],
+    "associated_pgs_ids": [
+     "PGS000643",
+     "PGS000644",
+     "PGS002304",
+     "PGS003455"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "malignant lymphoma": [
+   {
+    "id": "MONDO_0005062",
+    "label": "lymphoma",
+    "description": "A malignant (clonal) proliferation of B- lymphocytes or T- lymphocytes which involves the lymph nodes, bone marrow and/or extranodal sites. This category includes Non-Hodgkin lymphomas and Hodgkin lymphomas. [NCIT: C3208]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005062",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MLYM",
+     "lymphoma",
+     "lymphoma (Hodgkin and non-Hodgkin)",
+     "lymphoma (Hodgkin's and non-Hodgkin's)",
+     "lymphoma, malignant",
+     "lymphomatous",
+     "malignant lymphoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000080",
+     "PGS000637",
+     "PGS000638",
+     "PGS000639",
+     "PGS000640",
+     "PGS000641",
+     "PGS000642",
+     "PGS000643",
+     "PGS000644",
+     "PGS000646",
+     "PGS000647",
+     "PGS000648",
+     "PGS000649",
+     "PGS000650",
+     "PGS000651",
+     "PGS000652",
+     "PGS000653",
+     "PGS000654",
+     "PGS000791",
+     "PGS000874",
+     "PGS002281",
+     "PGS002303",
+     "PGS002304",
+     "PGS002306",
+     "PGS003448",
+     "PGS003449",
+     "PGS003450",
+     "PGS003451",
+     "PGS003452",
+     "PGS003453",
+     "PGS003454",
+     "PGS003455",
+     "PGS004248"
+    ]
+   }
+  ]
+ }
+}

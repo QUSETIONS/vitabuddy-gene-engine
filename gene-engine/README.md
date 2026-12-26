@@ -2,6 +2,10 @@
 
 截至 2026-12-25 的独立源码快照。本仓库按算法、知识库和报告解读分层，不包含应用后端、登录系统、用户报告或发布流水线。研究分数、位点计数和临床风险不是同一指标。
 
+## 上游原始文件
+
+[原始文件及来源](raw/) · [全部 65 份原件哈希](raw/inventory.csv) · [91 份权重逐项状态](raw/pgs/index.csv)。公开目录含 22 份权重、41 份 PGS 元数据与性状检索记录、HPO 和 PharmGKB 各一份。执行 `python3 -B tools/verify_raw.py` 校验。
+
 ## 复核补充
 
 本目录是统一交付入口。以代码来源区分冻结版、研究分支和客户端候选，不将历史或未发布实现默认接入生产。
@@ -52,5 +56,5 @@ python3 -B research/delivery_gate.py
 ## 外部输入与数据边界
 
 - 805 项完整复算依赖原始冻结输入，不能只用模型索引重建。将获准使用的 `既有805项报告.json` 与 `805项逐位点证据.zip` 放在仓库外，用 `VB_SOURCE_DIR=/path/to/inputs python3 -B research/frozen805.py --baseline` 核对历史基线。基线匹配仅验证实现一致性，不代表完成临床验证。
-- [PGS 索引](research/pgs_manifest.csv) 记录 89 个 PGS ID、91 个文件名及其大小和 SHA-256，不包含原权重。OMIM 映射仅记录来源与校验值。外部资源按各自许可单独取得，参见 [资源清单](resources/external_resources.json) 和 [配置示例](config/)。
+- [PGS 索引](research/pgs_manifest.csv) 记录 89 个 PGS ID、91 个文件名及其大小和 SHA-256，其中 22 份存于 [原始权重](raw/pgs/weights/)，69 份仅做外部登记。OMIM 映射仅记录来源与校验值。外部资源按各自许可单独取得，参见 [资源清单](resources/external_resources.json) 和 [配置示例](config/)。
 - 不提交真实报告、原始测序文件、逐人位点结果、登录凭据、生产配置或测试输出。仓库中的示例与测试夹具不是用户报告。

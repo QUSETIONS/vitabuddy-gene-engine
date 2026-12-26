@@ -1,0 +1,36 @@
+{
+ "trait_id": "als",
+ "name_cn": "ALS(渐冻症)",
+ "synonyms_queried": [
+  "amyotrophic lateral sclerosis",
+  "motor neuron disease",
+  "ALS",
+  "amyotrophic lateral sclerosis type 1"
+ ],
+ "raw_search_results": {
+  "amyotrophic lateral sclerosis": [],
+  "motor neuron disease": [],
+  "ALS": [
+   {
+    "id": "EFO_0010078",
+    "label": "dentures",
+    "description": "Dentures (also known as false teeth) are prosthetic devices constructed to replace missing teeth, and are supported by the surrounding soft and hard tissues of the oral cavity. Conventional dentures are removable (removable partial denture or complete denture). However, there are many denture designs, some which rely on bonding or clasping onto teeth or dental implants (fixed prosthodontics).",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0010078",
+    "trait_categories": [
+     "Other trait"
+    ],
+    "trait_synonyms": [
+     "false teeth"
+    ],
+    "trait_mapped_terms": [
+     "https://en.wikipedia.org/wiki/Dentures"
+    ],
+    "associated_pgs_ids": [
+     "PGS000995"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "amyotrophic lateral sclerosis type 1": []
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "trait_id": "liver_cancer",
+ "name_cn": "肝癌",
+ "synonyms_queried": [
+  "liver cancer",
+  "hepatocellular carcinoma",
+  "liver carcinoma",
+  "hepatocellular cancer",
+  "hepatoma"
+ ],
+ "raw_search_results": {
+  "liver cancer": [
+   {
+    "id": "MONDO_0002691",
+    "label": "liver cancer",
+    "description": "An epithelial or non-epithelial malignant neoplasm that arises from the liver. Representative examples include hepatocellular carcinoma, intrahepatic cholangiocarcinoma, lymphoma, and sarcoma. [NCIT: C34803]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002691",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of liver",
+     "hepatic cancer",
+     "liver cancer",
+     "malignant liver neoplasm",
+     "malignant neoplasm of liver",
+     "malignant neoplasm of liver, not specified as primary or secondary",
+     "malignant neoplasm of liver, primary",
+     "malignant tumour of liver",
+     "primary cancer of liver",
+     "primary liver cancer",
+     "primary malignant liver neoplasm",
+     "primary malignant neoplasm of liver",
+     "primary tumor of the liver",
+     "primary tumour of the liver"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS018500",
+     "PGS018501",
+     "PGS018502",
+     "PGS018503",
+     "PGS018504",
+     "PGS018505",
+     "PGS018506",
+     "PGS018507",
+     "PGS018508",
+     "PGS018509"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "hepatocellular carcinoma": [],
+  "liver carcinoma": [],
+  "hepatocellular cancer": [],
+  "hepatoma": []
+ }
+}

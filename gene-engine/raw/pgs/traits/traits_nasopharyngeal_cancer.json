@@ -1,0 +1,48 @@
+{
+ "trait_id": "nasopharyngeal_cancer",
+ "name_cn": "鼻咽癌",
+ "synonyms_queried": [
+  "nasopharyngeal cancer",
+  "nasopharyngeal carcinoma",
+  "nasopharynx carcinoma",
+  "nasopharynx cancer"
+ ],
+ "raw_search_results": {
+  "nasopharyngeal cancer": [],
+  "nasopharyngeal carcinoma": [],
+  "nasopharynx carcinoma": [],
+  "nasopharynx cancer": [
+   {
+    "id": "MONDO_0021315",
+    "label": "malignant tumor of nasopharynx",
+    "description": "A cancer that involves the nasopharynx. [MONDO: patterns/location]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0021315",
+    "trait_categories": [
+     "Digestive system disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of nasopharynx",
+     "malignant nasopharyngeal neoplasm",
+     "malignant nasopharyngeal tumor",
+     "malignant nasopharyngeal tumour",
+     "malignant nasopharynx neoplasm",
+     "malignant neoplasm of nasopharynx",
+     "malignant neoplasm of the nasopharynx",
+     "malignant tumor of the nasopharynx",
+     "malignant tumour of the nasopharynx",
+     "nasopharynx cancer"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS018470",
+     "PGS018471",
+     "PGS018472",
+     "PGS018473",
+     "PGS018474"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ]
+ }
+}

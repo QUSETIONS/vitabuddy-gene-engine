@@ -1,0 +1,598 @@
+{
+ "trait_id": "melanoma",
+ "name_cn": "黑色素瘤",
+ "synonyms_queried": [
+  "melanoma",
+  "cutaneous melanoma",
+  "malignant melanoma",
+  "skin melanoma",
+  "melanoma, cutaneous malignant"
+ ],
+ "raw_search_results": {
+  "melanoma": [
+   {
+    "id": "MONDO_0005012",
+    "label": "cutaneous melanoma",
+    "description": "A primary melanoma arising from atypical melanocytes in the skin. Precursor lesions include acquired and congenital melanocytic nevi, and dysplastic nevi. Several histologic variants have been recognized, including superficial spreading melanoma, acral lentiginous melanoma, nodular melanoma, and lentigo maligna melanoma. [NCIT: C3510]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005012",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cutaneous (skin) melanoma",
+     "cutaneous melanoma",
+     "cutaneous melanoma (disease)",
+     "malignant cutaneous melanoma",
+     "malignant melanoma (of skin), stage unspecified",
+     "malignant melanoma of skin",
+     "malignant melanoma of skin stage unspecified",
+     "melanoma (disease) of zone of skin",
+     "melanoma of skin",
+     "melanoma of the skin",
+     "skin melanoma",
+     "skin, melanoma",
+     "zone of skin melanoma",
+     "zone of skin melanoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000339",
+     "PGS000766",
+     "PGS003382",
+     "PGS003745",
+     "PGS004247",
+     "PGS019946"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "EFO_0010176",
+    "label": "keratinocyte carcinoma",
+    "description": "A skin cancer arising from the keratin-producing cells of the epidermis. The term encompasses both basal cell carcinoma and squamous cell carcinoma.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0010176",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "keratinocyte cancer"
+    ],
+    "trait_mapped_terms": [
+     "PMID:31174203"
+    ],
+    "associated_pgs_ids": [
+     "PGS004592"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0021143",
+    "label": "melanocytic neoplasm",
+    "description": "",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0021143",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "melanocytic neoplasm",
+     "melanomas and nevi"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [],
+    "child_associated_pgs_ids": [
+     "PGS000079",
+     "PGS000118",
+     "PGS000157",
+     "PGS000339",
+     "PGS000408",
+     "PGS000409",
+     "PGS000410",
+     "PGS000411",
+     "PGS000412",
+     "PGS000413",
+     "PGS000414",
+     "PGS000415",
+     "PGS000416",
+     "PGS000417",
+     "PGS000418",
+     "PGS000419",
+     "PGS000420",
+     "PGS000421",
+     "PGS000422",
+     "PGS000423",
+     "PGS000424",
+     "PGS000425",
+     "PGS000426",
+     "PGS000427",
+     "PGS000428",
+     "PGS000429",
+     "PGS000430",
+     "PGS000431",
+     "PGS000432",
+     "PGS000732",
+     "PGS000743",
+     "PGS000744",
+     "PGS000745",
+     "PGS000766",
+     "PGS000790",
+     "PGS000813",
+     "PGS001304",
+     "PGS002246",
+     "PGS002247",
+     "PGS002253",
+     "PGS002301",
+     "PGS003382",
+     "PGS003412",
+     "PGS003430",
+     "PGS003745",
+     "PGS004247",
+     "PGS004795",
+     "PGS004796",
+     "PGS004833",
+     "PGS004834",
+     "PGS004886",
+     "PGS004953",
+     "PGS005208",
+     "PGS019946"
+    ]
+   },
+   {
+    "id": "MONDO_0005105",
+    "label": "melanoma",
+    "description": "A malignant, usually aggressive tumor composed of atypical, neoplastic melanocytes. Most often, melanomas arise in the skin (cutaneous melanomas) and include the following histologic subtypes: superficial spreading melanoma, nodular melanoma, acral lentiginous melanoma, and lentigo maligna melanoma. Cutaneous melanomas may arise from acquired or congenital melanocytic or dysplastic nevi. Melanomas may also arise in other anatomic sites including the gastrointestinal system, eye, urinary tract, and reproductive system. Melanomas frequently metastasize to lymph nodes, liver, lungs, and brain. [NCIT: C3224]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005105",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "malignant melanoma",
+     "melanoma",
+     "melanoma (disease)",
+     "melanoma, malignant"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000079",
+     "PGS000118",
+     "PGS000157",
+     "PGS000408",
+     "PGS000409",
+     "PGS000410",
+     "PGS000411",
+     "PGS000412",
+     "PGS000413",
+     "PGS000414",
+     "PGS000415",
+     "PGS000416",
+     "PGS000417",
+     "PGS000418",
+     "PGS000419",
+     "PGS000420",
+     "PGS000421",
+     "PGS000422",
+     "PGS000423",
+     "PGS000424",
+     "PGS000425",
+     "PGS000426",
+     "PGS000427",
+     "PGS000428",
+     "PGS000429",
+     "PGS000430",
+     "PGS000431",
+     "PGS000432",
+     "PGS000732",
+     "PGS000743",
+     "PGS000744",
+     "PGS000745",
+     "PGS000790",
+     "PGS000813",
+     "PGS001304",
+     "PGS002246",
+     "PGS002247",
+     "PGS002253",
+     "PGS002301",
+     "PGS003412",
+     "PGS003430",
+     "PGS004795",
+     "PGS004796",
+     "PGS004833",
+     "PGS004834",
+     "PGS004886",
+     "PGS004953",
+     "PGS005208"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000339",
+     "PGS000766",
+     "PGS003382",
+     "PGS003745",
+     "PGS004247",
+     "PGS019946"
+    ]
+   },
+   {
+    "id": "EFO_0009260",
+    "label": "non-melanoma skin carcinoma",
+    "description": "Any skin carcinoma that is not melanoma, with the most common types being basal cell carcinoma and squamous cell carcinoma",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0009260",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "non-melanoma skin cancer",
+     "nonmelanoma skin cancer",
+     "nonmelanoma skin carcinoma"
+    ],
+    "trait_mapped_terms": [
+     "MedDRA:10007116"
+    ],
+    "associated_pgs_ids": [
+     "PGS001040"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS004592"
+    ]
+   },
+   {
+    "id": "MONDO_0002898",
+    "label": "skin cancer",
+    "description": "A malignant neoplasm involving the zone of skin",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002898",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of zone of skin",
+     "malignant neoplasm of skin",
+     "malignant neoplasm of the skin",
+     "malignant neoplasm of zone of skin",
+     "malignant skin neoplasm",
+     "malignant skin tumor",
+     "malignant skin tumour",
+     "malignant tumor of skin",
+     "malignant tumor of the skin",
+     "malignant tumour of skin",
+     "malignant tumour of the skin",
+     "malignant zone of skin neoplasm",
+     "melanoma and non-melanoma skin cancer",
+     "skin cancer",
+     "skin cancer, Including melanoma",
+     "skin neoplasm, malignant",
+     "zone of skin cancer"
+    ],
+    "trait_mapped_terms": [
+     "DOID:4159",
+     "ICD10CM:C43-C44",
+     "ICD9:173.8",
+     "ICD9:173.9",
+     "MEDGEN:40101",
+     "NCIT:C2920",
+     "SCTID:372130007",
+     "UMLS:C0007114"
+    ],
+    "associated_pgs_ids": [
+     "PGS000433",
+     "PGS000434",
+     "PGS000435",
+     "PGS000436",
+     "PGS000437",
+     "PGS000438",
+     "PGS000439",
+     "PGS000440",
+     "PGS000441",
+     "PGS000442",
+     "PGS000443",
+     "PGS000444"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000339",
+     "PGS000398",
+     "PGS000399",
+     "PGS000400",
+     "PGS000401",
+     "PGS000402",
+     "PGS000403",
+     "PGS000404",
+     "PGS000405",
+     "PGS000406",
+     "PGS000407",
+     "PGS000469",
+     "PGS000470",
+     "PGS000471",
+     "PGS000766",
+     "PGS001040",
+     "PGS001041",
+     "PGS001803",
+     "PGS002014",
+     "PGS003382",
+     "PGS003745",
+     "PGS004247",
+     "PGS004592",
+     "PGS019946"
+    ]
+   },
+   {
+    "id": "MONDO_0002656",
+    "label": "skin carcinoma",
+    "description": "A carcinoma that arises from epithelial cells of the zone of skin",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002656",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "carcinoma of skin",
+     "carcinoma of the skin",
+     "carcinoma of zone of skin",
+     "non-melanoma cancer of skin",
+     "non-melanoma cancer of the skin",
+     "non-melanoma skin cancer",
+     "nonmelanoma skin cancer",
+     "skin cancer, non-melanoma",
+     "skin carcinoma",
+     "zone of skin carcinoma"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000398",
+     "PGS000399",
+     "PGS000400",
+     "PGS000401",
+     "PGS000402",
+     "PGS000403",
+     "PGS000404",
+     "PGS000405",
+     "PGS000406",
+     "PGS000407",
+     "PGS001041",
+     "PGS001803",
+     "PGS002014"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000469",
+     "PGS000470",
+     "PGS000471",
+     "PGS001040",
+     "PGS004592"
+    ]
+   },
+   {
+    "id": "MONDO_0004641",
+    "label": "skin carcinoma in situ",
+    "description": "A in situ carcinoma that involves the zone of skin. [MONDO: patterns/location]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004641",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "carcinoma in situ of skin",
+     "carcinoma in situ of the skin",
+     "carcinoma in situ of zone of skin",
+     "carcinoma of skin stage 0",
+     "carcinoma of the skin stage 0",
+     "cutaneous carcinoma in situ",
+     "nonmelanoma carcinoma in situ",
+     "skin cancer stage 0",
+     "skin carcinoma in situ",
+     "skin carcinoma stage 0",
+     "stage 0 nonmelanoma skin carcinoma in situ",
+     "stage 0 skin cancer",
+     "stage 0 skin cancer aJCC v6",
+     "stage 0 skin cancer aJCC v7",
+     "stage 0 skin carcinoma",
+     "stage 0 zone of skin carcinoma",
+     "zone of skin carcinoma in situ",
+     "zone of skin in situ carcinoma"
+    ],
+    "trait_mapped_terms": [
+     "DOID:8687",
+     "ICD10CM:D04",
+     "ICD9:232",
+     "ICD9:232.0",
+     "ICD9:232.2",
+     "ICD9:232.3",
+     "ICD9:232.4",
+     "ICD9:232.5",
+     "ICD9:232.6",
+     "ICD9:232.7",
+     "ICD9:232.8",
+     "ICD9:232.9",
+     "MEDGEN:102308",
+     "NCIT:C3640",
+     "SCTID:92749008",
+     "UMLS:C0154073"
+    ],
+    "associated_pgs_ids": [
+     "PGS000469",
+     "PGS000470",
+     "PGS000471"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "cutaneous melanoma": [
+   {
+    "id": "MONDO_0005012",
+    "label": "cutaneous melanoma",
+    "description": "A primary melanoma arising from atypical melanocytes in the skin. Precursor lesions include acquired and congenital melanocytic nevi, and dysplastic nevi. Several histologic variants have been recognized, including superficial spreading melanoma, acral lentiginous melanoma, nodular melanoma, and lentigo maligna melanoma. [NCIT: C3510]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005012",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cutaneous (skin) melanoma",
+     "cutaneous melanoma",
+     "cutaneous melanoma (disease)",
+     "malignant cutaneous melanoma",
+     "malignant melanoma (of skin), stage unspecified",
+     "malignant melanoma of skin",
+     "malignant melanoma of skin stage unspecified",
+     "melanoma (disease) of zone of skin",
+     "melanoma of skin",
+     "melanoma of the skin",
+     "skin melanoma",
+     "skin, melanoma",
+     "zone of skin melanoma",
+     "zone of skin melanoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000339",
+     "PGS000766",
+     "PGS003382",
+     "PGS003745",
+     "PGS004247",
+     "PGS019946"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "malignant melanoma": [
+   {
+    "id": "MONDO_0005012",
+    "label": "cutaneous melanoma",
+    "description": "A primary melanoma arising from atypical melanocytes in the skin. Precursor lesions include acquired and congenital melanocytic nevi, and dysplastic nevi. Several histologic variants have been recognized, including superficial spreading melanoma, acral lentiginous melanoma, nodular melanoma, and lentigo maligna melanoma. [NCIT: C3510]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005012",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cutaneous (skin) melanoma",
+     "cutaneous melanoma",
+     "cutaneous melanoma (disease)",
+     "malignant cutaneous melanoma",
+     "malignant melanoma (of skin), stage unspecified",
+     "malignant melanoma of skin",
+     "malignant melanoma of skin stage unspecified",
+     "melanoma (disease) of zone of skin",
+     "melanoma of skin",
+     "melanoma of the skin",
+     "skin melanoma",
+     "skin, melanoma",
+     "zone of skin melanoma",
+     "zone of skin melanoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000339",
+     "PGS000766",
+     "PGS003382",
+     "PGS003745",
+     "PGS004247",
+     "PGS019946"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "MONDO_0005105",
+    "label": "melanoma",
+    "description": "A malignant, usually aggressive tumor composed of atypical, neoplastic melanocytes. Most often, melanomas arise in the skin (cutaneous melanomas) and include the following histologic subtypes: superficial spreading melanoma, nodular melanoma, acral lentiginous melanoma, and lentigo maligna melanoma. Cutaneous melanomas may arise from acquired or congenital melanocytic or dysplastic nevi. Melanomas may also arise in other anatomic sites including the gastrointestinal system, eye, urinary tract, and reproductive system. Melanomas frequently metastasize to lymph nodes, liver, lungs, and brain. [NCIT: C3224]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005105",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "malignant melanoma",
+     "melanoma",
+     "melanoma (disease)",
+     "melanoma, malignant"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000079",
+     "PGS000118",
+     "PGS000157",
+     "PGS000408",
+     "PGS000409",
+     "PGS000410",
+     "PGS000411",
+     "PGS000412",
+     "PGS000413",
+     "PGS000414",
+     "PGS000415",
+     "PGS000416",
+     "PGS000417",
+     "PGS000418",
+     "PGS000419",
+     "PGS000420",
+     "PGS000421",
+     "PGS000422",
+     "PGS000423",
+     "PGS000424",
+     "PGS000425",
+     "PGS000426",
+     "PGS000427",
+     "PGS000428",
+     "PGS000429",
+     "PGS000430",
+     "PGS000431",
+     "PGS000432",
+     "PGS000732",
+     "PGS000743",
+     "PGS000744",
+     "PGS000745",
+     "PGS000790",
+     "PGS000813",
+     "PGS001304",
+     "PGS002246",
+     "PGS002247",
+     "PGS002253",
+     "PGS002301",
+     "PGS003412",
+     "PGS003430",
+     "PGS004795",
+     "PGS004796",
+     "PGS004833",
+     "PGS004834",
+     "PGS004886",
+     "PGS004953",
+     "PGS005208"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS000339",
+     "PGS000766",
+     "PGS003382",
+     "PGS003745",
+     "PGS004247",
+     "PGS019946"
+    ]
+   }
+  ],
+  "skin melanoma": [
+   {
+    "id": "MONDO_0005012",
+    "label": "cutaneous melanoma",
+    "description": "A primary melanoma arising from atypical melanocytes in the skin. Precursor lesions include acquired and congenital melanocytic nevi, and dysplastic nevi. Several histologic variants have been recognized, including superficial spreading melanoma, acral lentiginous melanoma, nodular melanoma, and lentigo maligna melanoma. [NCIT: C3510]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0005012",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cutaneous (skin) melanoma",
+     "cutaneous melanoma",
+     "cutaneous melanoma (disease)",
+     "malignant cutaneous melanoma",
+     "malignant melanoma (of skin), stage unspecified",
+     "malignant melanoma of skin",
+     "malignant melanoma of skin stage unspecified",
+     "melanoma (disease) of zone of skin",
+     "melanoma of skin",
+     "melanoma of the skin",
+     "skin melanoma",
+     "skin, melanoma",
+     "zone of skin melanoma",
+     "zone of skin melanoma (disease)"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000339",
+     "PGS000766",
+     "PGS003382",
+     "PGS003745",
+     "PGS004247",
+     "PGS019946"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "melanoma, cutaneous malignant": []
+ }
+}

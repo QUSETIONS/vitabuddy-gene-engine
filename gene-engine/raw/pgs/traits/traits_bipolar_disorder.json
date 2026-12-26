@@ -1,0 +1,149 @@
+{
+ "trait_id": "bipolar_disorder",
+ "name_cn": "双相情感障碍",
+ "synonyms_queried": [
+  "bipolar disorder",
+  "bipolar affective disorder",
+  "bipolar disorder, susceptibility to"
+ ],
+ "raw_search_results": {
+  "bipolar disorder": [
+   {
+    "id": "MONDO_0004985",
+    "label": "bipolar disorder",
+    "description": "A disorder of the brain that causes unusual shifts in mood, energy, activity levels and the ability to carry out day-to-day tasks. Often these moods range and shift from periods of elation and energized behavior to those of hopelessness and depression. [NCIT: C34423]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004985",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MAFD",
+     "bipolar depression",
+     "bipolar disorder",
+     "bipolar disorder manic phase",
+     "major affective disorder",
+     "manic bipolar I disorder",
+     "manic bipolar affective disorder",
+     "manic depression",
+     "manic depressive disorder",
+     "manic disorder",
+     "manic-depression",
+     "mixed bipolar disorder"
+    ],
+    "trait_mapped_terms": [
+     "DOID:3312",
+     "ICD10CM:F31",
+     "ICD10WHO:F31",
+     "ICD9:296.40",
+     "ICD9:296.60",
+     "ICD9:296.80",
+     "ICD9:296.89",
+     "MEDGEN:2649",
+     "MESH:D001714",
+     "NCIT:C34423",
+     "NIFSTD:birnlex_12754",
+     "SCTID:13746004",
+     "UMLS:C0005586"
+    ],
+    "associated_pgs_ids": [
+     "PGS002786"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002787",
+     "PGS002788"
+    ]
+   },
+   {
+    "id": "EFO_0009963",
+    "label": "bipolar I disorder",
+    "description": "A bipolar disorder that is characterized by at least one manic or mixed episode.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0009963",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [],
+    "trait_mapped_terms": [
+     "DOID:14042",
+     "MedDRA:10004939",
+     "MedDRA:10068455",
+     "PMID:31043756"
+    ],
+    "associated_pgs_ids": [
+     "PGS002787"
+    ],
+    "child_associated_pgs_ids": []
+   },
+   {
+    "id": "EFO_0009964",
+    "label": "bipolar II disorder",
+    "description": "A bipolar disorder that is characterized by at least one hypomanic episode and at least one major depressive episode; with this disorder, depressive episodes are more frequent and more intense than manic episodes.",
+    "url": "http://www.ebi.ac.uk/efo/EFO_0009964",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [],
+    "trait_mapped_terms": [
+     "DOID:0060166",
+     "MedDRA:10004940",
+     "PMID:31043756"
+    ],
+    "associated_pgs_ids": [
+     "PGS002788"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "bipolar affective disorder": [
+   {
+    "id": "MONDO_0004985",
+    "label": "bipolar disorder",
+    "description": "A disorder of the brain that causes unusual shifts in mood, energy, activity levels and the ability to carry out day-to-day tasks. Often these moods range and shift from periods of elation and energized behavior to those of hopelessness and depression. [NCIT: C34423]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0004985",
+    "trait_categories": [
+     "Neurological disorder",
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "MAFD",
+     "bipolar depression",
+     "bipolar disorder",
+     "bipolar disorder manic phase",
+     "major affective disorder",
+     "manic bipolar I disorder",
+     "manic bipolar affective disorder",
+     "manic depression",
+     "manic depressive disorder",
+     "manic disorder",
+     "manic-depression",
+     "mixed bipolar disorder"
+    ],
+    "trait_mapped_terms": [
+     "DOID:3312",
+     "ICD10CM:F31",
+     "ICD10WHO:F31",
+     "ICD9:296.40",
+     "ICD9:296.60",
+     "ICD9:296.80",
+     "ICD9:296.89",
+     "MEDGEN:2649",
+     "MESH:D001714",
+     "NCIT:C34423",
+     "NIFSTD:birnlex_12754",
+     "SCTID:13746004",
+     "UMLS:C0005586"
+    ],
+    "associated_pgs_ids": [
+     "PGS002786"
+    ],
+    "child_associated_pgs_ids": [
+     "PGS002787",
+     "PGS002788"
+    ]
+   }
+  ],
+  "bipolar disorder, susceptibility to": []
+ }
+}

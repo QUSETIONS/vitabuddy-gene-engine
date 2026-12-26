@@ -1,0 +1,54 @@
+{
+ "trait_id": "laryngeal_cancer",
+ "name_cn": "喉癌",
+ "synonyms_queried": [
+  "laryngeal cancer",
+  "laryngeal carcinoma",
+  "larynx cancer",
+  "larynx carcinoma"
+ ],
+ "raw_search_results": {
+  "laryngeal cancer": [],
+  "laryngeal carcinoma": [],
+  "larynx cancer": [
+   {
+    "id": "MONDO_0002352",
+    "label": "larynx cancer",
+    "description": "A primary or metastatic malignant neoplasm involving the larynx. The majority are carcinomas. [NCIT: C7484]",
+    "url": "http://purl.obolibrary.org/obo/MONDO_0002352",
+    "trait_categories": [
+     "Other disease"
+    ],
+    "trait_synonyms": [
+     "cancer of larynx",
+     "larynx cancer",
+     "malignant laryngeal neoplasm",
+     "malignant laryngeal tumor",
+     "malignant laryngeal tumour",
+     "malignant larynx neoplasm",
+     "malignant larynx tumor",
+     "malignant larynx tumour",
+     "malignant neoplasm of larynx",
+     "malignant neoplasm of the larynx",
+     "malignant tumor of larynx",
+     "malignant tumor of the larynx",
+     "malignant tumour of larynx",
+     "malignant tumour of the larynx"
+    ],
+    "trait_mapped_terms": [],
+    "associated_pgs_ids": [
+     "PGS000360",
+     "PGS000361",
+     "PGS000362",
+     "PGS018465",
+     "PGS018466",
+     "PGS018467",
+     "PGS018468",
+     "PGS018469"
+    ],
+    "child_associated_pgs_ids": []
+   }
+  ],
+  "larynx carcinoma": []
+ }
+}
