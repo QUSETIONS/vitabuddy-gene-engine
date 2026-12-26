@@ -1,0 +1,549 @@
+{
+  "genetic_traits_categories": {
+    "name_cn": "研究项目",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "肢体与生理构造研究",
+        "name_en": "Limb and Physiological Structure Research",
+        "trait_count": 15,
+        "traits": [
+          {
+            "name_cn": "足部特征",
+            "items": [
+              {
+                "name_cn": "脚趾长度",
+                "name_en": "Toe Length",
+                "description": "埃及脚/罗马脚/希腊脚的遗传差异",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_toe_length"
+              },
+              {
+                "name_cn": "小脚趾甲分瓣",
+                "name_en": "Split Nail of Little Toe",
+                "description": "瓣状甲，探究其是否为汉族或特定迁徙人群印记",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_split_nail_of_little_toe"
+              },
+              {
+                "name_cn": "足弓高度",
+                "name_en": "Arch Height",
+                "description": "扁平足遗传背景",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_arch_height"
+              },
+              {
+                "name_cn": "第二脚趾长度",
+                "name_en": "Second Toe Length",
+                "description": "莫顿趾遗传学",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_second_toe_length"
+              }
+            ],
+            "trait_id": "foot_features"
+          },
+          {
+            "name_cn": "皮肤与毛发",
+            "items": [
+              {
+                "name_cn": "包皮过长",
+                "name_en": "Phimosis",
+                "description": "皮肤发育与解剖结构遗传",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_phimosis"
+              },
+              {
+                "name_cn": "手背毛发浓密度",
+                "name_en": "Back of Hand Hair Density",
+                "description": "探究毛囊分布与雄激素受体的遗传关联",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_back_of_hand_hair_density"
+              },
+              {
+                "name_cn": "肚脐形态",
+                "name_en": "Navel Shape",
+                "description": "探究遗传对伤口愈合与结缔组织的影响",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_navel_shape"
+              }
+            ],
+            "trait_id": "skin_hair"
+          },
+          {
+            "name_cn": "面部与五官",
+            "items": [
+              {
+                "name_cn": "双眼皮显隐性",
+                "name_en": "Double Eyelid Dominance",
+                "description": "挑战传统的单基因遗传模型，探究多基因协同",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_double_eyelid_dominance"
+              },
+              {
+                "name_cn": "酒窝/梨涡形成",
+                "name_en": "Dimples/Plum Dimples Formation",
+                "description": "面部肌肉变异与皮肤凹陷的遗传机制",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_dimples_plum_dimples_formation"
+              },
+              {
+                "name_cn": "耳廓畸形/附耳倾向",
+                "name_en": "Auricle Deformity/Persistent Stapedial Artery Tendency",
+                "description": "探究耳部多余组织的胚胎发育残留遗传倾向",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_auricle_deformity_persistent_stapedial_artery_tendency"
+              }
+            ],
+            "trait_id": "face_features"
+          },
+          {
+            "name_cn": "手部特征与骨骼",
+            "items": [
+              {
+                "name_cn": "断掌/掌纹特征",
+                "name_en": "Simian Line/Palm Print Characteristics",
+                "description": "探究掌纹分叉与遗传综合征的潜在关联",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_simian_line_palm_print_characteristics"
+              },
+              {
+                "name_cn": "多指/趾倾向性",
+                "name_en": "Polydactyly Tendency",
+                "description": "探究肢体发育过程中基因突变的遗传传递",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_polydactyly_tendency"
+              },
+              {
+                "name_cn": "脊柱侧弯遗传倾向",
+                "name_en": "Scoliosis Genetic Predisposition",
+                "description": "探究结缔组织异常导致的脊柱变形风险",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_scoliosis_genetic_predisposition"
+              },
+              {
+                "name_cn": "指关节灵活性",
+                "name_en": "Finger Joint Flexibility",
+                "description": "能否向后弯曲（超伸）的结缔组织遗传性",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_finger_joint_flexibility"
+              }
+            ],
+            "trait_id": "hand_skeletal"
+          },
+          {
+            "name_cn": "生长发育与体态",
+            "items": [
+              {
+                "name_cn": "身高突增期预测",
+                "name_en": "Growth Spurt Prediction",
+                "description": "基于骨龄与生长激素受体的青春期发育模型",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_growth_spurt_prediction"
+              }
+            ],
+            "trait_id": "growth_posture"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "奇特感官与生理反应",
+        "name_en": "Unique Senses and Physiological Responses",
+        "trait_count": 10,
+        "traits": [
+          {
+            "name_cn": "视觉与光感",
+            "items": [
+              {
+                "name_cn": "见光喷嚏",
+                "name_en": "Photic Sneeze Reflex",
+                "description": "ACHOO 综合征的跨种族分布",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_photic_sneeze_reflex"
+              }
+            ],
+            "trait_id": "vision_light"
+          },
+          {
+            "name_cn": "听觉与平衡",
+            "items": [
+              {
+                "name_cn": "恐高症",
+                "name_en": "Acrophobia",
+                "description": "大脑视觉处理与前庭系统的遗传协同",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_acrophobia"
+              },
+              {
+                "name_cn": "恐音症",
+                "name_en": "Misophonia",
+                "description": "对特定声音如咀嚼声产生愤怒的遗传基础",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_misophonia"
+              },
+              {
+                "name_cn": "晕动症严重程度",
+                "name_en": "Motion Sickness Severity",
+                "description": "平衡觉基因差异",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_motion_sickness_severity"
+              }
+            ],
+            "trait_id": "hearing_balance"
+          },
+          {
+            "name_cn": "痛觉与触觉",
+            "items": [
+              {
+                "name_cn": "伤心乳头综合征",
+                "name_en": "Sad Nipple Syndrome",
+                "description": "触碰乳头产生抑郁感的神经机制",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_sad_nipple_syndrome"
+              },
+              {
+                "name_cn": "痛感缺失/极度敏感",
+                "name_en": "Pain Insensitivity/Extreme Sensitivity",
+                "description": "探究 SCN9A 等基因对痛阈的影响",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_pain_insensitivity_extreme_sensitivity"
+              },
+              {
+                "name_cn": "皮肤划痕症",
+                "name_en": "Dermatographism",
+                "description": "物理性荨麻疹的遗传免疫背景",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_dermatographism"
+              },
+              {
+                "name_cn": "冷敏感性",
+                "name_en": "Cold Sensitivity",
+                "description": "寒冷诱发的皮肤疼痛",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_cold_sensitivity"
+              }
+            ],
+            "trait_id": "pain_touch"
+          },
+          {
+            "name_cn": "特殊感知",
+            "items": [
+              {
+                "name_cn": "联觉/通感",
+                "name_en": "Synesthesia",
+                "description": "看到数字有颜色，或听到声音有形状",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_synesthesia"
+              },
+              {
+                "name_cn": "对电磁场敏感度",
+                "name_en": "Electromagnetic Field Sensitivity",
+                "description": "探索性研究",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_electromagnetic_field_sensitivity"
+              }
+            ],
+            "trait_id": "special_perception"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "左右利手与行为习惯",
+        "name_en": "Handedness and Behavioral Habits",
+        "trait_count": 10,
+        "traits": [
+          {
+            "name_cn": "肢体偏好与运动",
+            "items": [
+              {
+                "name_cn": "左撇子",
+                "name_en": "Left-Handedness",
+                "description": "大脑偏侧化的遗传决定因素",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_left_handedness"
+              },
+              {
+                "name_cn": "卷舌能力",
+                "name_en": "Tongue Rolling",
+                "description": "经典遗传学教案的基因重构",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_tongue_rolling"
+              },
+              {
+                "name_cn": "莲花舌/折叠舌",
+                "name_en": "Cloverleaf Tongue",
+                "description": "探究舌肌形态的遗传控制",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_cloverleaf_tongue"
+              },
+              {
+                "name_cn": "动耳神功",
+                "name_en": "Ear Wiggling",
+                "description": "残余肌肉控制力的遗传保留",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_ear_wiggling"
+              },
+              {
+                "name_cn": "手指交叉偏好",
+                "name_en": "Finger Crossing Preference",
+                "description": "左手在上还是右手在上的神经习惯",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_finger_crossing_preference"
+              },
+              {
+                "name_cn": "习惯性抖腿",
+                "name_en": "Habitual Leg Shaking",
+                "description": "多巴胺受体与不安腿倾向",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_habitual_leg_shaking"
+              },
+              {
+                "name_cn": "手速/点击反应频率",
+                "name_en": "Hand Speed/Click Frequency",
+                "description": "探究神经传导速度与肌肉疲劳度",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_hand_speed_click_frequency"
+              }
+            ],
+            "trait_id": "limb_preference"
+          },
+          {
+            "name_cn": "认知与空间",
+            "items": [
+              {
+                "name_cn": "空间迷路倾向",
+                "name_en": "Spatial Disorientation",
+                "description": "路痴基因探索",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_spatial_disorientation"
+              },
+              {
+                "name_cn": "阅读障碍遗传风险",
+                "name_en": "Dyslexia Genetic Risk",
+                "description": "探究 DCDC2 等基因与语言处理的关系",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_dyslexia_genetic_risk"
+              }
+            ],
+            "trait_id": "cognition_space"
+          },
+          {
+            "name_cn": "心理与行为",
+            "items": [
+              {
+                "name_cn": "咬指甲癖好",
+                "name_en": "Nail Biting Habit",
+                "description": "冲动控制与遗传",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_nail_biting_habit"
+              }
+            ],
+            "trait_id": "psychology_behavior"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "极端饮食与气味偏好",
+        "name_en": "Extreme Dietary and Olfactory Preferences",
+        "trait_count": 10,
+        "traits": [
+          {
+            "name_cn": "味觉厌恶与喜好",
+            "items": [
+              {
+                "name_cn": "榴莲喜好",
+                "name_en": "Durian Preference",
+                "description": "对硫化物气味的奖赏反应",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_durian_preference"
+              },
+              {
+                "name_cn": "香菜厌恶",
+                "name_en": "Cilantro Aversion",
+                "description": "OR6A2 基因的变异研究",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_cilantro_aversion"
+              },
+              {
+                "name_cn": "对臭豆腐/纳豆的接受度",
+                "name_en": "Stinky Tofu/Natto Acceptance",
+                "description": "探究发酵食品气味耐受的遗传基础",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_stinky_tofu_natto_acceptance"
+              },
+              {
+                "name_cn": "味觉地图差异",
+                "name_en": "Taste Map Variation",
+                "description": "超级味觉者研究",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_taste_map_variation"
+              }
+            ],
+            "trait_id": "taste_preference"
+          },
+          {
+            "name_cn": "代谢与感知",
+            "items": [
+              {
+                "name_cn": "吃完芦笋后的尿液气味感知",
+                "name_en": "Asparagus Urine Odor Perception",
+                "description": "ASPG 基因",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_asparagus_urine_odor_perception"
+              },
+              {
+                "name_cn": "酒精代谢后的“宿醉”严重度",
+                "name_en": "Alcohol Hangover Severity",
+                "description": "探究乙醇脱氢酶与乙醛脱氢酶活性",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_alcohol_hangover_severity"
+              },
+              {
+                "name_cn": "嗜甜症/嗜盐症",
+                "name_en": "Sweet/Salt Craving",
+                "description": "探究味觉受体 T1R 系列基因变异",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_sweet_salt_craving"
+              },
+              {
+                "name_cn": "薄荷冷感强度",
+                "name_en": "Mint Cooling Intensity",
+                "description": "探究 TRPM8 离子通道的敏感度",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_mint_cooling_intensity"
+              },
+              {
+                "name_cn": "对特定香水成分的嗅盲",
+                "name_en": "Specific Anosmia to Perfume",
+                "description": "探究嗅觉受体对特定酯类/醛类的不敏感性",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_specific_anosmia_to_perfume"
+              }
+            ],
+            "trait_id": "metabolism_perception"
+          },
+          {
+            "name_cn": "未来与进化",
+            "items": [
+              {
+                "name_cn": "对昆虫蛋白的潜在接受度",
+                "name_en": "Insect Protein Acceptance",
+                "description": "进化心理学角度",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_insect_protein_acceptance"
+              }
+            ],
+            "trait_id": "future_evolution"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "族群、进化与未来",
+        "name_en": "Ethnicity, Evolution and Future",
+        "trait_count": 5,
+        "traits": [
+          {
+            "name_cn": "族群特征与长寿",
+            "items": [
+              {
+                "name_cn": "汉族人群特有变异位点筛选",
+                "name_en": "Han Chinese Specific Variants",
+                "description": "筛选具有群体特异性的 SNP 位点",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_han_chinese_specific_variants"
+              },
+              {
+                "name_cn": "长寿老人的共性基因图谱",
+                "name_en": "Genetic Map of Longevity",
+                "description": "探究百岁老人的共性长寿等位基因",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_genetic_map_of_longevity"
+              }
+            ],
+            "trait_id": "ethnic_longevity"
+          },
+          {
+            "name_cn": "环境适应与进化",
+            "items": [
+              {
+                "name_cn": "抗寒基因与棕色脂肪活性",
+                "name_en": "Cold Resistance and Brown Fat",
+                "description": "探究 UCP1 基因与产热机制",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_cold_resistance_and_brown_fat"
+              },
+              {
+                "name_cn": "低氧耐受",
+                "name_en": "Hypoxia Tolerance",
+                "description": "高原适应性研究",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_hypoxia_tolerance"
+              },
+              {
+                "name_cn": "未来性状预测",
+                "name_en": "Future Trait Prediction",
+                "description": "如数字化时代的视力演化",
+                "level": "",
+                "analysis": "",
+                "trait_id": "research_future_trait_prediction"
+              }
+            ],
+            "trait_id": "environment_adaptation"
+          }
+        ]
+      }
+    ]
+  }
+}

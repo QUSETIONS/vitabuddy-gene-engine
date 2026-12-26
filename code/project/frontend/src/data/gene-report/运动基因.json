@@ -1,0 +1,527 @@
+{
+  "sports_nutrition_profile": {
+    "name_cn": "运动基因",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "基础代谢与能量偏好",
+        "name_en": "Metabolism & Energy",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "total_calorie_intake",
+            "name_cn": "总热量摄入倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "carb_intake_preference",
+            "name_cn": "碳水化合物摄入倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "saturated_fat_sensitivity",
+            "name_cn": "饱和脂肪敏感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "carb_sensitivity",
+            "name_cn": "碳水化合物敏感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "caffeine_sensitivity",
+            "name_cn": "咖啡因敏感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "protein_intake_preference",
+            "name_cn": "蛋白质摄入倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fiber_intake_preference",
+            "name_cn": "膳食纤维摄入偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "snack_craving",
+            "name_cn": "零食/间食渴求度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sugar_metabolism_rate",
+            "name_cn": "糖分代谢速率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lipolysis_rate",
+            "name_cn": "脂质动员速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hunger_onset_speed",
+            "name_cn": "饥饿感产生速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "satiety_sensitivity",
+            "name_cn": "进食饱腹感灵敏度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bmr_level",
+            "name_cn": "基础代谢率 (BMR) 高低",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "resting_energy_expenditure",
+            "name_cn": "静息能量消耗",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "omega_conversion",
+            "name_cn": "欧米伽脂肪酸转化效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vitamin_d_impact",
+            "name_cn": "维生素 D 对运动表现的影响",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "iron_storage_depletion",
+            "name_cn": "铁储备消耗速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "water_loss_rate",
+            "name_cn": "水分流失速率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "electrolyte_balance",
+            "name_cn": "电解质平衡调节",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "alcohol_recovery_impact",
+            "name_cn": "酒精对运动恢复的干扰度",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "体质特征与潜力",
+        "name_en": "Physical Traits & Potential",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "power_potential",
+            "name_cn": "爆发力潜力 (ACTN3 \"速度基因\")",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "endurance_potential",
+            "name_cn": "耐力表现倾向 (ACE 基因)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "muscle_strength_baseline",
+            "name_cn": "肌肉力量基准",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vo2max_genetics",
+            "name_cn": "最大摄氧量 (VO2max) 遗传基础",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hypertrophy_potential",
+            "name_cn": "肌肉增长潜力 (肌肥大倾向)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "slow_twitch_ratio",
+            "name_cn": "慢肌纤维比例",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fast_twitch_ratio",
+            "name_cn": "快肌纤维比例",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "core_stability_potential",
+            "name_cn": "核心稳定性潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "joint_flexibility",
+            "name_cn": "关节灵活性/柔韧性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "grip_strength_potential",
+            "name_cn": "握力强度潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vertical_jump_potential",
+            "name_cn": "垂直纵跳能力倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "motor_coordination",
+            "name_cn": "动作协调性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "reaction_speed",
+            "name_cn": "反应速度 (神经传导速率)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vital_capacity_potential",
+            "name_cn": "肺活量潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bone_density_genetics",
+            "name_cn": "骨密度遗传强度",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "体重管理与运动交互",
+        "name_en": "Weight Management",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "exercise_weight_impact",
+            "name_cn": "运动对体重的影响 (减脂效率)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "diet_weight_impact",
+            "name_cn": "饮食对体重的影响",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "weight_stability",
+            "name_cn": "长期体重稳定性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "visceral_fat_risk",
+            "name_cn": "内脏脂肪蓄积风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "post_exercise_appetite",
+            "name_cn": "运动后食欲补偿效应",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "weight_regain_risk",
+            "name_cn": "减重后的反弹风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fat_oxidation_rate",
+            "name_cn": "脂肪氧化率 (Fat Oxidation)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "leptin_sensitivity",
+            "name_cn": "瘦素受体敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "energy_storage_tendency",
+            "name_cn": "能量存储倾向 (易胖/易瘦体质)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "intermittent_fasting_effect",
+            "name_cn": "间歇性禁食对代谢的改善效果",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "锻炼生理反应",
+        "name_en": "Exercise Physiology",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "heart_rate_recovery",
+            "name_cn": "运动后心率改善效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vo2max_trainability",
+            "name_cn": "最大摄氧量提升空间",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_motivation",
+            "name_cn": "运动积极性 (多巴胺驱动)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "muscle_endurance_potential",
+            "name_cn": "肌肉耐劳度提升潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "body_temp_rise",
+            "name_cn": "运动时体温升高速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lactate_clearance",
+            "name_cn": "乳酸清除速率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "post_exercise_inflammation",
+            "name_cn": "运动后炎症反应程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_oxidative_stress",
+            "name_cn": "运动诱发性氧化应激",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_sleep_quality",
+            "name_cn": "运动对优质睡眠的提升作用",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cortisol_recovery",
+            "name_cn": "训练后皮质醇恢复速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "post_exercise_glucose",
+            "name_cn": "运动后血糖平稳能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "blood_pressure_response",
+            "name_cn": "运动后的血压调节反应",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "doms_sensitivity",
+            "name_cn": "肌肉酸痛受体敏感度 (DOMS风险)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "endothelial_function",
+            "name_cn": "血管内皮功能扩张能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sweat_regulation",
+            "name_cn": "汗腺分泌调节",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_anxiety_relief",
+            "name_cn": "运动对焦虑的缓解效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "genetic_hypertrophy_gain",
+            "name_cn": "运动诱发性肌肉肥大的遗传增益",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "insulin_sensitivity_response",
+            "name_cn": "胰岛素敏感性对运动的响应",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "endurance_remolding",
+            "name_cn": "骨骼肌对耐力训练的重塑能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "training_load_tolerance",
+            "name_cn": "训练负荷承受能力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "运动保护与损伤风险",
+        "name_en": "Sports Injury & Recovery",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "acl_injury_risk",
+            "name_cn": "膝盖前交叉韧带 (ACL) 受伤风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "achilles_injury_risk",
+            "name_cn": "跟腱受伤风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fracture_susceptibility",
+            "name_cn": "骨折易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "disc_degeneration_risk",
+            "name_cn": "椎间盘退变风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "shoulder_impingement_risk",
+            "name_cn": "肩袖损伤倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cartilage_wear_rate",
+            "name_cn": "软骨磨损速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "eimd_risk",
+            "name_cn": "运动诱发性肌肉损伤 (EIMD)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ankle_sprain_risk",
+            "name_cn": "踝关节扭伤风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bone_stress_risk",
+            "name_cn": "骨应力性损伤风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "inflammatory_markers",
+            "name_cn": "炎症因子 (IL-6, TNF) 调节水平",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ligament_elasticity",
+            "name_cn": "韧带弹性基准",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "collagen_synthesis",
+            "name_cn": "胶原蛋白合成速率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "joint_capsule_stability",
+            "name_cn": "关节囊稳定性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "overtraining_syndrome",
+            "name_cn": "运动性疲劳综合征倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "post_exercise_hemoglobin",
+            "name_cn": "运动后血红蛋白下降风险",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,796 @@
+{
+  "lab_categories": {
+    "name_cn": "体检分析助手",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "血脂基础与高级",
+        "name_en": "Lipid Profile & Advanced",
+        "trait_count": 15,
+        "traits": [
+          {
+            "name_cn": "血脂指标",
+            "items": [
+              {
+                "index_id": 1,
+                "name_cn": "血清甘油三酯",
+                "name_en": "Triglycerides (TG)",
+                "abbreviation": "TG",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 2,
+                "name_cn": "血清总胆固醇",
+                "name_en": "Total Cholesterol (TC)",
+                "abbreviation": "TC",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 3,
+                "name_cn": "高密度脂蛋白胆固醇",
+                "name_en": "High-Density Lipoprotein Cholesterol (HDL-C)",
+                "abbreviation": "HDL-C",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 4,
+                "name_cn": "低密度脂蛋白胆固醇",
+                "name_en": "Low-Density Lipoprotein Cholesterol (LDL-C)",
+                "abbreviation": "LDL-C",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 5,
+                "name_cn": "载脂蛋白 A1",
+                "name_en": "Apolipoprotein A1 (ApoA1)",
+                "abbreviation": "ApoA1",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 6,
+                "name_cn": "载脂蛋白 B",
+                "name_en": "Apolipoprotein B (ApoB)",
+                "abbreviation": "ApoB",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 7,
+                "name_cn": "脂蛋白(a)",
+                "name_en": "Lipoprotein(a) [Lp(a)]",
+                "abbreviation": "Lp(a)",
+                "level": "",
+                "analysis": "",
+                "unit": "mg/dL"
+              },
+              {
+                "index_id": 8,
+                "name_cn": "极低密度脂蛋白",
+                "name_en": "Very Low-Density Lipoprotein (VLDL)",
+                "abbreviation": "VLDL",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 9,
+                "name_cn": "游离脂肪酸",
+                "name_en": "Non-Esterified Fatty Acids (NEFA)",
+                "abbreviation": "NEFA",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 10,
+                "name_cn": "磷脂水平",
+                "name_en": "Phospholipids",
+                "abbreviation": "PL",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 11,
+                "name_cn": "胆固醇酯",
+                "name_en": "Cholesteryl Esters",
+                "abbreviation": "CE",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 12,
+                "name_cn": "非高密度脂蛋白胆固醇",
+                "name_en": "Non-High-Density Lipoprotein Cholesterol (Non-HDL-C)",
+                "abbreviation": "Non-HDL-C",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 13,
+                "name_cn": "ApoB/ApoA1 比值",
+                "name_en": "ApoB/ApoA1 Ratio",
+                "abbreviation": "ApoB/A1",
+                "level": "",
+                "analysis": "",
+                "unit": ""
+              },
+              {
+                "index_id": 14,
+                "name_cn": "氧化低密度脂蛋白",
+                "name_en": "Oxidized Low-Density Lipoprotein (ox-LDL)",
+                "abbreviation": "ox-LDL",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 15,
+                "name_cn": "同型半胱氨酸",
+                "name_en": "Homocysteine (Hcy)",
+                "abbreviation": "Hcy",
+                "level": "",
+                "analysis": "",
+                "unit": "μmol/L"
+              }
+            ],
+            "trait_id": "lipid_indicators"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "血常规与细胞学",
+        "name_en": "Hematology & Cytology",
+        "trait_count": 25,
+        "traits": [
+          {
+            "name_cn": "红细胞与贫血相关",
+            "items": [
+              {
+                "index_id": 16,
+                "name_cn": "红细胞计数",
+                "name_en": "Red Blood Cell Count (RBC)",
+                "abbreviation": "RBC",
+                "level": "",
+                "analysis": "",
+                "unit": "×10^12/L"
+              },
+              {
+                "index_id": 17,
+                "name_cn": "血红蛋白浓度",
+                "name_en": "Hemoglobin Concentration (HGB)",
+                "abbreviation": "HGB",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 18,
+                "name_cn": "红细胞压积",
+                "name_en": "Hematocrit (HCT)",
+                "abbreviation": "HCT",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              },
+              {
+                "index_id": 19,
+                "name_cn": "平均红细胞体积",
+                "name_en": "Mean Corpuscular Volume (MCV)",
+                "abbreviation": "MCV",
+                "level": "",
+                "analysis": "",
+                "unit": "fL"
+              },
+              {
+                "index_id": 20,
+                "name_cn": "平均红细胞血红蛋白量",
+                "name_en": "Mean Corpuscular Hemoglobin (MCH)",
+                "abbreviation": "MCH",
+                "level": "",
+                "analysis": "",
+                "unit": "pg"
+              },
+              {
+                "index_id": 21,
+                "name_cn": "平均红细胞血红蛋白浓度",
+                "name_en": "Mean Corpuscular Hemoglobin Concentration (MCHC)",
+                "abbreviation": "MCHC",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 22,
+                "name_cn": "红细胞体积分布宽度",
+                "name_en": "Red Cell Distribution Width (RDW)",
+                "abbreviation": "RDW",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              }
+            ],
+            "trait_id": "红细胞与贫血相关"
+          },
+          {
+            "name_cn": "白细胞与免疫相关",
+            "items": [
+              {
+                "index_id": 23,
+                "name_cn": "白细胞计数",
+                "name_en": "White Blood Cell Count (WBC)",
+                "abbreviation": "WBC",
+                "level": "",
+                "analysis": "",
+                "unit": "×10^9/L"
+              },
+              {
+                "index_id": 24,
+                "name_cn": "中性粒细胞百分比",
+                "name_en": "Neutrophil Percentage (NEUT%)",
+                "abbreviation": "NEUT%",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              },
+              {
+                "index_id": 25,
+                "name_cn": "淋巴细胞百分比",
+                "name_en": "Lymphocyte Percentage (LYMPH%)",
+                "abbreviation": "LYMPH%",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              },
+              {
+                "index_id": 26,
+                "name_cn": "单核细胞百分比",
+                "name_en": "Monocyte Percentage (MONO%)",
+                "abbreviation": "MONO%",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              },
+              {
+                "index_id": 27,
+                "name_cn": "嗜酸性粒细胞百分比",
+                "name_en": "Eosinophil Percentage (EO%)",
+                "abbreviation": "EO%",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              },
+              {
+                "index_id": 28,
+                "name_cn": "嗜碱性粒细胞百分比",
+                "name_en": "Basophil Percentage (BASO%)",
+                "abbreviation": "BASO%",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              },
+              {
+                "index_id": 29,
+                "name_cn": "中性粒细胞绝对值",
+                "name_en": "Neutrophil Absolute Count (NEUT#)",
+                "abbreviation": "NEUT#",
+                "level": "",
+                "analysis": "",
+                "unit": "×10^9/L"
+              },
+              {
+                "index_id": 30,
+                "name_cn": "淋巴细胞绝对值",
+                "name_en": "Lymphocyte Absolute Count (LYMPH#)",
+                "abbreviation": "LYMPH#",
+                "level": "",
+                "analysis": "",
+                "unit": "×10^9/L"
+              },
+              {
+                "index_id": 31,
+                "name_cn": "单核细胞绝对值",
+                "name_en": "Monocyte Absolute Count (MONO#)",
+                "abbreviation": "MONO#",
+                "level": "",
+                "analysis": "",
+                "unit": "×10^9/L"
+              },
+              {
+                "index_id": 32,
+                "name_cn": "嗜酸性粒细胞绝对值",
+                "name_en": "Eosinophil Absolute Count (EO#)",
+                "abbreviation": "EO#",
+                "level": "",
+                "analysis": "",
+                "unit": "×10^9/L"
+              },
+              {
+                "index_id": 33,
+                "name_cn": "嗜碱性粒细胞绝对值",
+                "name_en": "Basophil Absolute Count (BASO#)",
+                "abbreviation": "BASO#",
+                "level": "",
+                "analysis": "",
+                "unit": "×10^9/L"
+              },
+              {
+                "index_id": 34,
+                "name_cn": "未成熟粒细胞",
+                "name_en": "Immature Granulocytes",
+                "abbreviation": "IG",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              }
+            ],
+            "trait_id": "白细胞与免疫相关"
+          },
+          {
+            "name_cn": "血小板相关",
+            "items": [
+              {
+                "index_id": 35,
+                "name_cn": "血小板计数",
+                "name_en": "Platelet Count (PLT)",
+                "abbreviation": "PLT",
+                "level": "",
+                "analysis": "",
+                "unit": "×10^9/L"
+              },
+              {
+                "index_id": 36,
+                "name_cn": "平均血小板体积",
+                "name_en": "Mean Platelet Volume (MPV)",
+                "abbreviation": "MPV",
+                "level": "",
+                "analysis": "",
+                "unit": "fL"
+              },
+              {
+                "index_id": 37,
+                "name_cn": "血小板压积",
+                "name_en": "Plateletcrit (PCT)",
+                "abbreviation": "PCT",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              },
+              {
+                "index_id": 38,
+                "name_cn": "血小板分布宽度",
+                "name_en": "Platelet Distribution Width (PDW)",
+                "abbreviation": "PDW",
+                "level": "",
+                "analysis": "",
+                "unit": "fL"
+              }
+            ],
+            "trait_id": "血小板相关"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "血糖与代谢",
+        "name_en": "Glucose & Metabolism",
+        "trait_count": 5,
+        "traits": [
+          {
+            "name_cn": "糖代谢指标",
+            "items": [
+              {
+                "index_id": 39,
+                "name_cn": "空腹血糖",
+                "name_en": "Fasting Plasma Glucose (FPG)",
+                "abbreviation": "GLU",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 40,
+                "name_cn": "糖化血红蛋白",
+                "name_en": "Glycated Hemoglobin (HbA1c)",
+                "abbreviation": "HbA1c",
+                "level": "",
+                "analysis": "",
+                "unit": "%"
+              },
+              {
+                "index_id": 41,
+                "name_cn": "胰岛素",
+                "name_en": "Insulin",
+                "abbreviation": "INS",
+                "level": "",
+                "analysis": "",
+                "unit": "mIU/L"
+              },
+              {
+                "index_id": 42,
+                "name_cn": "C-反应蛋白",
+                "name_en": "C-Reactive Protein (CRP)",
+                "abbreviation": "CRP",
+                "level": "",
+                "analysis": "",
+                "unit": "mg/L"
+              },
+              {
+                "index_id": 43,
+                "name_cn": "尿酸",
+                "name_en": "Uric Acid",
+                "abbreviation": "UA",
+                "level": "",
+                "analysis": "",
+                "unit": "μmol/L"
+              }
+            ],
+            "trait_id": "糖代谢指标"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "肝肾功能与电解质",
+        "name_en": "Liver & Renal Function & Electrolytes",
+        "trait_count": 12,
+        "traits": [
+          {
+            "name_cn": "肝功能指标",
+            "items": [
+              {
+                "index_id": 44,
+                "name_cn": "谷丙转氨酶",
+                "name_en": "Alanine Aminotransferase (ALT)",
+                "abbreviation": "ALT",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 45,
+                "name_cn": "谷草转氨酶",
+                "name_en": "Aspartate Aminotransferase (AST)",
+                "abbreviation": "AST",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 46,
+                "name_cn": "碱性磷酸酶",
+                "name_en": "Alkaline Phosphatase (ALP)",
+                "abbreviation": "ALP",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 47,
+                "name_cn": "γ-谷氨酰转移酶",
+                "name_en": "Gamma-Glutamyl Transferase (GGT)",
+                "abbreviation": "GGT",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 48,
+                "name_cn": "总胆红素",
+                "name_en": "Total Bilirubin (TBIL)",
+                "abbreviation": "TBIL",
+                "level": "",
+                "analysis": "",
+                "unit": "μmol/L"
+              },
+              {
+                "index_id": 49,
+                "name_cn": "直接胆红素",
+                "name_en": "Direct Bilirubin (DBIL)",
+                "abbreviation": "DBIL",
+                "level": "",
+                "analysis": "",
+                "unit": "μmol/L"
+              },
+              {
+                "index_id": 50,
+                "name_cn": "间接胆红素",
+                "name_en": "Indirect Bilirubin (IBIL)",
+                "abbreviation": "IBIL",
+                "level": "",
+                "analysis": "",
+                "unit": "μmol/L"
+              },
+              {
+                "index_id": 51,
+                "name_cn": "总蛋白",
+                "name_en": "Total Protein (TP)",
+                "abbreviation": "TP",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 52,
+                "name_cn": "白蛋白",
+                "name_en": "Albumin (ALB)",
+                "abbreviation": "ALB",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 53,
+                "name_cn": "球蛋白",
+                "name_en": "Globulin (GLB)",
+                "abbreviation": "GLB",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 54,
+                "name_cn": "白球比",
+                "name_en": "Albumin/Globulin Ratio (A/G)",
+                "abbreviation": "A/G",
+                "level": "",
+                "analysis": "",
+                "unit": ""
+              }
+            ],
+            "trait_id": "liver_function"
+          },
+          {
+            "name_cn": "肾功能与电解质",
+            "items": [
+              {
+                "index_id": 55,
+                "name_cn": "肌酐",
+                "name_en": "Creatinine (CRE)",
+                "abbreviation": "CRE",
+                "level": "",
+                "analysis": "",
+                "unit": "μmol/L"
+              },
+              {
+                "index_id": 56,
+                "name_cn": "尿素氮",
+                "name_en": "Blood Urea Nitrogen (BUN)",
+                "abbreviation": "BUN",
+                "level": "",
+                "analysis": "",
+                "unit": "mmol/L"
+              },
+              {
+                "index_id": 57,
+                "name_cn": "估算肾小球滤过率",
+                "name_en": "Estimated Glomerular Filtration Rate (eGFR)",
+                "abbreviation": "eGFR",
+                "level": "",
+                "analysis": "",
+                "unit": "mL/min/1.73m²"
+              }
+            ],
+            "trait_id": "肾功能与电解质"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "心肌与酶学",
+        "name_en": "Cardiac & Enzymology",
+        "trait_count": 8,
+        "traits": [
+          {
+            "name_cn": "心肌损伤标志物",
+            "items": [
+              {
+                "index_id": 58,
+                "name_cn": "肌酸激酶",
+                "name_en": "Creatine Kinase (CK)",
+                "abbreviation": "CK",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 59,
+                "name_cn": "肌酸激酶同工酶",
+                "name_en": "Creatine Kinase-MB (CK-MB)",
+                "abbreviation": "CK-MB",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 60,
+                "name_cn": "肌红蛋白",
+                "name_en": "Myoglobin (MYO)",
+                "abbreviation": "MYO",
+                "level": "",
+                "analysis": "",
+                "unit": "ng/mL"
+              },
+              {
+                "index_id": 61,
+                "name_cn": "心肌肌钙蛋白 I",
+                "name_en": "Cardiac Troponin I (cTnI)",
+                "abbreviation": "cTnI",
+                "level": "",
+                "analysis": "",
+                "unit": "ng/mL"
+              }
+            ],
+            "trait_id": "心肌损伤标志物"
+          },
+          {
+            "name_cn": "其他酶学指标",
+            "items": [
+              {
+                "index_id": 62,
+                "name_cn": "乳酸脱氢酶",
+                "name_en": "Lactate Dehydrogenase (LDH)",
+                "abbreviation": "LDH",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 63,
+                "name_cn": "淀粉酶",
+                "name_en": "Amylase",
+                "abbreviation": "AMY",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 64,
+                "name_cn": "脂肪酶",
+                "name_en": "Lipase",
+                "abbreviation": "LPS",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              },
+              {
+                "index_id": 65,
+                "name_cn": "胆碱酯酶",
+                "name_en": "Cholinesterase (CHE)",
+                "abbreviation": "CHE",
+                "level": "",
+                "analysis": "",
+                "unit": "U/L"
+              }
+            ],
+            "trait_id": "其他酶学指标"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name_cn": "炎症与免疫",
+        "name_en": "Inflammation & Immunity",
+        "trait_count": 10,
+        "traits": [
+          {
+            "name_cn": "炎症指标",
+            "items": [
+              {
+                "index_id": 66,
+                "name_cn": "超敏C反应蛋白",
+                "name_en": "High-Sensitivity C-Reactive Protein (hs-CRP)",
+                "abbreviation": "hs-CRP",
+                "level": "",
+                "analysis": "",
+                "unit": "mg/L"
+              },
+              {
+                "index_id": 67,
+                "name_cn": "血沉",
+                "name_en": "Erythrocyte Sedimentation Rate (ESR)",
+                "abbreviation": "ESR",
+                "level": "",
+                "analysis": "",
+                "unit": "mm/h"
+              },
+              {
+                "index_id": 68,
+                "name_cn": "抗链球菌溶血素 O",
+                "name_en": "Anti-Streptolysin O (ASO)",
+                "abbreviation": "ASO",
+                "level": "",
+                "analysis": "",
+                "unit": "IU/mL"
+              },
+              {
+                "index_id": 69,
+                "name_cn": "类风湿因子",
+                "name_en": "Rheumatoid Factor (RF)",
+                "abbreviation": "RF",
+                "level": "",
+                "analysis": "",
+                "unit": "IU/mL"
+              },
+              {
+                "index_id": 70,
+                "name_cn": "免疫球蛋白",
+                "name_en": "Immunoglobulins (IgA, IgG, IgM)",
+                "abbreviation": "Ig",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              }
+            ],
+            "trait_id": "炎症指标"
+          },
+          {
+            "name_cn": "补体与细胞因子",
+            "items": [
+              {
+                "index_id": 71,
+                "name_cn": "补体 C3",
+                "name_en": "Complement C3",
+                "abbreviation": "C3",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 72,
+                "name_cn": "补体 C4",
+                "name_en": "Complement C4",
+                "abbreviation": "C4",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 73,
+                "name_cn": "铁蛋白",
+                "name_en": "Ferritin",
+                "abbreviation": "Fer",
+                "level": "",
+                "analysis": "",
+                "unit": "ng/mL"
+              },
+              {
+                "index_id": 74,
+                "name_cn": "转铁蛋白",
+                "name_en": "Transferrin",
+                "abbreviation": "TRF",
+                "level": "",
+                "analysis": "",
+                "unit": "g/L"
+              },
+              {
+                "index_id": 75,
+                "name_cn": "总铁结合力",
+                "name_en": "Total Iron Binding Capacity (TIBC)",
+                "abbreviation": "TIBC",
+                "level": "",
+                "analysis": "",
+                "unit": "μmol/L"
+              }
+            ],
+            "trait_id": "补体与细胞因子"
+          }
+        ]
+      }
+    ]
+  }
+}

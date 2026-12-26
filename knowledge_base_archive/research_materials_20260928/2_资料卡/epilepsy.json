@@ -1,0 +1,968 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "epilepsy",
+ "name_cn": "癫痫",
+ "group": "neuro_psychiatric",
+ "outcome_candidate": "癫痫（ICD-10 G40–G41）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "SCN1A",
+   "SCN1B",
+   "KCNQ2",
+   "CDKL5",
+   "STXBP1",
+   "GABRG2",
+   "DEPDC5",
+   "TSC1",
+   "TSC2"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": false,
+  "has_age_specific_incidence": false,
+  "measure_type_found": [
+   "prevalence"
+  ],
+  "china_records": [
+   {
+    "measure_type": "prevalence",
+    "condition": "癫痫（全人群）",
+    "value": "7.0‰（约 0.7%）",
+    "year": "中国抗癫痫协会引用的国内最新流行病学资料",
+    "population": "全国，估计约 900 万患者（其中活动性癫痫约 600 万）",
+    "source": "中国抗癫痫协会（CAAE）公开资料；国内调查报告的患病率区间约 4‰–7‰",
+    "url": "https://caae.org.cn/partner/index/id/22",
+    "verified": false,
+    "verify_note": "该数值来自协会公开页面与综述性资料，尚未回到原始流行病学论文逐条核对；地区差异大"
+   }
+  ],
+  "verified_record_count": 0,
+  "gaps": [
+   "中国癫痫年龄别发病率未取得；国内调查多为患病率且以局部地区为主",
+   "首次发病年龄集中在儿童与青少年，但缺少全国分年龄发病率表"
+  ],
+  "note": "只有 measure_type=incidence 且已核实的记录才算合格基线；患病率不能填进发病率字段。",
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": true,
+  "only_proxy_traits_available": false,
+  "same_outcome_score_count": 7,
+  "with_east_asian_evaluation": 5,
+  "ontology_traits_matched": [
+   {
+    "id": "MONDO_0005027",
+    "label": "epilepsy"
+   }
+  ],
+  "top_candidates": [
+   {
+    "pgs_id": "PGS018991",
+    "pgs_name": "TPMI_345.1_Lassosum2",
+    "reported_trait": "Epilepsy",
+    "mapped_efo_label": "epilepsy",
+    "match_class": "core_outcome",
+    "match_rule": "\\bepilep",
+    "n_variants": "65",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "Lassosum2",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018991/ScoringFiles/PGS018991.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012894",
+      "n": "18476",
+      "cases": "123.0",
+      "controls": "18353.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "345.0, 345.1, 345.2, 345.3, 345.4, 345.5, 345.6, 345.7, 345.8, 345.91,G40.0, G40.1, G40.2, G40.3, G40.4, G40.5, G40.801, G40.802, G40.803, G40.804, G40.811, G40.812, G40.813, G40.814, G40.82, G40.89, G40.911, G40.919, G40.A, G40.A0, G40.A01, G40.A09, G40.A1, G40.A11, G40.A19, G40.B, G40.B0, G40.B01, G40.B09, G40.B1, G40.B11, G40.B19"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018992",
+    "pgs_name": "TPMI_345.1_LDpred2",
+    "reported_trait": "Epilepsy",
+    "mapped_efo_label": "epilepsy",
+    "match_class": "core_outcome",
+    "match_rule": "\\bepilep",
+    "n_variants": "300225",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "LDpred2",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018992/ScoringFiles/PGS018992.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012893",
+      "n": "18476",
+      "cases": "123.0",
+      "controls": "18353.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "345.0, 345.1, 345.2, 345.3, 345.4, 345.5, 345.6, 345.7, 345.8, 345.91,G40.0, G40.1, G40.2, G40.3, G40.4, G40.5, G40.801, G40.802, G40.803, G40.804, G40.811, G40.812, G40.813, G40.814, G40.82, G40.89, G40.911, G40.919, G40.A, G40.A0, G40.A01, G40.A09, G40.A1, G40.A11, G40.A19, G40.B, G40.B0, G40.B01, G40.B09, G40.B1, G40.B11, G40.B19"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018993",
+    "pgs_name": "TPMI_345.1_MegaPRS",
+    "reported_trait": "Epilepsy",
+    "mapped_efo_label": "epilepsy",
+    "match_class": "core_outcome",
+    "match_rule": "\\bepilep",
+    "n_variants": "16624",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "MegaPRS",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018993/ScoringFiles/PGS018993.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012895",
+      "n": "18476",
+      "cases": "123.0",
+      "controls": "18353.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "345.0, 345.1, 345.2, 345.3, 345.4, 345.5, 345.6, 345.7, 345.8, 345.91,G40.0, G40.1, G40.2, G40.3, G40.4, G40.5, G40.801, G40.802, G40.803, G40.804, G40.811, G40.812, G40.813, G40.814, G40.82, G40.89, G40.911, G40.919, G40.A, G40.A0, G40.A01, G40.A09, G40.A1, G40.A11, G40.A19, G40.B, G40.B0, G40.B01, G40.B09, G40.B1, G40.B11, G40.B19"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018994",
+    "pgs_name": "TPMI_345.1_PRS-CS",
+    "reported_trait": "Epilepsy",
+    "mapped_efo_label": "epilepsy",
+    "match_class": "core_outcome",
+    "match_rule": "\\bepilep",
+    "n_variants": "983823",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "PRS-CS",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018994/ScoringFiles/PGS018994.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012896",
+      "n": "18476",
+      "cases": "123.0",
+      "controls": "18353.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "345.0, 345.1, 345.2, 345.3, 345.4, 345.5, 345.6, 345.7, 345.8, 345.91,G40.0, G40.1, G40.2, G40.3, G40.4, G40.5, G40.801, G40.802, G40.803, G40.804, G40.811, G40.812, G40.813, G40.814, G40.82, G40.89, G40.911, G40.919, G40.A, G40.A0, G40.A01, G40.A09, G40.A1, G40.A11, G40.A19, G40.B, G40.B0, G40.B01, G40.B09, G40.B1, G40.B11, G40.B19"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018995",
+    "pgs_name": "TPMI_345.1_SBayesR",
+    "reported_trait": "Epilepsy",
+    "mapped_efo_label": "epilepsy",
+    "match_class": "core_outcome",
+    "match_rule": "\\bepilep",
+    "n_variants": "997881",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "SBayesR",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018995/ScoringFiles/PGS018995.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012897",
+      "n": "18476",
+      "cases": "123.0",
+      "controls": "18353.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "345.0, 345.1, 345.2, 345.3, 345.4, 345.5, 345.6, 345.7, 345.8, 345.91,G40.0, G40.1, G40.2, G40.3, G40.4, G40.5, G40.801, G40.802, G40.803, G40.804, G40.811, G40.812, G40.813, G40.814, G40.82, G40.89, G40.911, G40.919, G40.A, G40.A0, G40.A01, G40.A09, G40.A1, G40.A11, G40.A19, G40.B, G40.B0, G40.B01, G40.B09, G40.B1, G40.B11, G40.B19"
+     }
+    ]
+   }
+  ],
+  "east_asian_reported_performance": [
+   {
+    "pgs_id": "PGS018991",
+    "pgs_name": "TPMI_345.1_Lassosum2",
+    "reported_trait": "Epilepsy",
+    "n": "18476",
+    "cases": "123.0",
+    "controls": "18353.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.700836220480115",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018992",
+    "pgs_name": "TPMI_345.1_LDpred2",
+    "reported_trait": "Epilepsy",
+    "n": "18476",
+    "cases": "123.0",
+    "controls": "18353.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.700663899789981",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018993",
+    "pgs_name": "TPMI_345.1_MegaPRS",
+    "reported_trait": "Epilepsy",
+    "n": "18476",
+    "cases": "123.0",
+    "controls": "18353.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.701523288321751",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018994",
+    "pgs_name": "TPMI_345.1_PRS-CS",
+    "reported_trait": "Epilepsy",
+    "n": "18476",
+    "cases": "123.0",
+    "controls": "18353.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.700272302129113",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018995",
+    "pgs_name": "TPMI_345.1_SBayesR",
+    "reported_trait": "Epilepsy",
+    "n": "18476",
+    "cases": "123.0",
+    "controls": "18353.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.700600553109547",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   }
+  ],
+  "proxy_scores_if_no_same_outcome": [],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#epilepsy",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 131,
+  "clingen_hint_gene_hits": 10,
+  "curations": [
+   {
+    "gene": "DEPDC5",
+    "hgnc": "HGNC:18423",
+    "disease_label": "focal epilepsy",
+    "mondo": "MONDO:0005384",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_82a82c75-f9a5-4f51-a15c-6513c13df57c-2018-08-07T040000.000Z",
+    "classification_date": "2018-08-07T04:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "GABRG2",
+    "hgnc": "HGNC:4087",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP7",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_3a3176e9-ac0c-41fe-ae40-0750726c33d8-2020-01-21T170000.000Z",
+    "classification_date": "2020-01-21T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "KCNQ2",
+    "hgnc": "HGNC:6296",
+    "disease_label": "neonatal-onset developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100455",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a631c0a5-8751-42df-878f-4b4ee9d1ec5c-2022-06-21T040000.000Z",
+    "classification_date": "2022-06-21T04:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "KCNQ2",
+    "hgnc": "HGNC:6296",
+    "disease_label": "neonatal encephalopathy with non-epileptic myoclonus",
+    "mondo": "MONDO:0100456",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a790a385-d2bb-49dd-9566-d5ff258ee5d8-2022-02-15T200000.000Z",
+    "classification_date": "2022-02-15T20:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "SCN1A",
+    "hgnc": "HGNC:10585",
+    "disease_label": "generalized epilepsy with febrile seizures plus",
+    "mondo": "MONDO:0018214",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_5ac39f7a-0743-47b1-8efd-21e0ca836840-2019-09-06T194357.485Z",
+    "classification_date": "2019-09-06T19:43:57.485Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "SCN1A",
+    "hgnc": "HGNC:10585",
+    "disease_label": "Dravet syndrome",
+    "mondo": "MONDO:0100135",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_60334a15-c73e-42ce-b7d2-4796c2affde4-2019-08-20T160000.000Z",
+    "classification_date": "2019-08-20T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "SCN1A",
+    "hgnc": "HGNC:10585",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_529f9cae-ac00-47d1-94d5-52c98bf6e2a2-2025-12-16T180000.000Z",
+    "classification_date": "2025-12-16T18:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "SCN1B",
+    "hgnc": "HGNC:10586",
+    "disease_label": "generalized epilepsy with febrile seizures plus",
+    "mondo": "MONDO:0018214",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_91fb4b50-478b-4e3a-ac8a-a5cb7634a492-2022-12-13T170000.000Z",
+    "classification_date": "2022-12-13T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "SCN1B",
+    "hgnc": "HGNC:10586",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d4c35c20-6e59-46cf-9347-852b80af8dcc-2022-01-04T211051.949Z",
+    "classification_date": "2022-01-04T21:10:51.949Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "STXBP1",
+    "hgnc": "HGNC:11444",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP5",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a8d21800-652f-431b-a5d8-4208d4e91d46-2017-10-20T160000.000Z",
+    "classification_date": "2017-10-20T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "AARS1",
+    "hgnc": "HGNC:20",
+    "disease_label": "developmental and epileptic encephalopathy, 29",
+    "mondo": "MONDO:0014593",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_42966231-b079-475d-92e3-b3985a0c2f01-2025-12-19T170000.000Z",
+    "classification_date": "2025-12-19T17:00:00.000Z",
+    "gcep": "Leukodystrophy and Leukoencephalopathy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ABAT",
+    "hgnc": "HGNC:23",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP8",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_3a5138ad-d4b8-4ea1-aa78-b5d1f07b2b82-2022-04-19T160000.000Z",
+    "classification_date": "2022-04-19T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ADAM22",
+    "hgnc": "HGNC:201",
+    "disease_label": "developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100620",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP12",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_56fddd27-a06e-4a89-87f9-653731f7edb0-2026-04-07T160000.000Z",
+    "classification_date": "2026-04-07T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ADRA2B",
+    "hgnc": "HGNC:282",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ef3edc91-d4fd-4704-895e-c08f45f88fe7-2024-06-18T160000.000Z",
+    "classification_date": "2024-06-18T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ALDH7A1",
+    "hgnc": "HGNC:877",
+    "disease_label": "pyridoxine-dependent epilepsy",
+    "mondo": "MONDO:0009945",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_7a982307-d8bd-43d1-b356-ef7ee6f32045-2019-07-26T160000.000Z",
+    "classification_date": "2019-07-26T16:00:00.000Z",
+    "gcep": "Aminoacidopathy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ALG13",
+    "hgnc": "HGNC:30881",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP5",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f14dd634-ec5c-48cc-a375-e3cfd0c6e832-2018-04-19T160000.000Z",
+    "classification_date": "2018-04-19T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AP3B2",
+    "hgnc": "HGNC:567",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d0721f5e-9bff-4add-9265-9e67ebf995f6-2025-09-16T160000.000Z",
+    "classification_date": "2025-09-16T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ARFGEF1",
+    "hgnc": "HGNC:15772",
+    "disease_label": "developmental delay, impaired speech, and behavioral abnormalities, with or without seizures",
+    "mondo": "MONDO:0859263",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_03ac7cfe-b728-4549-b2c4-d11b3cfad824-2025-11-21T170000.000Z",
+    "classification_date": "2025-11-21T17:00:00.000Z",
+    "gcep": "Syndromic Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ARX",
+    "hgnc": "HGNC:18060",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_3a5357ce-2161-4a7f-a8e1-a1dba4550e57-2019-06-04T040000.000Z",
+    "classification_date": "2019-06-04T04:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ATP1A2",
+    "hgnc": "HGNC:800",
+    "disease_label": "hemiplegic migraine-developmental and epileptic encephalopathy spectrum",
+    "mondo": "MONDO:0100539",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_fe788a45-b8da-4377-acdb-5dd55fcc3130-2024-01-16T200000.000Z",
+    "classification_date": "2024-01-16T20:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ATP2A2",
+    "hgnc": "HGNC:812",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP12",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ca808a35-c973-4ce1-a541-a1edd6419cc9-2026-06-16T160000.000Z",
+    "classification_date": "2026-06-16T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BRAT1",
+    "hgnc": "HGNC:21701",
+    "disease_label": "neonatal-onset encephalopathy with rigidity and seizures",
+    "mondo": "MONDO:0013784",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_698a4cb3-df52-432b-9d3e-d3d76111db25-2022-09-13T170000.000Z",
+    "classification_date": "2022-09-13T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BRAT1",
+    "hgnc": "HGNC:21701",
+    "disease_label": "neurodevelopmental disorder with cerebellar atrophy and with or without seizures",
+    "mondo": "MONDO:0020841",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_93a7b6f1-75e5-4f97-be9d-62fb5770b8cb-2022-09-06T170000.000Z",
+    "classification_date": "2022-09-06T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CACNA1E",
+    "hgnc": "HGNC:1392",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_0cf0db0a-4af2-4e60-ab64-ce0115241caf-2023-12-06T200000.000Z",
+    "classification_date": "2023-12-06T20:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CACNB4",
+    "hgnc": "HGNC:1404",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d2fad131-8e91-4874-9394-8b86d6d62abb-2022-07-05T160000.000Z",
+    "classification_date": "2022-07-05T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CAD",
+    "hgnc": "HGNC:1424",
+    "disease_label": "developmental and epileptic encephalopathy, 50",
+    "mondo": "MONDO:0014647",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e4a828c0-e00b-4756-aec7-b83e529ec8e4-2024-04-03T160000.000Z",
+    "classification_date": "2024-04-03T16:00:00.000Z",
+    "gcep": "Congenital Disorders of Glycosylation Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CASR",
+    "hgnc": "HGNC:1514",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ddebf083-3434-4401-9b6b-9ec24aceec89-2025-11-18T170000.000Z",
+    "classification_date": "2025-11-18T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CERS1",
+    "hgnc": "HGNC:14253",
+    "disease_label": "progressive myoclonus epilepsy",
+    "mondo": "MONDO:0020074",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP10",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b06288c1-72ae-4ed0-8a27-f886547a8808-2024-07-16T170000.000Z",
+    "classification_date": "2024-07-16T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHRNA2",
+    "hgnc": "HGNC:1956",
+    "disease_label": "benign familial infantile epilepsy",
+    "mondo": "MONDO:0017615",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_7916abab-d963-4e9c-8913-1decc21b680c-2020-01-07T050000.000Z",
+    "classification_date": "2020-01-07T05:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHRNA2",
+    "hgnc": "HGNC:1956",
+    "disease_label": "familial sleep-related hypermotor epilepsy",
+    "mondo": "MONDO:0000030",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP7",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_0f832b8a-af5a-494e-bfdb-70cc619addf1-2020-12-25T015652.186Z",
+    "classification_date": "2020-12-25T01:56:52.186Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHRNA4",
+    "hgnc": "HGNC:1958",
+    "disease_label": "familial sleep-related hypermotor epilepsy",
+    "mondo": "MONDO:0000030",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP7",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e3aa0108-5514-48ba-a09c-5506b2030d1f-2020-02-18T170000.000Z",
+    "classification_date": "2020-02-18T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHRNA7",
+    "hgnc": "HGNC:1960",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "UD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_33edac94-9867-4b3f-9d46-2d7a86f4301b-2023-02-07T170000.000Z",
+    "classification_date": "2023-02-07T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHRNB2",
+    "hgnc": "HGNC:1962",
+    "disease_label": "familial sleep-related hypermotor epilepsy",
+    "mondo": "MONDO:0000030",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ed365ac2-8cfa-4ae9-8fef-323dd596a22f-2023-02-07T170000.000Z",
+    "classification_date": "2023-02-07T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CLCN2",
+    "hgnc": "HGNC:2020",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ba2a1616-b3d7-4762-a546-c838333db683-2022-03-15T040000.000Z",
+    "classification_date": "2022-03-15T04:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CNNM2",
+    "hgnc": "HGNC:103",
+    "disease_label": "hypomagnesemia, seizures, and intellectual disability 1",
+    "mondo": "MONDO:0020787",
+    "mode_of_inheritance": "SD",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_522bb617-c817-4536-a87b-01d4302d7bf0-2024-02-15T170000.000Z",
+    "classification_date": "2024-02-15T17:00:00.000Z",
+    "gcep": "Tubulopathy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CPA6",
+    "hgnc": "HGNC:17245",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1cb32379-82a8-425d-ac80-3d740e1cc10b-2021-07-29T132527.108Z",
+    "classification_date": "2021-07-29T13:25:27.108Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CPA6",
+    "hgnc": "HGNC:17245",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP8",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_7b3ebd58-dccb-4c73-b5e4-1ec55171f2fe-2021-07-29T135909.720Z",
+    "classification_date": "2021-07-29T13:59:09.720Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CRH",
+    "hgnc": "HGNC:2355",
+    "disease_label": "epilepsy",
+    "mondo": "MONDO:0005027",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e1719f97-0d6c-4ed3-93bc-13cc8e1f1d6e-2021-09-21T160000.000Z",
+    "classification_date": "2021-09-21T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CSTB",
+    "hgnc": "HGNC:2482",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP8",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_accafcd4-ba3c-4049-9285-1de877d256ec-2020-12-01T060000.000Z",
+    "classification_date": "2020-12-01T06:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CUX2",
+    "hgnc": "HGNC:19347",
+    "disease_label": "genetic developmental and epileptic encephalopathy",
+    "mondo": "MONDO:0100062",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_5cf65346-db93-42cd-8911-0386bd314a79-2023-05-16T190000.000Z",
+    "classification_date": "2023-05-16T19:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   }
+  ],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "可研究复现",
+  "reason": "有同结局评分且有东亚评估证据，但中国目标人群**年龄别**新发率尚未取得（现有基线为全国汇总估计，缺少逐 5 岁年龄组的分癌种率表），无法计算个人绝对风险；也不能只凭遗传百分位定疾病等级。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "否",
+   "detail": "中国基线只有患病率（或仅有非年龄别发病率），缺年龄别新发率。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "目录层面的变异数/权重类型/构建版本已登记（见 prs 字段与评分文件登记表），但尚未对本项目 WGS 调用集做位点匹配率、等位基因方向与质控核对。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 0
+}

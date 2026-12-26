@@ -1,0 +1,12 @@
+{
+  "schema_version": "breast-cancer-research-validation-manifest-v1",
+  "reference_scope": "synthetic_contract_only",
+  "samples": [
+    {
+      "sample_id": "SYNTHETIC_BREAST_001",
+      "source_type": "synthetic",
+      "prs111": null,
+      "ckb_prs4": null
+    }
+  ]
+}

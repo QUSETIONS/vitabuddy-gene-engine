@@ -1,0 +1,194 @@
+{
+  "ancestry_analysis": {
+    "name_cn": "祖源分析",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "常染色体祖源",
+        "traits": [
+          {
+            "trait_id": "east_asian",
+            "name_cn": "东亚族群 (EAS)",
+            "items": [
+              {
+                "index_id": "chb",
+                "name_cn": "CHB 北京汉",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "chs",
+                "name_cn": "CHS 南方汉",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "jpt",
+                "name_cn": "JPT 日本",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "cdx",
+                "name_cn": "CDX 傣族",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "khv",
+                "name_cn": "KHV 京族",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "european",
+            "name_cn": "欧洲族群 (EUR)",
+            "items": [
+              {
+                "index_id": "ceu",
+                "name_cn": "CEU 北西欧",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "tsi",
+                "name_cn": "TSI 意大利",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "fin",
+                "name_cn": "FIN 芬兰",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "gbr",
+                "name_cn": "GBR 英国",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "ibs",
+                "name_cn": "IBS 伊比利亚",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "african",
+            "name_cn": "非洲族群 (AFR)",
+            "items": [
+              {
+                "index_id": "yri",
+                "name_cn": "YRI 约鲁巴",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "lwk",
+                "name_cn": "LWK 卢希亚",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "gwd",
+                "name_cn": "GWD 冈比亚",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "msl",
+                "name_cn": "MSL 门德",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "south_asian",
+            "name_cn": "南亚族群 (SAS)",
+            "items": [
+              {
+                "index_id": "gih",
+                "name_cn": "GIH 古吉拉特",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "pjl",
+                "name_cn": "PJL 旁遮普",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "beb",
+                "name_cn": "BEB 孟加拉",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "stu",
+                "name_cn": "STU 泰米尔",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "itu",
+                "name_cn": "ITU 泰米尔",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "american",
+            "name_cn": "美洲混合族群 (AMR)",
+            "items": [
+              {
+                "index_id": "mxl",
+                "name_cn": "MXL 墨西哥",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "pur",
+                "name_cn": "PUR 波多黎各",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "clm",
+                "name_cn": "CLM 哥伦比亚",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "pel",
+                "name_cn": "PEL 秘鲁",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          }
+        ],
+        "name_en": "Autosomal DNA"
+      },
+      {
+        "id": 2,
+        "name_cn": "父系单倍群",
+        "name_en": "Y-DNA Haplogroup",
+        "level": ""
+      },
+      {
+        "id": 3,
+        "name_cn": "母系单倍群",
+        "name_en": "mtDNA Haplogroup",
+        "level": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,767 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "autism",
+ "name_cn": "自闭症",
+ "group": "neuro_psychiatric",
+ "outcome_candidate": "孤独症谱系障碍（ICD-10 F84）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "SHANK3",
+   "NLGN3",
+   "NLGN4X",
+   "MECP2",
+   "FMR1",
+   "SCN2A",
+   "PTEN",
+   "CHD8"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": false,
+  "has_age_specific_incidence": false,
+  "measure_type_found": [
+   "prevalence"
+  ],
+  "china_records": [
+   {
+    "measure_type": "prevalence",
+    "condition": "孤独症谱系障碍（6–12 岁儿童）",
+    "value": "0.70%（校正应答率后估计）",
+    "ci": "0.64–0.74",
+    "year": "LATENT-NHC 全国多中心研究（2019–2020 发表）",
+    "population": "目标人群 142,086 名 6–12 岁儿童，125,806 人参与（88.5%），确认 363 例",
+    "source": "Zhou H, et al. Neurosci Bull 2020;36(9):961-971（LATENT-NHC Study）",
+    "url": "https://doi.org/10.1007/s12264-020-00530-6",
+    "verified": true
+   },
+   {
+    "measure_type": "prevalence",
+    "condition": "孤独症谱系障碍（男/女，6–12 岁）",
+    "value": "男 0.95% / 女 0.30%",
+    "ci": "男 0.87–1.02 / 女 0.26–0.34",
+    "year": "同上",
+    "population": "同上",
+    "source": "同上",
+    "url": "https://doi.org/10.1007/s12264-020-00530-6",
+    "verified": true
+   }
+  ],
+  "verified_record_count": 2,
+  "gaps": [
+   "观测患病率 0.29% 与校正后 0.70% 是两个口径，使用时要标明",
+   "成人 ASD 患病率与年龄别发病率未取得"
+  ],
+  "note": "只有 measure_type=incidence 且已核实的记录才算合格基线；患病率不能填进发病率字段。",
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": true,
+  "only_proxy_traits_available": false,
+  "same_outcome_score_count": 2,
+  "with_east_asian_evaluation": 0,
+  "ontology_traits_matched": [
+   {
+    "id": "MONDO_0000594",
+    "label": "pervasive developmental disorder"
+   },
+   {
+    "id": "MONDO_0005258",
+    "label": "autism spectrum disorder"
+   }
+  ],
+  "top_candidates": [
+   {
+    "pgs_id": "PGS002790",
+    "pgs_name": "ASD_SDPR",
+    "reported_trait": "Autism spectrum disorder",
+    "mapped_efo_label": "autism spectrum disorder",
+    "match_class": "core_outcome",
+    "match_rule": "\\bautis",
+    "n_variants": "916713",
+    "weight_type": "beta",
+    "original_genome_build": "hg19",
+    "development_method": "SDPR",
+    "ancestry_gwas": "European:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "European:100",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS002790/ScoringFiles/PGS002790.txt.gz",
+    "doi": "10.1038/s41398-022-02041-6",
+    "PMID": "36028495",
+    "release_date": "2022-09-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS000327",
+    "pgs_name": "ASD2019",
+    "reported_trait": "Autism spectrum disorder",
+    "mapped_efo_label": "autism spectrum disorder",
+    "match_class": "core_outcome",
+    "match_rule": "\\bautis",
+    "n_variants": "35087",
+    "weight_type": "NR",
+    "original_genome_build": "GRCh37",
+    "development_method": "Clumping and Thresholding (C+T)",
+    "ancestry_gwas": "European:100",
+    "ancestry_training": "European:100",
+    "ancestry_evaluation": "European:100",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000327/ScoringFiles/PGS000327.txt.gz",
+    "doi": "10.1038/s41588-019-0344-8",
+    "PMID": "30804558",
+    "release_date": "2020-09-18",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   }
+  ],
+  "east_asian_reported_performance": [],
+  "proxy_scores_if_no_same_outcome": [],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#autism",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 259,
+  "clingen_hint_gene_hits": 6,
+  "curations": [
+   {
+    "gene": "CHD8",
+    "hgnc": "HGNC:20153",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP12",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_3134b4e1-2fee-4025-99af-b2146cc2ccf8-2018-07-16T100000.000Z",
+    "classification_date": "2018-07-16T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "FMR1",
+    "hgnc": "HGNC:3775",
+    "disease_label": "fragile X syndrome",
+    "mondo": "MONDO:0010383",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e491d278-7123-434c-8de3-46e16afb4037-2019-06-03T100000.000Z",
+    "classification_date": "2019-06-03T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "MECP2",
+    "hgnc": "HGNC:6990",
+    "disease_label": "Rett syndrome",
+    "mondo": "MONDO:0010726",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP5",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_2df006ff-5ab4-4926-9b72-48909b09e608-2018-05-02T132629.570Z",
+    "classification_date": "2018-05-02T13:26:29.570Z",
+    "gcep": "Rett and Angelman-like Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "NLGN3",
+    "hgnc": "HGNC:14289",
+    "disease_label": "X-linked complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100148",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP11",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b6e7e531-093b-4216-8c56-0c94e63c2811-2018-08-15T100000.000Z",
+    "classification_date": "2018-08-15T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "NLGN4X",
+    "hgnc": "HGNC:14287",
+    "disease_label": "X-linked complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100148",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_bed32aec-b1a6-41ff-9607-b4172888c46a-2025-10-10T100000.000Z",
+    "classification_date": "2025-10-10T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "SCN2A",
+    "hgnc": "HGNC:10588",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_2a1b7361-5c9e-4803-844d-ad6606a0acdb-2019-05-07T160000.000Z",
+    "classification_date": "2019-05-07T16:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "ADD3",
+    "hgnc": "HGNC:245",
+    "disease_label": "complex neurodevelopmental disorder with motor features",
+    "mondo": "MONDO:0100516",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP9",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_8a858435-3e50-406f-8ec3-9f4e40b1c392-2022-08-15T180000.000Z",
+    "classification_date": "2022-08-15T18:00:00.000Z",
+    "gcep": "Cerebral Palsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ADGRL1",
+    "hgnc": "HGNC:20973",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP12",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a074c361-252e-44ca-b2b3-c814d209e9b3-2026-04-15T190000.000Z",
+    "classification_date": "2026-04-15T19:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ADNP",
+    "hgnc": "HGNC:15766",
+    "disease_label": "ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder",
+    "mondo": "MONDO:0014379",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP7",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_837200e1-ed55-415b-bd9e-6649e4abab1d-2020-01-15T110000.000Z",
+    "classification_date": "2020-01-15T11:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AFG2A",
+    "hgnc": "HGNC:18119",
+    "disease_label": "syndromic complex neurodevelopmental disorder",
+    "mondo": "MONDO:0800439",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c3ae4261-8438-496b-8295-a9fdb5785436-2024-07-23T160000.000Z",
+    "classification_date": "2024-07-23T16:00:00.000Z",
+    "gcep": "Syndromic Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AGO1",
+    "hgnc": "HGNC:3262",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_674ffff8-b564-4cb4-a264-f3608feb6140-2025-11-19T110000.000Z",
+    "classification_date": "2025-11-19T11:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AGTR2",
+    "hgnc": "HGNC:338",
+    "disease_label": "X-linked complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100148",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP7",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d7cfa2a0-e6a7-49b8-a773-b32a1dfbcd57-2020-06-01T220000.000Z",
+    "classification_date": "2020-06-01T22:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ANK2",
+    "hgnc": "HGNC:493",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP7",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_097e646b-467f-4c08-95d6-958ed324562b-2020-10-21T100000.000Z",
+    "classification_date": "2020-10-21T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ANKRD17",
+    "hgnc": "HGNC:23575",
+    "disease_label": "syndromic complex neurodevelopmental disorder",
+    "mondo": "MONDO:0800439",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_48a9765c-f7ae-46f4-aa6f-7fa95f81404f-2024-12-12T170000.000Z",
+    "classification_date": "2024-12-12T17:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AP1G1",
+    "hgnc": "HGNC:555",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Strong",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b3519527-9a80-4f0e-9ea6-c4244eb2ee33-2022-11-02T190000.000Z",
+    "classification_date": "2022-11-02T19:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AP1G1",
+    "hgnc": "HGNC:555",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP9",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d636cccc-aa9c-4927-ae40-538bf34d0620-2022-11-02T190000.000Z",
+    "classification_date": "2022-11-02T19:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AP1S2",
+    "hgnc": "HGNC:560",
+    "disease_label": "X-linked syndromic complex neurodevelopmental disorder",
+    "mondo": "MONDO:1040018",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9caaaacd-e262-421c-826b-8433848721ff-2025-04-22T160000.000Z",
+    "classification_date": "2025-04-22T16:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AP2M1",
+    "hgnc": "HGNC:564",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_800ffff6-7cf0-4131-aa96-e3bb4f0bde76-2024-10-01T040000.000Z",
+    "classification_date": "2024-10-01T04:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ARHGEF9",
+    "hgnc": "HGNC:14561",
+    "disease_label": "X-linked complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100148",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9305fb2c-6cdf-492d-9dd0-8b03dd4fab1c-2024-05-23T100000.000Z",
+    "classification_date": "2024-05-23T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ARX",
+    "hgnc": "HGNC:18060",
+    "disease_label": "X-linked complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100148",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ccf3ab49-ee8f-4980-aa04-ca13c21c124a-2020-12-01T170000.000Z",
+    "classification_date": "2020-12-01T17:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ASH1L",
+    "hgnc": "HGNC:19088",
+    "disease_label": "syndromic complex neurodevelopmental disorder",
+    "mondo": "MONDO:0800439",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_41052ba5-878d-4e64-8ef2-ed65887a1345-2023-02-23T070000.000Z",
+    "classification_date": "2023-02-23T07:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "AVPR1A",
+    "hgnc": "HGNC:895",
+    "disease_label": "autism spectrum disorder",
+    "mondo": "MONDO:0005258",
+    "mode_of_inheritance": "UD",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_8ea232de-063f-489a-b00a-8c5d11dbe43a-2022-03-01T110000.000Z",
+    "classification_date": "2022-03-01T11:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BAZ2B",
+    "hgnc": "HGNC:963",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_be8c5c40-5fe7-4247-b1d2-b11ca339b365-2022-10-19T040000.000Z",
+    "classification_date": "2022-10-19T04:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BLOC1S1",
+    "hgnc": "HGNC:4200",
+    "disease_label": "neurodevelopmental disorder",
+    "mondo": "MONDO:0700092",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP12",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_8f6a0418-5c59-43f5-bb31-9f22f59a8079-2026-04-01T160000.000Z",
+    "classification_date": "2026-04-01T16:00:00.000Z",
+    "gcep": "Syndromic Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BRAT1",
+    "hgnc": "HGNC:21701",
+    "disease_label": "neurodevelopmental disorder with cerebellar atrophy and with or without seizures",
+    "mondo": "MONDO:0020841",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_93a7b6f1-75e5-4f97-be9d-62fb5770b8cb-2022-09-06T170000.000Z",
+    "classification_date": "2022-09-06T17:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BRPF1",
+    "hgnc": "HGNC:14255",
+    "disease_label": "syndromic complex neurodevelopmental disorder",
+    "mondo": "MONDO:0800439",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ca6ab404-7df4-475b-bb61-b056716dce7b-2025-04-15T160000.000Z",
+    "classification_date": "2025-04-15T16:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BRSK2",
+    "hgnc": "HGNC:11405",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_327881a5-52fd-42bd-a500-c94514a7aed3-2021-02-03T170000.000Z",
+    "classification_date": "2021-02-03T17:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CACNA1B",
+    "hgnc": "HGNC:1389",
+    "disease_label": "complex neurodevelopmental disorder with motor features",
+    "mondo": "MONDO:0100516",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP9",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_df8ed53b-a959-4e5b-a323-7a80b152a98b-2023-08-21T180000.000Z",
+    "classification_date": "2023-08-21T18:00:00.000Z",
+    "gcep": "Cerebral Palsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CACNA1D",
+    "hgnc": "HGNC:1391",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9eb44537-f403-45ce-b89e-83363918f986-2024-09-04T160000.000Z",
+    "classification_date": "2024-09-04T16:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CACNA2D2",
+    "hgnc": "HGNC:1400",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP10",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_aadbfa17-bd3f-4521-bb7f-c5ada786d05c-2023-11-21T080000.000Z",
+    "classification_date": "2023-11-21T08:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CACNG2",
+    "hgnc": "HGNC:1406",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP12",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a61ad78f-0f37-4221-82f4-710275033666-2026-08-24T100000.000Z",
+    "classification_date": "2026-08-24T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CAMK2A",
+    "hgnc": "HGNC:1460",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_82e77410-49d7-41b8-a5b8-278afac7dc26-2024-10-15T100000.000Z",
+    "classification_date": "2024-10-15T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CAMK2D",
+    "hgnc": "HGNC:1462",
+    "disease_label": "CAMK2D-related neurodevelopmental disorder and dilated cardiomyopathy",
+    "mondo": "MONDO:1040008",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP12",
+    "classification": "Strong",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_14ba58c8-1242-42e1-8d72-c476849faf4a-2025-10-15T160000.000Z",
+    "classification_date": "2025-10-15T16:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CAPRIN1",
+    "hgnc": "HGNC:6743",
+    "disease_label": "neurodevelopmental disorder with language impairment, autism, and attention deficit-hyperactivity disorder",
+    "mondo": "MONDO:0968945",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_688d0e25-04f0-4160-a53a-00a6b423cafa-2026-02-02T110000.000Z",
+    "classification_date": "2026-02-02T11:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CC2D1A",
+    "hgnc": "HGNC:30237",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_63def86b-765e-4f12-93a3-94ef911c3190-2020-01-08T110000.000Z",
+    "classification_date": "2020-01-08T11:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CCDC32",
+    "hgnc": "HGNC:28295",
+    "disease_label": "cardiofacioneurodevelopmental syndrome",
+    "mondo": "MONDO:0030873",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP11",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_29c6c0dd-bbaf-45ce-92af-4c67059cac8f-2024-10-18T160000.000Z",
+    "classification_date": "2024-10-18T16:00:00.000Z",
+    "gcep": "Syndromic Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CDK16",
+    "hgnc": "HGNC:8749",
+    "disease_label": "X-linked complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100148",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP8",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_93557c1a-c141-4833-bcbb-83fccbd7d761-2021-10-28T100000.000Z",
+    "classification_date": "2021-10-28T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHAMP1",
+    "hgnc": "HGNC:20311",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_4c67e6d5-1d58-4544-85e3-3078eec26231-2024-01-11T190000.000Z",
+    "classification_date": "2024-01-11T19:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHD1",
+    "hgnc": "HGNC:1915",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1c8b091b-7709-4344-947b-ec74e8dbad58-2024-04-17T160000.000Z",
+    "classification_date": "2024-04-17T16:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHD2",
+    "hgnc": "HGNC:1917",
+    "disease_label": "complex neurodevelopmental disorder",
+    "mondo": "MONDO:0100038",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_5af80ea6-31c6-47d2-a5a5-299380f5593c-2022-07-14T190000.000Z",
+    "classification_date": "2022-07-14T19:00:00.000Z",
+    "gcep": "Epilepsy Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   }
+  ],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "可研究复现",
+  "reason": "有同结局评分可复现，但目录中没有该评分在东亚人群的评估样本记录，迁移到中国目标人群缺乏证据；只能做研究性复现，不能评级。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "否",
+   "detail": "中国基线只有患病率（或仅有非年龄别发病率），缺年龄别新发率。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "目录层面的变异数/权重类型/构建版本已登记（见 prs 字段与评分文件登记表），但尚未对本项目 WGS 调用集做位点匹配率、等位基因方向与质控核对。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 0
+}

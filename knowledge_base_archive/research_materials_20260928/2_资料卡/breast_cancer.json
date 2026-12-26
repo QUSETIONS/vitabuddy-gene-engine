@@ -1,0 +1,2141 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "breast_cancer",
+ "name_cn": "乳腺癌",
+ "group": "oncology",
+ "outcome_candidate": "首次发生乳腺恶性肿瘤（ICD-10 C50）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "BRCA1",
+   "BRCA2",
+   "PALB2",
+   "TP53",
+   "CDH1",
+   "PTEN",
+   "STK11",
+   "ATM",
+   "CHEK2"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": true,
+  "has_age_specific_incidence": true,
+  "measure_type": "incidence",
+  "china_2022_estimate": {
+   "new_cases": 357161,
+   "cumulative_risk_0_74_percent": 3.5,
+   "deaths": 74986,
+   "five_year_prevalence_cases": 1160496,
+   "national_rank_by_cases": 6,
+   "globocan_label": "Breast",
+   "note": null
+  },
+  "source": {
+   "source_name": "GLOBOCAN 2022 中国情况表（IARC Global Cancer Observatory）",
+   "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/160-china-fact-sheet.pdf",
+   "version": "Globocan 2022 (version 1.1) - 08.02.2024",
+   "incidence_source": "919 个次国家级登记处的最近期率加权/简单平均后应用于 2022 年人口",
+   "mortality_source": "无中国登记死亡数据，由发病估计经生存模型推导的死亡/发病比建模得到",
+   "population": "中国，2022，全年龄"
+  },
+  "ncc_source": {
+   "source_name": "国家癌症中心《2022 年中国恶性肿瘤流行情况分析》(Zheng RS, et al. 中华肿瘤杂志 2024; JNCC 2024)",
+   "url": "https://doi.org/10.1016/j.jncc.2024.01.006",
+   "pmid": "38468501",
+   "method": "700 个肿瘤登记处 2018 年数据 + 106 个连续监测登记处 2010–2018 年数据，按性别、城乡分层建立年龄-时期-队列模型外推 2022 年率，再乘以 2022 年人口",
+   "nature": "全国模型估计值，非逐个体观测值；国家癌症中心与 IARC GLOBOCAN 2022 中国数据同步发布且口径一致",
+   "population": "中国大陆全人群，2022 年",
+   "limitation": "年龄标准化率不能当作某个人的年龄别率；23 类癌种以外未单独估计"
+  },
+  "age_specific": {
+   "status": "complete",
+   "has_5year_age_band_rates": true,
+   "age_groups": [
+    "0-4",
+    "5-9",
+    "10-14",
+    "15-19",
+    "20-24",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64",
+    "65-69",
+    "70-74",
+    "75+"
+   ],
+   "source": {
+    "source_name": "IARC Global Cancer Observatory（GLOBOCAN 2022 v1.1）官方 API",
+    "endpoint": "/data/rate/{types}/{sexes}/{populations}/{cancers}/?ages_group={start}_{end}",
+    "retrieved_at_utc": "2026-09-27T16:49:43Z",
+    "unit": "每 10 万人年（crude rate）",
+    "note": "GLOBOCAN 2022 中国数据为基于登记处数据的模型估计值，非直接观测；全国口径，不分城乡、不分省份。"
+   },
+   "incidence_rate_per_100k": {
+    "0|0": {
+     "0-4": {
+      "cases": 15,
+      "population": 29237813,
+      "rate_per_100k": 0.05
+     },
+     "5-9": {
+      "cases": 4,
+      "population": 42119018,
+      "rate_per_100k": 0.01
+     },
+     "10-14": {
+      "cases": 25,
+      "population": 41750106,
+      "rate_per_100k": 0.06
+     },
+     "15-19": {
+      "cases": 120,
+      "population": 35771340,
+      "rate_per_100k": 0.34
+     },
+     "20-24": {
+      "cases": 531,
+      "population": 33758735,
+      "rate_per_100k": 1.57
+     },
+     "25-29": {
+      "cases": 2675,
+      "population": 39562673,
+      "rate_per_100k": 6.76
+     },
+     "30-34": {
+      "cases": 10405,
+      "population": 55500192,
+      "rate_per_100k": 18.75
+     },
+     "35-39": {
+      "cases": 18603,
+      "population": 51951017,
+      "rate_per_100k": 35.81
+     },
+     "40-44": {
+      "cases": 29963,
+      "population": 46871415,
+      "rate_per_100k": 63.93
+     },
+     "45-49": {
+      "cases": 49686,
+      "population": 50462192,
+      "rate_per_100k": 98.46
+     },
+     "50-54": {
+      "cases": 65755,
+      "population": 61619086,
+      "rate_per_100k": 106.71
+     },
+     "55-59": {
+      "cases": 55329,
+      "population": 57413304,
+      "rate_per_100k": 96.37
+     },
+     "60-64": {
+      "cases": 39241,
+      "population": 34705152,
+      "rate_per_100k": 113.07
+     },
+     "65-69": {
+      "cases": 37505,
+      "population": 39630705,
+      "rate_per_100k": 94.64
+     },
+     "70-74": {
+      "cases": 22956,
+      "population": 29335726,
+      "rate_per_100k": 78.25
+     },
+     "75+": {
+      "cases": 24348,
+      "population": 41054520,
+      "rate_per_100k": 59.31
+     }
+    },
+    "0|1": {},
+    "0|2": {
+     "0-4": {
+      "cases": 15,
+      "population": 29237813,
+      "rate_per_100k": 0.05
+     },
+     "5-9": {
+      "cases": 4,
+      "population": 42119018,
+      "rate_per_100k": 0.01
+     },
+     "10-14": {
+      "cases": 25,
+      "population": 41750106,
+      "rate_per_100k": 0.06
+     },
+     "15-19": {
+      "cases": 120,
+      "population": 35771340,
+      "rate_per_100k": 0.34
+     },
+     "20-24": {
+      "cases": 531,
+      "population": 33758735,
+      "rate_per_100k": 1.57
+     },
+     "25-29": {
+      "cases": 2675,
+      "population": 39562673,
+      "rate_per_100k": 6.76
+     },
+     "30-34": {
+      "cases": 10405,
+      "population": 55500192,
+      "rate_per_100k": 18.75
+     },
+     "35-39": {
+      "cases": 18603,
+      "population": 51951017,
+      "rate_per_100k": 35.81
+     },
+     "40-44": {
+      "cases": 29963,
+      "population": 46871415,
+      "rate_per_100k": 63.93
+     },
+     "45-49": {
+      "cases": 49686,
+      "population": 50462192,
+      "rate_per_100k": 98.46
+     },
+     "50-54": {
+      "cases": 65755,
+      "population": 61619086,
+      "rate_per_100k": 106.71
+     },
+     "55-59": {
+      "cases": 55329,
+      "population": 57413304,
+      "rate_per_100k": 96.37
+     },
+     "60-64": {
+      "cases": 39241,
+      "population": 34705152,
+      "rate_per_100k": 113.07
+     },
+     "65-69": {
+      "cases": 37505,
+      "population": 39630705,
+      "rate_per_100k": 94.64
+     },
+     "70-74": {
+      "cases": 22956,
+      "population": 29335726,
+      "rate_per_100k": 78.25
+     },
+     "75+": {
+      "cases": 24348,
+      "population": 41054520,
+      "rate_per_100k": 59.31
+     }
+    }
+   },
+   "mortality_rate_per_100k": {
+    "1|0": {
+     "0-4": {
+      "cases": 0,
+      "population": 29237813,
+      "rate_per_100k": 0
+     },
+     "5-9": {
+      "cases": 0,
+      "population": 42119018,
+      "rate_per_100k": 0
+     },
+     "10-14": {
+      "cases": 3,
+      "population": 41750106,
+      "rate_per_100k": 0.01
+     },
+     "15-19": {
+      "cases": 12,
+      "population": 35771340,
+      "rate_per_100k": 0.03
+     },
+     "20-24": {
+      "cases": 22,
+      "population": 33758735,
+      "rate_per_100k": 0.07
+     },
+     "25-29": {
+      "cases": 213,
+      "population": 39562673,
+      "rate_per_100k": 0.54
+     },
+     "30-34": {
+      "cases": 1013,
+      "population": 55500192,
+      "rate_per_100k": 1.83
+     },
+     "35-39": {
+      "cases": 1982,
+      "population": 51951017,
+      "rate_per_100k": 3.82
+     },
+     "40-44": {
+      "cases": 3323,
+      "population": 46871415,
+      "rate_per_100k": 7.09
+     },
+     "45-49": {
+      "cases": 6259,
+      "population": 50462192,
+      "rate_per_100k": 12.4
+     },
+     "50-54": {
+      "cases": 11079,
+      "population": 61619086,
+      "rate_per_100k": 17.98
+     },
+     "55-59": {
+      "cases": 10600,
+      "population": 57413304,
+      "rate_per_100k": 18.46
+     },
+     "60-64": {
+      "cases": 8203,
+      "population": 34705152,
+      "rate_per_100k": 23.64
+     },
+     "65-69": {
+      "cases": 9405,
+      "population": 39630705,
+      "rate_per_100k": 23.73
+     },
+     "70-74": {
+      "cases": 7188,
+      "population": 29335726,
+      "rate_per_100k": 24.5
+     },
+     "75+": {
+      "cases": 15684,
+      "population": 41054520,
+      "rate_per_100k": 38.2
+     }
+    },
+    "1|1": {},
+    "1|2": {
+     "0-4": {
+      "cases": 0,
+      "population": 29237813,
+      "rate_per_100k": 0
+     },
+     "5-9": {
+      "cases": 0,
+      "population": 42119018,
+      "rate_per_100k": 0
+     },
+     "10-14": {
+      "cases": 3,
+      "population": 41750106,
+      "rate_per_100k": 0.01
+     },
+     "15-19": {
+      "cases": 12,
+      "population": 35771340,
+      "rate_per_100k": 0.03
+     },
+     "20-24": {
+      "cases": 22,
+      "population": 33758735,
+      "rate_per_100k": 0.07
+     },
+     "25-29": {
+      "cases": 213,
+      "population": 39562673,
+      "rate_per_100k": 0.54
+     },
+     "30-34": {
+      "cases": 1013,
+      "population": 55500192,
+      "rate_per_100k": 1.83
+     },
+     "35-39": {
+      "cases": 1982,
+      "population": 51951017,
+      "rate_per_100k": 3.82
+     },
+     "40-44": {
+      "cases": 3323,
+      "population": 46871415,
+      "rate_per_100k": 7.09
+     },
+     "45-49": {
+      "cases": 6259,
+      "population": 50462192,
+      "rate_per_100k": 12.4
+     },
+     "50-54": {
+      "cases": 11079,
+      "population": 61619086,
+      "rate_per_100k": 17.98
+     },
+     "55-59": {
+      "cases": 10600,
+      "population": 57413304,
+      "rate_per_100k": 18.46
+     },
+     "60-64": {
+      "cases": 8203,
+      "population": 34705152,
+      "rate_per_100k": 23.64
+     },
+     "65-69": {
+      "cases": 9405,
+      "population": 39630705,
+      "rate_per_100k": 23.73
+     },
+     "70-74": {
+      "cases": 7188,
+      "population": 29335726,
+      "rate_per_100k": 24.5
+     },
+     "75+": {
+      "cases": 15684,
+      "population": 41054520,
+      "rate_per_100k": 38.2
+     }
+    }
+   },
+   "all_ages": {
+    "0|0": {
+     "cases": 357161,
+     "population": 690742994,
+     "rate_per_100k": 51.71
+    },
+    "0|1": null,
+    "0|2": {
+     "cases": 357161,
+     "population": 690742994,
+     "rate_per_100k": 51.71
+    },
+    "1|0": {
+     "cases": 74986,
+     "population": 690742994,
+     "rate_per_100k": 10.86
+    },
+    "1|1": null,
+    "1|2": {
+     "cases": 74986,
+     "population": 690742994,
+     "rate_per_100k": 10.86
+    }
+   },
+   "all_cancer_reference": {
+    "source": {
+     "source_name": "国家癌症中心《2022 年中国恶性肿瘤流行情况分析》(Zheng RS, et al. 中华肿瘤杂志 2024; JNCC 2024)",
+     "url": "https://doi.org/10.1016/j.jncc.2024.01.006",
+     "pmid": "38468501",
+     "method": "700 个肿瘤登记处 2018 年数据 + 106 个连续监测登记处 2010–2018 年数据，按性别、城乡分层建立年龄-时期-队列模型外推 2022 年率，再乘以 2022 年人口",
+     "nature": "全国模型估计值，非逐个体观测值；国家癌症中心与 IARC GLOBOCAN 2022 中国数据同步发布且口径一致",
+     "population": "中国大陆全人群，2022 年",
+     "limitation": "年龄标准化率不能当作某个人的年龄别率；23 类癌种以外未单独估计"
+    },
+    "incidence": {
+     "0_34": "相对较低（原文未给单一数值）",
+     "35_39": 125.24,
+     "peak_age_group": "80–84",
+     "peak_rate": 1461.63,
+     "note": "男性 25–54 岁低于女性，60 岁以上高于女性"
+    },
+    "mortality": {
+     "rise_from": "40–44 岁组之后明显上升",
+     "peak_age_group": "85+",
+     "peak_rate": 1449.71
+    },
+    "unit": "per_100000"
+   },
+   "age_band_case_counts_2016": {
+    "source": {
+     "source_name": "国家癌症中心《Cancer incidence and mortality in China, 2016》(Zheng RS, et al. J Natl Cancer Cent 2022;2(1):1-9)",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000047",
+     "secondary_aggregation": "https://www.cancerfacts.cn/zh/cancer-burden-china-2016/",
+     "method": "682 个登记处提交、487 个质控合格（城市 287、农村 200）纳入，覆盖 3.82 亿人（占全国 27.6%）；全国数由登记处率外推",
+     "verification": "本轮的逐癌种数值来自公开二手汇总页（cancerfacts.cn）；总量（4,064,000 新发、2,413,500 死亡、ASIR 186.46）与原论文一致，但**逐癌种数值仍需回原论文表 2/表 3 逐条核对后才能入库**",
+     "note": "ASIR/ASMR 均按 Segi 世界标准人口；无中国 2000 标准人口口径"
+    },
+    "note": "2016 年报告的 5 个大年龄组（0-14/15-44/45-59/60-79/80+）分性别前 5 位癌种**新发病例数**；是病例数不是率，缺人口分母，只能用于量级核对。",
+    "male": {
+     "0-14": [
+      [
+       "leukemia",
+       4770
+      ],
+      [
+       "brain_cns",
+       2150
+      ],
+      [
+       "lymphoma",
+       1040
+      ],
+      [
+       "bone",
+       610
+      ],
+      [
+       "renal_cancer",
+       430
+      ]
+     ],
+     "15-44": [
+      [
+       "liver_cancer",
+       29070
+      ],
+      [
+       "thyroid_cancer",
+       22920
+      ],
+      [
+       "lung_cancer",
+       13980
+      ],
+      [
+       "colorectal_cancer",
+       12180
+      ],
+      [
+       "leukemia",
+       9810
+      ]
+     ],
+     "45-59": [
+      [
+       "lung_cancer",
+       123070
+      ],
+      [
+       "liver_cancer",
+       107780
+      ],
+      [
+       "gastric_cancer",
+       61970
+      ],
+      [
+       "colorectal_cancer",
+       60900
+      ],
+      [
+       "esophageal_cancer",
+       40780
+      ]
+     ],
+     "60-79": [
+      [
+       "lung_cancer",
+       338360
+      ],
+      [
+       "gastric_cancer",
+       171830
+      ],
+      [
+       "colorectal_cancer",
+       133990
+      ],
+      [
+       "liver_cancer",
+       129040
+      ],
+      [
+       "esophageal_cancer",
+       119270
+      ]
+     ],
+     "80+": [
+      [
+       "lung_cancer",
+       74260
+      ],
+      [
+       "gastric_cancer",
+       33800
+      ],
+      [
+       "colorectal_cancer",
+       31410
+      ],
+      [
+       "liver_cancer",
+       22550
+      ],
+      [
+       "prostate_cancer",
+       22310
+      ]
+     ]
+    },
+    "female": {
+     "0-14": [
+      [
+       "leukemia",
+       3470
+      ],
+      [
+       "brain_cns",
+       1510
+      ],
+      [
+       "lymphoma",
+       490
+      ],
+      [
+       "bone",
+       460
+      ],
+      [
+       "ovarian_cancer",
+       290
+      ]
+     ],
+     "15-44": [
+      [
+       "breast_cancer",
+       63140
+      ],
+      [
+       "thyroid_cancer",
+       60600
+      ],
+      [
+       "cervical_cancer",
+       26980
+      ],
+      [
+       "lung_cancer",
+       12600
+      ],
+      [
+       "ovarian_cancer",
+       10220
+      ]
+     ],
+     "45-59": [
+      [
+       "breast_cancer",
+       145540
+      ],
+      [
+       "thyroid_cancer",
+       66790
+      ],
+      [
+       "lung_cancer",
+       65260
+      ],
+      [
+       "cervical_cancer",
+       59360
+      ],
+      [
+       "colorectal_cancer",
+       40210
+      ]
+     ],
+     "60-79": [
+      [
+       "lung_cancer",
+       151020
+      ],
+      [
+       "colorectal_cancer",
+       90170
+      ],
+      [
+       "breast_cancer",
+       87750
+      ],
+      [
+       "gastric_cancer",
+       63610
+      ],
+      [
+       "liver_cancer",
+       53400
+      ]
+     ],
+     "80+": [
+      [
+       "lung_cancer",
+       49420
+      ],
+      [
+       "colorectal_cancer",
+       28880
+      ],
+      [
+       "gastric_cancer",
+       21680
+      ],
+      [
+       "liver_cancer",
+       17750
+      ],
+      [
+       "esophageal_cancer",
+       15610
+      ]
+     ]
+    }
+   }
+  },
+  "china_2016_by_sex": {
+   "source": {
+    "source_name": "国家癌症中心《Cancer incidence and mortality in China, 2016》(Zheng RS, et al. J Natl Cancer Cent 2022;2(1):1-9)",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000047",
+    "secondary_aggregation": "https://www.cancerfacts.cn/zh/cancer-burden-china-2016/",
+    "method": "682 个登记处提交、487 个质控合格（城市 287、农村 200）纳入，覆盖 3.82 亿人（占全国 27.6%）；全国数由登记处率外推",
+    "verification": "本轮的逐癌种数值来自公开二手汇总页（cancerfacts.cn）；总量（4,064,000 新发、2,413,500 死亡、ASIR 186.46）与原论文一致，但**逐癌种数值仍需回原论文表 2/表 3 逐条核对后才能入库**",
+    "note": "ASIR/ASMR 均按 Segi 世界标准人口；无中国 2000 标准人口口径"
+   },
+   "site_row": {
+    "cases": 306000,
+    "asir": 29.05,
+    "male_cases": null,
+    "male_asir": null,
+    "female_cases": 306000,
+    "female_asir": 29.05,
+    "deaths": 71700,
+    "asmr": 6.39
+   },
+   "national_totals": {
+    "cases": 4064000,
+    "asir": 186.46,
+    "male_cases": 2234300,
+    "male_asir": 207.03,
+    "female_cases": 1829600,
+    "female_asir": 168.14,
+    "deaths": 2413500,
+    "asmr": 105.19
+   },
+   "note": "世界标化率（Segi）不能当个人年龄别率；用于与 2022 估计做趋势与量级交叉核对。"
+  },
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": true,
+  "only_proxy_traits_available": false,
+  "same_outcome_score_count": 195,
+  "with_east_asian_evaluation": 29,
+  "ontology_traits_matched": [
+   {
+    "id": "MONDO_0004989",
+    "label": "breast carcinoma"
+   },
+   {
+    "id": "MONDO_0007254",
+    "label": "breast cancer"
+   }
+  ],
+  "top_candidates": [
+   {
+    "pgs_id": "PGS000028",
+    "pgs_name": "PRS",
+    "reported_trait": "Breast cancer",
+    "mapped_efo_label": "breast carcinoma",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbreast cancer\\b",
+    "n_variants": "83",
+    "weight_type": "log(OR)",
+    "original_genome_build": "hg38",
+    "development_method": "composite likelihood ratio",
+    "ancestry_gwas": "European:80.7|East Asian:13.4|Hispanic or Latin American:3.3|African:2.6",
+    "ancestry_training": "",
+    "ancestry_evaluation": "East Asian:33.3|European:33.3|Multi-ancestry (including European):33.3",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000028/ScoringFiles/PGS000028.txt.gz",
+    "doi": "10.1007/s10549-016-3953-2",
+    "PMID": "27565998",
+    "release_date": "2019-10-14",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS000040",
+      "n": "981",
+      "cases": "495.0",
+      "controls": "486.0",
+      "ancestry_detail": "",
+      "country": "USA",
+      "cohorts": "CPMCBHC",
+      "followup": "",
+      "phenotype": "Cases were ascertained by linkage to the California Cancer Registry and defined as pathologically-confirmed diagnoses of invasive breast cancers with positive/elevated ER expression on immunohistochemical staining. ER-negative cases and those with unavailable ER status were excluded. Excluded women self-identified as premenopausal, perimenopausal, or postmenopausal as a direct result of surgery or medical treatments, such as chemotherapy. Women on hormonal therapy or selective estrogen receptor modulators at the time of blood draw were also excluded."
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS000050",
+    "pgs_name": "PRS44",
+    "reported_trait": "Breast cancer",
+    "mapped_efo_label": "breast carcinoma",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbreast cancer\\b",
+    "n_variants": "44",
+    "weight_type": "NR",
+    "original_genome_build": "hg19",
+    "development_method": "Genome-wide significant variants",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000050/ScoringFiles/PGS000050.txt.gz",
+    "doi": "10.1186/s13058-016-0786-1",
+    "PMID": "27931260",
+    "release_date": "2019-12-18",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS000078",
+      "n": "23567",
+      "cases": "11905.0",
+      "controls": "11662.0",
+      "ancestry_detail": "",
+      "country": "Thaiand, Japan, China, Korea, Malaysia",
+      "cohorts": "BCAC|ACP|HERPACC|LAABC|MYBRCA|SBCGS|SEBCS|SGBCC|TBCS|TWBCS|SGWAS",
+      "followup": "",
+      "phenotype": ""
+     },
+     {
+      "sample_set": "PSS000079",
+      "n": "5152",
+      "cases": "2867.0",
+      "controls": "2285.0",
+      "ancestry_detail": "Chinese",
+      "country": "China",
+      "cohorts": "SGWAS",
+      "followup": "",
+      "phenotype": ""
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS002294",
+    "pgs_name": "PRS111",
+    "reported_trait": "Breast cancer",
+    "mapped_efo_label": "breast carcinoma",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbreast cancer\\b",
+    "n_variants": "111",
+    "weight_type": "NR",
+    "original_genome_build": "GRCh37",
+    "development_method": "Fine-mapping of GWAS-significant loci",
+    "ancestry_gwas": "European:88.3|East Asian:11.7",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS002294/ScoringFiles/PGS002294.txt.gz",
+    "doi": "10.1001/jamanetworkopen.2021.49030",
+    "PMID": "35311964",
+    "release_date": "2022-05-18",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS009652",
+      "n": "1104",
+      "cases": "368.0",
+      "controls": "736.0",
+      "ancestry_detail": "Chinese",
+      "country": "",
+      "cohorts": "",
+      "followup": "",
+      "phenotype": ""
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS005164",
+    "pgs_name": "PRS-BC",
+    "reported_trait": "Breast cancer",
+    "mapped_efo_label": "breast carcinoma",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbreast cancer\\b",
+    "n_variants": "109",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh37",
+    "development_method": "Known susceptibility loci (genome-wide significant SNPs)",
+    "ancestry_gwas": "European:64|East Asian:36",
+    "ancestry_training": "",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS005164/ScoringFiles/PGS005164.txt.gz",
+    "doi": "10.1371/journal.pmed.1004534",
+    "PMID": "40019942",
+    "release_date": "2025-03-17",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS011942",
+      "n": "57359",
+      "cases": "486.0",
+      "controls": "56873.0",
+      "ancestry_detail": "Chinese",
+      "country": "China",
+      "cohorts": "CKB",
+      "followup": "median:11.33;range:[10.18,12.26];unit:years",
+      "phenotype": "ICD-10: C50"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018525",
+    "pgs_name": "TPMI_174_Lassosum2",
+    "reported_trait": "Breast cancer",
+    "mapped_efo_label": "breast cancer",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbreast cancer\\b",
+    "n_variants": "4021",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "Lassosum2",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018525/ScoringFiles/PGS018525.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012438",
+      "n": "18527",
+      "cases": "1127.0",
+      "controls": "17400.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "174, 175, 233, 238.3, 239.3, V10.3,C50, D05, D48.6, D49.3, Z85.3"
+     }
+    ]
+   }
+  ],
+  "east_asian_reported_performance": [
+   {
+    "pgs_id": "PGS000028",
+    "pgs_name": "PRS",
+    "reported_trait": "Breast cancer",
+    "n": "981",
+    "cases": "495.0",
+    "controls": "486.0",
+    "ancestry_detail": "",
+    "cohorts": "CPMCBHC",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.6 [0.57,0.64]",
+    "C_index": "",
+    "PMID": "27565998",
+    "doi": "10.1007/s10549-016-3953-2"
+   },
+   {
+    "pgs_id": "PGS000028",
+    "pgs_name": "PRS",
+    "reported_trait": "Breast cancer",
+    "n": "981",
+    "cases": "495.0",
+    "controls": "486.0",
+    "ancestry_detail": "",
+    "cohorts": "CPMCBHC",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.65 [0.61,0.68]",
+    "C_index": "",
+    "PMID": "27565998",
+    "doi": "10.1007/s10549-016-3953-2"
+   },
+   {
+    "pgs_id": "PGS000050",
+    "pgs_name": "PRS44",
+    "reported_trait": "Breast cancer",
+    "n": "23567",
+    "cases": "11905.0",
+    "controls": "11662.0",
+    "ancestry_detail": "",
+    "cohorts": "BCAC|ACP|HERPACC|LAABC|MYBRCA|SBCGS|SEBCS|SGBCC|TBCS|TWBCS|SGWAS",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.606",
+    "C_index": "",
+    "PMID": "27931260",
+    "doi": "10.1186/s13058-016-0786-1"
+   },
+   {
+    "pgs_id": "PGS000050",
+    "pgs_name": "PRS44",
+    "reported_trait": "Breast cancer",
+    "n": "5152",
+    "cases": "2867.0",
+    "controls": "2285.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "SGWAS",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "0.602",
+    "PMID": "27931260",
+    "doi": "10.1186/s13058-016-0786-1"
+   },
+   {
+    "pgs_id": "PGS002294",
+    "pgs_name": "PRS111",
+    "reported_trait": "Breast cancer",
+    "n": "1104",
+    "cases": "368.0",
+    "controls": "736.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "",
+    "OR": "1.67 [1.46,1.92]",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.639 [0.604,0.674]",
+    "C_index": "",
+    "PMID": "35311964",
+    "doi": "10.1001/jamanetworkopen.2021.49030"
+   },
+   {
+    "pgs_id": "PGS002294",
+    "pgs_name": "PRS111",
+    "reported_trait": "Breast cancer",
+    "n": "1104",
+    "cases": "368.0",
+    "controls": "736.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.648 [0.613,0.682]",
+    "C_index": "",
+    "PMID": "35311964",
+    "doi": "10.1001/jamanetworkopen.2021.49030"
+   },
+   {
+    "pgs_id": "PGS005164",
+    "pgs_name": "PRS-BC",
+    "reported_trait": "Breast cancer",
+    "n": "57359",
+    "cases": "486.0",
+    "controls": "56873.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "CKB",
+    "OR": "",
+    "HR": "1.42 [1.3,1.55]",
+    "beta": "0.344",
+    "AUROC": "",
+    "C_index": "0.596",
+    "PMID": "40019942",
+    "doi": "10.1371/journal.pmed.1004534"
+   },
+   {
+    "pgs_id": "PGS018525",
+    "pgs_name": "TPMI_174_Lassosum2",
+    "reported_trait": "Breast cancer",
+    "n": "18527",
+    "cases": "1127.0",
+    "controls": "17400.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.820052320778386",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018526",
+    "pgs_name": "TPMI_174_LDpred2",
+    "reported_trait": "Breast cancer",
+    "n": "18527",
+    "cases": "1127.0",
+    "controls": "17400.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.825052218788565",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018527",
+    "pgs_name": "TPMI_174_MegaPRS",
+    "reported_trait": "Breast cancer",
+    "n": "18527",
+    "cases": "1127.0",
+    "controls": "17400.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.817490642433885",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018528",
+    "pgs_name": "TPMI_174_PRS-CS",
+    "reported_trait": "Breast cancer",
+    "n": "18527",
+    "cases": "1127.0",
+    "controls": "17400.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.823481728523493",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018529",
+    "pgs_name": "TPMI_174_SBayesR",
+    "reported_trait": "Breast cancer",
+    "n": "18527",
+    "cases": "1127.0",
+    "controls": "17400.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.821140399188161",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018530",
+    "pgs_name": "TPMI_174.1_Lassosum2",
+    "reported_trait": "Breast cancer female",
+    "n": "9307",
+    "cases": "1026.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.665853842834757",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018531",
+    "pgs_name": "TPMI_174.1_LDpred2",
+    "reported_trait": "Breast cancer female",
+    "n": "9307",
+    "cases": "1026.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.676342871831594",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018532",
+    "pgs_name": "TPMI_174.1_MegaPRS",
+    "reported_trait": "Breast cancer female",
+    "n": "9307",
+    "cases": "1026.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.659294286246282",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018533",
+    "pgs_name": "TPMI_174.1_PRS-CS",
+    "reported_trait": "Breast cancer female",
+    "n": "9307",
+    "cases": "1026.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.664048470005671",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018534",
+    "pgs_name": "TPMI_174.1_SBayesR",
+    "reported_trait": "Breast cancer female",
+    "n": "9307",
+    "cases": "1026.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.666290856285073",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018535",
+    "pgs_name": "TPMI_174.11_Lassosum2",
+    "reported_trait": "Malignant neoplasm of female breast",
+    "n": "9206",
+    "cases": "925.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.666546212919839",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018536",
+    "pgs_name": "TPMI_174.11_LDpred2",
+    "reported_trait": "Malignant neoplasm of female breast",
+    "n": "9206",
+    "cases": "925.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.675636249702184",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018537",
+    "pgs_name": "TPMI_174.11_MegaPRS",
+    "reported_trait": "Malignant neoplasm of female breast",
+    "n": "9206",
+    "cases": "925.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.663280645698228",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018538",
+    "pgs_name": "TPMI_174.11_PRS-CS",
+    "reported_trait": "Malignant neoplasm of female breast",
+    "n": "9206",
+    "cases": "925.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.674255296233318",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018539",
+    "pgs_name": "TPMI_174.11_SBayesR",
+    "reported_trait": "Malignant neoplasm of female breast",
+    "n": "9206",
+    "cases": "925.0",
+    "controls": "8281.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.66761423904281",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS000004",
+    "pgs_name": "PRS313_BC",
+    "reported_trait": "Breast cancer",
+    "n": "2010",
+    "cases": "207.0",
+    "controls": "1803.0",
+    "ancestry_detail": "",
+    "cohorts": "UCLA",
+    "OR": "1.46 [1.23,1.61]",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.64 [0.6,0.68]",
+    "C_index": "",
+    "PMID": "38704641",
+    "doi": "10.1016/j.xhgg.2024.100302"
+   },
+   {
+    "pgs_id": "PGS000001",
+    "pgs_name": "PRS77_BC",
+    "reported_trait": "Breast cancer",
+    "n": "6335",
+    "cases": "111.0",
+    "controls": "6224.0",
+    "ancestry_detail": "",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "38491043",
+    "doi": "10.1038/s41598-024-55976-9"
+   },
+   {
+    "pgs_id": "PGS000001",
+    "pgs_name": "PRS77_BC",
+    "reported_trait": "Breast cancer",
+    "n": "6335",
+    "cases": "111.0",
+    "controls": "6224.0",
+    "ancestry_detail": "",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "38491043",
+    "doi": "10.1038/s41598-024-55976-9"
+   },
+   {
+    "pgs_id": "PGS000873",
+    "pgs_name": "SNP143",
+    "reported_trait": "Breast cancer",
+    "n": "495",
+    "cases": "",
+    "controls": "",
+    "ancestry_detail": "Chinese",
+    "cohorts": "SCHS",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.6 [0.58,0.63]",
+    "C_index": "",
+    "PMID": "36971353",
+    "doi": "10.7554/elife.82608"
+   },
+   {
+    "pgs_id": "PGS002242",
+    "pgs_name": "ldpred_breastcancer",
+    "reported_trait": "Breast cancer",
+    "n": "178726",
+    "cases": "5316.0",
+    "controls": "173410.0",
+    "ancestry_detail": "Japanese",
+    "cohorts": "BBJ",
+    "OR": "1.25 [1.21,1.28]",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "35591975",
+    "doi": "10.1016/j.xgen.2022.100118"
+   },
+   {
+    "pgs_id": "PGS001336",
+    "pgs_name": "GBE_cancer1002",
+    "reported_trait": "Breast cancer",
+    "n": "1704",
+    "cases": "53.0",
+    "controls": "1651.0",
+    "ancestry_detail": "",
+    "cohorts": "UKB",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.7602 [0.71475,0.80565]",
+    "C_index": "",
+    "PMID": "35324888",
+    "doi": "10.1371/journal.pgen.1010105"
+   },
+   {
+    "pgs_id": "PGS001337",
+    "pgs_name": "GBE_FH1002",
+    "reported_trait": "Family history of breast cancer",
+    "n": "1704",
+    "cases": "205.0",
+    "controls": "1499.0",
+    "ancestry_detail": "",
+    "cohorts": "UKB",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.60865 [0.56929,0.64801]",
+    "C_index": "",
+    "PMID": "35324888",
+    "doi": "10.1371/journal.pgen.1010105"
+   },
+   {
+    "pgs_id": "PGS000344",
+    "pgs_name": "PRS287_BC",
+    "reported_trait": "Breast cancer",
+    "n": "10392",
+    "cases": "5236.0",
+    "controls": "5156.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "SGBCC|MYBRCA",
+    "OR": "1.55 [1.5,1.61]",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "32737321",
+    "doi": "10.1038/s41467-020-17680-w"
+   },
+   {
+    "pgs_id": "PGS000345",
+    "pgs_name": "PRS229_BC",
+    "reported_trait": "Breast cancer",
+    "n": "10255",
+    "cases": "413.0",
+    "controls": "9842.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "SCHS",
+    "OR": "",
+    "HR": "1.49 [1.33,1.67]",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "0.61",
+    "PMID": "32737321",
+    "doi": "10.1038/s41467-020-17680-w"
+   },
+   {
+    "pgs_id": "PGS000346",
+    "pgs_name": "PRS287_ERneg",
+    "reported_trait": "Estrogen receptor negative breast cancer",
+    "n": "6521",
+    "cases": "1365.0",
+    "controls": "5156.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "SGBCC|MYBRCA",
+    "OR": "1.43 [1.35,1.52]",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "32737321",
+    "doi": "10.1038/s41467-020-17680-w"
+   },
+   {
+    "pgs_id": "PGS000347",
+    "pgs_name": "PRS287_ERpos",
+    "reported_trait": "Estrogen receptor positive breast cancer",
+    "n": "8783",
+    "cases": "3627.0",
+    "controls": "5156.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "SGBCC|MYBRCA",
+    "OR": "1.59 [1.53,1.66]",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "32737321",
+    "doi": "10.1038/s41467-020-17680-w"
+   }
+  ],
+  "proxy_scores_if_no_same_outcome": [],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#breast_cancer",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 41,
+  "clingen_hint_gene_hits": 4,
+  "curations": [
+   {
+    "gene": "CDH1",
+    "hgnc": "HGNC:1748",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8503",
+    "classification_date": "2017-08-03T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "CDH1",
+    "hgnc": "HGNC:1748",
+    "disease_label": "CDH1-related diffuse gastric and lobular breast cancer syndrome",
+    "mondo": "MONDO:0100488",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_14223ff7-e6b0-4c60-bee6-df55301d2017-2024-03-22T170000.000Z",
+    "classification_date": "2024-03-22T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "CHEK2",
+    "hgnc": "HGNC:16627",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9e1071da-cc4a-4bbc-b3fa-4cc07393e74a-2024-11-04T180000.000Z",
+    "classification_date": "2024-11-04T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "STK11",
+    "hgnc": "HGNC:11389",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8708",
+    "classification_date": "2016-10-26T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "ATRIP",
+    "hgnc": "HGNC:33499",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_7d3d3117-9df2-4dbf-a925-e6a77945c8b7-2024-08-29T170000.000Z",
+    "classification_date": "2024-08-29T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BARD1",
+    "hgnc": "HGNC:952",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_02af8326-360e-4f42-a378-fefff7387d97-2024-08-29T170000.000Z",
+    "classification_date": "2024-08-29T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BRIP1",
+    "hgnc": "HGNC:20473",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_87aa8181-721b-4583-98cf-0dead1827e27-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "BRIP1",
+    "hgnc": "HGNC:20473",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b1224a6d-5676-4109-b844-a577bd0bff62-2023-12-20T180000.000Z",
+    "classification_date": "2023-12-20T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHEK1",
+    "hgnc": "HGNC:1925",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8504",
+    "classification_date": "2016-10-12T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CHEK1",
+    "hgnc": "HGNC:1925",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8505",
+    "classification_date": "2016-10-12T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "CTNNA1",
+    "hgnc": "HGNC:2509",
+    "disease_label": "CTNNA1-related diffuse gastric and lobular breast cancer syndrome",
+    "mondo": "MONDO:0100256",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_a9de9839-f329-4814-94af-bcce2f5d1be4-2023-07-05T170000.000Z",
+    "classification_date": "2023-07-05T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "EPCAM",
+    "hgnc": "HGNC:11529",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_efe1b152-d818-49bd-9f6f-cebe944b3404-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "FANCM",
+    "hgnc": "HGNC:23168",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_25744c57-8e53-403b-a2ec-fb405ad452cc-2024-11-22T180000.000Z",
+    "classification_date": "2024-11-22T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "GEN1",
+    "hgnc": "HGNC:26881",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b8a2aec0-413b-41f2-ba51-e8a71e52cf1a-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "GEN1",
+    "hgnc": "HGNC:26881",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8692",
+    "classification_date": "2017-01-11T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MCPH1",
+    "hgnc": "HGNC:6954",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8524",
+    "classification_date": "2017-01-11T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MCPH1",
+    "hgnc": "HGNC:6954",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8525",
+    "classification_date": "2017-01-11T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MLH1",
+    "hgnc": "HGNC:7127",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c27a22e4-fc45-4888-8b1d-625bc649697c-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MRE11",
+    "hgnc": "HGNC:7230",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_e720d1f7-62b3-4a0f-97de-e1144d0475a9-2023-03-14T170000.000Z",
+    "classification_date": "2023-03-14T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MRE11",
+    "hgnc": "HGNC:7230",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f5b721c7-52ab-4475-a87e-cb0fa3be198f-2023-12-15T180000.000Z",
+    "classification_date": "2023-12-15T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MSH2",
+    "hgnc": "HGNC:7325",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9cb3ff3b-3e0e-42f2-85d5-3ffb1506a255-2023-03-14T170000.000Z",
+    "classification_date": "2023-03-14T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MSH6",
+    "hgnc": "HGNC:7329",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d3c3cce5-7d58-4800-a956-e83c092071de-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MUTYH",
+    "hgnc": "HGNC:7527",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_2842036e-4a06-4d05-bce0-846f0f3c1678-2023-12-20T180000.000Z",
+    "classification_date": "2023-12-20T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MUTYH",
+    "hgnc": "HGNC:7527",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_2c329a2e-94fd-4719-a47b-a71cc9b39eec-2023-12-20T180000.000Z",
+    "classification_date": "2023-12-20T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MUTYH",
+    "hgnc": "HGNC:7527",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_73e67e8c-0d12-44b1-a0d7-9fcc459b6773-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MUTYH",
+    "hgnc": "HGNC:7527",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b818b8fc-7453-46be-8636-08644fd7a1d4-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "NBN",
+    "hgnc": "HGNC:7652",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_fc101ed8-f6ae-49b8-8850-384da62eb9b9-2023-03-14T170000.000Z",
+    "classification_date": "2023-03-14T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "NF1",
+    "hgnc": "HGNC:7765",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_10082",
+    "classification_date": "2017-02-22T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "PIK3CA",
+    "hgnc": "HGNC:8975",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_7ce3540a-5a7f-4f47-aeb3-520767016539-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "PIK3CA",
+    "hgnc": "HGNC:8975",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8694",
+    "classification_date": "2017-02-08T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "PMS2",
+    "hgnc": "HGNC:9122",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_308d8362-7bd9-46a7-b2fa-ab8f671a44c9-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RAD50",
+    "hgnc": "HGNC:9816",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1f16b58f-c6b5-45ef-bb4a-a9fa5fe8ac35-2023-03-14T170000.000Z",
+    "classification_date": "2023-03-14T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RAD50",
+    "hgnc": "HGNC:9816",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ef809b24-cdc2-4d5c-a1ab-5a9c2f35da54-2024-02-23T180000.000Z",
+    "classification_date": "2024-02-23T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RECQL",
+    "hgnc": "HGNC:9948",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Disputed",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_777b2a5c-459f-4eee-8a6d-e8bf15b88aca-2023-03-13T170000.000Z",
+    "classification_date": "2023-03-13T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RECQL",
+    "hgnc": "HGNC:9948",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8701",
+    "classification_date": "2016-09-14T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RINT1",
+    "hgnc": "HGNC:21876",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d523910c-67e4-4cec-82a2-d7803957ec02-2023-03-14T170000.000Z",
+    "classification_date": "2023-03-14T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RINT1",
+    "hgnc": "HGNC:21876",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8703",
+    "classification_date": "2016-09-14T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "SLX4",
+    "hgnc": "HGNC:23845",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_4acc26ec-2174-4b21-bb02-965ae3539062-2023-12-21T180000.000Z",
+    "classification_date": "2023-12-21T18:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "SLX4",
+    "hgnc": "HGNC:23845",
+    "disease_label": "familial ovarian cancer",
+    "mondo": "MONDO:0016248",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "No Known Disease Relationship",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_8705",
+    "classification_date": "2017-03-08T00:00:00",
+    "gcep": "Breast/Ovarian Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "XRCC2",
+    "hgnc": "HGNC:12829",
+    "disease_label": "hereditary breast carcinoma",
+    "mondo": "MONDO:0016419",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Refuted",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_f7f253e9-bb78-44c5-bab1-6e8017eeb69c-2023-03-14T170000.000Z",
+    "classification_date": "2023-03-14T17:00:00.000Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   }
+  ],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "可进入验证",
+  "reason": "同结局评分、东亚评估证据、中国分癌种 × 5 岁年龄组发病率（GLOBOCAN 2022）均已取得；下一步需完成位点质控、目标人群校准、独立验证和两条界线审批，通过前仍不得发个人等级。基线为模型估计值，正式上线前应替换为中国登记口径，并补 75 岁以上分组。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "是",
+   "detail": "已取得中国全国分癌种 × 5 岁年龄组发病率（GLOBOCAN 2022，逐年龄组含病例数与人口分母，各年龄组之和与全年龄合计完全吻合）。**待补**：GLOBOCAN 为模型估计值，正式上线前应替换为《中国肿瘤登记年报》或 GBD 2021 的中国观测口径，并补 75–79/80–84/85+ 的分组（当前 75+ 为合并组）。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "目录层面的变异数/权重类型/构建版本已登记（见 prs 字段与评分文件登记表），但尚未对本项目 WGS 调用集做位点匹配率、等位基因方向与质控核对。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 1
+}

@@ -1,0 +1,337 @@
+{
+  "皮肤特性#/skin_health_profile/categories/0/traits/14": {
+    "category": "皮肤特性",
+    "id": "4910cbe677ebebdf2371",
+    "sourceName": "黑色素瘤遗传风险基础"
+  },
+  "研究项目#/genetic_traits_categories/categories/0/traits/2/items/0": {
+    "category": "研究项目",
+    "id": "92c14f4f8c170cafb379",
+    "sourceName": "双眼皮显隐性"
+  },
+  "研究项目#/genetic_traits_categories/categories/1/traits/0/items/0": {
+    "category": "研究项目",
+    "id": "640f463f434e51739074",
+    "sourceName": "见光喷嚏"
+  },
+  "研究项目#/genetic_traits_categories/categories/2/traits/1/items/1": {
+    "category": "研究项目",
+    "id": "3f7e93b4915655ceeaa6",
+    "sourceName": "阅读障碍遗传风险"
+  },
+  "运动基因#/sports_nutrition_profile/categories/3/traits/14": {
+    "category": "运动基因",
+    "id": "828e241d3f13111f955b",
+    "sourceName": "汗腺分泌调节"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/1": {
+    "category": "遗传倾向",
+    "id": "1976479187d1360ed491",
+    "sourceName": "卷发倾向性"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/10": {
+    "category": "遗传倾向",
+    "id": "3f0a5be56f6fbb98f6ed",
+    "sourceName": "肤色深浅"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/11": {
+    "category": "遗传倾向",
+    "id": "f8908eef7ed9b39b4c02",
+    "sourceName": "雀斑倾向"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/12": {
+    "category": "遗传倾向",
+    "id": "0373ffc4f7cd11737fa8",
+    "sourceName": "晒伤敏感度"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/13": {
+    "category": "遗传倾向",
+    "id": "7ac31bb4ffa463e26b4b",
+    "sourceName": "眼睛颜色"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/18": {
+    "category": "遗传倾向",
+    "id": "b3fc657f44aa2e16fd0b",
+    "sourceName": "早期白发风险"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/19": {
+    "category": "遗传倾向",
+    "id": "5dd8cfc7280261da697f",
+    "sourceName": "皮肤抗皱能力"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/20": {
+    "category": "遗传倾向",
+    "id": "89defc8c181565ff066a",
+    "sourceName": "皮肤弹性"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/23": {
+    "category": "遗传倾向",
+    "id": "726361243fd431381da1",
+    "sourceName": "腋臭（狐臭）倾向"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/24": {
+    "category": "遗传倾向",
+    "id": "e046ca658a3abad29be3",
+    "sourceName": "耳垢干湿类型"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/26": {
+    "category": "遗传倾向",
+    "id": "0293665edeea2d7447b6",
+    "sourceName": "成年身高潜力"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/27": {
+    "category": "遗传倾向",
+    "id": "356da3916ffc9d33497b",
+    "sourceName": "骨架大小"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/33": {
+    "category": "遗传倾向",
+    "id": "6b722c07a051f34870e1",
+    "sourceName": "雄性激素脱发敏感性"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/36": {
+    "category": "遗传倾向",
+    "id": "3d3cc41f7ff6017390df",
+    "sourceName": "腿长比例"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/8": {
+    "category": "遗传倾向",
+    "id": "0dd51fb224ed04cdb4c7",
+    "sourceName": "腰臀比倾向"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/9": {
+    "category": "遗传倾向",
+    "id": "320654d0ec829664d4ce",
+    "sourceName": "食指无名指长度比"
+  },
+  "遗传倾向#/genetic_profile/categories/1/traits/10": {
+    "category": "遗传倾向",
+    "id": "d056c98c94d057e7d24a",
+    "sourceName": "尼古丁上瘾风险"
+  },
+  "遗传倾向#/genetic_profile/categories/1/traits/16": {
+    "category": "遗传倾向",
+    "id": "f983986c3799c73febf2",
+    "sourceName": "运动积极性"
+  },
+  "遗传倾向#/genetic_profile/categories/1/traits/22": {
+    "category": "遗传倾向",
+    "id": "51b2e783dbafbb2ad5e5",
+    "sourceName": "磨牙倾向"
+  },
+  "遗传倾向#/genetic_profile/categories/1/traits/29": {
+    "category": "遗传倾向",
+    "id": "4679b5069def583b7574",
+    "sourceName": "碳酸饮料偏好"
+  },
+  "遗传倾向#/genetic_profile/categories/1/traits/38": {
+    "category": "遗传倾向",
+    "id": "5d539df8bb0123915522",
+    "sourceName": "交通工具晕动症风险"
+  },
+  "遗传倾向#/genetic_profile/categories/2/traits/12": {
+    "category": "遗传倾向",
+    "id": "bc20c1d09e5507bc9b5c",
+    "sourceName": "专注力时长"
+  },
+  "遗传倾向#/genetic_profile/categories/2/traits/13": {
+    "category": "遗传倾向",
+    "id": "792b5a639d11ef030bd2",
+    "sourceName": "多任务处理能力"
+  },
+  "遗传倾向#/genetic_profile/categories/2/traits/15": {
+    "category": "遗传倾向",
+    "id": "3f8c63ad9ec6ae01e457",
+    "sourceName": "动作技能学习速度"
+  },
+  "遗传倾向#/genetic_profile/categories/2/traits/16": {
+    "category": "遗传倾向",
+    "id": "a575548a97dc0ca07a5c",
+    "sourceName": "情绪调节能力"
+  },
+  "遗传倾向#/genetic_profile/categories/2/traits/17": {
+    "category": "遗传倾向",
+    "id": "bbf0ac49c6d3f04132e3",
+    "sourceName": "共情能力"
+  },
+  "遗传倾向#/genetic_profile/categories/2/traits/25": {
+    "category": "遗传倾向",
+    "id": "065e2b91eb9ccf1ed4e4",
+    "sourceName": "学习敏锐度"
+  },
+  "遗传倾向#/genetic_profile/categories/2/traits/8": {
+    "category": "遗传倾向",
+    "id": "b75a8093a5f14701a174",
+    "sourceName": "语言表达潜力"
+  },
+  "遗传倾向#/genetic_profile/categories/2/traits/9": {
+    "category": "遗传倾向",
+    "id": "13e718e17c9d230c3973",
+    "sourceName": "空间想象力"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/14": {
+    "category": "遗传倾向",
+    "id": "ac9c95e0b5ad094bd2d5",
+    "sourceName": "绝经年龄预测"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/16": {
+    "category": "遗传倾向",
+    "id": "ae951120c004b898a55f",
+    "sourceName": "关节灵活性"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/18": {
+    "category": "遗传倾向",
+    "id": "88491b3ec81612cc9ad2",
+    "sourceName": "肾小球滤过率基准"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/2": {
+    "category": "遗传倾向",
+    "id": "a8ffca6c0936ef1fd36f",
+    "sourceName": "长寿倾向"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/25": {
+    "category": "遗传倾向",
+    "id": "0e62f9aab5c66859e8d4",
+    "sourceName": "动作协调性"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/26": {
+    "category": "遗传倾向",
+    "id": "4bd52a8af8048015ab37",
+    "sourceName": "握力强度潜力"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/3": {
+    "category": "遗传倾向",
+    "id": "9ed169610c48e77172dd",
+    "sourceName": "基础心率"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/4": {
+    "category": "遗传倾向",
+    "id": "b1d09d8e278275eb3370",
+    "sourceName": "肺活量潜力"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/5": {
+    "category": "遗传倾向",
+    "id": "e8bc80b898361a1bc47c",
+    "sourceName": "骨密度基础"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/9": {
+    "category": "遗传倾向",
+    "id": "3b406c9ab81f89c95ffa",
+    "sourceName": "痛感敏感度"
+  },
+  "遗传特征#/genetic_profile/categories/0/traits/1": {
+    "category": "遗传特征",
+    "id": "17f27b1ff544553c7d80",
+    "sourceName": "酒精性脸红"
+  },
+  "遗传特征#/genetic_profile/categories/0/traits/10": {
+    "category": "遗传特征",
+    "id": "b3fc657f44aa2e16fd0b",
+    "sourceName": "早期白发倾向"
+  },
+  "遗传特征#/genetic_profile/categories/0/traits/13": {
+    "category": "遗传特征",
+    "id": "5dd8cfc7280261da697f",
+    "sourceName": "皮肤抗皱能力"
+  },
+  "遗传特征#/genetic_profile/categories/0/traits/2": {
+    "category": "遗传特征",
+    "id": "726361243fd431381da1",
+    "sourceName": "腋臭（狐臭）倾向"
+  },
+  "遗传特征#/genetic_profile/categories/0/traits/4": {
+    "category": "遗传特征",
+    "id": "3f0a5be56f6fbb98f6ed",
+    "sourceName": "肤色深浅"
+  },
+  "遗传特征#/genetic_profile/categories/1/traits/7": {
+    "category": "遗传特征",
+    "id": "5f388987864502b658e4",
+    "sourceName": "咖啡因敏感度"
+  },
+  "遗传特征#/genetic_profile/categories/2/traits/17": {
+    "category": "遗传特征",
+    "id": "7c6db471c8ce2891eb89",
+    "sourceName": "愤怒控制能力"
+  },
+  "遗传特征#/genetic_profile/categories/2/traits/21": {
+    "category": "遗传特征",
+    "id": "3dbabf1b3921001c168d",
+    "sourceName": "阅读理解潜力"
+  },
+  "遗传特征#/genetic_profile/categories/2/traits/8": {
+    "category": "遗传特征",
+    "id": "cff415af41a75f41ab52",
+    "sourceName": "创造性思维"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/10": {
+    "category": "遗传特征",
+    "id": "e8bc80b898361a1bc47c",
+    "sourceName": "骨密度基础"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/11": {
+    "category": "遗传特征",
+    "id": "16cdd983c1a0fc2f8de3",
+    "sourceName": "核心稳定性"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/12": {
+    "category": "遗传特征",
+    "id": "6837c2cee48c08269144",
+    "sourceName": "最大摄氧量潜力"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/13": {
+    "category": "遗传特征",
+    "id": "f69022ab0ce2c6867c24",
+    "sourceName": "基础代谢率"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/14": {
+    "category": "遗传特征",
+    "id": "689290d405293faf73dd",
+    "sourceName": "空腹血糖水平"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/18": {
+    "category": "遗传特征",
+    "id": "8846ee24c288812fbc5c",
+    "sourceName": "血红蛋白水平倾向"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/19": {
+    "category": "遗传特征",
+    "id": "067f9e36141cdb84c658",
+    "sourceName": "胆固醇基础水平"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/20": {
+    "category": "遗传特征",
+    "id": "1b6945c75d245d7f2077",
+    "sourceName": "甘油三酯基础水平"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/21": {
+    "category": "遗传特征",
+    "id": "8f5a3567a748f90474b4",
+    "sourceName": "尿酸水平倾向"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/23": {
+    "category": "遗传特征",
+    "id": "b1d09d8e278275eb3370",
+    "sourceName": "肺活量潜力"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/25": {
+    "category": "遗传特征",
+    "id": "4bd52a8af8048015ab37",
+    "sourceName": "握力强度"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/4": {
+    "category": "遗传特征",
+    "id": "fc678de643a04a32058c",
+    "sourceName": "爆发力潜能"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/6": {
+    "category": "遗传特征",
+    "id": "eae0dac16e2408eaa9c2",
+    "sourceName": "肌肉力量潜力"
+  },
+  "遗传特征#/genetic_profile/categories/3/traits/8": {
+    "category": "遗传特征",
+    "id": "f983986c3799c73febf2",
+    "sourceName": "运动积极性"
+  }
+}

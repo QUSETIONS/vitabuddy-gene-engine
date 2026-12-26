@@ -1,0 +1,12 @@
+[
+  {
+    "name": "mim2gene.txt",
+    "sha256": "0ea382f92fb4365bb03741715e168434af0aa4d615380ec217ebb5c66f3176c8",
+    "terms": "https://omim.org/help/agreement"
+  },
+  {
+    "name": "morbidmap.txt",
+    "sha256": "6d049c895f0de5551721ddb3c27db982e15a22e48bce9f3318b08ac0a76fe3eb",
+    "terms": "https://omim.org/help/agreement"
+  }
+]

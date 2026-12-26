@@ -1,0 +1,6501 @@
+[
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/0/traits/0",
+    "source_model": "native_strict_SNV + dual_ploidy_robust_absence",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/0/traits/2",
+    "source_model": "single_submitter_candidate_not_admitted",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/0/traits/3",
+    "source_model": "native_strict_SNV + dual_ploidy_robust_absence",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/0/traits/4",
+    "source_model": "reparsed_ExpansionHunter_JSON_and_VCF",
+    "kind": "repeat",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/1/traits/0",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/1/traits/1",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/1/traits/2",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/1/traits/3",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/1/traits/4",
+    "source_model": "native_strict_SNV + dual_ploidy_robust_absence",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/2/traits/0",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/2/traits/1",
+    "source_model": "native_strict_SNV + dual_ploidy_robust_absence",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/2/traits/2",
+    "source_model": "condition_specific_RCV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/2/traits/3",
+    "source_model": "native_strict_SNV + dual_ploidy_robust_absence",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/3/traits/0",
+    "source_model": "condition_specific_RCV_rescue",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/3/traits/1",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/3/traits/2",
+    "source_model": "native_strict_SNV + dual_ploidy_robust_absence",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/3/traits/3",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/3/traits/4",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/4/traits/0",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/4/traits/1",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/4/traits/2",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/4/traits/3",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/5/traits/1",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/5/traits/2",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/5/traits/3",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/6/traits/0",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/6/traits/1",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/6/traits/2",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传性疾病#/genetic_disorder/categories/6/traits/3",
+    "source_model": "native_strict_SNV",
+    "kind": "clinical_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/0",
+    "source_model": "PGS005163-coordinated-GRCh38-v2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/1",
+    "source_model": "PGS019954-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/2",
+    "source_model": "PGS018505-literal-EA-count-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/3",
+    "source_model": "PGS004240-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/4",
+    "source_model": "PGS005160-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/5",
+    "source_model": "PGS000386-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/6",
+    "source_model": "PGS000087-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/7",
+    "source_model": "PGS002294-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/8",
+    "source_model": "PGS004601-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/9",
+    "source_model": "PGS018470-literal-EA-count-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/10",
+    "source_model": "PGS000362-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/11",
+    "source_model": "PGS018455",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/12",
+    "source_model": "PGS004245-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/13",
+    "source_model": "PGS001807-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/14",
+    "source_model": "PGS000410-new-batch-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/15",
+    "source_model": "PGS002261-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/16",
+    "source_model": "GWASV2_GCST001826_8ed48508",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/17",
+    "source_model": "GWASV2_GCST004146_e9a532a0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/18",
+    "source_model": "PGS000654-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/0/traits/19",
+    "source_model": "Gallbladder_GCST004201_single_index_logOR_v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/0",
+    "source_model": "PGS004863-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/1",
+    "source_model": "PGS001774-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/2",
+    "source_model": "PGS000133",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/3",
+    "source_model": "PGS002786",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/4",
+    "source_model": "PGS004591-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/5",
+    "source_model": "PGS018943",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/6",
+    "source_model": "OCD_2025_30_index_logOR_v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/7",
+    "source_model": "PGS000327",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/8",
+    "source_model": "PGS003753",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/9",
+    "source_model": "PGS018991-literal-EA-count-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/10",
+    "source_model": "PGS018988",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/11",
+    "source_model": "Dyslexia_GCST90244674_catalog44_logOR_v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/12",
+    "source_model": "PGS000757-coordinated-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/13",
+    "source_model": "RLS_216_published_genetic_component_missing_aware_v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "健康风险#/health_risk/categories/1/traits/14",
+    "source_model": "ALS_author_13_GWAS_hits_missing_aware_v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/0",
+    "source_model": "PUBLISHED_MARKER_rs2218065",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/1",
+    "source_model": "JAPAN_hair",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/2",
+    "source_model": "JAPAN_double_edged_eyelid",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/4",
+    "source_model": "GWAS_ALT_COUNT_GCST007486_651b40c6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/5",
+    "source_model": "EYEBROW_TZL",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/6",
+    "source_model": "GWAS_ALT_COUNT_GCST90146359_60ade997",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/7",
+    "source_model": "FRONTIERS2022_WIDOWS_PEAK_TWO_LOCUS_OR_INDEX",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/8",
+    "source_model": "PGS002624",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/9",
+    "source_model": "GWASV2_GCST005750_726217a1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/10",
+    "source_model": "PGS001897",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/11",
+    "source_model": "JAPAN_freckles",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/12",
+    "source_model": "PGS001257",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/13",
+    "source_model": "GWASV2_GCST90255684_0180d58e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/15",
+    "source_model": "GWASV2_GCST009464_a13c52b3",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/16",
+    "source_model": "GWASV2_GCST006110_9310c8f0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/17",
+    "source_model": "GWASV2_GCST004321_97b35200",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/18",
+    "source_model": "PUBLISHED_MARKER_rs12203592",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/19",
+    "source_model": "GWASV2_GCST006981_d50b8fe4",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/20",
+    "source_model": "GWASV2_GCST90104594_061161b8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/22",
+    "source_model": "GWASV2_GCST007252_f2332757",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/23",
+    "source_model": "ABCC11_BODY_ODOR",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/24",
+    "source_model": null,
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/25",
+    "source_model": "PGS004900",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/26",
+    "source_model": "PGS002748",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/27",
+    "source_model": "ROUND18_GCST008281",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/28",
+    "source_model": "GWAS_ALT_COUNT_GCST90162620_f0019f01",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/30",
+    "source_model": "EYEBROW_TZL",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/32",
+    "source_model": "GWASV2_GCST90104592_73e8215f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/33",
+    "source_model": "GWAS_f0d177beb0adf4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/34",
+    "source_model": "GWASV2_GCST006106_4fd1c433",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/35",
+    "source_model": "GWASV2_GCST004328_aa302087",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/36",
+    "source_model": "GWASV2_GCST002843_78f56c28",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/37",
+    "source_model": "GWASV2_GCST90020232_4ceeaec6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/0/traits/39",
+    "source_model": "GWASV2_GCST007294_071d2fbd",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/0",
+    "source_model": "GWAS_ALT_COUNT_GCST010084_a7eb9601",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/1",
+    "source_model": "PGS003764",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/2",
+    "source_model": "PGS001000",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/3",
+    "source_model": "GWASV2_GCST90104339_92b95864",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/4",
+    "source_model": "GWASV2_GCST90565484_8986723d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/5",
+    "source_model": "PGS000336",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/7",
+    "source_model": "GWAS_ALT_COUNT_GCST010085_673b8b06",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/8",
+    "source_model": "GWAS_ALT_COUNT_GCST010084_a7eb9601",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/9",
+    "source_model": "PGS001123",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/10",
+    "source_model": "PGS003747",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/11",
+    "source_model": "PGS002739",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/12",
+    "source_model": "GWASV2_GCST90277987_f7fe1aba",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/13",
+    "source_model": "PGS001034",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/15",
+    "source_model": "GWASV2_GCST90328138_db601571",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/16",
+    "source_model": "PGS002254",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/17",
+    "source_model": "PGS001049",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/18",
+    "source_model": "PGS001049",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/19",
+    "source_model": "GWASV2_GCST003542_f4548a53",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/20",
+    "source_model": "GWASV2_GCST003542_f4548a53",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/22",
+    "source_model": "GWAS_NONREF_COUNT_GCST90296383_9c51faa2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/24",
+    "source_model": "GWASV2_GCST90624054_f93ba6b2",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/25",
+    "source_model": "GWAS_ALT_COUNT_GCST010084_a7eb9601",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/27",
+    "source_model": "PGS000336",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/29",
+    "source_model": "FOOD_a61084bed193",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/31",
+    "source_model": "GWASV2_GCST012216_0a163235",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/32",
+    "source_model": "GWASV2_GCST90132985_c1e910da",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/33",
+    "source_model": "GWASV2_GCST90094716_784573fe",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/34",
+    "source_model": "GWASV2_GCST006921_b4d2722b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/38",
+    "source_model": "GWAS_8eff6cf83590c1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/42",
+    "source_model": "PGS001045",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/1/traits/43",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/0",
+    "source_model": "PGS002587",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/1",
+    "source_model": "GWASV2_GCST90444393_cbc4168b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/2",
+    "source_model": "GWASV2_GCST90444394_6a1c6cd8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/3",
+    "source_model": "GWASV2_GCST90444395_c559985f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/5",
+    "source_model": "GWASV2_GCST90011874_8fb5d530",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/7",
+    "source_model": "PGS001232",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/8",
+    "source_model": "GWASV2_GCST90162632_98be0ee5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/9",
+    "source_model": "GWASV2_GCST90246332_fe4c985b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/10",
+    "source_model": "GWASV2_GCST004123_3fcea454",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/12",
+    "source_model": "GWASV2_GCST90104686_9f96a229",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/13",
+    "source_model": "GWASV2_GCST90104686_9f96a229",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/14",
+    "source_model": "GWASV2_GCST006930_3e00d65c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/15",
+    "source_model": "GWASV2_GCST009310_01ca8b5f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/16",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/17",
+    "source_model": "GWASV2_GCST005755_5703f172",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/18",
+    "source_model": "GWAS_ALT_COUNT_GCST90448240_fcaba261",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/19",
+    "source_model": "GWAS_ALT_COUNT_GCST90448240_fcaba261",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/25",
+    "source_model": "GWASV2_GCST006269_34bbbff1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/26",
+    "source_model": "GWAS_ALT_COUNT_GCST90448240_fcaba261",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/28",
+    "source_model": "GWASV2_GCST006326_40e27940",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/30",
+    "source_model": "GWAS_ALT_COUNT_GCST006268_d4a9b457",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/31",
+    "source_model": "GWAS_ALT_COUNT_GCST90448240_fcaba261",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/32",
+    "source_model": "GWASV2_GCST90448159_901ff093",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/2/traits/33",
+    "source_model": "GWASV2_GCST90162635_cb7681aa",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/0",
+    "source_model": "GWAS_e93940bf161a1a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/1",
+    "source_model": "PGS005221",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/2",
+    "source_model": "PGS000906",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/3",
+    "source_model": "PGS000300",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/4",
+    "source_model": "PGS002595",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/5",
+    "source_model": "PGS005206",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/6",
+    "source_model": "GWASV2_GCST90007526_210b5ab5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/8",
+    "source_model": "PGS001253",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/9",
+    "source_model": "GWAS_ALT_COUNT_GCST90565147_13720094",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/10",
+    "source_model": "GWASV2_GCST009777_62a083d5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/11",
+    "source_model": "GWASV2_GCST90246842_28bf2cac",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/12",
+    "source_model": "GWASV2_GCST90012011_d0d91fa1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/13",
+    "source_model": "GWASV2_GCST90249231_728c0388",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/14",
+    "source_model": "PGS002821",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/15",
+    "source_model": "GWASV2_GCST90026655_a9b1f73b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/16",
+    "source_model": "PMC9778334_LITERAL_KNEE_GENOTYPE_SCORE",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/17",
+    "source_model": "GWASV2_GCST004455_ed1b8da9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/18",
+    "source_model": "PGS000303",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/19",
+    "source_model": "GWASV2_GCST90247747_080f57b8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/20",
+    "source_model": "GWASV2_GCST90019509_d1e71fa9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/21",
+    "source_model": "GWASV2_GCST008403_af7aca56",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/22",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/25",
+    "source_model": "GWAS_2e28923dbf7996",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/26",
+    "source_model": "PGS001120",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/27",
+    "source_model": "GWASV2_GCST90248895_cdba9ec4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/28",
+    "source_model": "GWASV2_GCST90468159_692b2c5b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传倾向#/genetic_profile/categories/3/traits/29",
+    "source_model": "GWASV2_GCST90014290_dfaf27d5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/0",
+    "source_model": "PGS002618",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/1",
+    "source_model": "JAPAN_freckles",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/2",
+    "source_model": "JAPAN_age_spots",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/3",
+    "source_model": "JAPAN_age_spots",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/4",
+    "source_model": "GWASV2_GCST90255686_428cf608",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/5",
+    "source_model": "GWASV2_GCST90104590_95497502",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/7",
+    "source_model": "PGS001897",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/9",
+    "source_model": "GWASV2_GCST90255686_428cf608",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/11",
+    "source_model": "PGS001536",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/12",
+    "source_model": "GWASV2_GCST012106_2ff46184",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/14",
+    "source_model": "PGS000410-new-batch-GRCh38-v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/1",
+    "source_model": "GWASV2_GCST006981_d50b8fe4",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/2",
+    "source_model": "ROUND18_GCST006522",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/3",
+    "source_model": "GWASV2_GCST90248110_71b274db",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/4",
+    "source_model": "GWAS_ALT_COUNT_GCST90502787_8442681a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/6",
+    "source_model": "GWAS_ALT_COUNT_GCST90094904_484624d3",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/8",
+    "source_model": "GWASV2_GCST012109_110b2a3d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/10",
+    "source_model": "GWAS_ALT_COUNT_GCST90428402_cbc4ea17",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/12",
+    "source_model": "GWASV2_GCST90162499_574d92b1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/1/traits/13",
+    "source_model": "GWASV2_GCST90249469_65b114d4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/0",
+    "source_model": "GWASV2_GCST90104592_73e8215f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/1",
+    "source_model": "GWAS_ALT_COUNT_GCST90502797_45684e5e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/2",
+    "source_model": "GWASV2_GCST90246842_28bf2cac",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/3",
+    "source_model": "ROUND18_TEWL_GCST90502800",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/4",
+    "source_model": "GWAS_NONREF_COUNT_GCST90502795_50dac641",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/7",
+    "source_model": "GWASV2_GCST90248214_74487bb2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/10",
+    "source_model": "GWASV2_GCST90161676_5ea8b1de",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/11",
+    "source_model": "JAPAN_Sweating",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/2/traits/13",
+    "source_model": "GWASV2_GCST90247958_b50bde5e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/0",
+    "source_model": "GWASV2_GCST90092000_57e32d2b",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/1",
+    "source_model": "GWASV2_GCST005790_24c33286",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/2",
+    "source_model": "PGS004587",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/3",
+    "source_model": "PGS002293",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/4",
+    "source_model": "GWASV2_GCST90104038_b4ec8ecc",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/5",
+    "source_model": "PGS019778",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/6",
+    "source_model": "GWASV2_GCST90480445_5c62b3e6",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/7",
+    "source_model": "GWASV2_GCST90018881_ba01f092",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/10",
+    "source_model": "GWAS_ALT_COUNT_GCST005000_e6ab3e59",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/11",
+    "source_model": "GWASV2_GCST004446_d26dcd66",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/3/traits/12",
+    "source_model": "GWASV2_GCST90092000_57e32d2b",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/4/traits/0",
+    "source_model": "GWASV2_GCST90018939_3d788393",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/4/traits/2",
+    "source_model": "GWAS_ALT_COUNT_GCST90094903_55b55118",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/4/traits/3",
+    "source_model": "GWASV2_GCST005790_24c33286",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/4/traits/4",
+    "source_model": "GWASV2_GCST004422_7ffed187",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/4/traits/6",
+    "source_model": "GWASV2_GCST90248369_d61b32d4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/4/traits/7",
+    "source_model": "GWASV2_GCST90448187_6b658160",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/4/traits/8",
+    "source_model": "GWASV2_GCST004422_7ffed187",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/4/traits/9",
+    "source_model": "GWASV2_GCST004422_7ffed187",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/1",
+    "source_model": "GWASV2_GCST90652487_896b09aa",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/2",
+    "source_model": "GWASV2_GCST90480620_da64cb38",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/3",
+    "source_model": "GWAS_f0d177beb0adf4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/4",
+    "source_model": "GWASV2_GCST004866_b0a08560",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/5",
+    "source_model": "PUBLISHED_MARKER_rs3827760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/6",
+    "source_model": "PUBLISHED_MARKER_rs12203592",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/7",
+    "source_model": "ABCC11_BODY_ODOR",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/8",
+    "source_model": "GWAS_ALT_COUNT_GCST90248187_6bde6694",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/5/traits/9",
+    "source_model": "GWASV2_GCST90480445_5c62b3e6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/0/items/0",
+    "source_model": "GWASV2_GCST003851_a32c149b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/0/items/1",
+    "source_model": null,
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/0/items/2",
+    "source_model": null,
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/1/items/0",
+    "source_model": "CYP1A2",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/1/items/1",
+    "source_model": "GWASV2_GCST001586_cc9b2e9e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/1/items/2",
+    "source_model": "GWASV2_GCST001586_cc9b2e9e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/2/items/0",
+    "source_model": "GWASV2_GCST90248315_a6a1e31a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/2/items/1",
+    "source_model": "GWASV2_GCST90246401_9424644e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/2/items/2",
+    "source_model": "PDF_ALDOB_SPECIFIED_COUNT",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/3/items/0",
+    "source_model": "PGS004909",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/3/items/1",
+    "source_model": "GWASV2_GCST002249_1d310ba8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/3/items/2",
+    "source_model": "GWASV2_GCST008764_84c18504",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/0/traits/3/items/3",
+    "source_model": "GWASV2_GCST002721_c5d3a857",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/0",
+    "source_model": "MTHFR_MTRR",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/1",
+    "source_model": "PGS003165",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/2",
+    "source_model": "NBPF3_ALPL",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/3",
+    "source_model": "SLC23",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/0",
+    "source_model": "GWASV2_GCST002414_afebc6b9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/1",
+    "source_model": "BCO1",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/2",
+    "source_model": "GWASV2_GCST001142_c300ecb4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/3",
+    "source_model": "VKORC1_CYP4F2",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/1",
+    "source_model": "MTHFR_B2",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/2",
+    "source_model": "GWASV2_GCST008864_afa96b2c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/3",
+    "source_model": "GWASV2_GCST90245364_aae368a9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/4",
+    "source_model": "GWASV2_GCST90246705_6db3ecb3",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/5",
+    "source_model": "PGS001045",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/0",
+    "source_model": "GWASV2_GCST004570_3942bb95",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/1",
+    "source_model": "GWASV2_GCST90100520_bf2dc4d1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/2",
+    "source_model": "GWASV2_GCST002860_50d833e0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/3",
+    "source_model": "SLC30",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/4",
+    "source_model": "CU_MARKERS",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/5",
+    "source_model": "GWASV2_GCST90100532_3e2832cb",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/0",
+    "source_model": "GWAS_ALT_COUNT_GCST009703_8b388282",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/1",
+    "source_model": "GWASV2_GCST90100521_35224648",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/2",
+    "source_model": "GWASV2_GCST002831_8a338d3c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/3",
+    "source_model": "GWASV2_GCST90302935_95409fcc",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/3/traits/0/items/0",
+    "source_model": "GWASV2_GCST90246842_28bf2cac",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/3/traits/0/items/1",
+    "source_model": "GWASV2_GCST90422715_197d99a6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/3/traits/1/items/0",
+    "source_model": "FADS1",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "营养代谢#/nutritional_metabolism/categories/3/traits/1/items/1",
+    "source_model": "GWASV2_GCST90501223_be4d27d9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/0",
+    "source_model": "PGS000063",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/1",
+    "source_model": "PGS000062",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/2",
+    "source_model": "PGS000060",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/3",
+    "source_model": "PGS000061",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/4",
+    "source_model": "PGS000671",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/5",
+    "source_model": "PGS001889",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/6",
+    "source_model": "PGS000313",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/7",
+    "source_model": "GWASV2_GCST90092996_26363f88",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/9",
+    "source_model": "GWASV2_GCST90501281_76ddd1aa",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/10",
+    "source_model": "GWASV2_GCST008932_2fe59677",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/11",
+    "source_model": "GWASV2_GCST90239670_e4438f81",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/12",
+    "source_model": "GWASV2_GCST90092810_22077cf9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/0/traits/0/items/14",
+    "source_model": "GWASV2_GCST002087_37040e2c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/0/items/0",
+    "source_model": "PGS000187",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/0/items/1",
+    "source_model": "PGS000168",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/0/items/2",
+    "source_model": "PGS000167",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/0/items/3",
+    "source_model": "PGS000176",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/0/items/4",
+    "source_model": "PGS000174",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/0/items/5",
+    "source_model": "PGS000175",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/0/items/6",
+    "source_model": "PGS000188",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/0",
+    "source_model": "PGS000191",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/1",
+    "source_model": "PGS000183",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/2",
+    "source_model": "PGS000173",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/3",
+    "source_model": "PGS000178",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/4",
+    "source_model": "PGS000166",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/5",
+    "source_model": "PGS000164",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/6",
+    "source_model": "PGS000182",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/7",
+    "source_model": "PGS000172",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/8",
+    "source_model": "PGS000177",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/9",
+    "source_model": "PGS000165",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/10",
+    "source_model": "PGS000163",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/1/items/11",
+    "source_model": "GWAS_bd40b615d4a55f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/2/items/0",
+    "source_model": "PGS000186",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/2/items/1",
+    "source_model": "PGS000179",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/2/items/2",
+    "source_model": "GWAS_41b733832bec2d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/1/traits/2/items/3",
+    "source_model": "PGS000185",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/2/traits/0/items/0",
+    "source_model": "PGS000305",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/2/traits/0/items/1",
+    "source_model": "PGS019959",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/2/traits/0/items/2",
+    "source_model": "PGS000307",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/2/traits/0/items/3",
+    "source_model": "PGS000314",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/2/traits/0/items/4",
+    "source_model": "PGS000126",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/0",
+    "source_model": "PGS003342",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/1",
+    "source_model": "PGS003343",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/2",
+    "source_model": "PGS000815",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/3",
+    "source_model": "PGS003344",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/4",
+    "source_model": "PGS000697",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/5",
+    "source_model": "PGS004209",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/7",
+    "source_model": "PGS000698",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/8",
+    "source_model": "PGS000669",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/9",
+    "source_model": "GWASV2_GCST90429153_e9a792c2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/0/items/10",
+    "source_model": "GWAS_ALT_COUNT_GCST005987_2ab6ea89",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/1/items/0",
+    "source_model": "PGS000678",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/1/items/1",
+    "source_model": "PGS000701",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/3/traits/1/items/2",
+    "source_model": "PGS000303",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/4/traits/0/items/0",
+    "source_model": "GWASV2_GCST010070_d62076e5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/4/traits/0/items/1",
+    "source_model": "GWAS_ALT_COUNT_GCST006014_ff54ae3d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/4/traits/0/items/2",
+    "source_model": "GWAS_NONREF_COUNT_GCST90012047_f56073b2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/4/traits/0/items/3",
+    "source_model": "GWASV2_GCST008309_0561cfb6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/4/traits/1/items/0",
+    "source_model": "GWASV2_GCST010069_da73a6aa",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/4/traits/1/items/1",
+    "source_model": "GWASV2_GCST90429173_c04529e6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/4/traits/1/items/2",
+    "source_model": "GWASV2_GCST002530_82180db2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/4/traits/1/items/3",
+    "source_model": "GWASV2_GCST90247015_41093936",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/0/items/0",
+    "source_model": "PGS002880",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/0/items/1",
+    "source_model": "GWASV2_GCST90448606_8f070eba",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/0/items/3",
+    "source_model": "PGS001138",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/0/items/4",
+    "source_model": "PGS000315",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/1/items/0",
+    "source_model": "GWASV2_GCST011834_4e3a6e03",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/1/items/1",
+    "source_model": "GWASV2_GCST90162093_b298bda1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/1/items/2",
+    "source_model": "PGS003426",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/1/items/3",
+    "source_model": "GWASV2_GCST002678_45aa603a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "体检分析助手#/lab_categories/categories/5/traits/1/items/4",
+    "source_model": "GWASV2_GCST004571_2f16b389",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/0",
+    "source_model": "PGS018424",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/1",
+    "source_model": "HAN_CHINESE_NOROVIRUS_FUT2_RS1047781_DOMINANT_OR_2024",
+    "kind": "genotype_rule",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/3",
+    "source_model": "GWASV2_GCST90565125_367956f1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/4",
+    "source_model": "GWAS_ALT_COUNT_GCST003123_9b0a1a8b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/5",
+    "source_model": "PGS004938",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/6",
+    "source_model": "GWAS_ALT_COUNT_GCST005000_e6ab3e59",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/7",
+    "source_model": "PGS001131",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/9",
+    "source_model": "GWAS_ALT_COUNT_GCST001278_dfea316b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/12",
+    "source_model": "GWAS_NONREF_COUNT_GCST90295245_37564eed",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/14",
+    "source_model": "GWASV2_GCST90060042_92b0d29e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/17",
+    "source_model": "GWASV2_GCST003615_49743f46",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/18",
+    "source_model": "GWASV2_GCST004456_4b974716",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/0/traits/19",
+    "source_model": "GWAS_ALT_COUNT_GCST005606_5b42ce73",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/0",
+    "source_model": "GWASV2_GCST90275067_33ace775",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/1",
+    "source_model": "GWASV2_GCST90129399_6d8bcf00",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/2",
+    "source_model": "GWASV2_GCST002014_5b26c96b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/3",
+    "source_model": "GWAS_NONREF_COUNT_GCST90295773_16baa395",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/4",
+    "source_model": "GWASV2_GCST008499_c782d2b1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/5",
+    "source_model": "GWASV2_GCST003181_b2db8c8f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/6",
+    "source_model": "GWASV2_GCST90018931_190935dc",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/9",
+    "source_model": "GWASV2_GCST006486_b9064a0d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/10",
+    "source_model": "GWASV2_GCST90103968_7380bfd4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/11",
+    "source_model": "GWAS_ALT_COUNT_GCST012207_7593f045",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/12",
+    "source_model": "ROUND18_GCST90296666",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/13",
+    "source_model": "GWASV2_GCST90246517_22cbca5f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/14",
+    "source_model": "GWASV2_GCST90103962_c1899c44",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/2/traits/0",
+    "source_model": "GWASV2_GCST008106_6a3d7ce2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/2/traits/1",
+    "source_model": "GWAS_ALT_COUNT_GCST011681_a29d19be",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/2/traits/3",
+    "source_model": "GWASV2_GCST90479766_02e2ab17",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/2/traits/4",
+    "source_model": "GWASV2_GCST90479765_0acad466",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/3/traits/1",
+    "source_model": "GWASV2_GCST002033_d2c83ecc",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/3/traits/2",
+    "source_model": "GWAS_ALT_COUNT_GCST007726_e1a42538",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/3/traits/6",
+    "source_model": "GWASV2_GCST011739_61811bde",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/3/traits/7",
+    "source_model": "GWASV2_GCST90104564_a89986a5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/4/traits/0",
+    "source_model": "GWASV2_GCST90451676_260b23e2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/4/traits/1",
+    "source_model": "GWASV2_GCST004446_d26dcd66",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/4/traits/3",
+    "source_model": "GWASV2_GCST90248001_0dea681f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/4/traits/4",
+    "source_model": "GWASV2_GCST004436_3419272b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/0",
+    "source_model": "GWAS_46cd625f30a98c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/1",
+    "source_model": "PGS004221",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/2",
+    "source_model": "GWASV2_GCST90092980_9ff058b1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/4",
+    "source_model": "GWASV2_GCST001586_cc9b2e9e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/5",
+    "source_model": "GWASV2_GCST90032650_8e5afa75",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/7",
+    "source_model": "GWASV2_GCST90094785_2380272f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/8",
+    "source_model": "GWASV2_GCST90247743_f8c80411",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/10",
+    "source_model": "GWASV2_GCST90246570_a455aef1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/11",
+    "source_model": "GWASV2_GCST90091135_07b2884b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/12",
+    "source_model": "PGS001108",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/13",
+    "source_model": "GWASV2_GCST004523_c0ad3e4b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/14",
+    "source_model": "FADS1",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/16",
+    "source_model": "GWASV2_GCST012145_b044109d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/17",
+    "source_model": "GWASV2_GCST006090_2be5f302",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/0/traits/18",
+    "source_model": "GWASV2_GCST90448629_0d9d65cd",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/0",
+    "source_model": null,
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/2",
+    "source_model": "PGS001927",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/3",
+    "source_model": "GWASV2_GCST90093316_8c7d02be",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/4",
+    "source_model": "GWASV2_GCST90000025_a7de77e4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/6",
+    "source_model": "ACTN3_FAST_IIX_COMPONENT",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/7",
+    "source_model": "GWAS_NONREF_COUNT_GCST011560_71de6f4f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/8",
+    "source_model": "PMC9778334_LITERAL_KNEE_GENOTYPE_SCORE",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/9",
+    "source_model": "PGS001120",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/10",
+    "source_model": "GWASV2_GCST004493_49f7b334",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/11",
+    "source_model": "GWAS_2e28923dbf7996",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/12",
+    "source_model": "GWAS_ALT_COUNT_GCST006268_d4a9b457",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/13",
+    "source_model": "PGS002595",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/1/traits/14",
+    "source_model": "PGS005206",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/2/traits/0",
+    "source_model": "GWAS_ALT_COUNT_GCST004580_e4a2a6bc",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/2/traits/1",
+    "source_model": "GWASV2_GCST90448209_a3348569",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/2/traits/3",
+    "source_model": "GWAS_fa5e7afd46731c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/2/traits/7",
+    "source_model": "GWASV2_GCST90162396_713981d0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/2/traits/8",
+    "source_model": "GWASV2_GCST90020232_4ceeaec6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/0",
+    "source_model": "GWASV2_GCST005788_9e9e8b96",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/1",
+    "source_model": "HIF1A",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/2",
+    "source_model": "PGS002254",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/3",
+    "source_model": "GWASV2_GCST005830_43150774",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/4",
+    "source_model": "CREB1",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/5",
+    "source_model": "GWASV2_GCST90501172_fb042eb4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/6",
+    "source_model": "GWASV2_GCST004446_d26dcd66",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/7",
+    "source_model": "GWASV2_GCST90249469_65b114d4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/9",
+    "source_model": "GWASV2_GCST008882_a3fb059f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/10",
+    "source_model": "PDF_PPARG_EXERCISE",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": {
+      "0": 0.0,
+      "1": 100.0,
+      "2": 100.0
+    },
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/14",
+    "source_model": "JAPAN_Sweating",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/3/traits/17",
+    "source_model": "LIPC",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/0",
+    "source_model": "GWASV2_GCST004265_5f9cf146",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/1",
+    "source_model": "GWASV2_GCST012501_8ba2f3e7",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/2",
+    "source_model": "PGS001026",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/3",
+    "source_model": "GWASV2_GCST001687_0c22d94f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/4",
+    "source_model": "GWASV2_GCST011377_a503033d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/5",
+    "source_model": "GWASV2_GCST90247120_79dd3e4b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/7",
+    "source_model": "GWASV2_GCST004952_2420b24a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/9",
+    "source_model": "GWASV2_GCST004446_d26dcd66",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "运动基因#/sports_nutrition_profile/categories/4/traits/11",
+    "source_model": "GWASV2_GCST90248987_9f28bc13",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/0/items/0",
+    "source_model": "GWASV2_GCST004264_588079b2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/0/items/1",
+    "source_model": "GWASV2_GCST003085_bf9bfd3d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/0/items/2",
+    "source_model": "GWASV2_GCST002882_c3cfe418",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/0/items/3",
+    "source_model": "CLINPGX_024bb136dd08",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/1/items/0",
+    "source_model": "GWASV2_GCST90624198_95904583",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/1/items/1",
+    "source_model": "DRUG_COUNT_cd20e529ff5b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/1/items/2",
+    "source_model": "DRUG_COUNT_b68a508f1f8e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/1/items/3",
+    "source_model": "DRUG_COUNT_cfb14e81d888",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/1/items/4",
+    "source_model": "GWAS_ALT_COUNT_GCST004766_cc0d537c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/2/items/2",
+    "source_model": "CLINPGX_78d4a6b6b3c9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/3/items/1",
+    "source_model": "CLINPGX_5067ba905e85",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/4/items/0",
+    "source_model": "CLINPGX_222b3985be55",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/4/items/1",
+    "source_model": "GWASV2_GCST003807_e743ac67",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/4/items/2",
+    "source_model": "CLINPGX_fd3d84943de9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/5/items/0",
+    "source_model": "GWASV2_GCST90265513_93b485c0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/5/items/1",
+    "source_model": "GWASV2_GCST90281363_f8628447",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/5/items/2",
+    "source_model": "GWASV2_GCST001520_b282b747",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/5/items/3",
+    "source_model": "GWASV2_GCST001520_b282b747",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/5/items/4",
+    "source_model": "GWAS_ALT_COUNT_GCST004049_4cbd49de",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/5/items/5",
+    "source_model": "GWAS_ALT_COUNT_GCST004049_4cbd49de",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/0/traits/5/items/6",
+    "source_model": "GWASV2_GCST001520_b282b747",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/1/traits/1/items/2",
+    "source_model": "CLINPGX_9e79a713d7dd",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/1/traits/3/items/0",
+    "source_model": "GWAS_ALT_COUNT_GCST004085_5e979e87",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/1/traits/3/items/1",
+    "source_model": "GWAS_ALT_COUNT_GCST004085_5e979e87",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/1/traits/3/items/2",
+    "source_model": "GWAS_ALT_COUNT_GCST004085_5e979e87",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/1/traits/5/items/2",
+    "source_model": "CLINPGX_DAPTO_1445585092",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/1/traits/6/items/1",
+    "source_model": "DRUG_COUNT_77070cb3a251",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/1/traits/7/items/1",
+    "source_model": "CLINPGX_43f56ad61047",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/1/traits/7/items/2",
+    "source_model": "CLINPGX_ffbf9c51aac0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/2/traits/0/items/0",
+    "source_model": "GWAS_ALT_COUNT_GCST002432_8c9ae0e7",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/2/traits/0/items/1",
+    "source_model": "GWAS_ALT_COUNT_GCST002432_8c9ae0e7",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/2/traits/0/items/2",
+    "source_model": "GWAS_ALT_COUNT_GCST002432_8c9ae0e7",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/2/traits/1/items/0",
+    "source_model": "GWAS_ALT_COUNT_GCST002796_9d4870ea",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/2/traits/1/items/1",
+    "source_model": "CLINPGX_ebfc6d02c1e6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/2/traits/2/items/1",
+    "source_model": "CLINPGX_a16c57d02300",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/2/traits/3/items/0",
+    "source_model": "GWASV2_GCST002979_02453842",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/2/traits/5/items/1",
+    "source_model": "CLINPGX_f2f9adefc148",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/3/traits/0/items/0",
+    "source_model": "DRUG_COUNT_08112ad64433",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/3/traits/0/items/1",
+    "source_model": "DRUG_COUNT_c0bebeaff78c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/3/traits/0/items/2",
+    "source_model": "DRUG_COUNT_e358008ed41a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/4/traits/1/items/0",
+    "source_model": "GWASV2_GCST90269868_f3983e12",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/4/traits/1/items/1",
+    "source_model": "CLINPGX_d6b8f22a0a02",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/4/traits/1/items/3",
+    "source_model": "CLINPGX_23c49e81a5b5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/4/traits/3/items/0",
+    "source_model": "GWASV2_GCST003018_e8a1e613",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/4/traits/3/items/1",
+    "source_model": "GWAS_NONREF_COUNT_GCST003527_67855510",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/4/traits/4/items/0",
+    "source_model": "GWAS_NONREF_COUNT_GCST005927_04fd2a33",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/4/traits/4/items/1",
+    "source_model": "GWAS_NONREF_COUNT_GCST005927_04fd2a33",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/0/items/0",
+    "source_model": "DRUG_COUNT_e519f8591104",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/1/items/0",
+    "source_model": "GWAS_ALT_COUNT_GCST007811_b251e4ef",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/1/items/1",
+    "source_model": "CLINPGX_3c7f4efe734c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": true
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/1/items/2",
+    "source_model": "GWASV2_GCST002949_cc8dbf48",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/2/items/0",
+    "source_model": "GWASV2_GCST011065_3f687aac",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/3/items/0",
+    "source_model": "GWASV2_GCST006293_db86f746",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/3/items/1",
+    "source_model": "GWASV2_GCST90131475_c7272a64",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/4/items/0",
+    "source_model": "DRUG_COUNT_d3d40a6bfbb1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/4/items/1",
+    "source_model": "DRUG_COUNT_055e951034b7",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/4/items/2",
+    "source_model": "GWASV2_GCST004275_ebf538ca",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/5/items/0",
+    "source_model": "GWAS_NONREF_COUNT_GCST002472_05c6aeeb",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/5/items/1",
+    "source_model": "GWAS_NONREF_COUNT_GCST003200_e78ca171",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "药物指南#/medication_categories/categories/5/traits/5/items/2",
+    "source_model": "CLINPGX_35969dda080a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/0/traits/2",
+    "source_model": "GWASV2_GCST011920_87b52d85",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/0/traits/8",
+    "source_model": "GWASV2_GCST002515_7243815f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/0/traits/12",
+    "source_model": "GWASV2_GCST002831_8a338d3c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/0/traits/13",
+    "source_model": "GWASV2_GCST90302935_95409fcc",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/0/traits/14",
+    "source_model": "GWASV2_GCST90100521_35224648",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/0/traits/15",
+    "source_model": "GWAS_ALT_COUNT_GCST009703_8b388282",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/0/traits/23",
+    "source_model": "GWASV2_GCST90479762_bf8ce8cf",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/1/traits/4",
+    "source_model": "GWASV2_GCST001303_40a90c19",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/1/traits/9",
+    "source_model": "GWASV2_GCST90448187_6b658160",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/1/traits/10",
+    "source_model": "GWAS_ALT_COUNT_GCST90624125_eedc8bd8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/1/traits/11",
+    "source_model": "GWASV2_GCST004800_30537c00",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/2/traits/0",
+    "source_model": "GWASV2_GCST90255686_428cf608",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/2/traits/3",
+    "source_model": "GWAS_ALT_COUNT_GCST90096798_186bfed6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/2/traits/4",
+    "source_model": "GWAS_NONREF_COUNT_GCST005927_04fd2a33",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "暴露风险#/exposure_risk_assessment/categories/2/traits/8",
+    "source_model": "GWASV2_GCST002108_c5089c15",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/0",
+    "source_model": "FOOD_f7bf740c0c96",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/1",
+    "source_model": "FOOD_f12958816a49",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/2",
+    "source_model": "FOOD_741be43c0810",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/3",
+    "source_model": "FOOD_0e72a3650b4d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/4",
+    "source_model": "FOOD_ba1e9bfe0e3e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/5",
+    "source_model": "FOOD_68754e2e335f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/6",
+    "source_model": "FOOD_d52f4f38f07a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/7",
+    "source_model": "FOOD_54182ca143ff",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/8",
+    "source_model": "GWASV2_GCST90094869_35f42780",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/9",
+    "source_model": "FOOD_3ecba440fd5b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/0/traits/11",
+    "source_model": "FOOD_518e479153a3",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/0",
+    "source_model": "FOOD_bfcddcb062a3",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/1",
+    "source_model": "FOOD_887faf457ae1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/2",
+    "source_model": "FOOD_866ec404e44b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/3",
+    "source_model": "FOOD_6530f4fb60c2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/4",
+    "source_model": "FOOD_6e4a3c27b510",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/5",
+    "source_model": "FOOD_cca4e0cf7a2c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/6",
+    "source_model": "FOOD_139dad6dd7e7",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/7",
+    "source_model": "FOOD_5be1159ff2e2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/8",
+    "source_model": "FOOD_f1c1f57728f9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/9",
+    "source_model": "FOOD_e1b1061e820e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/10",
+    "source_model": "FOOD_4ec3c3ac2171",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/1/traits/12",
+    "source_model": "FOOD_f4ed8b7ee127",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/0",
+    "source_model": "FOOD_9f52b0fc0f48",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/1",
+    "source_model": "FOOD_22ba26134fc9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/2",
+    "source_model": "FOOD_fafcc7a17bc8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/3",
+    "source_model": "FOOD_e04cb4f44c80",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/4",
+    "source_model": "FOOD_6bb938829aa4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/5",
+    "source_model": "FOOD_31377fd10d46",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/6",
+    "source_model": "FOOD_75d783a6c875",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/7",
+    "source_model": "FOOD_f1bc9b22f205",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/8",
+    "source_model": "FOOD_1f95860fa78b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/9",
+    "source_model": "FOOD_7e25296f5a6c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/2/traits/11",
+    "source_model": "FOOD_76a2c2f388cb",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/0",
+    "source_model": "FOOD_4e7bcd0c8d5b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/1",
+    "source_model": "FOOD_cc278ed65b2d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/2",
+    "source_model": "FOOD_895d40a6eb03",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/4",
+    "source_model": "FOOD_ac61e3f90716",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/5",
+    "source_model": "FOOD_ce5cf6be395b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/6",
+    "source_model": "FOOD_857a3903d2f5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/7",
+    "source_model": "FOOD_b72370707186",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/8",
+    "source_model": "FOOD_f0eb3ff1d427",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/9",
+    "source_model": "FOOD_115848bd1b62",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/10",
+    "source_model": "FOOD_f067a8bafce9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/11",
+    "source_model": "FOOD_d1bb4c559842",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/12",
+    "source_model": "FOOD_e9f8516a7ff4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/13",
+    "source_model": "FOOD_bff0d9f9075b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/14",
+    "source_model": "FOOD_d37db9788605",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/15",
+    "source_model": "FOOD_473a89ae0975",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/16",
+    "source_model": "FOOD_f9526f01d6b0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/17",
+    "source_model": "FOOD_9e33abab2952",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/18",
+    "source_model": "FOOD_0e3fd84847e0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/19",
+    "source_model": "FOOD_635c5b455acb",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/20",
+    "source_model": "FOOD_25b8b6fda499",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/3/traits/26",
+    "source_model": "FOOD_4f541c266aa9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/0",
+    "source_model": "FOOD_ec7970f3ffb5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/1",
+    "source_model": "FOOD_b881ac1e45e7",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/2",
+    "source_model": "FOODS6_a17036347196",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/3",
+    "source_model": "FOOD_bf5b95c165e0",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/4",
+    "source_model": "FOOD_4bb92af3df88",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/5",
+    "source_model": "FOOD_7a5ce24a9792",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/6",
+    "source_model": "GWASV2_GCST90094691_35ace3a8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/7",
+    "source_model": "FOOD_6735f0e0ad41",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/8",
+    "source_model": "FOODS6_f9782dd7999d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/9",
+    "source_model": "FOOD_01cdbeed6719",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/11",
+    "source_model": "FOOD_387fe3ba020d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/4/traits/17",
+    "source_model": "GWASV2_GCST90094788_2d9fa93f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/0",
+    "source_model": "FOOD_2012071b6096",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/1",
+    "source_model": "FOOD_ebcf98369534",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/2",
+    "source_model": "FOOD_8068467fef13",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/3",
+    "source_model": "FOOD_6755cfdd8515",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/4",
+    "source_model": "FOOD_3dcfc7d6369d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/5",
+    "source_model": "FOOD_17328f58b79e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/6",
+    "source_model": "FOOD_dff9dd8b6bd2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/7",
+    "source_model": "FOOD_3d291873a36a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/8",
+    "source_model": "FOOD_21831c7b2066",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/5/traits/9",
+    "source_model": "FOOD_c6a8724097f4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/0",
+    "source_model": "GWAS_NONREF_COUNT_GCST90094806_0bdd8e22",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/1",
+    "source_model": "FOOD_e07ee61e8560",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/2",
+    "source_model": "FOOD_9e2a9faff018",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/3",
+    "source_model": "FOOD_1e5d4afe4714",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/4",
+    "source_model": "FOOD_3781688d9e69",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/5",
+    "source_model": "FOOD_a61084bed193",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/6",
+    "source_model": "FOOD_a2082a6c839b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/7",
+    "source_model": "FOOD_98de1a35fa03",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/8",
+    "source_model": "FOOD_4f1855705a76",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "饮食偏好#/food_preferences/categories/6/traits/9",
+    "source_model": "FOOD_461407d5ec31",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/0/traits/0/items/2",
+    "source_model": "GWASV2_GCST90476248_48722d3e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/0/traits/1/items/0",
+    "source_model": "GWASV2_GCST90480416_d6ae51de",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/0/traits/2/items/0",
+    "source_model": "JAPAN_double_edged_eyelid",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/0/traits/3/items/2",
+    "source_model": "GWASV2_GCST008789_b3d0ce6d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/1/traits/0/items/0",
+    "source_model": "GWASV2_GCST007687_8ca31b9c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/1/traits/1/items/1",
+    "source_model": "PDF_MISOPHONIA_RS2937573",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/1/traits/1/items/2",
+    "source_model": "GWASV2_GCST002759_74de65d5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/1/traits/2/items/1",
+    "source_model": "GWAS_ALT_COUNT_GCST90565147_13720094",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/1/traits/2/items/3",
+    "source_model": "TARGET_COLD_TRPM8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": {
+      "0": 100.0,
+      "1": 100.0,
+      "2": 0.0
+    },
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/2/traits/0/items/0",
+    "source_model": "GWASV2_GCST90013421_35f48f47",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/2/traits/0/items/6",
+    "source_model": "GWAS_ALT_COUNT_GCST006268_d4a9b457",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/2/traits/1/items/1",
+    "source_model": "Dyslexia_GCST90244674_catalog44_logOR_v1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/3/traits/0/items/1",
+    "source_model": "GWASV2_GCST90094744_bc7721bb",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/3/traits/0/items/3",
+    "source_model": "GWASV2_GCST008020_b770163a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/3/traits/1/items/0",
+    "source_model": "PMC2891811_ASPARAGUS",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/3/traits/1/items/1",
+    "source_model": "ALDH2_HANGOVER_A_COPIES",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/3/traits/1/items/2",
+    "source_model": "FOODS6_e2bab7c45afc",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/3/traits/1/items/4",
+    "source_model": "PMC8812863_GALAXOLIDE",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/4/traits/0/items/1",
+    "source_model": "GWAS_ALT_COUNT_GCST002846_58994285",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "研究项目#/genetic_traits_categories/categories/4/traits/1/items/1",
+    "source_model": "PDF_PDE10A_SPLEEN",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/0",
+    "source_model": "PGS002610",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/1",
+    "source_model": "REGPC_ext",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/2",
+    "source_model": "REGPC_agr",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/3",
+    "source_model": "REGPC_con",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/4",
+    "source_model": "REGPC_ope",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/5",
+    "source_model": "GWASV2_GCST003766_72b22a8d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/6",
+    "source_model": "GWASV2_GCST003766_72b22a8d",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/8",
+    "source_model": "PGS001049",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/9",
+    "source_model": "GWASV2_GCST006326_40e27940",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/10",
+    "source_model": "GWAS_NONREF_COUNT_GCST008853_d7c28de6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/12",
+    "source_model": "PGS004230",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/13",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/14",
+    "source_model": "GWAS_ALT_COUNT_GCST003771_3c65f815",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/16",
+    "source_model": "GWASV2_GCST007708_9b5ecc64",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/17",
+    "source_model": "GWASV2_GCST000922_8d948160",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/18",
+    "source_model": "GWASV2_GCST006326_40e27940",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/22",
+    "source_model": "GWAS_ALT_COUNT_GCST90319491_5655f737",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/0/traits/23",
+    "source_model": "GWASV2_GCST007340_2159421f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/0",
+    "source_model": "PGS001049",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/1",
+    "source_model": "GWASV2_GCST007153_aba8f300",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/2",
+    "source_model": "PDF_GAP_EMOTIONAL_2026",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/3",
+    "source_model": "GWASV2_GCST90244767_aba2dca9",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/4",
+    "source_model": "GWASV2_GCST004970_6bb87692",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/5",
+    "source_model": "GWASV2_GCST007153_aba8f300",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/6",
+    "source_model": "GWAS_ALT_COUNT_GCST006268_d4a9b457",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/7",
+    "source_model": "GWAS_ALT_COUNT_GCST90448240_fcaba261",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/8",
+    "source_model": "GWASV2_GCST007622_a2ace1c5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/9",
+    "source_model": "GWASV2_GCST007325_8891bbf6",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/11",
+    "source_model": "GWASV2_GCST007153_aba8f300",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/12",
+    "source_model": "PGS001049",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/13",
+    "source_model": "GWASV2_GCST004708_962bfc8a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/15",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/17",
+    "source_model": "GWASV2_GCST009303_106f7582",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/1/traits/19",
+    "source_model": "GWASV2_GCST007629_ec090851",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/0",
+    "source_model": "GWAS_0f6224edbaea08",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/1",
+    "source_model": "PGS001232",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/2",
+    "source_model": "GWASV2_GCST90448166_576614b4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/3",
+    "source_model": "GWAS_aa1f9c8aa3410d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/4",
+    "source_model": "GWAS_6270bb0ad1fa9d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/5",
+    "source_model": "GWAS_e200cfeeb0f5aa",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/6",
+    "source_model": "PGS001232",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/7",
+    "source_model": "GWASV2_GCST90104686_9f96a229",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/8",
+    "source_model": "GWASV2_GCST000905_ca3798dc",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/9",
+    "source_model": "GWASV2_GCST90104686_9f96a229",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/10",
+    "source_model": "GWASV2_GCST90246332_fe4c985b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/11",
+    "source_model": "GWASV2_GCST90162632_98be0ee5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/12",
+    "source_model": "GWAS_ALT_COUNT_GCST002185_4e29a9f9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/13",
+    "source_model": "GWASV2_GCST006269_34bbbff1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/14",
+    "source_model": "GWASV2_GCST006930_3e00d65c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/15",
+    "source_model": "GWASV2_GCST90104462_84a5af75",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/16",
+    "source_model": "GWAS_ALT_COUNT_GCST90448240_fcaba261",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/17",
+    "source_model": "GWASV2_GCST009844_5c3822e9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/18",
+    "source_model": "GWASV2_GCST009303_106f7582",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/2/traits/19",
+    "source_model": "GWAS_ALT_COUNT_GCST90448240_fcaba261",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/0",
+    "source_model": "GWAS_01dbebe8d89128",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/2",
+    "source_model": "GWAS_ALT_COUNT_GCST90319491_5655f737",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/3",
+    "source_model": "GWAS_4b7bba284ade92",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/4",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/5",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/6",
+    "source_model": "GWASV2_GCST007340_2159421f",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/7",
+    "source_model": "GWASV2_GCST002324_6ff7b670",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/8",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/9",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/10",
+    "source_model": "GWAS_760c67abe37f70",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/11",
+    "source_model": "GWASV2_GCST007709_186aa255",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/12",
+    "source_model": "GWASV2_GCST004970_6bb87692",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/3/traits/14",
+    "source_model": "GWASV2_GCST003766_72b22a8d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/0",
+    "source_model": "GWASV2_GCST005755_5703f172",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/1",
+    "source_model": "GWASV2_GCST90027070_69766278",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/3",
+    "source_model": "GWASV2_GCST000922_8d948160",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/4",
+    "source_model": "PGS001091",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/5",
+    "source_model": "GWASV2_GCST002367_18ea6b7a",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/7",
+    "source_model": "GWAS_ALT_COUNT_GCST005355_63dadb96",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/9",
+    "source_model": "GWASV2_GCST90027070_69766278",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/12",
+    "source_model": "GWAS_ALT_COUNT_GCST90319315_3862ab4d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/13",
+    "source_model": "GWASV2_GCST004015_40c5c379",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "心理特质#/psychological_profile/categories/4/traits/18",
+    "source_model": "TARGET_SOCIAL_OPRM1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": {
+      "0": 0.0,
+      "1": 100.0,
+      "2": 100.0
+    },
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/0",
+    "source_model": null,
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/1",
+    "source_model": null,
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/2",
+    "source_model": "ABCC11_BODY_ODOR",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/3",
+    "source_model": "JAPAN_freckles",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/4",
+    "source_model": "PGS001897",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/5",
+    "source_model": "PGS001257",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/6",
+    "source_model": "GWAS_f0d177beb0adf4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/7",
+    "source_model": "JAPAN_hair",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/8",
+    "source_model": "PUBLISHED_MARKER_rs3827760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/9",
+    "source_model": "PGS002598",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/10",
+    "source_model": "PUBLISHED_MARKER_rs12203592",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/11",
+    "source_model": "GWASV2_GCST90255684_0180d58e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/12",
+    "source_model": "GAP_IRIS_rs10235789",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/13",
+    "source_model": "GWASV2_GCST006981_d50b8fe4",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/15",
+    "source_model": "GWASV2_GCST90104594_061161b8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/17",
+    "source_model": "GWASV2_GCST007252_f2332757",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/18",
+    "source_model": "PMC8740935_FINGERPRINT_D3L",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/19",
+    "source_model": "GWASV2_GCST005750_726217a1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/20",
+    "source_model": "PGS002748",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/21",
+    "source_model": "PGS002624",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/22",
+    "source_model": "GWASV2_GCST002843_78f56c28",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/23",
+    "source_model": "GWASV2_GCST005389_5a8078d3",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/0/traits/24",
+    "source_model": "ROUND18_GCST008281",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/0",
+    "source_model": "GWASV2_GCST008019_37dd1bd9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/1",
+    "source_model": "GWASV2_GCST90094744_bc7721bb",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/2",
+    "source_model": "GWASV2_GCST010572_d2381262",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/3",
+    "source_model": "GWASV2_GCST008024_a015b3d8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/4",
+    "source_model": "GWASV2_GCST008022_bb17f724",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/5",
+    "source_model": "CD36_FAT_TASTE_A_COPIES",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/6",
+    "source_model": "ALDH2_TOLERANCE_COMPONENT",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/7",
+    "source_model": "GWASV2_GCST001586_cc9b2e9e",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/8",
+    "source_model": "GWASV2_GCST007687_8ca31b9c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/9",
+    "source_model": "GWASV2_GCST003174_7309dd03",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/11",
+    "source_model": "ROUND18_BEAT_SYNC_SENTINELS",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/12",
+    "source_model": "PGS019957",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/13",
+    "source_model": "GWASV2_GCST007159_ea9901ae",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/15",
+    "source_model": "GWAS_8eff6cf83590c1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/17",
+    "source_model": "GWAS_ALT_COUNT_GCST90565147_13720094",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/1/traits/18",
+    "source_model": "GWASV2_GCST004864_2787cb1e",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/0",
+    "source_model": "PGS003747",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/1",
+    "source_model": "PDF_AVOIDANCE_ANKK1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": {
+      "0": 100.0,
+      "1": 0.0,
+      "2": 0.0
+    },
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/2",
+    "source_model": "PGS001049",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/3",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/4",
+    "source_model": "GWASV2_GCST005755_5703f172",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/5",
+    "source_model": "GWASV2_GCST006930_3e00d65c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/6",
+    "source_model": "GWASV2_GCST004123_3fcea454",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/7",
+    "source_model": "GWASV2_GCST90162632_98be0ee5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/8",
+    "source_model": "GWASV2_GCST009844_5c3822e9",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/10",
+    "source_model": "GWASV2_GCST003766_72b22a8d",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/12",
+    "source_model": "GWAS_c99de43c340b91",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/13",
+    "source_model": "GWASV2_GCST006929_6a156398",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/14",
+    "source_model": "PGS000336",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/15",
+    "source_model": "PGS000336",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/17",
+    "source_model": "GWASV2_GCST002324_6ff7b670",
+    "kind": "weighted",
+    "reverse_direction": true,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/18",
+    "source_model": "GWASV2_GCST90454271_ff252760",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/20",
+    "source_model": "GWASV2_GCST90246332_fe4c985b",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/21",
+    "source_model": "GWASV2_GCST90104462_84a5af75",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/22",
+    "source_model": "GWASV2_GCST009310_01ca8b5f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/23",
+    "source_model": "PGS001091",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/2/traits/24",
+    "source_model": "GWASV2_GCST90104686_9f96a229",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/0",
+    "source_model": "GWASV2_GCST003542_f4548a53",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/1",
+    "source_model": "GWAS_NONREF_COUNT_GCST90296383_9c51faa2",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/3",
+    "source_model": "PGS003764",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/4",
+    "source_model": null,
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/5",
+    "source_model": "ADRB2",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/6",
+    "source_model": "PGS001927",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/7",
+    "source_model": "MMP3",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/8",
+    "source_model": "PGS002254",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/9",
+    "source_model": "PPARD",
+    "kind": "marker_count",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/10",
+    "source_model": "PGS005206",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/11",
+    "source_model": "GWAS_NONREF_COUNT_GCST011560_71de6f4f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/12",
+    "source_model": "GWASV2_GCST90093316_8c7d02be",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/13",
+    "source_model": "PGS001108",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/14",
+    "source_model": "PGS000305",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/17",
+    "source_model": "APOE_E4_HAPLOTYPE_COUNT",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/18",
+    "source_model": "PGS000168",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/19",
+    "source_model": "PGS000062",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/20",
+    "source_model": "PGS000063",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/21",
+    "source_model": "PGS000126",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/22",
+    "source_model": "GWAS_b9613c00677e88",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/23",
+    "source_model": "PGS002595",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/24",
+    "source_model": "PGS000300",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/25",
+    "source_model": "PGS001120",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/26",
+    "source_model": "PGS000906",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/27",
+    "source_model": "PGS002821",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/28",
+    "source_model": "GWASV2_GCST90012112_738a0dc1",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "遗传特征#/genetic_profile/categories/3/traits/29",
+    "source_model": "PGS012585",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/0/traits/2",
+    "source_model": "GWASV2_GCST006530_4163a7d5",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/0/traits/6",
+    "source_model": "GWASV2_GCST006186_46933066",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/0/traits/7",
+    "source_model": "GWASV2_GCST002392_6e407db4",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/0/traits/10",
+    "source_model": "GWAS_NONREF_COUNT_GCST90137949_d47b776c",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/0/traits/13",
+    "source_model": "GWASV2_GCST004800_30537c00",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/1/traits/2",
+    "source_model": "GWAS_NONREF_COUNT_GCST003873_ae7cbf51",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/1/traits/4",
+    "source_model": "GWASV2_GCST007287_ed3c5f8f",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/2/traits/0",
+    "source_model": "PDF_PPARG_EXERCISE",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": {
+      "0": 0.0,
+      "1": 100.0,
+      "2": 100.0
+    },
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/2/traits/8",
+    "source_model": "PDF_LIPC_EXERCISE",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/3/traits/0",
+    "source_model": "GWASV2_GCST002249_1d310ba8",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/3/traits/3",
+    "source_model": "GWAS_ALT_COUNT_GCST002415_ca018359",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/3/traits/7",
+    "source_model": "GWASV2_GCST006055_e9b72215",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/4/traits/4",
+    "source_model": "GWASV2_GCST008273_6a618289",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "生活指导#/lifestyle_gene_interaction/categories/4/traits/7",
+    "source_model": "GWASV2_GCST011920_87b52d85",
+    "kind": "weighted",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false
+  },
+  {
+    "item_id": "皮肤特性#/skin_health_profile/categories/0/traits/8",
+    "source_model": "MELASMA_MC1R_GENOTYPE",
+    "kind": "source_association_group",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false,
+    "association_rule": {
+      "kind": "categorical_log_or",
+      "reported_ratios": {
+        "0": "1",
+        "1": "2.53",
+        "2": "1.14"
+      },
+      "ratio_type": "odds_ratio"
+    }
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/1/traits/8",
+    "source_model": "BRUCELLA_CD14_CODOMINANT",
+    "kind": "source_association_group",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false,
+    "association_rule": {
+      "kind": "categorical_log_or",
+      "reported_ratios": {
+        "0": "1",
+        "1": "1.993",
+        "2": "3.869"
+      },
+      "ratio_type": "odds_ratio"
+    }
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/2/traits/6",
+    "source_model": "PJP_IL4_DOMINANT_SHR",
+    "kind": "source_association_group",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false,
+    "association_rule": {
+      "kind": "dominant_log_shr",
+      "reported_ratios": {
+        "carrier": "1.42"
+      },
+      "ratio_type": "subdistribution_hazard_ratio"
+    }
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/2/traits/9",
+    "source_model": "FK_TLR4_DOMINANT",
+    "kind": "source_association_group",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false,
+    "association_rule": {
+      "kind": "dominant_log_or",
+      "reported_ratios": {
+        "carrier": "2.075"
+      },
+      "ratio_type": "odds_ratio"
+    }
+  },
+  {
+    "item_id": "感染抗性#/infection_immunity_profile/categories/3/traits/0",
+    "source_model": "AMEBA_LEPR_DOMINANT",
+    "kind": "source_association_group",
+    "reverse_direction": false,
+    "group_table": null,
+    "genotype_group": false,
+    "association_rule": {
+      "kind": "dominant_log_or",
+      "reported_ratios": {
+        "carrier": "3.91"
+      },
+      "ratio_type": "odds_ratio"
+    }
+  }
+]

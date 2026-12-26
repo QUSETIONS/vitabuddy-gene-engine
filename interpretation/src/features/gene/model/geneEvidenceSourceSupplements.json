@@ -1,0 +1,273 @@
+{
+  "schema": "VB_EXISTING_SOURCE_SUPPLEMENTS_V1",
+  "networkRetrievals": 0,
+  "records": [
+    {
+      "id": "011993f3fecefe7525fb",
+      "name": "虹膜纹路",
+      "template": "遗传特征",
+      "sourceModel": "GAP_IRIS_rs10235789",
+      "evidenceRole": "phenotype-reference",
+      "sourceUrls": [
+        "https://genepi.qimr.edu.au/contents/publications/staff/LarssonMedland_Aug11334-343.pdf"
+      ],
+      "endpoint": "Iris crypts",
+      "limits": "已归档来源关注虹膜隐窝，不是完整虹膜花纹分类；原记录标注方向和高中低映射待核对，rs10235789不单独制造个人档位。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "gene-characteristics-review-20261028/planned-characteristics-copy.json",
+          "sha256": "38bc497b4d865affff746899bca31849c1ee945823f1f87cf35b21835d85d4d5",
+          "locator": "id=011993f3fecefe7525fb"
+        }
+      ]
+    },
+    {
+      "id": "0915672c05f4e6503888",
+      "name": "强迫症",
+      "template": "健康风险",
+      "sourceModel": "OCD_2025_30_index_logOR_v1",
+      "evidenceRole": "model-origin",
+      "sourceUrls": [
+        "https://www.nature.com/articles/s41588-025-02189-z"
+      ],
+      "endpoint": "强迫症GWAS关联",
+      "limits": "恢复已有采集脚本中的原论文入口；30位点索引、效应方向、祖源和分档仍按原模型单独核对，本次不重新验收权重。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "project/pipeline/report_to_16_templates/wgs_phase1_pipeline/collect_all_disease_materials_v5.py",
+          "sha256": "5ec78c10031df6ee250a3ca8fc4886e33a26ae776682830c03a936bb4128fa02",
+          "locator": "DOCUMENTS['ocd/2025_article.html']"
+        }
+      ]
+    },
+    {
+      "id": "1d5d5564e10caf7620f8",
+      "name": "铜稳态",
+      "template": "营养代谢",
+      "sourceModel": "CU_MARKERS",
+      "evidenceRole": "phenotype-reference",
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3766178/",
+        "https://www.nature.com/articles/s42003-022-03351-7"
+      ],
+      "endpoint": "红细胞/血清铜浓度遗传关联",
+      "limits": "rs1175550相关证据来自特定人群与检测材料；已有资料也记录亚洲研究未复现部分关联，不据此推算全身铜稳态或补充剂量。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "gene-nutrition-eleven-next-review-20261027/fixture.json",
+          "sha256": "fda78306539797270d9beea24aebb6a9dc3acab474dc991294f770d8b2cfc63b",
+          "locator": "cases[30].entry.scopeNote"
+        }
+      ]
+    },
+    {
+      "id": "3da1dceb83fd107ac3a3",
+      "name": "ALS(渐冻症)",
+      "template": "健康风险",
+      "sourceModel": "ALS_author_13_GWAS_hits_missing_aware_v1",
+      "evidenceRole": "model-origin",
+      "sourceUrls": [
+        "https://csg.sph.umich.edu/larsf/SuppData/ALS_UKB_2023/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10996827/"
+      ],
+      "endpoint": "ALS遗传评分作者资料与研究记录",
+      "limits": "原脚本的GWAS_Hits_PRS文件预期13行；同目录其他评分方法不是同一模型，C9orf72重复扩增及临床诊断不由此替代。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "project/pipeline/report_to_16_templates/wgs_phase1_pipeline/collect_disease_materials_round4_v1.py",
+          "sha256": "a9f2a06a9423517f2ca73f21d133d579cb754974ed72a10ace2c42c15ba6be2e",
+          "locator": "ALS_BASE / ALS_FILES / PUBLIC_DOCUMENTS"
+        }
+      ]
+    },
+    {
+      "id": "3f7e93b4915655ceeaa6",
+      "name": "阅读障碍",
+      "template": "健康风险",
+      "sourceModel": "Dyslexia_GCST90244674_catalog44_logOR_v1",
+      "evidenceRole": "model-origin",
+      "sourceUrls": [
+        "https://www.nature.com/articles/s41588-022-01192-y"
+      ],
+      "endpoint": "阅读障碍遗传关联",
+      "limits": "对应阅读障碍研究；原44位点索引与完整原论文模型、学习能力及诊断分别解释。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "project/pipeline/report_to_16_templates/wgs_phase1_pipeline/collect_all_disease_materials_v5.py",
+          "sha256": "5ec78c10031df6ee250a3ca8fc4886e33a26ae776682830c03a936bb4128fa02",
+          "locator": "DOCUMENTS['dyslexia/2022_article.html']"
+        }
+      ]
+    },
+    {
+      "id": "4966791eb8571163c11e",
+      "name": "B6 需求",
+      "template": "营养代谢",
+      "sourceModel": "NBPF3_ALPL",
+      "evidenceRole": "phenotype-reference",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/19303062/"
+      ],
+      "endpoint": "血液维生素B6浓度相关位点",
+      "limits": "rs4654748的研究终点为血液浓度，不是每日需求、补剂剂量或已验证的双位点个人功能等级。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "gene-nutrition-eleven-next-review-20261027/fixture.json",
+          "sha256": "fda78306539797270d9beea24aebb6a9dc3acab474dc991294f770d8b2cfc63b",
+          "locator": "cases[15].entry.scopeNote"
+        }
+      ]
+    },
+    {
+      "id": "4b7dee38af144aeb0945",
+      "name": "锌转运",
+      "template": "营养代谢",
+      "sourceModel": "SLC30",
+      "evidenceRole": "phenotype-reference",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/29149619/"
+      ],
+      "endpoint": "血液锌浓度相关位点",
+      "limits": "已有说明对应rs11126936的人群关联，不等于锌转运功能实测，也不是原两位点的整体营养等级。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "gene-nutrition-eleven-next-review-20261027/fixture.json",
+          "sha256": "fda78306539797270d9beea24aebb6a9dc3acab474dc991294f770d8b2cfc63b",
+          "locator": "cases[29].entry.scopeNote"
+        }
+      ]
+    },
+    {
+      "id": "53853e1c6f3f69981708",
+      "name": "运动时体温升高速度",
+      "template": "运动基因",
+      "sourceModel": "CREB1",
+      "evidenceRole": "phenotype-reference",
+      "sourceUrls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414053/"
+      ],
+      "endpoint": "有氧运动中体温变化幅度",
+      "limits": "CREB1研究关注变化幅度而非升温速率；原复核记录样本和多重检验限制，不生成个人体温速度、运动处方或新档位。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "gene-sport-results-review-20261028/source-ledger.json",
+          "sha256": "d7fab0c6002c866ad63cb5d3af481952e615dd8ef6ace4feeb6442240f8afcd8",
+          "locator": "id=53853e1c6f3f69981708"
+        }
+      ]
+    },
+    {
+      "id": "681084b979fa8a1bd7f7",
+      "name": "胰岛素敏感性对运动的响应",
+      "template": "运动基因",
+      "sourceModel": "LIPC",
+      "evidenceRole": "phenotype-reference",
+      "sourceUrls": [
+        "https://pubmed.ncbi.nlm.nih.gov/15983229/"
+      ],
+      "endpoint": "耐力训练后胰岛素敏感性变化",
+      "limits": "LIPC原研究为HERITAGE训练响应；相关SNP计数不直接解释为实际获益量、胰岛素抵抗诊断或运动剂量。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "gene-sport-results-review-20261028/source-ledger.json",
+          "sha256": "d7fab0c6002c866ad63cb5d3af481952e615dd8ef6ace4feeb6442240f8afcd8",
+          "locator": "id=681084b979fa8a1bd7f7"
+        }
+      ]
+    },
+    {
+      "id": "86b30f4fabf65f47014a",
+      "name": "不宁腿综合征",
+      "template": "健康风险",
+      "sourceModel": "RLS_216_published_genetic_component_missing_aware_v1",
+      "evidenceRole": "model-origin",
+      "sourceUrls": [
+        "https://zenodo.org/api/records/10804907/files/PRS_models.zip/content"
+      ],
+      "endpoint": "不宁腿综合征作者公开PRS权重包",
+      "limits": "已有脚本记录216行来源权重、EA/OA和hg19坐标；GRCh38转换、剂量定义、覆盖率和分档仍需独立核对，不把找回入口当作完整模型验收。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "project/pipeline/report_to_16_templates/wgs_phase1_pipeline/extract_public_rls_weights_v1.py",
+          "sha256": "59bb9396ca81e94cf400c5c0602e18cc64c31380a783961d9dc90284fa18840f",
+          "locator": "extract(): source_download_receipt / beta_meta_sexdif_add"
+        }
+      ]
+    },
+    {
+      "id": "9881a80eb0705e7aded2",
+      "name": "恐音症",
+      "template": "研究项目",
+      "sourceModel": "PDF_MISOPHONIA_RS2937573",
+      "evidenceRole": "phenotype-reference",
+      "sourceUrls": [
+        "https://permalinks.23andme.com/pdf/23-08_genetic_associations_with_traits.pdf"
+      ],
+      "endpoint": "Self-reported anger at chewing sounds",
+      "limits": "来源表型是听到咀嚼声时自报生气/烦躁，不是恐音症临床诊断；这是已归档的研究摘要PDF入口，不作为明确致病或独立高风险依据。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "gene-research-six-evidence-20261028/modified/gene-research-results-review-20261028/research-copy-drafts.json",
+          "sha256": "985acf204403778de92e40004b992edc00912244f9b5afb288078ee7f1f36bc6",
+          "locator": "id=9881a80eb0705e7aded2"
+        }
+      ]
+    },
+    {
+      "id": "e680f7c55ff9fcaf29a2",
+      "name": "胆囊癌",
+      "template": "健康风险",
+      "sourceModel": "Gallbladder_GCST004201_single_index_logOR_v1",
+      "evidenceRole": "model-origin",
+      "sourceUrls": [
+        "https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST004201",
+        "https://pubmed.ncbi.nlm.nih.gov/28274756/"
+      ],
+      "endpoint": "胆囊癌遗传关联（GCST004201）",
+      "limits": "原研究为印度祖源人群；单个关联位置不作为致病变异，现有单位置指数与完整临床风险分别核对。",
+      "verification": "existing-local-source-record",
+      "personalRuleActivated": false,
+      "calculationReady": false,
+      "witnesses": [
+        {
+          "path": "gene-pending-source-check-20261030/MODIFIED_FILE.json",
+          "sha256": "29d7f88e59e72825740829089f92de23be6d52997b8e1b4b97803ebe63d3f72a",
+          "locator": "itemId=e680f7c55ff9fcaf29a2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "report_project_entries": 205,
+  "trait_entries": 92,
+  "drug_entries": 113,
+  "entry_category_counts": {
+    "genetic_biomarker_proxy": 8,
+    "trait_or_metabolism": 62,
+    "complex_psychological_tendency": 9,
+    "infection_susceptibility": 6,
+    "clinical_endpoint_review": 7,
+    "drug_response": 113
+  },
+  "template_items_audited": 1111,
+  "template_count": 14,
+  "items_with_report_reference": 99,
+  "knowledge_status_counts": {
+    "no_matching_source_in_this_batch": 1007,
+    "candidate_evidence_only": 82,
+    "executable_marker_component": 7,
+    "exact_CPiC_rule_source": 15
+  },
+  "marker_rule_count": 7,
+  "canonical_marker_count": 3,
+  "new_canonical_marker_count": 2,
+  "marker_bound_items": 7,
+  "CPIC_drug_template_items_with_rules": 15,
+  "CPIC_rule_count": 15,
+  "CPIC_recommendation_count": 280,
+  "contains_personal_genotypes": false,
+  "actual_patient_scores_generated": 0,
+  "disease_risk_algorithm_changed": false,
+  "endpoint_kind_counts": {
+    "non_disease_trait_or_function": 786,
+    "genetic_biomarker_proxy": 17,
+    "clinical_or_infection_endpoint_review": 67,
+    "actual_lab_measurement": 75,
+    "pharmacogenetic_response": 103,
+    "ancestry": 25,
+    "gene_environment_interaction": 38
+  },
+  "clinical_keyword_flags_are_review_candidates_not_diagnoses": true
+}

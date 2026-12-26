@@ -1,0 +1,370 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "dyslexia",
+ "name_cn": "阅读障碍",
+ "group": "neuro_psychiatric",
+ "outcome_candidate": "发展性阅读障碍（ICD-10 F81.0）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "DYX1C1",
+   "KIAA0319",
+   "DCDC2",
+   "ROBO1"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": false,
+  "has_age_specific_incidence": false,
+  "measure_type_found": [],
+  "china_records": [],
+  "verified_record_count": 0,
+  "gaps": [
+   "中国发展性阅读障碍的全国患病率与发病率均未取得；国内研究以地区性样本为主",
+   "PGS Catalog 中确认没有以阅读障碍为结局的评分，只能用教育年限/智力等代理性状"
+  ],
+  "note": "只有 measure_type=incidence 且已核实的记录才算合格基线；患病率不能填进发病率字段。",
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": false,
+  "only_proxy_traits_available": true,
+  "same_outcome_score_count": 0,
+  "with_east_asian_evaluation": 0,
+  "ontology_traits_matched": [],
+  "top_candidates": [],
+  "east_asian_reported_performance": [],
+  "proxy_scores_if_no_same_outcome": [
+   {
+    "pgs_id": "PGS003510",
+    "reported_trait": "Fluid intelligence score",
+    "n_variants": "979739",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS003573",
+    "reported_trait": "Qualifications (years of education)",
+    "n_variants": "979739",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS001232",
+    "reported_trait": "Fluid intelligence score",
+    "n_variants": "10055",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS001919",
+    "reported_trait": "Fluid intelligence score",
+    "n_variants": "26145",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002012",
+    "reported_trait": "Qualifications (years of education)",
+    "n_variants": "50413",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002135",
+    "reported_trait": "Fluid intelligence score",
+    "n_variants": "903259",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002231",
+    "reported_trait": "Qualifications (years of education)",
+    "n_variants": "950845",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002319",
+    "reported_trait": "College education",
+    "n_variants": "1109311",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002391",
+    "reported_trait": "College education",
+    "n_variants": "6535",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002440",
+    "reported_trait": "College education",
+    "n_variants": "24405",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002489",
+    "reported_trait": "College education",
+    "n_variants": "126911",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002538",
+    "reported_trait": "College education",
+    "n_variants": "1136",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002587",
+    "reported_trait": "College education",
+    "n_variants": "514",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002636",
+    "reported_trait": "College education",
+    "n_variants": "577448",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS002685",
+    "reported_trait": "College education",
+    "n_variants": "980529",
+    "match_class": "related_not_outcome"
+   }
+  ],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#dyslexia",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 9,
+  "clingen_hint_gene_hits": 0,
+  "curations": [
+   {
+    "gene": "CAPRIN1",
+    "hgnc": "HGNC:6743",
+    "disease_label": "neurodevelopmental disorder with language impairment, autism, and attention deficit-hyperactivity disorder",
+    "mondo": "MONDO:0968945",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_688d0e25-04f0-4160-a53a-00a6b423cafa-2026-02-02T110000.000Z",
+    "classification_date": "2026-02-02T11:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "DHX30",
+    "hgnc": "HGNC:16716",
+    "disease_label": "neurodevelopmental disorder with severe motor impairment and absent language",
+    "mondo": "MONDO:0060622",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_34f6aaf4-42ed-4871-acc9-efad01ef616e-2024-11-19T170000.000Z",
+    "classification_date": "2024-11-19T17:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "FOXP2",
+    "hgnc": "HGNC:13875",
+    "disease_label": "specific language disorder",
+    "mondo": "MONDO:0016226",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b13348d1-1248-4507-aa29-60559e6b410e-2019-05-21T100000.000Z",
+    "classification_date": "2019-05-21T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "GATAD2B",
+    "hgnc": "HGNC:30778",
+    "disease_label": "severe intellectual disability-poor language-strabismus-grimacing face-long fingers syndrome",
+    "mondo": "MONDO:0014034",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_5fb40641-ec79-4fee-9111-d38d2062c15b-2022-03-18T040000.000Z",
+    "classification_date": "2022-03-18T04:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "GRIA2",
+    "hgnc": "HGNC:4572",
+    "disease_label": "neurodevelopmental disorder with language impairment and behavioral abnormalities",
+    "mondo": "MONDO:0030060",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_fd72c9ed-0236-406f-a18e-8d743c7f5827-2023-05-30T160000.000Z",
+    "classification_date": "2023-05-30T16:00:00.000Z",
+    "gcep": "Syndromic Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "NARS1",
+    "hgnc": "HGNC:7643",
+    "disease_label": "neurodevelopmental disorder with microcephaly, impaired language, epilepsy, and gait abnormalities",
+    "mondo": "MONDO:0030837",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_42f31685-bea9-4543-9aef-ed80859be363-2024-03-06T170000.000Z",
+    "classification_date": "2024-03-06T17:00:00.000Z",
+    "gcep": "Syndromic Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "NARS1",
+    "hgnc": "HGNC:7643",
+    "disease_label": "neurodevelopmental disorder with microcephaly, impaired language, and gait abnormalities",
+    "mondo": "MONDO:0100348",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP10",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c46ba676-3297-4e2c-a88f-bc479c32de60-2024-03-06T170000.000Z",
+    "classification_date": "2024-03-06T17:00:00.000Z",
+    "gcep": "Syndromic Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RNU4-2",
+    "hgnc": "HGNC:10193",
+    "disease_label": "neurodevelopmental disorder with hypotonia, brain anomalies, distinctive facies, and absent language",
+    "mondo": "MONDO:0971172",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Strong",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c93ff7a9-d1bd-4c17-9bc9-ce21a7cc12e7-2025-09-03T160000.000Z",
+    "classification_date": "2025-09-03T16:00:00.000Z",
+    "gcep": "Syndromic Disorders Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "TANC2",
+    "hgnc": "HGNC:30212",
+    "disease_label": "intellectual developmental disorder with autistic features and language delay, with or without seizures",
+    "mondo": "MONDO:0030051",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP12",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b3d3d067-5a78-44b4-9c57-25cc784123bf-2026-06-22T100000.000Z",
+    "classification_date": "2026-06-22T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   }
+  ],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "不可评级",
+  "reason": "PGS Catalog 全量元数据（6,991 个评分）中确认没有以该疾病为结局的评分，遗传评分环节无法建立，因此不评级。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "否",
+   "detail": "中国基线只有患病率（或仅有非年龄别发病率），缺年龄别新发率。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "无同结局评分，不适用。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 0
+}

@@ -1,0 +1,248 @@
+{
+  "ruleVersion": "SOURCE_SPECIFIED_COPY_RATIO_V1_20261010",
+  "formula": "100 * specified_copies / (2 * called_loci)",
+  "thresholds": [
+    50,
+    70
+  ],
+  "source": "数据库与算法定版_v1_20261010/01_冻结来源/既有805项报告.json; gene-report-item-review-20261025/source-review-input.json",
+  "sourceAuditSha256": "0102aaf472388476c514413bc17e061ecb9dc68452d4ccc9fbb1331ec2cc8196",
+  "items": [
+    {
+      "id": "26bd43f4296283c1902b",
+      "name": "果糖耐受",
+      "title": "ALDOB指定版本记录",
+      "model": "PDF_ALDOB_SPECIFIED_COUNT",
+      "kind": "weighted",
+      "sourceSha256": "4319501a1ca9f4e50fc57e74d8420045c2c585e185f6e7a39fb822f1784e03cc",
+      "loci": [
+        {
+          "id": "rs1800546",
+          "coordinate": "chr9:101427574",
+          "reference": "C",
+          "specified": "G"
+        }
+      ]
+    },
+    {
+      "id": "75c7523ecf72f38f1ad6",
+      "name": "叶酸活性转化",
+      "title": "叶酸活性转化",
+      "model": "MTHFR_MTRR",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs1801133",
+          "coordinate": "chr1:11796321",
+          "reference": "G",
+          "specified": "A"
+        },
+        {
+          "id": "rs1801394",
+          "coordinate": "chr5:7870860",
+          "reference": "A",
+          "specified": "G"
+        },
+        {
+          "id": "rs1801131",
+          "coordinate": "chr1:11794419",
+          "reference": "T",
+          "specified": "G"
+        }
+      ]
+    },
+    {
+      "id": "4966791eb8571163c11e",
+      "name": "B6 需求",
+      "title": "维生素B6利用",
+      "model": "NBPF3_ALPL",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs4654748",
+          "coordinate": "chr1:21459575",
+          "reference": "C",
+          "specified": "C"
+        },
+        {
+          "id": "rs1256335",
+          "coordinate": "chr1:21563893",
+          "reference": "G",
+          "specified": "G"
+        }
+      ]
+    },
+    {
+      "id": "c4a55eb373d17c30ad29",
+      "name": "维C维持",
+      "title": "维生素C维持",
+      "model": "SLC23",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs1279683",
+          "coordinate": "chr20:5002446",
+          "reference": "G",
+          "specified": "G"
+        },
+        {
+          "id": "rs6133175",
+          "coordinate": "chr20:4911113",
+          "reference": "A",
+          "specified": "A"
+        },
+        {
+          "id": "rs11950646",
+          "coordinate": "chr5:139378785",
+          "reference": "G",
+          "specified": "G"
+        }
+      ]
+    },
+    {
+      "id": "4e48ed52336b44457bb3",
+      "name": "维A转化",
+      "title": "维生素A转化",
+      "model": "BCO1",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs7501331",
+          "coordinate": "chr16:81280891",
+          "reference": "C",
+          "specified": "T"
+        }
+      ]
+    },
+    {
+      "id": "7139a30666fec0dfe26d",
+      "name": "维K凝血",
+      "title": "维生素K与凝血",
+      "model": "VKORC1_CYP4F2",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs9923231",
+          "coordinate": "chr16:31096368",
+          "reference": "C",
+          "specified": "T"
+        },
+        {
+          "id": "rs2108622",
+          "coordinate": "chr19:15879621",
+          "reference": "C",
+          "specified": "C"
+        }
+      ]
+    },
+    {
+      "id": "15e7bdfc6c5a22ebb4e7",
+      "name": "B2",
+      "title": "维生素B2代谢",
+      "model": "MTHFR_B2",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs1801133",
+          "coordinate": "chr1:11796321",
+          "reference": "G",
+          "specified": "A"
+        }
+      ]
+    },
+    {
+      "id": "4b7dee38af144aeb0945",
+      "name": "锌转运",
+      "title": "锌转运",
+      "model": "SLC30",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs11126936",
+          "coordinate": "chr2:27260233",
+          "reference": "G",
+          "specified": "G"
+        },
+        {
+          "id": "rs13266634",
+          "coordinate": "chr8:117172544",
+          "reference": "C",
+          "specified": "C"
+        }
+      ]
+    },
+    {
+      "id": "1d5d5564e10caf7620f8",
+      "name": "铜稳态",
+      "title": "铜稳态",
+      "model": "CU_MARKERS",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs1175550",
+          "coordinate": "chr1:3774964",
+          "reference": "A",
+          "specified": "A"
+        },
+        {
+          "id": "rs35691438",
+          "coordinate": "chr3:149222885",
+          "reference": "T",
+          "specified": "T"
+        },
+        {
+          "id": "rs2769264",
+          "coordinate": "chr1:151372265",
+          "reference": "T",
+          "specified": "T"
+        }
+      ]
+    },
+    {
+      "id": "23b78c19e3201f92517f",
+      "name": "砷代谢",
+      "title": "砷代谢",
+      "model": "GWAS_ALT_COUNT_GCST009703_8b388282",
+      "kind": "weighted",
+      "sourceSha256": "59bd74dddda9ae36dab4097c97c4dce49677bdc211224ad6969a83f31091234b",
+      "loci": [
+        {
+          "id": "rs3740394",
+          "coordinate": "chr10:102874717",
+          "reference": "A",
+          "specified": "G"
+        },
+        {
+          "id": "rs7098825",
+          "coordinate": "chr10:102868477",
+          "reference": "T",
+          "specified": "C"
+        }
+      ]
+    },
+    {
+      "id": "04457786fb1a27d7f5f1",
+      "name": "Omega-3 利用",
+      "title": "Omega-3与DHA",
+      "model": "FADS1",
+      "kind": "marker_count",
+      "sourceSha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "loci": [
+        {
+          "id": "rs174547",
+          "coordinate": "chr11:61803311",
+          "reference": "T",
+          "specified": "C"
+        }
+      ]
+    }
+  ]
+}

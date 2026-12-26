@@ -1,0 +1,22 @@
+{
+  "schema_version": "source-reconciliation-v1",
+  "source_workbook_sha256": "b9e3f74f88119e9b8144dd44062b657080820947833a0ba28ee4972eaa68073e",
+  "genotype_sheet_admitted_as_scoring_input": false,
+  "genotype_review_counts": {
+    "genotype_rows": 241,
+    "blank_GT": 85,
+    "direct_matches": 93,
+    "strand_review_rows": 15,
+    "mismatch_rows": 48,
+    "missing_rsids": [
+      "rs333",
+      "rs671",
+      "rs699"
+    ]
+  },
+  "CPIC_rules_source": "non_disease_20261007/cpic_rules.json",
+  "epidemiology_endpoint_review_required": true,
+  "epidemiology_used_to_change_personal_score": false,
+  "contains_personal_genotypes": false,
+  "weight_files_changed": false
+}

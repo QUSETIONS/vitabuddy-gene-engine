@@ -1,0 +1,51 @@
+{
+  "record_id": "china_ad_point_prevalence_2015_pindec",
+  "condition_id": "alzheimers_disease",
+  "condition_label": "Alzheimer disease",
+  "measure": "cross_sectional_point_prevalence",
+  "reference_date": "2015",
+  "population": {
+    "label": "Chinese community-dwelling adults aged 60 years and older",
+    "age_min": 60,
+    "regions_sampled": ["Beijing", "Shanghai", "Hubei", "Sichuan", "Guangxi", "Yunnan"],
+    "sampling_note": "Multistage clustered community sample; survey weights were applied to estimate the population aged 60 years and older in China.",
+    "sample_size": 24117
+  },
+  "case_definition": {
+    "dementia_criteria": "DSM-IV",
+    "alzheimer_disease_criteria": "NINCDS-ADRDA",
+    "assessment": "Screening followed by neurologist clinical assessment; regional expert review and national consensus for difficult cases."
+  },
+  "overall": {
+    "cases": 452,
+    "prevalence_percent": 2.32,
+    "ci95_percent": [1.60, 3.05]
+  },
+  "age_marginal_strata": [
+    {"label": "60-64", "age_min": 60, "age_max_exclusive": 65, "cases": 46, "prevalence_percent": 1.07, "ci95_percent": [0.71, 1.43]},
+    {"label": "65-69", "age_min": 65, "age_max_exclusive": 70, "cases": 65, "prevalence_percent": 1.14, "ci95_percent": [0.71, 1.57]},
+    {"label": "70-74", "age_min": 70, "age_max_exclusive": 75, "cases": 70, "prevalence_percent": 1.93, "ci95_percent": [1.03, 2.84]},
+    {"label": "75-79", "age_min": 75, "age_max_exclusive": 80, "cases": 110, "prevalence_percent": 3.93, "ci95_percent": [2.78, 5.08]},
+    {"label": "80+", "age_min": 80, "age_max_exclusive": null, "cases": 161, "prevalence_percent": 6.91, "ci95_percent": [4.60, 9.22]}
+  ],
+  "sex_marginal_strata": [
+    {"label": "male", "cases": 147, "prevalence_percent": 1.41, "ci95_percent": [1.03, 1.78]},
+    {"label": "female", "cases": 305, "prevalence_percent": 3.20, "ci95_percent": [2.00, 4.40]}
+  ],
+  "joint_age_sex_strata": null,
+  "joint_strata_note": "The publication reports age groups and sex groups as separate marginal summaries, not cross-tabulated age-by-sex cells. Do not derive joint prevalence from these margins.",
+  "source": {
+    "citation": "Qi S et al. Prevalence of Dementia in China in 2015: A Nationwide Community-Based Study. Front Public Health. 2021;9:733314.",
+    "doi": "10.3389/fpubh.2021.733314",
+    "url": "https://doi.org/10.3389/fpubh.2021.733314",
+    "license_note": "Open access under Creative Commons Attribution (CC BY); preserve attribution and verify exact license version before redistribution."
+  },
+  "use_status": "research_reference_only",
+  "limitations": [
+    "Survey reference year is 2015; recency for a current-status product must be reviewed.",
+    "Survey covers six provinces; national estimates are weighted, but geographic and institutional coverage limitations remain.",
+    "No participants younger than 60 years are represented.",
+    "Age and sex are not jointly stratified, so this file cannot calibrate an age-plus-sex model.",
+    "This prevalence estimate is not an individual probability and does not validate a PGS or a disease-specific grade."
+  ]
+}

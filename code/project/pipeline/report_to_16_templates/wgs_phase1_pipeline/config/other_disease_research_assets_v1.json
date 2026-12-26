@@ -1,0 +1,52 @@
+{
+  "schema_version": "reviewed-pgs-research-assets-v1",
+  "review_date": "2026-10-01",
+  "scope": "controlled_research_execution_only_not_commercial_license_or_clinical_approval",
+  "models": [
+    {
+      "condition_id": "esophageal_cancer",
+      "pgs_id": "PGS005160",
+      "source_sha256": "ee29f444370104b93c06a3b4bee4689c718b8ca2e4b81e0afbda44e1920a7de6",
+      "trait_reported": "Esophageal cancer",
+      "trait_efo": "MONDO_0019086",
+      "variants_number": 11,
+      "weight_type": "beta",
+      "doi": "10.1371/journal.pmed.1004534",
+      "population_label": "East_Asian_CKB_research_evaluation",
+      "research_use_authorized": true,
+      "commercial_license_cleared": false,
+      "rights_note": "Published article is CC BY; Catalog requires author terms. Controlled research execution is not clearance for product distribution.",
+      "catalog_url": "https://www.pgscatalog.org/score/PGS005160/"
+    },
+    {
+      "condition_id": "lung_cancer",
+      "pgs_id": "PGS005163",
+      "source_sha256": "95683dea1a6e751c383d4474b149afb297a7420bc17a0f54cf7d84b483214fe9",
+      "trait_reported": "Lung cancer",
+      "trait_efo": "MONDO_0005138",
+      "variants_number": 42,
+      "weight_type": "beta",
+      "doi": "10.1371/journal.pmed.1004534",
+      "population_label": "East_Asian_CKB_research_evaluation",
+      "research_use_authorized": true,
+      "commercial_license_cleared": false,
+      "rights_note": "Published article is CC BY; Catalog requires author terms. Controlled research execution is not clearance for product distribution.",
+      "catalog_url": "https://www.pgscatalog.org/score/PGS005163/"
+    },
+    {
+      "condition_id": "alzheimers_disease",
+      "pgs_id": "PGS004863",
+      "source_sha256": "792a83d9a396a5f8672b06b7891f82b6cff9a53dc87b82ab59f6fd4a38155c63",
+      "trait_reported": "Alzheimer's disease",
+      "trait_efo": "MONDO_0004975",
+      "variants_number": 74,
+      "weight_type": "log(OR)",
+      "doi": "10.1002/alz.13378",
+      "population_label": "multi_ancestry_research_evaluation_not_current_AD_diagnosis",
+      "research_use_authorized": true,
+      "commercial_license_cleared": false,
+      "rights_note": "Prior article license audit has CC BY evidence; score-specific commercial permission remains unconfirmed. Research calculation only.",
+      "catalog_url": "https://www.pgscatalog.org/score/PGS004863/"
+    }
+  ]
+}

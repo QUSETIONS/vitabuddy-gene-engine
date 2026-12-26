@@ -1,0 +1,361 @@
+{
+  "exposure_risk_assessment": {
+    "name_cn": "暴露风险",
+    "categories": [
+      {
+        "id": 2,
+        "name_cn": "工作环境与职业暴露风险",
+        "name_en": "Work Environment and Occupational Exposure Risks",
+        "trait_count": 30,
+        "traits": [
+          {
+            "trait_id": "benzene",
+            "name_cn": "苯 (白血病风险相关)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pesticides",
+            "name_cn": "农药 (有机磷/除草剂)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "noise",
+            "name_cn": "噪音 (听力损耗敏感)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "endotoxin",
+            "name_cn": "内毒素 (细菌产物/呼吸道压力)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "detergents",
+            "name_cn": "清洁剂 (皮肤/肺部损伤)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "night_shift",
+            "name_cn": "夜间工作 (昼夜节律/内分泌干扰)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "industrial_fumes",
+            "name_cn": "工业烟气 (多环芳烃/烟尘)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "chlorinated_solvents",
+            "name_cn": "氯化溶剂 (如三氯乙烯)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mineral_dust",
+            "name_cn": "矿物粉尘 (硅尘/石棉)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "occupational_stress",
+            "name_cn": "职业压力 (心理/心血管应激)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "metal_dust",
+            "name_cn": "金属粉尘",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "non_aromatic_solvents",
+            "name_cn": "非芳香烃溶剂",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lead",
+            "name_cn": "铅及其化合物",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mercury",
+            "name_cn": "汞暴露 (神经毒性敏感)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cadmium",
+            "name_cn": "镉暴露 (肾毒性敏感)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "arsenic",
+            "name_cn": "砷 (饮用水/工业源)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "formaldehyde",
+            "name_cn": "甲醛 (装修/工业暴露)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "diesel_exhaust",
+            "name_cn": "柴油废气",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "wood_dust",
+            "name_cn": "木粉尘 (鼻腔黏膜风险)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "welding_fumes",
+            "name_cn": "焊接烟尘",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "paints",
+            "name_cn": "涂料/油漆挥发物",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "plastic_monomers",
+            "name_cn": "塑料单体 (双酚A等)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "high_frequency_emf",
+            "name_cn": "高压电磁场 (敏感度研究)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "high_temperature",
+            "name_cn": "高温环境工作",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vibration_tools",
+            "name_cn": "振动工具 (末梢循环风险)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ionizing_radiation",
+            "name_cn": "电离辐射 (X射线/伽马射线)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "elf_emf",
+            "name_cn": "极低频电磁场",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ethylene_oxide",
+            "name_cn": "环氧乙烷",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dyes",
+            "name_cn": "联苯胺类染料",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sedentary_work",
+            "name_cn": "职业性久坐 (下肢血栓风险)",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "生活空间与生物暴露风险",
+        "name_en": "Living Space and Biological Exposure Risks",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "dog",
+            "name_cn": "狗 (皮屑/唾液蛋白)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cat",
+            "name_cn": "猫 (Fel d 1 抗原)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "latex",
+            "name_cn": "乳胶 (天然橡胶蛋白)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dust_mite",
+            "name_cn": "尘螨 (屋尘螨/粉尘螨)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pollen",
+            "name_cn": "花粉 (季节性过敏)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mold_spores",
+            "name_cn": "霉菌孢子 (潮湿环境)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cockroach",
+            "name_cn": "蟑螂过敏原",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "feathers",
+            "name_cn": "羽毛/禽类",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mugwort",
+            "name_cn": "艾草/杂草类",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cold_climate",
+            "name_cn": "气候寒冷 (冻疮/雷诺氏现象)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "air_pollution",
+            "name_cn": "空气污染 (PM2.5/臭氧)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "secondhand_smoke",
+            "name_cn": "二手烟暴露",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "indoor_pollution",
+            "name_cn": "室内装修污染 (综合)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "wool",
+            "name_cn": "羊毛/化纤摩擦 (接触性皮炎)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "damp_climate",
+            "name_cn": "潮湿气候 (关节/皮肤压力)",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "其他物理与特殊暴露",
+        "name_en": "Other Physical and Special Exposures",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "uv_radiation",
+            "name_cn": "紫外线 (UVA/UVB 损伤风险)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "blue_light",
+            "name_cn": "蓝光暴露 (视网膜/生物钟干扰)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "antibiotics",
+            "name_cn": "抗生素暴露 (肠道菌群失调风险)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "nsaids",
+            "name_cn": "非甾体抗炎药 (胃黏膜损伤敏感)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "corticosteroids",
+            "name_cn": "皮质激素 (皮肤变薄/骨质疏松风险)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vaccines",
+            "name_cn": "疫苗接种 (超敏反应倾向)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "contraceptives",
+            "name_cn": "避孕药 (血栓风险协同，女性)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "anesthetics",
+            "name_cn": "麻醉药 (代谢效率/苏醒风险)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "metal_jewelry",
+            "name_cn": "镍/铬等金属首饰",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "strobe_light",
+            "name_cn": "强光闪烁 (光敏性癫痫风险)",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

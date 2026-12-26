@@ -1,0 +1,329 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "narcolepsy",
+ "name_cn": "发作性睡病",
+ "group": "neuro_psychiatric",
+ "outcome_candidate": "发作性睡病（ICD-10 G47.4）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "HLA-DQB1*06:02",
+   "HCRT",
+   "HLA-DQA1"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": false,
+  "has_age_specific_incidence": false,
+  "measure_type_found": [],
+  "china_records": [],
+  "verified_record_count": 0,
+  "gaps": [
+   "已定位来源：Sleep 2023;46(3):zsac325《Changed epidemiology of narcolepsy before, during, and after the 2009 pandemic H1N1...》——中国全国发作性睡病监测网络 1990–2017 年发病率",
+   "需下载原文提取分年份/分年龄发病率；发作性睡病属罕见病，登记覆盖有限"
+  ],
+  "note": "只有 measure_type=incidence 且已核实的记录才算合格基线；患病率不能填进发病率字段。",
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": true,
+  "only_proxy_traits_available": false,
+  "same_outcome_score_count": 5,
+  "with_east_asian_evaluation": 1,
+  "ontology_traits_matched": [
+   {
+    "id": "MONDO_0016158",
+    "label": "narcolepsy-cataplexy syndrome"
+   },
+   {
+    "id": "MONDO_0021107",
+    "label": "narcolepsy"
+   }
+  ],
+  "top_candidates": [
+   {
+    "pgs_id": "PGS000926",
+    "pgs_name": "GBE_QT_FC1001220",
+    "reported_trait": "Daytime dozing / sleeping (narcolepsy)",
+    "mapped_efo_label": "narcolepsy",
+    "match_class": "core_outcome",
+    "match_rule": "\\bnarcolep",
+    "n_variants": "4194",
+    "weight_type": "NR",
+    "original_genome_build": "GRCh37",
+    "development_method": "snpnet",
+    "ancestry_gwas": "",
+    "ancestry_training": "European:100",
+    "ancestry_evaluation": "European:40|African:20|East Asian:20|South Asian:20",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000926/ScoringFiles/PGS000926.txt.gz",
+    "doi": "10.1371/journal.pgen.1010105",
+    "PMID": "35324888",
+    "release_date": "2021-10-21",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS007537",
+      "n": "1629",
+      "cases": "",
+      "controls": "",
+      "ancestry_detail": "",
+      "country": "UK",
+      "cohorts": "UKB",
+      "followup": "",
+      "phenotype": ""
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS000756",
+    "pgs_name": "GRS3_Nar",
+    "reported_trait": "Narcolepsy",
+    "mapped_efo_label": "narcolepsy-cataplexy syndrome",
+    "match_class": "core_outcome",
+    "match_rule": "\\bnarcolep",
+    "n_variants": "32",
+    "weight_type": "Unweighted",
+    "original_genome_build": "NR",
+    "development_method": "SNPs previously associated with narcolepsy",
+    "ancestry_gwas": "European:61.9|East Asian:38.1",
+    "ancestry_training": "",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000756/ScoringFiles/PGS000756.txt.gz",
+    "doi": "10.21037/atm.2019.12.95",
+    "PMID": "32175396",
+    "release_date": "2021-04-07",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS000757",
+    "pgs_name": "GRS4_Nar",
+    "reported_trait": "Narcolepsy",
+    "mapped_efo_label": "narcolepsy-cataplexy syndrome",
+    "match_class": "core_outcome",
+    "match_rule": "\\bnarcolep",
+    "n_variants": "5",
+    "weight_type": "Unweighted",
+    "original_genome_build": "NR",
+    "development_method": "SNPs previously associated with narcolepsy reported in the chinese population",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000757/ScoringFiles/PGS000757.txt.gz",
+    "doi": "10.21037/atm.2019.12.95",
+    "PMID": "32175396",
+    "release_date": "2021-04-07",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS001995",
+    "pgs_name": "portability-PLR_narcolepsy",
+    "reported_trait": "Daytime dozing / sleeping (narcolepsy)",
+    "mapped_efo_label": "narcolepsy",
+    "match_class": "core_outcome",
+    "match_rule": "\\bnarcolep",
+    "n_variants": "27143",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh37",
+    "development_method": "Penalized regression (bigstatsr)",
+    "ancestry_gwas": "",
+    "ancestry_training": "European:100",
+    "ancestry_evaluation": "European:37.5|African:25|East Asian:12.5|Greater Middle Eastern:12.5|South Asian:12.5",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS001995/ScoringFiles/PGS001995.txt.gz",
+    "doi": "10.1016/j.ajhg.2021.11.008",
+    "PMID": "34995502",
+    "release_date": "2022-01-10",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS002212",
+    "pgs_name": "portability-ldpred2_narcolepsy",
+    "reported_trait": "Daytime dozing / sleeping (narcolepsy)",
+    "mapped_efo_label": "narcolepsy",
+    "match_class": "core_outcome",
+    "match_rule": "\\bnarcolep",
+    "n_variants": "893802",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh37",
+    "development_method": "LDpred2 (bigsnpr)",
+    "ancestry_gwas": "",
+    "ancestry_training": "European:100",
+    "ancestry_evaluation": "European:37.5|African:25|East Asian:12.5|Greater Middle Eastern:12.5|South Asian:12.5",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS002212/ScoringFiles/PGS002212.txt.gz",
+    "doi": "10.1016/j.ajhg.2021.11.008",
+    "PMID": "34995502",
+    "release_date": "2022-01-10",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   }
+  ],
+  "east_asian_reported_performance": [
+   {
+    "pgs_id": "PGS000926",
+    "pgs_name": "GBE_QT_FC1001220",
+    "reported_trait": "Daytime dozing / sleeping (narcolepsy)",
+    "n": "1629",
+    "cases": "",
+    "controls": "",
+    "ancestry_detail": "",
+    "cohorts": "UKB",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "35324888",
+    "doi": "10.1371/journal.pgen.1010105"
+   }
+  ],
+  "proxy_scores_if_no_same_outcome": [],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#narcolepsy",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 1,
+  "clingen_hint_gene_hits": 0,
+  "curations": [
+   {
+    "gene": "DNMT1",
+    "hgnc": "HGNC:2976",
+    "disease_label": "autosomal dominant cerebellar ataxia, deafness and narcolepsy",
+    "mondo": "MONDO:0011397",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP4",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGCIEX:assertion_6235",
+    "classification_date": "2017-02-10T00:00:00",
+    "gcep": "Hearing Loss Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   }
+  ],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "可研究复现",
+  "reason": "有同结局评分且有东亚评估证据，但中国目标人群**年龄别**新发率尚未取得（现有基线为全国汇总估计，缺少逐 5 岁年龄组的分癌种率表），无法计算个人绝对风险；也不能只凭遗传百分位定疾病等级。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "否",
+   "detail": "中国基线只有患病率（或仅有非年龄别发病率），缺年龄别新发率。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "目录层面的变异数/权重类型/构建版本已登记（见 prs 字段与评分文件登记表），但尚未对本项目 WGS 调用集做位点匹配率、等位基因方向与质控核对。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 0
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": "breast-cancer-research-validation-config-v1",
+  "scope": "research_raw_score_only_not_personal_tiering",
+  "assets": {
+    "prs111": {
+      "score_id": "PGS002294",
+      "genome_build": "GRCh38",
+      "locus_count": 111,
+      "score_file_sha256": "fb644977fb43c7d014da21f989703c4c983b237dafb7202ea995f0ed023d6e28",
+      "pending_harmonization_count": 0,
+      "use_status": "research_only_not_for_personal_tiering"
+    },
+    "ckb_prs4": {
+      "score_id": "CKB_2025_BREAST_PRS4",
+      "genome_build": "GRCh37",
+      "locus_count": 66,
+      "confirmed_snp_count": 60,
+      "pending_harmonization_count": 6,
+      "score_file_sha256": "d081aea6d779be028e8370d539137d199018009a673e3378a57f596f616e9439",
+      "use_status": "research_only_not_for_personal_tiering"
+    }
+  },
+  "qc_policy": {
+    "minimum_gq": 20,
+    "minimum_depth": 10,
+    "filter_required": "PASS",
+    "missing_policy": "require_all",
+    "liftover": "not_performed",
+    "indel_harmonization": "pending_for_six_ckb_rows"
+  },
+  "percentile_enabled": false,
+  "tier_enabled": false,
+  "absolute_risk_enabled": false
+}

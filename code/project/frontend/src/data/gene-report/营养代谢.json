@@ -1,0 +1,359 @@
+{
+  "nutritional_metabolism": {
+    "name_cn": "营养代谢",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "基础物质代谢能力",
+        "traits": [
+          {
+            "trait_id": "alcohol_metabolism",
+            "name_cn": "酒精代谢",
+            "items": [
+              {
+                "index_id": "primary_degradation",
+                "name_cn": "一级降解",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "acetaldehyde_clearance",
+                "name_cn": "乙醛清除",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "flushing_reaction",
+                "name_cn": "脸红反应",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "liver_injury_risk",
+                "name_cn": "肝损伤风险",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "caffeine_metabolism",
+            "name_cn": "咖啡因代谢",
+            "items": [
+              {
+                "index_id": "metabolic_rate",
+                "name_cn": "代谢速度",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "anxiety_induction",
+                "name_cn": "焦虑感应",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "sleep_interference",
+                "name_cn": "睡眠干扰度",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "sugar_and_lactose",
+            "name_cn": "糖分与乳糖",
+            "items": [
+              {
+                "index_id": "lactose_intolerance",
+                "name_cn": "乳糖不耐受",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "starch_digestion",
+                "name_cn": "淀粉消化",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "fructose_tolerance",
+                "name_cn": "果糖耐受",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "refined_sugar_response",
+                "name_cn": "精制糖反应",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "other",
+            "name_cn": "其他",
+            "items": [
+              {
+                "index_id": "nicotine_metabolism",
+                "name_cn": "尼古丁代谢",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "salt_sensitivity",
+                "name_cn": "盐敏感性",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "sweetener_sensitivity",
+                "name_cn": "甜味剂敏感",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "trans_fat_metabolism",
+                "name_cn": "反式脂肪代谢",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          }
+        ],
+        "name_en": "Basic Substance Metabolism"
+      },
+      {
+        "id": 2,
+        "name_cn": "维生素需求与转化",
+        "traits": [
+          {
+            "trait_id": "water_soluble_b_c",
+            "name_cn": "水溶性 B/C",
+            "items": [
+              {
+                "index_id": "folic_acid_activity_conversion",
+                "name_cn": "叶酸活性转化",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "b12_absorption",
+                "name_cn": "B12 吸收",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "b6_demand",
+                "name_cn": "B6 需求",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_c_maintenance",
+                "name_cn": "维C维持",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "fat_soluble_a_d_e_k",
+            "name_cn": "脂溶性 A/D/E/K",
+            "items": [
+              {
+                "index_id": "vitamin_d_binding",
+                "name_cn": "维D结合",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_a_conversion",
+                "name_cn": "维A转化",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_e_antioxidation",
+                "name_cn": "维E抗氧化",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_k_coagulation",
+                "name_cn": "维K凝血",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "other_vitamins",
+            "name_cn": "其他维生素",
+            "items": [
+              {
+                "index_id": "vitamin_b1",
+                "name_cn": "B1",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_b2",
+                "name_cn": "B2",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_b3",
+                "name_cn": "B3",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_b5",
+                "name_cn": "B5",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_b7",
+                "name_cn": "B7",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "vitamin_b9",
+                "name_cn": "B9",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          }
+        ],
+        "name_en": "Vitamin Requirements & Conversion"
+      },
+      {
+        "id": 3,
+        "name_cn": "矿物质吸收与平衡",
+        "traits": [
+          {
+            "trait_id": "trace_elements",
+            "name_cn": "微量元素",
+            "items": [
+              {
+                "index_id": "iron_metabolism",
+                "name_cn": "铁代谢",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "calcium_absorption",
+                "name_cn": "钙吸收",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "magnesium_demand",
+                "name_cn": "镁需求",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "zinc_transport",
+                "name_cn": "锌转运",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "copper_homeostasis",
+                "name_cn": "铜稳态",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "selenium_protein",
+                "name_cn": "硒蛋白",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "heavy_metals",
+            "name_cn": "重金属",
+            "items": [
+              {
+                "index_id": "arsenic_metabolism",
+                "name_cn": "砷代谢",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "cadmium_accumulation",
+                "name_cn": "镉积累",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "lead_excretion",
+                "name_cn": "铅排出",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "mercury_toxicity",
+                "name_cn": "汞毒性",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          }
+        ],
+        "name_en": "Mineral Absorption & Balance"
+      },
+      {
+        "id": 4,
+        "name_cn": "抗氧化与抗炎反应",
+        "traits": [
+          {
+            "trait_id": "oxidative_stress",
+            "name_cn": "氧化应激",
+            "items": [
+              {
+                "index_id": "free_radical_scavenging",
+                "name_cn": "自由基清除",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "glutathione_synthesis",
+                "name_cn": "谷胱甘肽合成",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          },
+          {
+            "trait_id": "inflammatory_response",
+            "name_cn": "炎症反应",
+            "items": [
+              {
+                "index_id": "omega_3_utilization",
+                "name_cn": "Omega-3 利用",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "omega_6_inflammation",
+                "name_cn": "Omega-6 炎症",
+                "level": "",
+                "analysis": ""
+              }
+            ]
+          }
+        ],
+        "name_en": "Antioxidant & Anti-inflammatory Response"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1383 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "bladder_cancer",
+ "name_cn": "膀胱癌",
+ "group": "oncology",
+ "outcome_candidate": "首次发生膀胱恶性肿瘤（ICD-10 C67）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "TP53",
+   "RB1",
+   "FGFR3",
+   "NBN"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": true,
+  "has_age_specific_incidence": true,
+  "measure_type": "incidence",
+  "china_2022_estimate": {
+   "new_cases": 92883,
+   "cumulative_risk_0_74_percent": 0.39,
+   "deaths": 41367,
+   "five_year_prevalence_cases": 276102,
+   "national_rank_by_cases": 11,
+   "globocan_label": "Bladder",
+   "note": null
+  },
+  "source": {
+   "source_name": "GLOBOCAN 2022 中国情况表（IARC Global Cancer Observatory）",
+   "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/160-china-fact-sheet.pdf",
+   "version": "Globocan 2022 (version 1.1) - 08.02.2024",
+   "incidence_source": "919 个次国家级登记处的最近期率加权/简单平均后应用于 2022 年人口",
+   "mortality_source": "无中国登记死亡数据，由发病估计经生存模型推导的死亡/发病比建模得到",
+   "population": "中国，2022，全年龄"
+  },
+  "ncc_source": {
+   "source_name": "国家癌症中心《2022 年中国恶性肿瘤流行情况分析》(Zheng RS, et al. 中华肿瘤杂志 2024; JNCC 2024)",
+   "url": "https://doi.org/10.1016/j.jncc.2024.01.006",
+   "pmid": "38468501",
+   "method": "700 个肿瘤登记处 2018 年数据 + 106 个连续监测登记处 2010–2018 年数据，按性别、城乡分层建立年龄-时期-队列模型外推 2022 年率，再乘以 2022 年人口",
+   "nature": "全国模型估计值，非逐个体观测值；国家癌症中心与 IARC GLOBOCAN 2022 中国数据同步发布且口径一致",
+   "population": "中国大陆全人群，2022 年",
+   "limitation": "年龄标准化率不能当作某个人的年龄别率；23 类癌种以外未单独估计"
+  },
+  "age_specific": {
+   "status": "complete",
+   "has_5year_age_band_rates": true,
+   "age_groups": [
+    "0-4",
+    "5-9",
+    "10-14",
+    "15-19",
+    "20-24",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64",
+    "65-69",
+    "70-74",
+    "75+"
+   ],
+   "source": {
+    "source_name": "IARC Global Cancer Observatory（GLOBOCAN 2022 v1.1）官方 API",
+    "endpoint": "/data/rate/{types}/{sexes}/{populations}/{cancers}/?ages_group={start}_{end}",
+    "retrieved_at_utc": "2026-09-27T16:49:43Z",
+    "unit": "每 10 万人年（crude rate）",
+    "note": "GLOBOCAN 2022 中国数据为基于登记处数据的模型估计值，非直接观测；全国口径，不分城乡、不分省份。"
+   },
+   "incidence_rate_per_100k": {
+    "0|0": {
+     "0-4": {
+      "cases": 13,
+      "population": 61357618,
+      "rate_per_100k": 0.02
+     },
+     "5-9": {
+      "cases": 16,
+      "population": 89439256,
+      "rate_per_100k": 0.02
+     },
+     "10-14": {
+      "cases": 18,
+      "population": 89656877,
+      "rate_per_100k": 0.02
+     },
+     "15-19": {
+      "cases": 31,
+      "population": 77217723,
+      "rate_per_100k": 0.04
+     },
+     "20-24": {
+      "cases": 70,
+      "population": 72226979,
+      "rate_per_100k": 0.1
+     },
+     "25-29": {
+      "cases": 258,
+      "population": 83526353,
+      "rate_per_100k": 0.31
+     },
+     "30-34": {
+      "cases": 629,
+      "population": 115097913,
+      "rate_per_100k": 0.55
+     },
+     "35-39": {
+      "cases": 790,
+      "population": 106845689,
+      "rate_per_100k": 0.74
+     },
+     "40-44": {
+      "cases": 1261,
+      "population": 96240220,
+      "rate_per_100k": 1.31
+     },
+     "45-49": {
+      "cases": 2419,
+      "population": 102989746,
+      "rate_per_100k": 2.35
+     },
+     "50-54": {
+      "cases": 5846,
+      "population": 124558145,
+      "rate_per_100k": 4.69
+     },
+     "55-59": {
+      "cases": 8312,
+      "population": 115239326,
+      "rate_per_100k": 7.21
+     },
+     "60-64": {
+      "cases": 9547,
+      "population": 69109028,
+      "rate_per_100k": 13.81
+     },
+     "65-69": {
+      "cases": 15661,
+      "population": 77900608,
+      "rate_per_100k": 20.1
+     },
+     "70-74": {
+      "cases": 15614,
+      "population": 56593463,
+      "rate_per_100k": 27.59
+     },
+     "75+": {
+      "cases": 32398,
+      "population": 73751062,
+      "rate_per_100k": 43.93
+     }
+    },
+    "0|1": {
+     "0-4": {
+      "cases": 10,
+      "population": 32119805,
+      "rate_per_100k": 0.03
+     },
+     "5-9": {
+      "cases": 11,
+      "population": 47320238,
+      "rate_per_100k": 0.02
+     },
+     "10-14": {
+      "cases": 13,
+      "population": 47906771,
+      "rate_per_100k": 0.03
+     },
+     "15-19": {
+      "cases": 25,
+      "population": 41446383,
+      "rate_per_100k": 0.06
+     },
+     "20-24": {
+      "cases": 45,
+      "population": 38468244,
+      "rate_per_100k": 0.12
+     },
+     "25-29": {
+      "cases": 177,
+      "population": 43963680,
+      "rate_per_100k": 0.4
+     },
+     "30-34": {
+      "cases": 484,
+      "population": 59597721,
+      "rate_per_100k": 0.81
+     },
+     "35-39": {
+      "cases": 625,
+      "population": 54894672,
+      "rate_per_100k": 1.14
+     },
+     "40-44": {
+      "cases": 947,
+      "population": 49368805,
+      "rate_per_100k": 1.92
+     },
+     "45-49": {
+      "cases": 1945,
+      "population": 52527554,
+      "rate_per_100k": 3.7
+     },
+     "50-54": {
+      "cases": 4734,
+      "population": 62939059,
+      "rate_per_100k": 7.52
+     },
+     "55-59": {
+      "cases": 6792,
+      "population": 57826022,
+      "rate_per_100k": 11.75
+     },
+     "60-64": {
+      "cases": 7807,
+      "population": 34403876,
+      "rate_per_100k": 22.69
+     },
+     "65-69": {
+      "cases": 12520,
+      "population": 38269903,
+      "rate_per_100k": 32.72
+     },
+     "70-74": {
+      "cases": 12293,
+      "population": 27257737,
+      "rate_per_100k": 45.1
+     },
+     "75+": {
+      "cases": 24790,
+      "population": 32696542,
+      "rate_per_100k": 75.82
+     }
+    },
+    "0|2": {
+     "0-4": {
+      "cases": 3,
+      "population": 29237813,
+      "rate_per_100k": 0.01
+     },
+     "5-9": {
+      "cases": 5,
+      "population": 42119018,
+      "rate_per_100k": 0.01
+     },
+     "10-14": {
+      "cases": 5,
+      "population": 41750106,
+      "rate_per_100k": 0.01
+     },
+     "15-19": {
+      "cases": 6,
+      "population": 35771340,
+      "rate_per_100k": 0.02
+     },
+     "20-24": {
+      "cases": 25,
+      "population": 33758735,
+      "rate_per_100k": 0.07
+     },
+     "25-29": {
+      "cases": 81,
+      "population": 39562673,
+      "rate_per_100k": 0.2
+     },
+     "30-34": {
+      "cases": 145,
+      "population": 55500192,
+      "rate_per_100k": 0.26
+     },
+     "35-39": {
+      "cases": 165,
+      "population": 51951017,
+      "rate_per_100k": 0.32
+     },
+     "40-44": {
+      "cases": 314,
+      "population": 46871415,
+      "rate_per_100k": 0.67
+     },
+     "45-49": {
+      "cases": 474,
+      "population": 50462192,
+      "rate_per_100k": 0.94
+     },
+     "50-54": {
+      "cases": 1112,
+      "population": 61619086,
+      "rate_per_100k": 1.8
+     },
+     "55-59": {
+      "cases": 1520,
+      "population": 57413304,
+      "rate_per_100k": 2.65
+     },
+     "60-64": {
+      "cases": 1740,
+      "population": 34705152,
+      "rate_per_100k": 5.01
+     },
+     "65-69": {
+      "cases": 3141,
+      "population": 39630705,
+      "rate_per_100k": 7.93
+     },
+     "70-74": {
+      "cases": 3321,
+      "population": 29335726,
+      "rate_per_100k": 11.32
+     },
+     "75+": {
+      "cases": 7608,
+      "population": 41054520,
+      "rate_per_100k": 18.53
+     }
+    }
+   },
+   "mortality_rate_per_100k": {
+    "1|0": {
+     "0-4": {
+      "cases": 3,
+      "population": 61357618,
+      "rate_per_100k": 0
+     },
+     "5-9": {
+      "cases": 5,
+      "population": 89439256,
+      "rate_per_100k": 0.01
+     },
+     "10-14": {
+      "cases": 10,
+      "population": 89656877,
+      "rate_per_100k": 0.01
+     },
+     "15-19": {
+      "cases": 6,
+      "population": 77217723,
+      "rate_per_100k": 0.01
+     },
+     "20-24": {
+      "cases": 6,
+      "population": 72226979,
+      "rate_per_100k": 0.01
+     },
+     "25-29": {
+      "cases": 26,
+      "population": 83526353,
+      "rate_per_100k": 0.03
+     },
+     "30-34": {
+      "cases": 21,
+      "population": 115097913,
+      "rate_per_100k": 0.02
+     },
+     "35-39": {
+      "cases": 66,
+      "population": 106845689,
+      "rate_per_100k": 0.06
+     },
+     "40-44": {
+      "cases": 177,
+      "population": 96240220,
+      "rate_per_100k": 0.18
+     },
+     "45-49": {
+      "cases": 405,
+      "population": 102989746,
+      "rate_per_100k": 0.39
+     },
+     "50-54": {
+      "cases": 1032,
+      "population": 124558145,
+      "rate_per_100k": 0.83
+     },
+     "55-59": {
+      "cases": 1645,
+      "population": 115239326,
+      "rate_per_100k": 1.43
+     },
+     "60-64": {
+      "cases": 2199,
+      "population": 69109028,
+      "rate_per_100k": 3.18
+     },
+     "65-69": {
+      "cases": 4677,
+      "population": 77900608,
+      "rate_per_100k": 6
+     },
+     "70-74": {
+      "cases": 6148,
+      "population": 56593463,
+      "rate_per_100k": 10.86
+     },
+     "75+": {
+      "cases": 24941,
+      "population": 73751062,
+      "rate_per_100k": 33.82
+     }
+    },
+    "1|1": {
+     "0-4": {
+      "cases": 1,
+      "population": 32119805,
+      "rate_per_100k": 0
+     },
+     "5-9": {
+      "cases": 5,
+      "population": 47320238,
+      "rate_per_100k": 0.01
+     },
+     "10-14": {
+      "cases": 5,
+      "population": 47906771,
+      "rate_per_100k": 0.01
+     },
+     "15-19": {
+      "cases": 5,
+      "population": 41446383,
+      "rate_per_100k": 0.01
+     },
+     "20-24": {
+      "cases": 5,
+      "population": 38468244,
+      "rate_per_100k": 0.01
+     },
+     "25-29": {
+      "cases": 20,
+      "population": 43963680,
+      "rate_per_100k": 0.05
+     },
+     "30-34": {
+      "cases": 12,
+      "population": 59597721,
+      "rate_per_100k": 0.02
+     },
+     "35-39": {
+      "cases": 54,
+      "population": 54894672,
+      "rate_per_100k": 0.1
+     },
+     "40-44": {
+      "cases": 148,
+      "population": 49368805,
+      "rate_per_100k": 0.3
+     },
+     "45-49": {
+      "cases": 306,
+      "population": 52527554,
+      "rate_per_100k": 0.58
+     },
+     "50-54": {
+      "cases": 829,
+      "population": 62939059,
+      "rate_per_100k": 1.32
+     },
+     "55-59": {
+      "cases": 1351,
+      "population": 57826022,
+      "rate_per_100k": 2.34
+     },
+     "60-64": {
+      "cases": 1876,
+      "population": 34403876,
+      "rate_per_100k": 5.45
+     },
+     "65-69": {
+      "cases": 3802,
+      "population": 38269903,
+      "rate_per_100k": 9.93
+     },
+     "70-74": {
+      "cases": 4941,
+      "population": 27257737,
+      "rate_per_100k": 18.13
+     },
+     "75+": {
+      "cases": 19165,
+      "population": 32696542,
+      "rate_per_100k": 58.61
+     }
+    },
+    "1|2": {
+     "0-4": {
+      "cases": 2,
+      "population": 29237813,
+      "rate_per_100k": 0.01
+     },
+     "5-9": {
+      "cases": 0,
+      "population": 42119018,
+      "rate_per_100k": 0
+     },
+     "10-14": {
+      "cases": 5,
+      "population": 41750106,
+      "rate_per_100k": 0.01
+     },
+     "15-19": {
+      "cases": 1,
+      "population": 35771340,
+      "rate_per_100k": 0
+     },
+     "20-24": {
+      "cases": 1,
+      "population": 33758735,
+      "rate_per_100k": 0
+     },
+     "25-29": {
+      "cases": 6,
+      "population": 39562673,
+      "rate_per_100k": 0.02
+     },
+     "30-34": {
+      "cases": 9,
+      "population": 55500192,
+      "rate_per_100k": 0.02
+     },
+     "35-39": {
+      "cases": 12,
+      "population": 51951017,
+      "rate_per_100k": 0.02
+     },
+     "40-44": {
+      "cases": 29,
+      "population": 46871415,
+      "rate_per_100k": 0.06
+     },
+     "45-49": {
+      "cases": 99,
+      "population": 50462192,
+      "rate_per_100k": 0.2
+     },
+     "50-54": {
+      "cases": 203,
+      "population": 61619086,
+      "rate_per_100k": 0.33
+     },
+     "55-59": {
+      "cases": 294,
+      "population": 57413304,
+      "rate_per_100k": 0.51
+     },
+     "60-64": {
+      "cases": 323,
+      "population": 34705152,
+      "rate_per_100k": 0.93
+     },
+     "65-69": {
+      "cases": 875,
+      "population": 39630705,
+      "rate_per_100k": 2.21
+     },
+     "70-74": {
+      "cases": 1207,
+      "population": 29335726,
+      "rate_per_100k": 4.11
+     },
+     "75+": {
+      "cases": 5776,
+      "population": 41054520,
+      "rate_per_100k": 14.07
+     }
+    }
+   },
+   "all_ages": {
+    "0|0": {
+     "cases": 92883,
+     "population": 1411750006,
+     "rate_per_100k": 6.58
+    },
+    "0|1": {
+     "cases": 73218,
+     "population": 721007012,
+     "rate_per_100k": 10.15
+    },
+    "0|2": {
+     "cases": 19665,
+     "population": 690742994,
+     "rate_per_100k": 2.85
+    },
+    "1|0": {
+     "cases": 41367,
+     "population": 1411750006,
+     "rate_per_100k": 2.93
+    },
+    "1|1": {
+     "cases": 32525,
+     "population": 721007012,
+     "rate_per_100k": 4.51
+    },
+    "1|2": {
+     "cases": 8842,
+     "population": 690742994,
+     "rate_per_100k": 1.28
+    }
+   },
+   "all_cancer_reference": {
+    "source": {
+     "source_name": "国家癌症中心《2022 年中国恶性肿瘤流行情况分析》(Zheng RS, et al. 中华肿瘤杂志 2024; JNCC 2024)",
+     "url": "https://doi.org/10.1016/j.jncc.2024.01.006",
+     "pmid": "38468501",
+     "method": "700 个肿瘤登记处 2018 年数据 + 106 个连续监测登记处 2010–2018 年数据，按性别、城乡分层建立年龄-时期-队列模型外推 2022 年率，再乘以 2022 年人口",
+     "nature": "全国模型估计值，非逐个体观测值；国家癌症中心与 IARC GLOBOCAN 2022 中国数据同步发布且口径一致",
+     "population": "中国大陆全人群，2022 年",
+     "limitation": "年龄标准化率不能当作某个人的年龄别率；23 类癌种以外未单独估计"
+    },
+    "incidence": {
+     "0_34": "相对较低（原文未给单一数值）",
+     "35_39": 125.24,
+     "peak_age_group": "80–84",
+     "peak_rate": 1461.63,
+     "note": "男性 25–54 岁低于女性，60 岁以上高于女性"
+    },
+    "mortality": {
+     "rise_from": "40–44 岁组之后明显上升",
+     "peak_age_group": "85+",
+     "peak_rate": 1449.71
+    },
+    "unit": "per_100000"
+   },
+   "age_band_case_counts_2016": {
+    "source": {
+     "source_name": "国家癌症中心《Cancer incidence and mortality in China, 2016》(Zheng RS, et al. J Natl Cancer Cent 2022;2(1):1-9)",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000047",
+     "secondary_aggregation": "https://www.cancerfacts.cn/zh/cancer-burden-china-2016/",
+     "method": "682 个登记处提交、487 个质控合格（城市 287、农村 200）纳入，覆盖 3.82 亿人（占全国 27.6%）；全国数由登记处率外推",
+     "verification": "本轮的逐癌种数值来自公开二手汇总页（cancerfacts.cn）；总量（4,064,000 新发、2,413,500 死亡、ASIR 186.46）与原论文一致，但**逐癌种数值仍需回原论文表 2/表 3 逐条核对后才能入库**",
+     "note": "ASIR/ASMR 均按 Segi 世界标准人口；无中国 2000 标准人口口径"
+    },
+    "note": "2016 年报告的 5 个大年龄组（0-14/15-44/45-59/60-79/80+）分性别前 5 位癌种**新发病例数**；是病例数不是率，缺人口分母，只能用于量级核对。",
+    "male": {
+     "0-14": [
+      [
+       "leukemia",
+       4770
+      ],
+      [
+       "brain_cns",
+       2150
+      ],
+      [
+       "lymphoma",
+       1040
+      ],
+      [
+       "bone",
+       610
+      ],
+      [
+       "renal_cancer",
+       430
+      ]
+     ],
+     "15-44": [
+      [
+       "liver_cancer",
+       29070
+      ],
+      [
+       "thyroid_cancer",
+       22920
+      ],
+      [
+       "lung_cancer",
+       13980
+      ],
+      [
+       "colorectal_cancer",
+       12180
+      ],
+      [
+       "leukemia",
+       9810
+      ]
+     ],
+     "45-59": [
+      [
+       "lung_cancer",
+       123070
+      ],
+      [
+       "liver_cancer",
+       107780
+      ],
+      [
+       "gastric_cancer",
+       61970
+      ],
+      [
+       "colorectal_cancer",
+       60900
+      ],
+      [
+       "esophageal_cancer",
+       40780
+      ]
+     ],
+     "60-79": [
+      [
+       "lung_cancer",
+       338360
+      ],
+      [
+       "gastric_cancer",
+       171830
+      ],
+      [
+       "colorectal_cancer",
+       133990
+      ],
+      [
+       "liver_cancer",
+       129040
+      ],
+      [
+       "esophageal_cancer",
+       119270
+      ]
+     ],
+     "80+": [
+      [
+       "lung_cancer",
+       74260
+      ],
+      [
+       "gastric_cancer",
+       33800
+      ],
+      [
+       "colorectal_cancer",
+       31410
+      ],
+      [
+       "liver_cancer",
+       22550
+      ],
+      [
+       "prostate_cancer",
+       22310
+      ]
+     ]
+    },
+    "female": {
+     "0-14": [
+      [
+       "leukemia",
+       3470
+      ],
+      [
+       "brain_cns",
+       1510
+      ],
+      [
+       "lymphoma",
+       490
+      ],
+      [
+       "bone",
+       460
+      ],
+      [
+       "ovarian_cancer",
+       290
+      ]
+     ],
+     "15-44": [
+      [
+       "breast_cancer",
+       63140
+      ],
+      [
+       "thyroid_cancer",
+       60600
+      ],
+      [
+       "cervical_cancer",
+       26980
+      ],
+      [
+       "lung_cancer",
+       12600
+      ],
+      [
+       "ovarian_cancer",
+       10220
+      ]
+     ],
+     "45-59": [
+      [
+       "breast_cancer",
+       145540
+      ],
+      [
+       "thyroid_cancer",
+       66790
+      ],
+      [
+       "lung_cancer",
+       65260
+      ],
+      [
+       "cervical_cancer",
+       59360
+      ],
+      [
+       "colorectal_cancer",
+       40210
+      ]
+     ],
+     "60-79": [
+      [
+       "lung_cancer",
+       151020
+      ],
+      [
+       "colorectal_cancer",
+       90170
+      ],
+      [
+       "breast_cancer",
+       87750
+      ],
+      [
+       "gastric_cancer",
+       63610
+      ],
+      [
+       "liver_cancer",
+       53400
+      ]
+     ],
+     "80+": [
+      [
+       "lung_cancer",
+       49420
+      ],
+      [
+       "colorectal_cancer",
+       28880
+      ],
+      [
+       "gastric_cancer",
+       21680
+      ],
+      [
+       "liver_cancer",
+       17750
+      ],
+      [
+       "esophageal_cancer",
+       15610
+      ]
+     ]
+    }
+   }
+  },
+  "china_2016_by_sex": {
+   "source": {
+    "source_name": "国家癌症中心《Cancer incidence and mortality in China, 2016》(Zheng RS, et al. J Natl Cancer Cent 2022;2(1):1-9)",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000047",
+    "secondary_aggregation": "https://www.cancerfacts.cn/zh/cancer-burden-china-2016/",
+    "method": "682 个登记处提交、487 个质控合格（城市 287、农村 200）纳入，覆盖 3.82 亿人（占全国 27.6%）；全国数由登记处率外推",
+    "verification": "本轮的逐癌种数值来自公开二手汇总页（cancerfacts.cn）；总量（4,064,000 新发、2,413,500 死亡、ASIR 186.46）与原论文一致，但**逐癌种数值仍需回原论文表 2/表 3 逐条核对后才能入库**",
+    "note": "ASIR/ASMR 均按 Segi 世界标准人口；无中国 2000 标准人口口径"
+   },
+   "site_row": {
+    "cases": 82300,
+    "asir": 3.53,
+    "male_cases": 64200,
+    "male_asir": 5.71,
+    "female_cases": 18000,
+    "female_asir": 1.49,
+    "deaths": 33700,
+    "asmr": 1.31
+   },
+   "national_totals": {
+    "cases": 4064000,
+    "asir": 186.46,
+    "male_cases": 2234300,
+    "male_asir": 207.03,
+    "female_cases": 1829600,
+    "female_asir": 168.14,
+    "deaths": 2413500,
+    "asmr": 105.19
+   },
+   "note": "世界标化率（Segi）不能当个人年龄别率；用于与 2022 估计做趋势与量级交叉核对。"
+  },
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": true,
+  "only_proxy_traits_available": false,
+  "same_outcome_score_count": 31,
+  "with_east_asian_evaluation": 10,
+  "ontology_traits_matched": [
+   {
+    "id": "MONDO_0001187",
+    "label": "urinary bladder cancer"
+   },
+   {
+    "id": "MONDO_0004986",
+    "label": "urinary bladder carcinoma"
+   }
+  ],
+  "top_candidates": [
+   {
+    "pgs_id": "PGS018565",
+    "pgs_name": "TPMI_189.2_Lassosum2",
+    "reported_trait": "Bladder cancer",
+    "mapped_efo_label": "urinary bladder cancer",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbladder cancer\\b",
+    "n_variants": "71443",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "Lassosum2",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018565/ScoringFiles/PGS018565.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012473",
+      "n": "19729",
+      "cases": "221.0",
+      "controls": "19508.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "188, 233.7, 236.7, 239.4, V10.51,C67, D09.0, D41.4, D49.4, Z85.51"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018566",
+    "pgs_name": "TPMI_189.2_LDpred2",
+    "reported_trait": "Bladder cancer",
+    "mapped_efo_label": "urinary bladder cancer",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbladder cancer\\b",
+    "n_variants": "212986",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "LDpred2",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018566/ScoringFiles/PGS018566.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012472",
+      "n": "19729",
+      "cases": "221.0",
+      "controls": "19508.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "188, 233.7, 236.7, 239.4, V10.51,C67, D09.0, D41.4, D49.4, Z85.51"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018567",
+    "pgs_name": "TPMI_189.2_MegaPRS",
+    "reported_trait": "Bladder cancer",
+    "mapped_efo_label": "urinary bladder cancer",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbladder cancer\\b",
+    "n_variants": "20579",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "MegaPRS",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018567/ScoringFiles/PGS018567.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012474",
+      "n": "19729",
+      "cases": "221.0",
+      "controls": "19508.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "188, 233.7, 236.7, 239.4, V10.51,C67, D09.0, D41.4, D49.4, Z85.51"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018568",
+    "pgs_name": "TPMI_189.2_PRS-CS",
+    "reported_trait": "Bladder cancer",
+    "mapped_efo_label": "urinary bladder cancer",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbladder cancer\\b",
+    "n_variants": "983833",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "PRS-CS",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018568/ScoringFiles/PGS018568.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012475",
+      "n": "19729",
+      "cases": "221.0",
+      "controls": "19508.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "188, 233.7, 236.7, 239.4, V10.51,C67, D09.0, D41.4, D49.4, Z85.51"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018569",
+    "pgs_name": "TPMI_189.2_SBayesR",
+    "reported_trait": "Bladder cancer",
+    "mapped_efo_label": "urinary bladder cancer",
+    "match_class": "core_outcome",
+    "match_rule": "\\bbladder cancer\\b",
+    "n_variants": "999853",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "SBayesR",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018569/ScoringFiles/PGS018569.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012476",
+      "n": "19729",
+      "cases": "221.0",
+      "controls": "19508.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "188, 233.7, 236.7, 239.4, V10.51,C67, D09.0, D41.4, D49.4, Z85.51"
+     }
+    ]
+   }
+  ],
+  "east_asian_reported_performance": [
+   {
+    "pgs_id": "PGS018565",
+    "pgs_name": "TPMI_189.2_Lassosum2",
+    "reported_trait": "Bladder cancer",
+    "n": "19729",
+    "cases": "221.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.646111074514505",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018566",
+    "pgs_name": "TPMI_189.2_LDpred2",
+    "reported_trait": "Bladder cancer",
+    "n": "19729",
+    "cases": "221.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.646912462876351",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018567",
+    "pgs_name": "TPMI_189.2_MegaPRS",
+    "reported_trait": "Bladder cancer",
+    "n": "19729",
+    "cases": "221.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.648420371918424",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018568",
+    "pgs_name": "TPMI_189.2_PRS-CS",
+    "reported_trait": "Bladder cancer",
+    "n": "19729",
+    "cases": "221.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.646505853962222",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018569",
+    "pgs_name": "TPMI_189.2_SBayesR",
+    "reported_trait": "Bladder cancer",
+    "n": "19729",
+    "cases": "221.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.643978987156447",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018570",
+    "pgs_name": "TPMI_189.21_Lassosum2",
+    "reported_trait": "Malignant neoplasm of bladder",
+    "n": "19725",
+    "cases": "217.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.647925842074479",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018571",
+    "pgs_name": "TPMI_189.21_LDpred2",
+    "reported_trait": "Malignant neoplasm of bladder",
+    "n": "19725",
+    "cases": "217.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.649282251213965",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018572",
+    "pgs_name": "TPMI_189.21_MegaPRS",
+    "reported_trait": "Malignant neoplasm of bladder",
+    "n": "19725",
+    "cases": "217.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.648422152698314",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018573",
+    "pgs_name": "TPMI_189.21_PRS-CS",
+    "reported_trait": "Malignant neoplasm of bladder",
+    "n": "19725",
+    "cases": "217.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.646429823425861",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018574",
+    "pgs_name": "TPMI_189.21_SBayesR",
+    "reported_trait": "Malignant neoplasm of bladder",
+    "n": "19725",
+    "cases": "217.0",
+    "controls": "19508.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.645414524491429",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   }
+  ],
+  "proxy_scores_if_no_same_outcome": [],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#bladder_cancer",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 0,
+  "clingen_hint_gene_hits": 0,
+  "curations": [],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "可进入验证",
+  "reason": "同结局评分、东亚评估证据、中国分癌种 × 5 岁年龄组发病率（GLOBOCAN 2022）均已取得；下一步需完成位点质控、目标人群校准、独立验证和两条界线审批，通过前仍不得发个人等级。基线为模型估计值，正式上线前应替换为中国登记口径，并补 75 岁以上分组。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "是",
+   "detail": "已取得中国全国分癌种 × 5 岁年龄组发病率（GLOBOCAN 2022，逐年龄组含病例数与人口分母，各年龄组之和与全年龄合计完全吻合）。**待补**：GLOBOCAN 为模型估计值，正式上线前应替换为《中国肿瘤登记年报》或 GBD 2021 的中国观测口径，并补 75–79/80–84/85+ 的分组（当前 75+ 为合并组）。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "目录层面的变异数/权重类型/构建版本已登记（见 prs 字段与评分文件登记表），但尚未对本项目 WGS 调用集做位点匹配率、等位基因方向与质控核对。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 1
+}

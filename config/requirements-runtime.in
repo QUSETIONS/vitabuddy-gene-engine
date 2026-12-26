@@ -1,0 +1,13 @@
+# Observed imports for WGS / optional ingestion / optional LLM. Not a lock file.
+polars
+cyvcf2
+jinja2
+pandas
+numpy
+requests
+PyYAML
+pysam
+pymysql
+tomli; python_version < "3.11"
+openai
+paramiko

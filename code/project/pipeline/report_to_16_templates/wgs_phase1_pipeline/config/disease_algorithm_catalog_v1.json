@@ -1,0 +1,49 @@
+{
+  "schema_version": "disease-algorithm-catalog-v1",
+  "source_registry": "health_risk_model_registry.json",
+  "registry_passthrough": true,
+  "approved_model_count_expected": 0,
+  "policy": {
+    "allow_user_tiering": false,
+    "allow_percentile": false,
+    "allow_absolute_risk": false,
+    "scope": "research_only_not_for_personal_tiering"
+  },
+  "plugins": [
+    {
+      "condition_id": "breast_cancer",
+      "model_id": "PGS002294",
+      "model_version": "research-asset-pinned",
+      "plugin_state": "research_only",
+      "adapter_id": "pgs002294",
+      "asset_id": "prs111",
+      "input_key": "prs111",
+      "score_asset_sha256": "fb644977fb43c7d014da21f989703c4c983b237dafb7202ea995f0ed023d6e28",
+      "research_use_authorized": true,
+      "not_rated_reason": "research_score_only_not_personal_tiering"
+    },
+    {
+      "condition_id": "breast_cancer_ckb_prs4",
+      "registry_condition_id": "breast_cancer",
+      "model_id": "CKB_2025_BREAST_PRS4",
+      "model_version": "research-asset-pinned",
+      "plugin_state": "research_only",
+      "adapter_id": "ckb_prs4",
+      "asset_id": "ckb_prs4",
+      "input_key": "ckb_prs4",
+      "score_asset_sha256": "d081aea6d779be028e8370d539137d199018009a673e3378a57f596f616e9439",
+      "research_use_authorized": true,
+      "not_rated_reason": "six_indels_pending_harmonization_and_no_personal_tiering"
+    },
+    {
+      "condition_id": "alzheimers_disease",
+      "model_id": "AD_APOE_PILOT",
+      "model_version": "research-asset-pilot",
+      "plugin_state": "not_rated",
+      "adapter_id": "apoe",
+      "asset_id": "apoe_target_calls",
+      "input_key": "apoe",
+      "not_rated_reason": "apoe_internal_score_is_not_a_disease_probability"
+    }
+  ]
+}

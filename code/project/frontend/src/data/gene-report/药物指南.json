@@ -1,0 +1,998 @@
+{
+  "medication_categories": {
+    "name_cn": "药物指南",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "心血管系统用药",
+        "name_en": "Cardiovascular Medications",
+        "trait_count": 30,
+        "traits": [
+          {
+            "name_cn": "抗血栓药",
+            "items": [
+              {
+                "index_id": "clopidogrel",
+                "name_cn": "氯吡格雷",
+                "name_en": "Clopidogrel (Plavix)",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "warfarin",
+                "name_cn": "华法林",
+                "name_en": "Warfarin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "ticagrelor",
+                "name_cn": "替格瑞洛",
+                "name_en": "Ticagrelor",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "prasugrel",
+                "name_cn": "普拉格雷",
+                "name_en": "Prasugrel",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antithrombotic_drugs"
+          },
+          {
+            "name_cn": "调节血脂药",
+            "items": [
+              {
+                "index_id": "atorvastatin",
+                "name_cn": "阿托伐他汀",
+                "name_en": "Atorvastatin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "rosuvastatin",
+                "name_cn": "瑞舒伐他汀",
+                "name_en": "Rosuvastatin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "simvastatin",
+                "name_cn": "辛伐他汀",
+                "name_en": "Simvastatin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "pravastatin",
+                "name_cn": "普伐他汀",
+                "name_en": "Pravastatin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "fenofibrate",
+                "name_cn": "非诺贝特",
+                "name_en": "Fenofibrate",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "lipid_regulating_drugs"
+          },
+          {
+            "name_cn": "抗心律失常药",
+            "items": [
+              {
+                "index_id": "propafenone",
+                "name_cn": "普罗帕酮",
+                "name_en": "Propafenone",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "amiodarone",
+                "name_cn": "胺碘酮",
+                "name_en": "Amiodarone",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "digoxin",
+                "name_cn": "地高辛",
+                "name_en": "Digoxin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "quinidine",
+                "name_cn": "奎尼丁",
+                "name_en": "Quinidine",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antiarrhythmic_drugs"
+          },
+          {
+            "name_cn": "心脏兴奋药",
+            "items": [
+              {
+                "index_id": "epinephrine",
+                "name_cn": "肾上腺素",
+                "name_en": "Epinephrine",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "dobutamine",
+                "name_cn": "多巴酚丁胺",
+                "name_en": "Dobutamine",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "cardiac_stimulant"
+          },
+          {
+            "name_cn": "利尿剂",
+            "items": [
+              {
+                "index_id": "furosemide",
+                "name_cn": "呋塞米",
+                "name_en": "Furosemide",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "hydrochlorothiazide",
+                "name_cn": "氢氯噻嗪",
+                "name_en": "Hydrochlorothiazide",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "spironolactone",
+                "name_cn": "螺内酯",
+                "name_en": "Spironolactone",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "diuretics"
+          },
+          {
+            "name_cn": "高血压用药",
+            "items": [
+              {
+                "index_id": "metoprolol",
+                "name_cn": "美托洛尔",
+                "name_en": "Metoprolol",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "amlodipine",
+                "name_cn": "氨氯地平",
+                "name_en": "Amlodipine",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "losartan",
+                "name_cn": "氯沙坦",
+                "name_en": "Losartan",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "irbesartan",
+                "name_cn": "厄贝沙坦",
+                "name_en": "Irbesartan",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "captopril",
+                "name_cn": "卡托普利",
+                "name_en": "Captopril",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "enalapril",
+                "name_cn": "依那普利",
+                "name_en": "Enalapril",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "valsartan",
+                "name_cn": "缬沙坦",
+                "name_en": "Valsartan",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antihypertensive"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "抗感染用药",
+        "name_en": "Anti-infective Medications",
+        "trait_count": 30,
+        "traits": [
+          {
+            "name_cn": "头孢菌素类",
+            "items": [
+              {
+                "index_id": "ceftriaxone",
+                "name_cn": "头孢曲松",
+                "name_en": "Ceftriaxone",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "cefuroxime",
+                "name_cn": "头孢呋辛",
+                "name_en": "Cefuroxime",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "cefixime",
+                "name_cn": "头孢克肟",
+                "name_en": "Cefixime",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "cefpodoxime",
+                "name_cn": "头孢泊肟酯",
+                "name_en": "Cefpodoxime",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "cephalosporins"
+          },
+          {
+            "name_cn": "大环内酯类",
+            "items": [
+              {
+                "index_id": "azithromycin",
+                "name_cn": "阿奇霉素",
+                "name_en": "Azithromycin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "clarithromycin",
+                "name_cn": "克拉霉素",
+                "name_en": "Clarithromycin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "erythromycin",
+                "name_cn": "红霉素",
+                "name_en": "Erythromycin",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "macrolides"
+          },
+          {
+            "name_cn": "青霉素类",
+            "items": [
+              {
+                "index_id": "amoxicillin",
+                "name_cn": "阿莫西林",
+                "name_en": "Amoxicillin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "ampicillin",
+                "name_cn": "氨苄西林",
+                "name_en": "Ampicillin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "penicillin_g",
+                "name_cn": "青霉素G",
+                "name_en": "Penicillin G",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "penicillins"
+          },
+          {
+            "name_cn": "喹诺酮类",
+            "items": [
+              {
+                "index_id": "ciprofloxacin",
+                "name_cn": "环丙沙星",
+                "name_en": "Ciprofloxacin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "levofloxacin",
+                "name_cn": "左氧氟沙星",
+                "name_en": "Levofloxacin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "moxifloxacin",
+                "name_cn": "莫西沙星",
+                "name_en": "Moxifloxacin",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "quinolones"
+          },
+          {
+            "name_cn": "四环素类",
+            "items": [
+              {
+                "index_id": "doxycycline",
+                "name_cn": "多西环素",
+                "name_en": "Doxycycline",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "tetracycline",
+                "name_cn": "四环素",
+                "name_en": "Tetracycline",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "tetracyclines"
+          },
+          {
+            "name_cn": "其他抗生素",
+            "items": [
+              {
+                "index_id": "vancomycin",
+                "name_cn": "万古霉素",
+                "name_en": "Vancomycin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "linezolid",
+                "name_cn": "利奈唑胺",
+                "name_en": "Linezolid",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "daptomycin",
+                "name_cn": "达托霉素",
+                "name_en": "Daptomycin",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "other_antibiotics"
+          },
+          {
+            "name_cn": "抗真菌药",
+            "items": [
+              {
+                "index_id": "fluconazole",
+                "name_cn": "氟康唑",
+                "name_en": "Fluconazole",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "voriconazole",
+                "name_cn": "伏立康唑",
+                "name_en": "Voriconazole",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "amphotericin_b",
+                "name_cn": "两性霉素B",
+                "name_en": "Amphotericin B",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antifungals"
+          },
+          {
+            "name_cn": "抗病毒药",
+            "items": [
+              {
+                "index_id": "acyclovir",
+                "name_cn": "阿昔洛韦",
+                "name_en": "Acyclovir",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "oseltamivir",
+                "name_cn": "奥司他韦",
+                "name_en": "Oseltamivir",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "ribavirin",
+                "name_cn": "利巴韦林",
+                "name_en": "Ribavirin",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antivirals"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "呼吸系统用药",
+        "name_en": "Respiratory Medications",
+        "trait_count": 18,
+        "traits": [
+          {
+            "name_cn": "糖皮质激素吸入剂",
+            "items": [
+              {
+                "index_id": "fluticasone",
+                "name_cn": "氟替卡松",
+                "name_en": "Fluticasone",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "budesonide",
+                "name_cn": "布地奈德",
+                "name_en": "Budesonide",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "beclomethasone",
+                "name_cn": "倍氯米松",
+                "name_en": "Beclomethasone",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "inhaled_corticosteroids"
+          },
+          {
+            "name_cn": "支气管扩张剂",
+            "items": [
+              {
+                "index_id": "salbutamol",
+                "name_cn": "沙丁胺醇",
+                "name_en": "Salbutamol",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "salmeterol",
+                "name_cn": "沙美特罗",
+                "name_en": "Salmeterol",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "formoterol",
+                "name_cn": "福莫特罗",
+                "name_en": "Formoterol",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "bronchodilators"
+          },
+          {
+            "name_cn": "抗胆碱能药",
+            "items": [
+              {
+                "index_id": "ipratropium",
+                "name_cn": "异丙托溴铵",
+                "name_en": "Ipratropium",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "tiotropium",
+                "name_cn": "噻托溴铵",
+                "name_en": "Tiotropium",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "anticholinergics"
+          },
+          {
+            "name_cn": "白三烯调节剂",
+            "items": [
+              {
+                "index_id": "montelukast",
+                "name_cn": "孟鲁司特",
+                "name_en": "Montelukast",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "leukotriene_modifiers"
+          },
+          {
+            "name_cn": "祛痰药",
+            "items": [
+              {
+                "index_id": "ambroxol",
+                "name_cn": "氨溴索",
+                "name_en": "Ambroxol",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "bromhexine",
+                "name_cn": "溴己新",
+                "name_en": "Bromhexine",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "expectorants"
+          },
+          {
+            "name_cn": "镇咳药",
+            "items": [
+              {
+                "index_id": "dextromethorphan",
+                "name_cn": "右美沙芬",
+                "name_en": "Dextromethorphan",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "codeine",
+                "name_cn": "可待因",
+                "name_en": "Codeine",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antitussives"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "消化系统用药",
+        "name_en": "Gastrointestinal Medications",
+        "trait_count": 15,
+        "traits": [
+          {
+            "name_cn": "质子泵抑制剂",
+            "items": [
+              {
+                "index_id": "omeprazole",
+                "name_cn": "奥美拉唑",
+                "name_en": "Omeprazole",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "esomeprazole",
+                "name_cn": "艾司奥美拉唑",
+                "name_en": "Esomeprazole",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "pantoprazole",
+                "name_cn": "泮托拉唑",
+                "name_en": "Pantoprazole",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "ppis"
+          },
+          {
+            "name_cn": "H2受体拮抗剂",
+            "items": [
+              {
+                "index_id": "ranitidine",
+                "name_cn": "雷尼替丁",
+                "name_en": "Ranitidine",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "famotidine",
+                "name_cn": "法莫替丁",
+                "name_en": "Famotidine",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "h2_blockers"
+          },
+          {
+            "name_cn": "胃肠动力药",
+            "items": [
+              {
+                "index_id": "domperidone",
+                "name_cn": "多潘立酮",
+                "name_en": "Domperidone",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "mosapride",
+                "name_cn": "莫沙必利",
+                "name_en": "Mosapride",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "prokinetics"
+          },
+          {
+            "name_cn": "止泻药",
+            "items": [
+              {
+                "index_id": "loperamide",
+                "name_cn": "洛哌丁胺",
+                "name_en": "Loperamide",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antidiarrheals"
+          },
+          {
+            "name_cn": "通便药",
+            "items": [
+              {
+                "index_id": "lactulose",
+                "name_cn": "乳果糖",
+                "name_en": "Lactulose",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "macrogol",
+                "name_cn": "聚乙二醇",
+                "name_en": "Macrogol",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "laxatives"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "内分泌系统用药",
+        "name_en": "Endocrine Medications",
+        "trait_count": 22,
+        "traits": [
+          {
+            "name_cn": "胰岛素及类似物",
+            "items": [
+              {
+                "index_id": "insulin_glargine",
+                "name_cn": "甘精胰岛素",
+                "name_en": "Insulin Glargine",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "insulin_aspart",
+                "name_cn": "门冬胰岛素",
+                "name_en": "Insulin Aspart",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "insulin_detemir",
+                "name_cn": "地特胰岛素",
+                "name_en": "Insulin Detemir",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "insulin_analogs"
+          },
+          {
+            "name_cn": "口服降糖药",
+            "items": [
+              {
+                "index_id": "metformin",
+                "name_cn": "二甲双胍",
+                "name_en": "Metformin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "sitagliptin",
+                "name_cn": "西格列汀",
+                "name_en": "Sitagliptin",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "glimepiride",
+                "name_cn": "格列美脲",
+                "name_en": "Glimepiride",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "gliclazide",
+                "name_cn": "格列齐特",
+                "name_en": "Gliclazide",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "oral_hypoglycemics"
+          },
+          {
+            "name_cn": "甲状腺激素类",
+            "items": [
+              {
+                "index_id": "levothyroxine",
+                "name_cn": "左甲状腺素",
+                "name_en": "Levothyroxine",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "thyroid_hormones"
+          },
+          {
+            "name_cn": "抗甲状腺药",
+            "items": [
+              {
+                "index_id": "methimazole",
+                "name_cn": "甲巯咪唑",
+                "name_en": "Methimazole",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "propylthiouracil",
+                "name_cn": "丙硫氧嘧啶",
+                "name_en": "Propylthiouracil",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antithyroid_drugs"
+          },
+          {
+            "name_cn": "肾上腺皮质激素",
+            "items": [
+              {
+                "index_id": "prednisone",
+                "name_cn": "泼尼松",
+                "name_en": "Prednisone",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "dexamethasone",
+                "name_cn": "地塞米松",
+                "name_en": "Dexamethasone",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "corticosteroids"
+          },
+          {
+            "name_cn": "性激素类",
+            "items": [
+              {
+                "index_id": "estradiol",
+                "name_cn": "雌二醇",
+                "name_en": "Estradiol",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "progesterone",
+                "name_cn": "黄体酮",
+                "name_en": "Progesterone",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "testosterone",
+                "name_cn": "睾酮",
+                "name_en": "Testosterone",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "sex_hormones"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name_cn": "神经系统用药",
+        "name_en": "Neurological Medications",
+        "trait_count": 20,
+        "traits": [
+          {
+            "name_cn": "镇静催眠药",
+            "items": [
+              {
+                "index_id": "diazepam",
+                "name_cn": "地西泮",
+                "name_en": "Diazepam",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "zolpidem",
+                "name_cn": "唑吡坦",
+                "name_en": "Zolpidem",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "eszopiclone",
+                "name_cn": "艾司佐匹克隆",
+                "name_en": "Eszopiclone",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "sedative_hypnotics"
+          },
+          {
+            "name_cn": "抗癫痫药",
+            "items": [
+              {
+                "index_id": "carbamazepine",
+                "name_cn": "卡马西平",
+                "name_en": "Carbamazepine",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "valproate",
+                "name_cn": "丙戊酸钠",
+                "name_en": "Valproate",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "lamotrigine",
+                "name_cn": "拉莫三嗪",
+                "name_en": "Lamotrigine",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antiepileptics"
+          },
+          {
+            "name_cn": "抗帕金森药",
+            "items": [
+              {
+                "index_id": "levodopa",
+                "name_cn": "左旋多巴",
+                "name_en": "Levodopa",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "pramipexole",
+                "name_cn": "普拉克索",
+                "name_en": "Pramipexole",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antiparkinsonian"
+          },
+          {
+            "name_cn": "抗精神病药",
+            "items": [
+              {
+                "index_id": "olanzapine",
+                "name_cn": "奥氮平",
+                "name_en": "Olanzapine",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "risperidone",
+                "name_cn": "利培酮",
+                "name_en": "Risperidone",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antipsychotics"
+          },
+          {
+            "name_cn": "抗抑郁药",
+            "items": [
+              {
+                "index_id": "fluoxetine",
+                "name_cn": "氟西汀",
+                "name_en": "Fluoxetine",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "sertraline",
+                "name_cn": "舍曲林",
+                "name_en": "Sertraline",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "venlafaxine",
+                "name_cn": "文拉法辛",
+                "name_en": "Venlafaxine",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "antidepressants"
+          },
+          {
+            "name_cn": "镇痛药",
+            "items": [
+              {
+                "index_id": "morphine",
+                "name_cn": "吗啡",
+                "name_en": "Morphine",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "fentanyl",
+                "name_cn": "芬太尼",
+                "name_en": "Fentanyl",
+                "level": "",
+                "analysis": ""
+              },
+              {
+                "index_id": "tramadol",
+                "name_cn": "曲马多",
+                "name_en": "Tramadol",
+                "level": "",
+                "analysis": ""
+              }
+            ],
+            "trait_id": "analgesics"
+          }
+        ]
+      }
+    ]
+  }
+}

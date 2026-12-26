@@ -1,0 +1,1771 @@
+{
+  "hypertension": {
+    "trait_name_cn": "高血压",
+    "trait_name_en": "hypertension",
+    "target_scope": "systemic_hypertension",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "药物指南"
+    ],
+    "include_terms": [
+      "hypertension",
+      "essential hypertension",
+      "high blood pressure",
+      "blood pressure",
+      "systolic blood pressure",
+      "diastolic blood pressure",
+      "pulse pressure",
+      "elevated systolic blood pressure",
+      "abnormal systemic blood pressure",
+      "low renin hypertension",
+      "salt-sensitive essential hypertension",
+      "insulin resistance-related hypertension"
+    ],
+    "exclude_terms": [
+      "pulmonary hypertension",
+      "portal hypertension",
+      "pregnancy-induced hypertension",
+      "hypertension, pulmonary",
+      "hypertension, portal",
+      "hypertension, pregnancy-induced",
+      "hypertension, renovascular",
+      "intracranial hypertension",
+      "ocular hypertension"
+    ],
+    "ctd_exact_terms": [
+      "Hypertension",
+      "Essential Hypertension"
+    ],
+    "gwas_priority_terms": [
+      "Hypertension",
+      "Essential hypertension",
+      "Systolic blood pressure",
+      "Diastolic blood pressure",
+      "Pulse pressure",
+      "High blood pressure"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "pleiotropy",
+      "factor",
+      "chronic kidney disease",
+      "no diabetes",
+      "ukb data field",
+      "minimum",
+      "maximum",
+      "inv-norm",
+      "protein level",
+      "levels",
+      "medication use",
+      "adjusted for bmi"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hypertension annotation or a curated blood-pressure GWAS locus with risk-allele support. Gene-only or generic CTD matches are supportive but not sufficient for a high-risk label."
+  },
+  "type_2_diabetes": {
+    "trait_name_cn": "2型糖尿病",
+    "trait_name_en": "type 2 diabetes",
+    "target_scope": "type_2_diabetes_and_glycemic_risk",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "type 2 diabetes",
+      "diabetes mellitus, type 2",
+      "non-insulin-dependent diabetes mellitus",
+      "fasting glucose",
+      "fasting plasma glucose",
+      "glycated hemoglobin",
+      "hemoglobin a1c"
+    ],
+    "exclude_terms": [
+      "type 1 diabetes",
+      "gestational diabetes",
+      "neonatal diabetes",
+      "maturity-onset diabetes of the young",
+      "diabetes insipidus",
+      "diabetic retinopathy",
+      "diabetic nephropathy"
+    ],
+    "ctd_exact_terms": [
+      "Diabetes Mellitus, Type 2"
+    ],
+    "gwas_priority_terms": [
+      "Type 2 diabetes",
+      "Diabetes mellitus, type 2",
+      "Fasting glucose",
+      "Fasting plasma glucose",
+      "Glycated hemoglobin",
+      "Hemoglobin A1c"
+    ],
+    "gwas_exclude_terms": [
+      "type 1 diabetes",
+      "gestational diabetes",
+      "interaction",
+      "no diabetes",
+      "with bmi",
+      "adjusted for bmi",
+      "insulin sensitivity",
+      "diabetic retinopathy",
+      "diabetic nephropathy"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative type 2 diabetes annotation or a curated glycemic GWAS locus with risk-allele support."
+  },
+  "obesity": {
+    "trait_name_cn": "肥胖倾向",
+    "trait_name_en": "obesity",
+    "target_scope": "obesity_and_adiposity_risk",
+    "candidate_templates": [
+      "营养代谢",
+      "健康风险",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "obesity",
+      "body mass index",
+      "bmi",
+      "body fat percentage",
+      "adiposity",
+      "waist circumference",
+      "waist-hip ratio"
+    ],
+    "exclude_terms": [
+      "pulmonary",
+      "cachexia",
+      "birth weight",
+      "lean mass"
+    ],
+    "ctd_exact_terms": [
+      "Obesity"
+    ],
+    "gwas_priority_terms": [
+      "Obesity",
+      "Body mass index",
+      "Body fat percentage",
+      "Waist circumference",
+      "Waist-hip ratio"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "birth weight",
+      "lean mass",
+      "visceral adipose tissue adjusted",
+      "protein level",
+      "metabolite"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative obesity annotation or a curated adiposity GWAS locus with risk-allele support."
+  },
+  "cholesterol_risk": {
+    "trait_name_cn": "胆固醇相关风险",
+    "trait_name_en": "cholesterol risk",
+    "target_scope": "total_and_ldl_cholesterol_risk",
+    "candidate_templates": [
+      "体检分析助手",
+      "健康风险",
+      "营养代谢"
+    ],
+    "include_terms": [
+      "hypercholesterolemia",
+      "cholesterol",
+      "total cholesterol",
+      "ldl cholesterol",
+      "low density lipoprotein cholesterol"
+    ],
+    "exclude_terms": [
+      "hdl cholesterol",
+      "high density lipoprotein cholesterol",
+      "cholesterol ester"
+    ],
+    "ctd_exact_terms": [
+      "Hypercholesterolemia"
+    ],
+    "gwas_priority_terms": [
+      "Hypercholesterolemia",
+      "Total cholesterol",
+      "LDL cholesterol",
+      "Low density lipoprotein cholesterol"
+    ],
+    "gwas_exclude_terms": [
+      "hdl cholesterol",
+      "high density lipoprotein cholesterol",
+      "interaction",
+      "protein level",
+      "metabolite",
+      "adjusted for bmi"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hypercholesterolemia annotation or a curated total/LDL cholesterol GWAS locus with risk-allele support."
+  },
+  "triglyceride_risk": {
+    "trait_name_cn": "甘油三酯相关风险",
+    "trait_name_en": "triglyceride risk",
+    "target_scope": "triglyceride_risk",
+    "candidate_templates": [
+      "体检分析助手",
+      "健康风险",
+      "营养代谢"
+    ],
+    "include_terms": [
+      "triglyceride",
+      "triglycerides",
+      "hypertriglyceridemia"
+    ],
+    "exclude_terms": [
+      "postprandial"
+    ],
+    "ctd_exact_terms": [
+      "Hypertriglyceridemia"
+    ],
+    "gwas_priority_terms": [
+      "Triglycerides",
+      "Triglyceride levels",
+      "Hypertriglyceridemia"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "adjusted for bmi"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hypertriglyceridemia annotation or a curated triglyceride GWAS locus with risk-allele support."
+  },
+  "glucose_risk": {
+    "trait_name_cn": "血糖相关风险",
+    "trait_name_en": "glucose risk",
+    "target_scope": "fasting_glucose_risk",
+    "candidate_templates": [
+      "体检分析助手",
+      "健康风险",
+      "营养代谢"
+    ],
+    "include_terms": [
+      "fasting glucose",
+      "glucose",
+      "blood glucose",
+      "fasting plasma glucose",
+      "hyperglycemia"
+    ],
+    "exclude_terms": [
+      "cerebrospinal fluid glucose",
+      "glucose transporter",
+      "glucose-6-phosphate"
+    ],
+    "ctd_exact_terms": [
+      "Hyperglycemia"
+    ],
+    "gwas_priority_terms": [
+      "Fasting glucose",
+      "Fasting plasma glucose",
+      "Blood glucose",
+      "Hyperglycemia"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "no diabetes",
+      "adjusted for bmi"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hyperglycemia annotation or a curated fasting-glucose GWAS locus with risk-allele support."
+  },
+  "coronary_artery_disease": {
+    "trait_name_cn": "冠状动脉疾病风险",
+    "trait_name_en": "coronary artery disease",
+    "target_scope": "coronary_artery_disease_risk",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "体检分析助手",
+      "药物指南"
+    ],
+    "include_terms": [
+      "coronary artery disease",
+      "coronary heart disease",
+      "ischemic heart disease",
+      "myocardial infarction",
+      "acute coronary syndrome"
+    ],
+    "exclude_terms": [
+      "congenital heart disease",
+      "pulmonary heart disease",
+      "cerebrovascular disease"
+    ],
+    "ctd_exact_terms": [
+      "Coronary Artery Disease",
+      "Myocardial Infarction"
+    ],
+    "gwas_priority_terms": [
+      "Coronary artery disease",
+      "Coronary heart disease",
+      "Myocardial infarction"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "ukb data field",
+      "adjusted for bmi"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative coronary artery disease annotation or a curated coronary disease GWAS locus with risk-allele support."
+  },
+  "atrial_fibrillation": {
+    "trait_name_cn": "房颤风险",
+    "trait_name_en": "atrial fibrillation",
+    "target_scope": "atrial_fibrillation_risk",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "atrial fibrillation",
+      "atrial flutter",
+      "cardiac arrhythmia"
+    ],
+    "exclude_terms": [
+      "ventricular fibrillation",
+      "long qt syndrome",
+      "brugada syndrome"
+    ],
+    "ctd_exact_terms": [
+      "Atrial Fibrillation"
+    ],
+    "gwas_priority_terms": [
+      "Atrial fibrillation",
+      "Atrial flutter"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "ukb data field"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative atrial fibrillation annotation or a curated atrial fibrillation GWAS locus with risk-allele support."
+  },
+  "breast_cancer_risk": {
+    "trait_name_cn": "乳腺癌风险",
+    "trait_name_en": "breast cancer risk",
+    "target_scope": "breast_cancer_susceptibility",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "遗传性疾病"
+    ],
+    "include_terms": [
+      "breast cancer",
+      "breast neoplasms",
+      "breast-ovarian cancer",
+      "mammary neoplasms"
+    ],
+    "exclude_terms": [
+      "male breast",
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [
+      "Breast Neoplasms"
+    ],
+    "gwas_priority_terms": [
+      "Breast cancer",
+      "Breast neoplasms"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "survival",
+      "treatment response"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hereditary breast-cancer annotation or a curated breast-cancer GWAS locus with risk-allele support."
+  },
+  "pancreatic_cancer_risk": {
+    "trait_name_cn": "胰腺癌风险",
+    "trait_name_en": "pancreatic cancer risk",
+    "target_scope": "pancreatic_cancer_susceptibility",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "遗传性疾病"
+    ],
+    "include_terms": [
+      "pancreatic cancer",
+      "pancreatic neoplasms",
+      "pancreatic carcinoma"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [
+      "Pancreatic Neoplasms"
+    ],
+    "gwas_priority_terms": [
+      "Pancreatic cancer",
+      "Pancreatic neoplasms"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "survival",
+      "treatment response"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hereditary pancreatic-cancer annotation or a curated pancreatic-cancer GWAS locus with risk-allele support."
+  },
+  "colorectal_cancer_risk": {
+    "trait_name_cn": "结直肠癌风险",
+    "trait_name_en": "colorectal cancer risk",
+    "target_scope": "colorectal_cancer_susceptibility",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "遗传性疾病"
+    ],
+    "include_terms": [
+      "colorectal cancer",
+      "colorectal neoplasms",
+      "colon cancer",
+      "colonic neoplasms",
+      "adenomatous polyposis coli"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [
+      "Colorectal Neoplasms",
+      "Colonic Neoplasms"
+    ],
+    "gwas_priority_terms": [
+      "Colorectal cancer",
+      "Colorectal neoplasms",
+      "Colon cancer"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "survival",
+      "treatment response"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hereditary colorectal-cancer annotation or a curated colorectal-cancer GWAS locus with risk-allele support."
+  },
+  "hypercholesterolemia": {
+    "trait_name_cn": "高胆固醇血症风险",
+    "trait_name_en": "hypercholesterolemia",
+    "target_scope": "hypercholesterolemia_and_ldl_risk",
+    "candidate_templates": [
+      "营养代谢",
+      "健康风险",
+      "药物指南"
+    ],
+    "include_terms": [
+      "hypercholesterolemia",
+      "pure hypercholesterolemia",
+      "ldl cholesterol",
+      "low density lipoprotein cholesterol",
+      "total cholesterol"
+    ],
+    "exclude_terms": [
+      "hypocholesterolemia",
+      "hdl cholesterol",
+      "high density lipoprotein",
+      "protein level",
+      "metabolite"
+    ],
+    "ctd_exact_terms": [
+      "Hypercholesterolemia"
+    ],
+    "gwas_priority_terms": [
+      "Hypercholesterolemia",
+      "ICD10 E78.0: Pure hypercholesterolemia",
+      "Hypercholesterolemia (PheCode 272.11)",
+      "Low density lipoprotein cholesterol levels",
+      "Total cholesterol levels"
+    ],
+    "gwas_exclude_terms": [
+      "hdl",
+      "protein level",
+      "metabolite",
+      "response",
+      "treatment response",
+      "interaction",
+      "ukb data field"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hypercholesterolemia annotation or a curated LDL/total-cholesterol GWAS locus with risk-allele support."
+  },
+  "hypertriglyceridemia": {
+    "trait_name_cn": "高甘油三酯血症风险",
+    "trait_name_en": "hypertriglyceridemia",
+    "target_scope": "hypertriglyceridemia_risk",
+    "candidate_templates": [
+      "营养代谢",
+      "健康风险"
+    ],
+    "include_terms": [
+      "hypertriglyceridemia",
+      "triglyceride",
+      "triglyceride levels",
+      "serum triglycerides"
+    ],
+    "exclude_terms": [
+      "hypotriglyceridemia",
+      "protein level",
+      "metabolite",
+      "postprandial"
+    ],
+    "ctd_exact_terms": [
+      "Hypertriglyceridemia"
+    ],
+    "gwas_priority_terms": [
+      "Hypertriglyceridemia",
+      "Triglyceride levels",
+      "Serum triglycerides"
+    ],
+    "gwas_exclude_terms": [
+      "protein level",
+      "metabolite",
+      "response",
+      "treatment response",
+      "interaction",
+      "ukb data field"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries either a direct authoritative hypertriglyceridemia annotation or a curated triglyceride GWAS locus with risk-allele support."
+  },
+  "familial_hypercholesterolemia": {
+    "trait_name_cn": "家族性高胆固醇血症风险",
+    "trait_name_en": "familial hypercholesterolemia",
+    "target_scope": "familial_hypercholesterolemia_susceptibility",
+    "candidate_templates": [
+      "遗传性疾病",
+      "营养代谢",
+      "健康风险"
+    ],
+    "include_terms": [
+      "hypercholesterolemia, familial",
+      "familial hypercholesterolemia",
+      "ldl cholesterol level qtl"
+    ],
+    "exclude_terms": [
+      "modifier of",
+      "protein level",
+      "metabolite",
+      "somatic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [
+      "Hypercholesterolemia",
+      "ICD10 E78.0: Pure hypercholesterolemia",
+      "Hypercholesterolemia (PheCode 272.11)"
+    ],
+    "gwas_exclude_terms": [
+      "hdl",
+      "protein level",
+      "metabolite",
+      "response",
+      "treatment response",
+      "interaction",
+      "ukb data field"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style familial hypercholesterolemia annotation, optionally strengthened by matching hypercholesterolemia GWAS loci."
+  },
+  "hereditary_breast_ovarian_cancer": {
+    "trait_name_cn": "遗传性乳腺-卵巢癌风险",
+    "trait_name_en": "hereditary breast-ovarian cancer",
+    "target_scope": "hereditary_breast_ovarian_cancer_susceptibility",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "breast-ovarian cancer, familial"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "survival",
+      "treatment response"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style hereditary breast-ovarian cancer annotation. Broad breast-cancer associations alone are not sufficient for this subtype."
+  },
+  "hereditary_pancreatic_cancer": {
+    "trait_name_cn": "遗传性胰腺癌易感风险",
+    "trait_name_en": "hereditary pancreatic cancer susceptibility",
+    "target_scope": "hereditary_pancreatic_cancer_susceptibility",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "pancreatic cancer, susceptibility to"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "survival",
+      "treatment response"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style pancreatic cancer susceptibility annotation. Broad pancreatic neoplasm terms alone are not sufficient for this subtype."
+  },
+  "hereditary_colorectal_cancer": {
+    "trait_name_cn": "遗传性结直肠癌易感风险",
+    "trait_name_en": "hereditary colorectal cancer susceptibility",
+    "target_scope": "hereditary_colorectal_cancer_susceptibility",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "colorectal cancer, susceptibility to",
+      "adenomatous polyposis coli"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "survival",
+      "treatment response"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style colorectal cancer susceptibility or adenomatous polyposis annotation. Broad colorectal neoplasm associations alone are not sufficient for this subtype."
+  },
+  "familial_hypertrophic_cardiomyopathy": {
+    "trait_name_cn": "家族性肥厚型心肌病风险",
+    "trait_name_en": "familial hypertrophic cardiomyopathy",
+    "target_scope": "familial_hypertrophic_cardiomyopathy",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "cardiomyopathy, familial hypertrophic"
+    ],
+    "exclude_terms": [
+      "dilated",
+      "restrictive",
+      "left ventricular noncompaction",
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style familial hypertrophic cardiomyopathy annotation. Broad cardiomyopathy or heart-structure associations alone are not sufficient for this subtype."
+  },
+  "ischemic_stroke_susceptibility": {
+    "trait_name_cn": "缺血性卒中遗传易感风险",
+    "trait_name_en": "ischemic stroke susceptibility",
+    "target_scope": "ischemic_stroke_susceptibility",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "stroke, ischemic, susceptibility to"
+    ],
+    "exclude_terms": [
+      "hemorrhage",
+      "intracerebral hemorrhage",
+      "venous thrombosis",
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style ischemic stroke susceptibility annotation. Broad cerebrovascular or coagulation associations alone are not sufficient for this subtype."
+  },
+  "benign_familial_hematuria": {
+    "trait_name_cn": "家族性良性血尿风险",
+    "trait_name_en": "benign familial hematuria",
+    "target_scope": "benign_familial_hematuria",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "hematuria, familial benign"
+    ],
+    "exclude_terms": [
+      "gross hematuria",
+      "renal cell carcinoma",
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style benign familial hematuria annotation. Generic urinary findings or kidney-function traits alone are not sufficient for this subtype."
+  },
+  "intracerebral_hemorrhage_susceptibility": {
+    "trait_name_cn": "脑内出血遗传易感风险",
+    "trait_name_en": "intracerebral hemorrhage susceptibility",
+    "target_scope": "intracerebral_hemorrhage_susceptibility",
+    "candidate_templates": [
+      "健康风险",
+      "遗传倾向",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "hemorrhage, intracerebral, susceptibility to"
+    ],
+    "exclude_terms": [
+      "ischemic stroke",
+      "subarachnoid hemorrhage",
+      "traumatic",
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style intracerebral hemorrhage susceptibility annotation. Broad cerebrovascular or generic bleeding associations alone are not sufficient for this subtype."
+  },
+  "brain_tumor_polyposis_syndrome": {
+    "trait_name_cn": "脑肿瘤-息肉综合征风险",
+    "trait_name_en": "brain tumor-polyposis syndrome",
+    "target_scope": "brain_tumor_polyposis_syndrome",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "brain tumor-polyposis syndrome"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style brain tumor-polyposis syndrome annotation. Broad brain-tumor or colorectal-neoplasm associations alone are not sufficient for this subtype."
+  },
+  "gastric_adenocarcinoma_proximal_polyposis": {
+    "trait_name_cn": "胃腺癌伴近端胃息肉综合征风险",
+    "trait_name_en": "gastric adenocarcinoma and proximal polyposis of the stomach",
+    "target_scope": "gastric_adenocarcinoma_proximal_polyposis",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "gastric adenocarcinoma and proximal polyposis of the stomach"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style gastric adenocarcinoma with proximal gastric polyposis annotation. Broad gastric cancer or adenocarcinoma associations alone are not sufficient for this subtype."
+  },
+  "dilated_cardiomyopathy_1g": {
+    "trait_name_cn": "扩张型心肌病1G风险",
+    "trait_name_en": "dilated cardiomyopathy 1G",
+    "target_scope": "dilated_cardiomyopathy_1g",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "cardiomyopathy, dilated, 1g"
+    ],
+    "exclude_terms": [
+      "cardiomyopathy, dilated, 1gg",
+      "hypertrophic",
+      "restrictive",
+      "left ventricular noncompaction",
+      "somatic",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style dilated cardiomyopathy 1G annotation. Broad cardiomyopathy or heart-structure associations alone are not sufficient for this subtype."
+  },
+  "congenital_myopathy_with_cardiomyopathy": {
+    "trait_name_cn": "先天性肌病伴心肌病风险",
+    "trait_name_en": "congenital myopathy 5 with cardiomyopathy",
+    "target_scope": "congenital_myopathy_with_cardiomyopathy",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "运动基因"
+    ],
+    "include_terms": [
+      "congenital myopathy 5 with cardiomyopathy"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style congenital myopathy with cardiomyopathy annotation. Broad muscle weakness or cardiomyopathy terms alone are not sufficient for this subtype."
+  },
+  "myofibrillar_myopathy_with_early_respiratory_failure": {
+    "trait_name_cn": "肌原纤维肌病9型伴早发呼吸衰竭风险",
+    "trait_name_en": "myofibrillar myopathy 9 with early respiratory failure",
+    "target_scope": "myofibrillar_myopathy_with_early_respiratory_failure",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "运动基因"
+    ],
+    "include_terms": [
+      "myopathy myofibrillar, 9, with early respiratory failure"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style myofibrillar myopathy with early respiratory failure annotation. Generic myopathy, respiratory, or muscle-trait associations alone are not sufficient for this subtype."
+  },
+  "desmoid_disease_hereditary": {
+    "trait_name_cn": "遗传性硬纤维瘤病风险",
+    "trait_name_en": "desmoid disease, hereditary",
+    "target_scope": "desmoid_disease_hereditary",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "desmoid disease, hereditary"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style hereditary desmoid disease annotation. Broad fibromatosis, desmoid tumor, or soft tissue tumor associations alone are not sufficient for this subtype."
+  },
+  "hyper_ige_syndrome_2_with_recurrent_infections": {
+    "trait_name_cn": "高IgE综合征2型伴反复感染风险",
+    "trait_name_en": "hyper-IgE syndrome 2 with recurrent infections",
+    "target_scope": "hyper_ige_syndrome_2_with_recurrent_infections",
+    "candidate_templates": [
+      "感染抗性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "hyper-ige syndrome 2, autosomal recessive, with recurrent infections"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style hyper-IgE syndrome type 2 annotation with recurrent infections. Generic infection susceptibility, IgE level, or immune activation associations alone are not sufficient for this subtype."
+  },
+  "autoinflammation_antibody_deficiency_immune_dysregulation_syndrome": {
+    "trait_name_cn": "自身炎症-抗体缺陷-免疫失调综合征风险",
+    "trait_name_en": "autoinflammation, antibody deficiency, and immune dysregulation syndrome",
+    "target_scope": "autoinflammation_antibody_deficiency_immune_dysregulation_syndrome",
+    "candidate_templates": [
+      "感染抗性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "autoinflammation, antibody deficiency, and immune dysregulation syndrome"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style autoinflammation-antibody deficiency-immune dysregulation syndrome annotation. Broad immune dysregulation or inflammation terms alone are not sufficient for this subtype."
+  },
+  "stiff_skin_syndrome": {
+    "trait_name_cn": "僵硬皮肤综合征风险",
+    "trait_name_en": "stiff skin syndrome",
+    "target_scope": "stiff_skin_syndrome",
+    "candidate_templates": [
+      "皮肤特性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "stiff skin syndrome"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries a direct OMIM-style stiff skin syndrome annotation. Broad skin thickening, fibrosis, or dermatologic associations alone are not sufficient for this subtype."
+  },
+  "primary_ciliary_dyskinesia_3_with_or_without_situs_inversus": {
+    "trait_name_cn": "原发性纤毛运动障碍3型伴或不伴内脏反位风险",
+    "trait_name_en": "primary ciliary dyskinesia 3 with or without situs inversus",
+    "target_scope": "primary_ciliary_dyskinesia_3_with_or_without_situs_inversus",
+    "candidate_templates": [
+      "感染抗性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "ciliary dyskinesia, primary, 3, with or without situs inversus"
+    ],
+    "exclude_terms": [
+      "ciliary dyskinesia, primary, 30",
+      "ciliary dyskinesia, primary, 31",
+      "ciliary dyskinesia, primary, 32",
+      "ciliary dyskinesia, primary, 33",
+      "ciliary dyskinesia, primary, 34",
+      "ciliary dyskinesia, primary, 35",
+      "ciliary dyskinesia, primary, 36",
+      "ciliary dyskinesia, primary, 37",
+      "ciliary dyskinesia, primary, 38",
+      "ciliary dyskinesia, primary, 39",
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM primary ciliary dyskinesia type 3 annotation with or without situs inversus. Broader ciliary, infertility, or respiratory terms alone are not sufficient for this subtype."
+  },
+  "primary_ciliary_dyskinesia_7_with_or_without_situs_inversus": {
+    "trait_name_cn": "原发性纤毛运动障碍7型伴或不伴内脏反位风险",
+    "trait_name_en": "primary ciliary dyskinesia 7 with or without situs inversus",
+    "target_scope": "primary_ciliary_dyskinesia_7_with_or_without_situs_inversus",
+    "candidate_templates": [
+      "感染抗性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "ciliary dyskinesia, primary, 7, with or without situs inversus"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM primary ciliary dyskinesia type 7 annotation with or without situs inversus. Generic respiratory or ciliary terms alone are not sufficient for this subtype."
+  },
+  "primary_ciliary_dyskinesia_40": {
+    "trait_name_cn": "原发性纤毛运动障碍40型风险",
+    "trait_name_en": "primary ciliary dyskinesia 40",
+    "target_scope": "primary_ciliary_dyskinesia_40",
+    "candidate_templates": [
+      "感染抗性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "ciliary dyskinesia, primary, 40"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM primary ciliary dyskinesia type 40 annotation. Generic ciliary or respiratory traits alone are not sufficient for this subtype."
+  },
+  "hereditary_angiopathy_with_nephropathy_aneurysms_and_muscle_cramps": {
+    "trait_name_cn": "遗传性血管病伴肾病动脉瘤和肌痉挛风险",
+    "trait_name_en": "hereditary angiopathy with nephropathy, aneurysms, and muscle cramps",
+    "target_scope": "hereditary_angiopathy_with_nephropathy_aneurysms_and_muscle_cramps",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "体检分析助手"
+    ],
+    "include_terms": [
+      "angiopathy, hereditary, with nephropathy, aneurysms, and muscle cramps"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM hereditary angiopathy annotation with nephropathy, aneurysms, and muscle cramps. Generic cerebrovascular, renal, or muscle terms alone are not sufficient for this subtype."
+  },
+  "dehydrated_hereditary_stomatocytosis_with_or_without_pseudohyperkalemia": {
+    "trait_name_cn": "脱水型遗传性口形红细胞增多症伴或不伴假性高钾血症风险",
+    "trait_name_en": "dehydrated hereditary stomatocytosis with or without pseudohyperkalemia and/or perinatal edema",
+    "target_scope": "dehydrated_hereditary_stomatocytosis_with_or_without_pseudohyperkalemia",
+    "candidate_templates": [
+      "遗传性疾病",
+      "体检分析助手",
+      "健康风险"
+    ],
+    "include_terms": [
+      "dehydrated hereditary stomatocytosis with or without pseudohyperkalemia and/or perinatal edema"
+    ],
+    "exclude_terms": [
+      "er blood group system",
+      "lymphatic malformation",
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM dehydrated hereditary stomatocytosis annotation. Shared PIEZO1 annotations such as blood group or lymphatic malformation are not sufficient for this subtype."
+  },
+  "hereditary_breast_ovarian_cancer_type_2": {
+    "trait_name_cn": "遗传性乳腺-卵巢癌2型风险",
+    "trait_name_en": "breast-ovarian cancer, familial, 2",
+    "target_scope": "hereditary_breast_ovarian_cancer_type_2",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "breast-ovarian cancer, familial, 2"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM hereditary breast-ovarian cancer type 2 annotation. Broad breast cancer, ovarian cancer, or BRCA2-related cancer terms alone are not sufficient for this subtype."
+  },
+  "hereditary_pancreatic_cancer_type_2": {
+    "trait_name_cn": "遗传性胰腺癌2型风险",
+    "trait_name_en": "pancreatic cancer 2",
+    "target_scope": "hereditary_pancreatic_cancer_type_2",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "pancreatic cancer 2"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM hereditary pancreatic cancer type 2 annotation. Broad pancreatic neoplasm or BRCA2-related cancer terms alone are not sufficient for this subtype."
+  },
+  "primary_ciliary_dyskinesia_15": {
+    "trait_name_cn": "原发性纤毛运动障碍15型风险",
+    "trait_name_en": "primary ciliary dyskinesia 15",
+    "target_scope": "primary_ciliary_dyskinesia_15",
+    "candidate_templates": [
+      "感染抗性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "ciliary dyskinesia, primary, 15"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM primary ciliary dyskinesia type 15 annotation. Generic ciliary or respiratory traits alone are not sufficient for this subtype."
+  },
+  "primary_ciliary_dyskinesia_34": {
+    "trait_name_cn": "原发性纤毛运动障碍34型风险",
+    "trait_name_en": "primary ciliary dyskinesia 34",
+    "target_scope": "primary_ciliary_dyskinesia_34",
+    "candidate_templates": [
+      "感染抗性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "ciliary dyskinesia, primary, 34"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM primary ciliary dyskinesia type 34 annotation. Generic ciliary or reproductive traits alone are not sufficient for this subtype."
+  },
+  "hereditary_mixed_polyposis_syndrome_2": {
+    "trait_name_cn": "遗传性混合型息肉综合征2型风险",
+    "trait_name_en": "polyposis syndrome, hereditary mixed, 2",
+    "target_scope": "hereditary_mixed_polyposis_syndrome_2",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "polyposis syndrome, hereditary mixed, 2"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM hereditary mixed polyposis syndrome type 2 annotation. Generic intestinal polyps or colorectal neoplasm terms alone are not sufficient for this subtype."
+  },
+  "mismatch_repair_cancer_syndrome_2": {
+    "trait_name_cn": "错配修复癌综合征2型风险",
+    "trait_name_en": "mismatch repair cancer syndrome 2",
+    "target_scope": "mismatch_repair_cancer_syndrome_2",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "mismatch repair cancer syndrome 2"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM mismatch repair cancer syndrome type 2 annotation. Lynch syndrome, Muir-Torre syndrome, or broad mismatch repair cancer terms alone are not sufficient for this subtype."
+  },
+  "hereditary_breast_ovarian_cancer_type_1": {
+    "trait_name_cn": "遗传性乳腺-卵巢癌1型风险",
+    "trait_name_en": "breast-ovarian cancer, familial, 1",
+    "target_scope": "hereditary_breast_ovarian_cancer_type_1",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "breast-ovarian cancer, familial, 1"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic",
+      "fanconi anemia"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM hereditary breast-ovarian cancer type 1 annotation. Fanconi anemia, broad BRCA1-related tumor terms, or non-hereditary cancer phrases alone are not sufficient for this subtype."
+  },
+  "hereditary_pancreatic_cancer_susceptibility_type_4": {
+    "trait_name_cn": "遗传性胰腺癌易感4型风险",
+    "trait_name_en": "pancreatic cancer susceptibility 4",
+    "target_scope": "hereditary_pancreatic_cancer_susceptibility_type_4",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "遗传倾向"
+    ],
+    "include_terms": [
+      "pancreatic cancer, susceptibility to, 4"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic",
+      "fanconi anemia",
+      "breast-ovarian cancer, familial, 1"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM pancreatic cancer susceptibility type 4 annotation. Broad BRCA1 tumor associations, Fanconi anemia, or hereditary breast-ovarian cancer type 1 phrases alone are not sufficient for this subtype."
+  },
+  "ectodermal_dysplasia_skin_fragility_syndrome": {
+    "trait_name_cn": "外胚层发育不良-皮肤脆弱综合征风险",
+    "trait_name_en": "ectodermal dysplasia/skin fragility syndrome",
+    "target_scope": "ectodermal_dysplasia_skin_fragility_syndrome",
+    "candidate_templates": [
+      "皮肤特性",
+      "遗传性疾病",
+      "健康风险"
+    ],
+    "include_terms": [
+      "ectodermal dysplasia/skin fragility syndrome"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM ectodermal dysplasia/skin fragility syndrome annotation. Generic skin findings or ectodermal development terms alone are not sufficient for this syndrome."
+  },
+  "hereditary_sensory_neuropathy_with_spastic_paraplegia": {
+    "trait_name_cn": "遗传性感觉神经病伴痉挛性截瘫风险",
+    "trait_name_en": "hereditary sensory neuropathy with spastic paraplegia",
+    "target_scope": "hereditary_sensory_neuropathy_with_spastic_paraplegia",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "运动基因"
+    ],
+    "include_terms": [
+      "neuropathy, hereditary sensory, with spastic paraplegia"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM hereditary sensory neuropathy with spastic paraplegia annotation. Broader neuropathy or spasticity terms alone are not sufficient for this subtype."
+  },
+  "cardiac_arrhythmia_syndrome_with_or_without_skeletal_muscle_weakness": {
+    "trait_name_cn": "心律失常综合征伴或不伴骨骼肌无力风险",
+    "trait_name_en": "cardiac arrhythmia syndrome with or without skeletal muscle weakness",
+    "target_scope": "cardiac_arrhythmia_syndrome_with_or_without_skeletal_muscle_weakness",
+    "candidate_templates": [
+      "遗传性疾病",
+      "健康风险",
+      "运动基因"
+    ],
+    "include_terms": [
+      "cardiac arrhythmia syndrome, with or without skeletal muscle weakness"
+    ],
+    "exclude_terms": [
+      "somatic",
+      "experimental",
+      "animal",
+      "sporadic"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite",
+      "treatment response",
+      "survival"
+    ],
+    "risk_logic_note": "Only call elevated genetic evidence when the sample carries the direct OMIM cardiac arrhythmia syndrome with or without skeletal muscle weakness annotation. Generic arrhythmia or muscle weakness phrases alone are not sufficient for this syndrome."
+  },
+  "lactose_tolerance_intolerance_tendency": {
+    "trait_name_cn": "乳糖耐受/不耐受倾向",
+    "trait_name_en": "lactose tolerance / intolerance tendency",
+    "target_scope": "lactose_tolerance_intolerance_tendency",
+    "trait_category": "diet_lifestyle",
+    "candidate_templates": [
+      "饮食偏好",
+      "营养代谢",
+      "生活指导"
+    ],
+    "include_terms": [
+      "lactose tolerance test",
+      "lactose tolerance",
+      "lactase persistence",
+      "lactose intolerance",
+      "milk intolerance",
+      "dairy intolerance"
+    ],
+    "exclude_terms": [
+      "breast milk",
+      "human milk",
+      "milk fatty acid",
+      "milk oligosaccharide",
+      "lactation",
+      "cow milk allergy",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [
+      "Lactose tolerance test"
+    ],
+    "gwas_exclude_terms": [
+      "breast milk",
+      "human milk",
+      "interaction",
+      "protein level",
+      "metabolite"
+    ],
+    "risk_logic_note": "Treat this as a lactose tolerance/intolerance tendency only when the sample carries a direct lactose/lactase annotation or a GWAS Catalog lactose tolerance test locus with risk-allele support. Milk allergy, breast-milk composition, or generic dairy wording alone is not sufficient."
+  },
+  "dairy_food_liking_tendency": {
+    "trait_name_cn": "乳制品食物偏好倾向",
+    "trait_name_en": "fatty/dairy food liking tendency",
+    "target_scope": "dairy_food_liking_tendency",
+    "trait_category": "diet_lifestyle",
+    "candidate_templates": [
+      "饮食偏好",
+      "生活指导",
+      "心理特质"
+    ],
+    "include_terms": [
+      "F-fatty/dairy food liking",
+      "fatty/dairy food liking",
+      "dairy food liking"
+    ],
+    "exclude_terms": [
+      "breast milk",
+      "human milk",
+      "milk fatty acid",
+      "milk oligosaccharide",
+      "lactation",
+      "allergy",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [
+      "F-fatty/dairy food liking (derived food-liking factor)"
+    ],
+    "gwas_exclude_terms": [
+      "breast milk",
+      "human milk",
+      "interaction",
+      "protein level",
+      "metabolite"
+    ],
+    "risk_logic_note": "Treat this as a food-liking tendency only when the sample matches curated GWAS Catalog fatty/dairy food-liking loci. This is a preference/tendency signal, not a disease diagnosis or proof that the person should increase dairy intake."
+  },
+  "lemon_odor_identification_tendency": {
+    "trait_name_cn": "柠檬气味识别倾向",
+    "trait_name_en": "lemon odor identification tendency",
+    "target_scope": "lemon_odor_identification_tendency",
+    "trait_category": "sensory_lifestyle",
+    "candidate_templates": [
+      "饮食偏好",
+      "生活指导",
+      "心理特质"
+    ],
+    "include_terms": [
+      "Odor identification (lemon)",
+      "lemon odor"
+    ],
+    "exclude_terms": [
+      "melanoma",
+      "citrus consumption interaction",
+      "interaction",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [
+      "Odor identification (lemon)"
+    ],
+    "gwas_exclude_terms": [
+      "melanoma",
+      "citrus consumption interaction",
+      "interaction",
+      "protein level",
+      "metabolite"
+    ],
+    "risk_logic_note": "Treat this as a lemon odor-identification tendency only when the sample matches GWAS Catalog odor-identification loci for lemon. Citrus-disease interactions or generic citrus consumption records are not sufficient."
+  },
+  "coffee_consumption_tendency": {
+    "trait_name_cn": "咖啡消费倾向",
+    "trait_name_en": "coffee consumption tendency",
+    "target_scope": "coffee_consumption_tendency",
+    "trait_category": "diet_lifestyle",
+    "candidate_templates": [
+      "饮食偏好",
+      "生活指导",
+      "营养代谢"
+    ],
+    "include_terms": [
+      "Coffee consumption",
+      "cups of coffee per day measurement",
+      "caffeine metabolism",
+      "caffeine consumption"
+    ],
+    "exclude_terms": [
+      "coffee enema",
+      "interaction",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [
+      "Coffee consumption"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level"
+    ],
+    "risk_logic_note": "Treat this as a coffee-consumption tendency only when the sample matches curated GWAS Catalog coffee-consumption loci. Caffeine metabolite records can support background interpretation but should not by themselves force a high tendency label."
+  },
+  "alcohol_consumption_tendency": {
+    "trait_name_cn": "饮酒倾向",
+    "trait_name_en": "alcohol consumption tendency",
+    "target_scope": "alcohol_consumption_tendency",
+    "trait_category": "diet_lifestyle",
+    "candidate_templates": [
+      "饮食偏好",
+      "生活指导",
+      "心理特质"
+    ],
+    "include_terms": [
+      "Alcohol consumption",
+      "drinks per week",
+      "alcohol drinking",
+      "alcohol intake"
+    ],
+    "exclude_terms": [
+      "asthma x alcohol",
+      "interaction",
+      "treatment response",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [
+      "Alcohol consumption (drinks per week)"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "treatment response",
+      "protein level",
+      "metabolite"
+    ],
+    "risk_logic_note": "Treat this as an alcohol-consumption tendency only when the sample matches curated GWAS Catalog alcohol-consumption loci. This is not a recommendation to drink alcohol and is not equivalent to alcohol-use disorder."
+  },
+  "bitter_taste_perception_tendency": {
+    "trait_name_cn": "苦味感知倾向",
+    "trait_name_en": "bitter taste perception tendency",
+    "target_scope": "bitter_taste_perception_tendency",
+    "trait_category": "sensory_lifestyle",
+    "candidate_templates": [
+      "饮食偏好",
+      "心理特质",
+      "生活指导"
+    ],
+    "include_terms": [
+      "Bitter taste perception",
+      "sensory perception of bitter taste",
+      "taste perception"
+    ],
+    "exclude_terms": [
+      "interaction",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [
+      "Bitter taste perception",
+      "Bitter taste perception (multivariate analysis)"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite"
+    ],
+    "risk_logic_note": "Treat this as a bitter-taste perception tendency only when the sample matches curated GWAS Catalog bitter taste perception loci. It describes sensory tendency rather than disease risk."
+  },
+  "food_addiction_tendency": {
+    "trait_name_cn": "食物成瘾倾向",
+    "trait_name_en": "food addiction tendency",
+    "target_scope": "food_addiction_tendency",
+    "trait_category": "behavior_lifestyle",
+    "candidate_templates": [
+      "饮食偏好",
+      "心理特质",
+      "生活指导"
+    ],
+    "include_terms": [
+      "Food addiction",
+      "food addiction measurement"
+    ],
+    "exclude_terms": [
+      "drug addiction",
+      "alcohol addiction",
+      "interaction",
+      "experimental",
+      "animal"
+    ],
+    "ctd_exact_terms": [],
+    "gwas_priority_terms": [
+      "Food addiction"
+    ],
+    "gwas_exclude_terms": [
+      "interaction",
+      "protein level",
+      "metabolite"
+    ],
+    "risk_logic_note": "Treat this as a food-addiction tendency only when the sample matches curated GWAS Catalog food-addiction loci. This is a genetic susceptibility/tendency label and not a behavioral diagnosis."
+  }
+}

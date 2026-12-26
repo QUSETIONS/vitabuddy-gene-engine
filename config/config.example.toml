@@ -1,0 +1,6 @@
+# Optional legacy llm_client.py reads config.toml from its current working directory.
+# Copy locally and fill in private configuration; no live model call was made here.
+[llm]
+base_url = ""
+model = ""
+api_key = ""

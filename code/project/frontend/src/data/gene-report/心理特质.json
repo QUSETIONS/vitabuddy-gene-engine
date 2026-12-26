@@ -1,0 +1,647 @@
+{
+  "psychological_profile": {
+    "name_cn": "心理特质",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "人格特色",
+        "name_en": "Personality Traits",
+        "trait_count": 25,
+        "traits": [
+          {
+            "trait_id": "neuroticism",
+            "name_cn": "情绪稳定性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "extraversion",
+            "name_cn": "外向性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "agreeableness",
+            "name_cn": "宜人性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "conscientiousness",
+            "name_cn": "尽责性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "openness",
+            "name_cn": "经验开放性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "optimism_tendency",
+            "name_cn": "乐观主义倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pessimism_tendency",
+            "name_cn": "悲观主义倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "perfectionism_tendency",
+            "name_cn": "完美主义倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "adventure_seeking",
+            "name_cn": "冒险精神",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cautiousness",
+            "name_cn": "谨慎度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "self_esteem",
+            "name_cn": "自尊感水平倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "self_consciousness",
+            "name_cn": "自我意识强弱",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "impulsiveness",
+            "name_cn": "冲动性倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "grit",
+            "name_cn": "刚毅/坚韧度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dependency",
+            "name_cn": "依赖性倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "independence",
+            "name_cn": "独立性倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "emotional_sensitivity",
+            "name_cn": "情感敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "curiosity_level",
+            "name_cn": "好奇心程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "organization",
+            "name_cn": "组织条理性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "compliance",
+            "name_cn": "顺从性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skepticism",
+            "name_cn": "怀疑精神",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vigor_level",
+            "name_cn": "活力水平",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "anxiety_trait",
+            "name_cn": "焦虑特质基准",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "depression_trait",
+            "name_cn": "抑郁特质倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "alexithymia",
+            "name_cn": "述情障碍倾向 (情感识别能力)",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "决策倾向",
+        "name_en": "Decision Making",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "risk_taking",
+            "name_cn": "风险承担意愿",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "delayed_gratification",
+            "name_cn": "延迟享受能力 (棉花糖测试遗传基础)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "emotional_eating_resistance",
+            "name_cn": "抗情绪化暴食能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "compulsive_hoarding_resistance",
+            "name_cn": "抗过度囤积能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "reward_sensitivity",
+            "name_cn": "奖赏敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "loss_aversion",
+            "name_cn": "损失厌恶程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "decision_speed",
+            "name_cn": "决策速度倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "intuitive_vs_logical",
+            "name_cn": "直觉型/逻辑型决策倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "spending_impulsiveness",
+            "name_cn": "消费冲动性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "investment_risk",
+            "name_cn": "投资风险偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "greed_tendency",
+            "name_cn": "贪婪倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "temporal_discounting",
+            "name_cn": "跨期选择倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "novelty_seeking",
+            "name_cn": "寻求新颖性倾向 (Novelty Seeking)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "harm_avoidance",
+            "name_cn": "伤害回避倾向 (Harm Avoidance)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "persistence",
+            "name_cn": "毅力坚持倾向 (Persistence)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "adaptability",
+            "name_cn": "适应能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "goal_oriented",
+            "name_cn": "目标导向性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cognitive_shifting",
+            "name_cn": "灵活切换能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "rule_following",
+            "name_cn": "规则遵循度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "self_control",
+            "name_cn": "自我控制力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "认知功能",
+        "name_en": "Cognitive Functions",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "executive_function",
+            "name_cn": "执行能力 (Executive Function)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "general_intelligence",
+            "name_cn": "综合认知能力 (General Intelligence)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "digit_span",
+            "name_cn": "数字记忆能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "spatial_memory",
+            "name_cn": "空间记忆能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "episodic_memory",
+            "name_cn": "情景记忆能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "verbal_memory",
+            "name_cn": "言语记忆能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "logical_reasoning_potential",
+            "name_cn": "逻辑推理潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "attention_span",
+            "name_cn": "专注力时长",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "processing_speed",
+            "name_cn": "信息处理速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "attention_allocation",
+            "name_cn": "注意力分配能力 (多任务处理)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "visuospatial_construction",
+            "name_cn": "视觉空间构思",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "verbal_comprehension",
+            "name_cn": "词汇理解潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "procedural_memory",
+            "name_cn": "动作记忆能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "learning_agility",
+            "name_cn": "学习敏锐度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "working_memory",
+            "name_cn": "工作记忆广度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "reading_comprehension",
+            "name_cn": "阅读理解潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "abstract_thinking",
+            "name_cn": "抽象思维能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "creative_potential",
+            "name_cn": "创造性思维潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cognitive_flexibility",
+            "name_cn": "认知灵活性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pattern_recognition",
+            "name_cn": "模式识别能力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "积极情感与抗压",
+        "name_en": "Positive Emotion & Stress",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "subjective_wellbeing",
+            "name_cn": "主观幸福感 (Subjective Well-being)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "burnout_resistance",
+            "name_cn": "抗职业倦怠能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "anxiety_resistance",
+            "name_cn": "抗焦虑能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "positive_affect",
+            "name_cn": "积极情感程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "stress_resilience",
+            "name_cn": "抗压能力 (Resilience)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "emotion_regulation",
+            "name_cn": "情绪调节能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "depression_resilience",
+            "name_cn": "抗抑郁心理韧性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "anger_control",
+            "name_cn": "愤怒控制能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "frustration_tolerance",
+            "name_cn": "挫折耐受度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mental_recovery",
+            "name_cn": "心理复原力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "life_satisfaction",
+            "name_cn": "生活满意度感受力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "emotional_stability",
+            "name_cn": "情感稳定性波动",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "positive_feedback_sensitivity",
+            "name_cn": "对积极反馈的敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "negative_feedback_filter",
+            "name_cn": "对消极反馈的屏蔽力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "psychological_safety",
+            "name_cn": "心理安全感倾向",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "人际心理与社会行为",
+        "name_en": "Social & Interpersonal",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "empathy",
+            "name_cn": "共情能力 (Empathy)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "aggression_control",
+            "name_cn": "抗暴力行为能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "emotional_expression",
+            "name_cn": "情感表达能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "non_conformity",
+            "name_cn": "特立独行性 (Non-conformity)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "loneliness_resistance",
+            "name_cn": "抗孤独能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "social_anxiety",
+            "name_cn": "社交恐惧感倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "conformity",
+            "name_cn": "从众性倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "altruism",
+            "name_cn": "利他行为倾向 (Altruism)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "leadership_potential",
+            "name_cn": "领导力潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "aggression_tendency",
+            "name_cn": "攻击性倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "competitiveness",
+            "name_cn": "竞争意识",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cooperation",
+            "name_cn": "合作倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "trust_others",
+            "name_cn": "信任他人倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "social_activity",
+            "name_cn": "社交活跃度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "attachment_style",
+            "name_cn": "依恋类型倾向 (安全/不安全)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sense_of_humor",
+            "name_cn": "幽默感倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "persuasion_potential",
+            "name_cn": "说服能力潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "team_collaboration",
+            "name_cn": "团队协作适应度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "rejection_sensitivity",
+            "name_cn": "对社会拒绝的敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "honesty_humility",
+            "name_cn": "诚实-谦逊性 (HEXACO模型补充)",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

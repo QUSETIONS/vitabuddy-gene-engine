@@ -1,0 +1,289 @@
+{
+  "schema_version": "non-pgs-item-rules-v1",
+  "scope": "non_disease_marker_component_and_exact_CPiC_research",
+  "allow_user_delivery": false,
+  "rules": [
+    {
+      "rule_id": "ABCC11:rs17822931:earwax:trait:v1",
+      "kind": "genotype_table",
+      "semantic": "trait",
+      "coordinate_verified": true,
+      "genome_build": "GRCh38",
+      "variant_id": "16:48224287:C:T",
+      "alleles": [
+        "C",
+        "T"
+      ],
+      "genotype_labels": {
+        "C/C": "该位点相关湿型耳垢倾向",
+        "C/T": "该位点相关湿型耳垢倾向",
+        "T/T": "该位点相关干型耳垢倾向"
+      },
+      "canonical_marker": "rs17822931",
+      "canonical_concept": "earwax",
+      "source": {
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
+        "sequence": "NC_000016.10",
+        "position_1based": 48224287,
+        "reference": "C",
+        "database_alleles": [
+          "A",
+          "C",
+          "G",
+          "T"
+        ],
+        "genome_build": "GRCh38",
+        "source_sha256": "71684b3e2c3efe867023fc1c0e7cb924e0f754d0908a9483f3365ffd4bb5f344",
+        "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/17822931"
+      },
+      "limitations": "只解释rs17822931的C/T；未评估其他等位基因和罕见变异，不输出疾病风险。",
+      "commercial_license_cleared": false
+    },
+    {
+      "rule_id": "ABCC11:rs17822931:earwax:tendency:v1",
+      "kind": "genotype_table",
+      "semantic": "tendency",
+      "coordinate_verified": true,
+      "genome_build": "GRCh38",
+      "variant_id": "16:48224287:C:T",
+      "alleles": [
+        "C",
+        "T"
+      ],
+      "genotype_labels": {
+        "C/C": "该位点相关湿型耳垢倾向",
+        "C/T": "该位点相关湿型耳垢倾向",
+        "T/T": "该位点相关干型耳垢倾向"
+      },
+      "canonical_marker": "rs17822931",
+      "canonical_concept": "earwax",
+      "source": {
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/16444273/",
+        "sequence": "NC_000016.10",
+        "position_1based": 48224287,
+        "reference": "C",
+        "database_alleles": [
+          "A",
+          "C",
+          "G",
+          "T"
+        ],
+        "genome_build": "GRCh38",
+        "source_sha256": "71684b3e2c3efe867023fc1c0e7cb924e0f754d0908a9483f3365ffd4bb5f344",
+        "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/17822931"
+      },
+      "limitations": "只解释rs17822931的C/T；未评估其他等位基因和罕见变异，不输出疾病风险。",
+      "commercial_license_cleared": false
+    },
+    {
+      "rule_id": "ALDH2:rs671:aldh2_clearance:metabolism:v1",
+      "kind": "genotype_table",
+      "semantic": "metabolism",
+      "coordinate_verified": true,
+      "genome_build": "GRCh38",
+      "variant_id": "12:111803962:G:A",
+      "alleles": [
+        "G",
+        "A"
+      ],
+      "genotype_labels": {
+        "G/G": "未检出rs671相关低活性等位基因",
+        "A/G": "rs671相关乙醛清除能力降低",
+        "A/A": "rs671相关乙醛清除能力明显降低"
+      },
+      "canonical_marker": "rs671",
+      "canonical_concept": "aldh2_clearance",
+      "source": {
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/2024727/",
+        "sequence": "NC_000012.12",
+        "position_1based": 111803962,
+        "reference": "G",
+        "database_alleles": [
+          "A",
+          "G"
+        ],
+        "genome_build": "GRCh38",
+        "source_sha256": "a9732a144f124f52610f8f195caff31769b58da397ac157ce4980358a487df22",
+        "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/671"
+      },
+      "limitations": "只解释该位点的酶功能信号；不推断安全饮酒量、酒精依赖、肝损伤或癌症风险。",
+      "commercial_license_cleared": false
+    },
+    {
+      "rule_id": "ALDH2:rs671:aldh2_flushing:metabolism:v1",
+      "kind": "genotype_table",
+      "semantic": "metabolism",
+      "coordinate_verified": true,
+      "genome_build": "GRCh38",
+      "variant_id": "12:111803962:G:A",
+      "alleles": [
+        "G",
+        "A"
+      ],
+      "genotype_labels": {
+        "G/G": "未检出rs671相关脸红易感等位基因",
+        "A/G": "该位点相关饮酒脸红倾向较明显",
+        "A/A": "该位点相关饮酒脸红倾向较明显"
+      },
+      "canonical_marker": "rs671",
+      "canonical_concept": "aldh2_flushing",
+      "source": {
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/39075523/",
+        "sequence": "NC_000012.12",
+        "position_1based": 111803962,
+        "reference": "G",
+        "database_alleles": [
+          "A",
+          "G"
+        ],
+        "genome_build": "GRCh38",
+        "source_sha256": "a9732a144f124f52610f8f195caff31769b58da397ac157ce4980358a487df22",
+        "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/671"
+      },
+      "limitations": "脸红还有其他影响因素；不等于本人实际饮酒反应，不作为饮酒量建议。",
+      "commercial_license_cleared": false
+    },
+    {
+      "rule_id": "ALDH2:rs671:aldh2_flushing:trait:v1",
+      "kind": "genotype_table",
+      "semantic": "trait",
+      "coordinate_verified": true,
+      "genome_build": "GRCh38",
+      "variant_id": "12:111803962:G:A",
+      "alleles": [
+        "G",
+        "A"
+      ],
+      "genotype_labels": {
+        "G/G": "未检出rs671相关脸红易感等位基因",
+        "A/G": "该位点相关饮酒脸红倾向较明显",
+        "A/A": "该位点相关饮酒脸红倾向较明显"
+      },
+      "canonical_marker": "rs671",
+      "canonical_concept": "aldh2_flushing",
+      "source": {
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/39075523/",
+        "sequence": "NC_000012.12",
+        "position_1based": 111803962,
+        "reference": "G",
+        "database_alleles": [
+          "A",
+          "G"
+        ],
+        "genome_build": "GRCh38",
+        "source_sha256": "a9732a144f124f52610f8f195caff31769b58da397ac157ce4980358a487df22",
+        "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/671"
+      },
+      "limitations": "脸红还有其他影响因素；不等于本人实际饮酒反应，不作为饮酒量建议。",
+      "commercial_license_cleared": false
+    },
+    {
+      "rule_id": "ACTN3:rs1815739:actn3_component:tendency:v1",
+      "kind": "genotype_table",
+      "semantic": "tendency",
+      "coordinate_verified": true,
+      "genome_build": "GRCh38",
+      "variant_id": "11:66560624:C:T",
+      "alleles": [
+        "C",
+        "T"
+      ],
+      "genotype_labels": {
+        "C/C": "ACTN3 R/R型：该位点未形成蛋白缺失型",
+        "C/T": "ACTN3 R/X型：该位点不是双份缺失型",
+        "T/T": "ACTN3 X/X型：α-actinin-3缺失型"
+      },
+      "canonical_marker": "rs1815739",
+      "canonical_concept": "actn3_component",
+      "source": {
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/12879365/",
+        "sequence": "NC_000011.10",
+        "position_1based": 66560624,
+        "reference": "C",
+        "database_alleles": [
+          "A",
+          "C",
+          "T"
+        ],
+        "genome_build": "GRCh38",
+        "source_sha256": "c24159685e9b4aa8ad29602996a0e7116d9404af7acd5e51088bf2c5c8f15723",
+        "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1815739"
+      },
+      "limitations": "蛋白功能型不是整体运动能力、肌纤维比例或训练成绩；不据单个位点给爆发力高中低分。",
+      "commercial_license_cleared": false
+    },
+    {
+      "rule_id": "ACTN3:rs1815739:actn3_component:trait:v1",
+      "kind": "genotype_table",
+      "semantic": "trait",
+      "coordinate_verified": true,
+      "genome_build": "GRCh38",
+      "variant_id": "11:66560624:C:T",
+      "alleles": [
+        "C",
+        "T"
+      ],
+      "genotype_labels": {
+        "C/C": "ACTN3 R/R型：该位点未形成蛋白缺失型",
+        "C/T": "ACTN3 R/X型：该位点不是双份缺失型",
+        "T/T": "ACTN3 X/X型：α-actinin-3缺失型"
+      },
+      "canonical_marker": "rs1815739",
+      "canonical_concept": "actn3_component",
+      "source": {
+        "publication_url": "https://pubmed.ncbi.nlm.nih.gov/12879365/",
+        "sequence": "NC_000011.10",
+        "position_1based": 66560624,
+        "reference": "C",
+        "database_alleles": [
+          "A",
+          "C",
+          "T"
+        ],
+        "genome_build": "GRCh38",
+        "source_sha256": "c24159685e9b4aa8ad29602996a0e7116d9404af7acd5e51088bf2c5c8f15723",
+        "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1815739"
+      },
+      "limitations": "蛋白功能型不是整体运动能力、肌纤维比例或训练成绩；不据单个位点给爆发力高中低分。",
+      "commercial_license_cleared": false
+    }
+  ],
+  "item_bindings": {
+    "遗传特征#/genetic_profile/categories/0/traits/0": {
+      "rule_ids": [
+        "ABCC11:rs17822931:earwax:trait:v1"
+      ]
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/24": {
+      "rule_ids": [
+        "ABCC11:rs17822931:earwax:tendency:v1"
+      ]
+    },
+    "营养代谢#/nutritional_metabolism/categories/0/traits/0/items/1": {
+      "rule_ids": [
+        "ALDH2:rs671:aldh2_clearance:metabolism:v1"
+      ]
+    },
+    "营养代谢#/nutritional_metabolism/categories/0/traits/0/items/2": {
+      "rule_ids": [
+        "ALDH2:rs671:aldh2_flushing:metabolism:v1"
+      ]
+    },
+    "遗传特征#/genetic_profile/categories/0/traits/1": {
+      "rule_ids": [
+        "ALDH2:rs671:aldh2_flushing:trait:v1"
+      ]
+    },
+    "运动基因#/sports_nutrition_profile/categories/1/traits/0": {
+      "rule_ids": [
+        "ACTN3:rs1815739:actn3_component:tendency:v1"
+      ]
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/4": {
+      "rule_ids": [
+        "ACTN3:rs1815739:actn3_component:trait:v1"
+      ]
+    }
+  },
+  "recommendations": []
+}

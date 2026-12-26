@@ -1,0 +1,535 @@
+{
+  "skin_health_profile": {
+    "name_cn": "皮肤特性",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "光防护与色素代谢",
+        "name_en": "Photoprotection & Pigmentation",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "tanning_reaction_resistance",
+            "name_cn": "抗晒黑反应能力 (UV敏感度)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "freckle_resistance",
+            "name_cn": "抗雀斑能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "solar_lentigo_resistance",
+            "name_cn": "抵御日晒斑能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "age_spot_resistance",
+            "name_cn": "抵御老年斑能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "photoaging_resistance",
+            "name_cn": "皮肤抗光老化能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "melanin_synthesis_rate",
+            "name_cn": "黑色素合成速率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "post_sun_recovery",
+            "name_cn": "晒后修复速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skin_tone_genetic",
+            "name_cn": "肤色深浅遗传基础",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "melasma_resistance",
+            "name_cn": "抵御黄褐斑能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "erythema_reaction",
+            "name_cn": "皮肤对紫外线的红斑反应",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pigmentation_fade_rate",
+            "name_cn": "晒后色素沉着消失速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vitiligo_predisposition",
+            "name_cn": "白癜风易感倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "nevus_formation",
+            "name_cn": "痣的形成倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "blue_light_defense",
+            "name_cn": "皮肤对蓝光损害的抵御力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "melanoma_risk",
+            "name_cn": "黑色素瘤遗传风险基础",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "紧致度与抗衰老能力",
+        "name_en": "Firmness & Anti-Aging",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "anti_glycation",
+            "name_cn": "抗糖化能力 (AGEs代谢)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "wrinkle_resistance",
+            "name_cn": "皮肤抗皱能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "eyelid_sagging_resistance",
+            "name_cn": "抗眼睑松弛能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "collagen_degradation",
+            "name_cn": "胶原蛋白降解速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "elastin_maintenance",
+            "name_cn": "弹性蛋白维持能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "nasolabial_fold_resistance",
+            "name_cn": "抵御法令纹倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "crow_foot_resistance",
+            "name_cn": "抵御鱼尾纹倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skin_thickness",
+            "name_cn": "皮肤厚度遗传倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "forehead_wrinkle_tendency",
+            "name_cn": "额头纹形成倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "neck_wrinkle_susceptibility",
+            "name_cn": "颈纹易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skin_regeneration",
+            "name_cn": "皮肤自我再生潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mouth_corner_sagging_resistance",
+            "name_cn": "抵御嘴角下垂能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "free_radical_clearance",
+            "name_cn": "皮肤对自由基的清除效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mitochondrial_function",
+            "name_cn": "线粒体功能与皮肤活力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "stress_skin_aging",
+            "name_cn": "长期压力对皮肤老化的影响",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "水油平衡与屏障功能",
+        "name_en": "Hydro-Lipid & Barrier",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "moisturizing_ability",
+            "name_cn": "皮肤保湿能力 (丝聚蛋白水平)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "oil_control",
+            "name_cn": "皮肤控油能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "endogenous_antioxidant",
+            "name_cn": "抗氧化能力 (内源性酶活性)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "tewl_tendency",
+            "name_cn": "经皮失水率 (TEWL) 倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pore_enlargement_resistance",
+            "name_cn": "抵御毛孔粗大能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "acid_env_tolerance",
+            "name_cn": "皮肤对酸性环境的耐受",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "chemical_irritant_resistance",
+            "name_cn": "抵御化学刺激物能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "natural_barrier_strength",
+            "name_cn": "皮肤天然屏障强度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hard_water_damage_resistance",
+            "name_cn": "抵御硬水损伤能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pollutant_defense",
+            "name_cn": "皮肤对污染物（PM2.5）的防御",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ceramide_synthesis",
+            "name_cn": "神经酰胺合成效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sweat_gland_regulation",
+            "name_cn": "汗腺分泌调节能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skin_ph_stability",
+            "name_cn": "皮肤pH值稳定性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hyaluronic_acid_production",
+            "name_cn": "透明质酸（玻尿酸）生成能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "climate_adaptability",
+            "name_cn": "皮肤对气候变化的适应力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "皮肤炎症与疾病抵御",
+        "name_en": "Inflammation & Disease",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "acne_resistance",
+            "name_cn": "抵御粉刺（痤疮）能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "rosacea_resistance",
+            "name_cn": "抵御酒糟鼻（玫瑰痤疮）能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "atopic_dermatitis",
+            "name_cn": "特应性皮炎（湿疹）倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "psoriasis_risk",
+            "name_cn": "银屑病遗传风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "urticaria_predisposition",
+            "name_cn": "自发性荨麻疹倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "contact_dermatitis",
+            "name_cn": "接触性皮炎敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "seborrheic_dermatitis",
+            "name_cn": "抵御脂溢性皮炎能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "metal_allergy",
+            "name_cn": "皮肤对金属（如镍）过敏倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "folliculitis_resistance",
+            "name_cn": "抵御毛囊炎能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dust_mite_reaction",
+            "name_cn": "皮肤对尘螨的反应性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "herpes_resistance",
+            "name_cn": "抵御单纯疱疹倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "inflammatory_cytokine",
+            "name_cn": "皮肤炎症因子调控水平",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "closed_comedone_resistance",
+            "name_cn": "抵御闭口粉刺倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hormonal_dermatitis",
+            "name_cn": "抵御激素性皮炎风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "preservative_tolerance",
+            "name_cn": "皮肤对防腐剂的耐受度",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "血管、循环与结构",
+        "name_en": "Vascular & Structure",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "varicose_vein_resistance",
+            "name_cn": "抵御静脉曲张能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cellulite_resistance",
+            "name_cn": "抵御脂肪团（橘皮组织）能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dark_circle_resistance",
+            "name_cn": "抵御黑眼圈能力 (血管型)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "telangiectasia_tendency",
+            "name_cn": "面部红血丝（毛细血管扩张）倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "microcirculation_efficiency",
+            "name_cn": "皮肤微循环效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bruising_resistance",
+            "name_cn": "抵御皮下出血（淤青）能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lymphatic_drainage",
+            "name_cn": "淋巴引流效率倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cold_stimulus_reaction",
+            "name_cn": "皮肤冷刺激反应 (如冻疮倾向)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vascular_repair_speed",
+            "name_cn": "皮肤受损后的血管修复速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vegf_level",
+            "name_cn": "血管内皮生长因子 (VEGF) 水平",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name_cn": "特殊组织与修复",
+        "name_en": "Special Tissue & Repair",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "stretch_mark_susceptibility",
+            "name_cn": "妊娠纹易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "keloid_risk",
+            "name_cn": "瘢痕瘤（增生性瘢痕）风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "wound_healing_speed",
+            "name_cn": "伤口愈合速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "androgenetic_alopecia",
+            "name_cn": "雄性激素脱发敏感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "alopecia_areata_risk",
+            "name_cn": "斑秃风险倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hair_texture",
+            "name_cn": "头发粗细与质地遗传",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "premature_grey_risk",
+            "name_cn": "早期白发遗传风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "body_odor_predisposition",
+            "name_cn": "腋臭（狐臭）倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "nail_strength",
+            "name_cn": "指甲强度与厚度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dandruff_tendency",
+            "name_cn": "头皮屑产生倾向",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "genetic_disorder": {
+    "name_cn": "遗传性疾病",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "神经与神经肌肉系统",
+        "count": "5",
+        "traits": [
+          {
+            "trait_id": "dmd",
+            "name_cn": "杜氏肌营养不良",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sma",
+            "name_cn": "脊髓性肌萎缩症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "autosomal_dominant_spastic_ataxia",
+            "name_cn": "常染色体显性痉挛性共济失调",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "emery_dreifuss_muscular_dystrophy",
+            "name_cn": "Emery-Dreifuss 肌营养不良",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "huntingtons_disease",
+            "name_cn": "亨廷顿舞蹈症",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "先天性代谢障碍",
+        "count": "5",
+        "traits": [
+          {
+            "trait_id": "mcc2d",
+            "name_cn": "3-甲基巴豆酰基辅酶A羧化酶缺乏症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cpt_deficiency",
+            "name_cn": "肉碱棕榈酰转移酶缺乏症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pku",
+            "name_cn": "苯丙酮尿症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "maple_syrup_urine_disease",
+            "name_cn": "枫糖尿病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "glycogen_storage_disease",
+            "name_cn": "糖原累积病",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "血液与免疫系统",
+        "count": "4",
+        "traits": [
+          {
+            "trait_id": "thalassemia",
+            "name_cn": "地中海贫血",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hemophilia",
+            "name_cn": "血友病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sickle_cell_anemia",
+            "name_cn": "镰状细胞贫血",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "scid",
+            "name_cn": "严重联合免疫缺陷病",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "皮肤与结缔组织",
+        "count": "5",
+        "traits": [
+          {
+            "trait_id": "albinism",
+            "name_cn": "白化病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "epidermolysis_bullosa",
+            "name_cn": "大疱性表皮松解症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ectodermal_dysplasia",
+            "name_cn": "少汗型外胚层异常",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "marfan_syndrome",
+            "name_cn": "马凡综合征",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "osteogenesis_imperfecta",
+            "name_cn": "成骨不全症",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "视觉、听觉与感官",
+        "count": "4",
+        "traits": [
+          {
+            "trait_id": "congenital_deafness",
+            "name_cn": "先天性耳聋",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "retinitis_pigmentosa",
+            "name_cn": "视网膜色素变性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "usher_syndrome",
+            "name_cn": "Usher 综合征",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "leber_congenital_amaurosis",
+            "name_cn": "Leber 先天性黑蒙",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name_cn": "内分泌与生殖系统",
+        "count": "4",
+        "traits": [
+          {
+            "trait_id": "21_hydroxylase_deficiency",
+            "name_cn": "21-羟化酶缺乏症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "17_alpha_hydroxylase_deficiency",
+            "name_cn": "17-α-羟化酶缺乏症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "congenital_hypothyroidism",
+            "name_cn": "先天性甲状腺功能减退",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pkd",
+            "name_cn": "多囊肾",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name_cn": "消化与排泄系统",
+        "count": "4",
+        "traits": [
+          {
+            "trait_id": "congenital_diarrhea",
+            "name_cn": "先天性腹泻",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cystic_fibrosis",
+            "name_cn": "囊性纤维化",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "tufting_enteropathy",
+            "name_cn": "簇绒肠病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "wilson_disease",
+            "name_cn": "Wilson 病",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

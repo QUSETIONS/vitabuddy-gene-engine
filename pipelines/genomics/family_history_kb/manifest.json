@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.2",
+  "release": "FHKB-2026-10-14.5",
+  "reviewed_on": "2026-10-14",
+  "description": "遗传性疾病和可遗传特质的可查询证据索引；家族史来自亲属资料，基因线索来自逐位点核实；非诊断或个人风险评分。",
+  "condition_file": "conditions.jsonl",
+  "gene_link_file": "gene_links.jsonl",
+  "variant_assertion_file": "variant_assertions.jsonl",
+  "genotype_rule_file": "genotype_rules.jsonl",
+  "pending_evidence_file": "pending_evidence.jsonl"
+}

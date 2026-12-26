@@ -1,0 +1,806 @@
+project_id,project_name,template,rule_kind,score_kind,source_clinical_validation,item_band_policy_present,source_semantics,source_reference_count
+遗传性疾病#/genetic_disorder/categories/0/traits/0,杜氏肌营养不良,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/0/traits/2,常染色体显性痉挛性共济失调,遗传性疾病,clinical_count,candidate_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,5
+遗传性疾病#/genetic_disorder/categories/0/traits/3,Emery-Dreifuss 肌营养不良,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,5
+遗传性疾病#/genetic_disorder/categories/0/traits/4,亨廷顿舞蹈症,遗传性疾病,repeat,HTT_repeat_count,False,False,presentation_index_not_clinical_risk_grade,3
+遗传性疾病#/genetic_disorder/categories/1/traits/0,3-甲基巴豆酰基辅酶A羧化酶缺乏症,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/1/traits/1,肉碱棕榈酰转移酶缺乏症,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/1/traits/2,苯丙酮尿症,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/1/traits/3,枫糖尿病,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/1/traits/4,糖原累积病,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/2/traits/0,地中海贫血,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,6
+遗传性疾病#/genetic_disorder/categories/2/traits/1,血友病,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/2/traits/2,镰状细胞贫血,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,4
+遗传性疾病#/genetic_disorder/categories/2/traits/3,严重联合免疫缺陷病,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/3/traits/0,白化病,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/3/traits/1,大疱性表皮松解症,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,4
+遗传性疾病#/genetic_disorder/categories/3/traits/2,少汗型外胚层异常,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,10
+遗传性疾病#/genetic_disorder/categories/3/traits/3,马凡综合征,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,9
+遗传性疾病#/genetic_disorder/categories/3/traits/4,成骨不全症,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,10
+遗传性疾病#/genetic_disorder/categories/4/traits/0,先天性耳聋,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/4/traits/1,视网膜色素变性,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/4/traits/2,Usher 综合征,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,7
+遗传性疾病#/genetic_disorder/categories/4/traits/3,Leber 先天性黑蒙,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,8
+遗传性疾病#/genetic_disorder/categories/5/traits/1,17-α-羟化酶缺乏症,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,7
+遗传性疾病#/genetic_disorder/categories/5/traits/2,先天性甲状腺功能减退,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,10
+遗传性疾病#/genetic_disorder/categories/5/traits/3,多囊肾,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/6/traits/0,先天性腹泻,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,4
+遗传性疾病#/genetic_disorder/categories/6/traits/1,囊性纤维化,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+遗传性疾病#/genetic_disorder/categories/6/traits/2,簇绒肠病,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,4
+遗传性疾病#/genetic_disorder/categories/6/traits/3,Wilson 病,遗传性疾病,clinical_count,pathogenic_allele_dosage,False,False,presentation_index_not_clinical_risk_grade,11
+健康风险#/health_risk/categories/0/traits/0,肺癌,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/1,胃癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/2,肝癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/3,结直肠癌,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/4,食管癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/5,胰腺癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/6,甲状腺癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/7,乳腺癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/8,前列腺癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/9,鼻咽癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/10,喉癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/11,口腔癌,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/12,肾癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/13,膀胱癌,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/14,黑色素瘤,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/15,神经母细胞瘤,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/16,淋巴瘤,健康风险,weighted,subtype_score_count,False,False,presentation_index_not_clinical_risk_grade,4
+健康风险#/health_risk/categories/0/traits/17,白血病,健康风险,weighted,subtype_score_count,False,False,presentation_index_not_clinical_risk_grade,4
+健康风险#/health_risk/categories/0/traits/18,多发性骨髓瘤,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/0/traits/19,胆囊癌,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/0,阿尔茨海默病,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/1,帕金森病,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/2,精神分裂症,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/3,双相情感障碍,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/4,重度抑郁症,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/5,焦虑症,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/6,强迫症,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/7,自闭症,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/8,多动症,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/9,癫痫,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/10,偏头痛,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/11,阅读障碍,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/12,发作性睡病,健康风险,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/13,不宁腿综合征,健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+健康风险#/health_risk/categories/1/traits/14,ALS(渐冻症),健康风险,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/0/traits/0,连眉倾向性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/1,卷发倾向性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/2,双眼皮倾向性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/4,浓密头发倾向性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/5,浓眉倾向性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/6,游离耳垂倾向性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/7,美人尖倾向性,遗传倾向,weighted,two_locus_source_OR_index,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/0/traits/8,腰臀比倾向,遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/0/traits/9,食指无名指长度比,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/10,肤色深浅,遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/0/traits/11,雀斑倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/12,晒伤敏感度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传倾向#/genetic_profile/categories/0/traits/13,眼睛颜色,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/15,脸型圆润度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/16,鼻梁高度倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/17,唇部厚度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/18,早期白发风险,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/19,皮肤抗皱能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/20,皮肤弹性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/22,瘢痕愈合倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/23,腋臭（狐臭）倾向,遗传倾向,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/0/traits/24,耳垢干湿类型,遗传倾向,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/25,身体质量指数 (BMI) 基准,遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/0/traits/26,成年身高潜力,遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/0/traits/27,骨架大小,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/28,下颌突出度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/30,眉毛粗细,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/32,皮肤锁水能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/33,雄性激素脱发敏感性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/0/traits/34,额头宽度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/35,颧骨高度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/36,腿长比例,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/37,肌肉线条清晰度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/0/traits/39,脂肪储存部位偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/0,久坐偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/1,久睡偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传倾向#/genetic_profile/categories/1/traits/2,午睡偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/1/traits/3,屏幕娱乐时长,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/4,排便频率,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/5,早起偏好 (晨型人),遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/1/traits/7,玩电脑偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/8,看电视偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/9,咖啡因摄入倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/1/traits/10,尼古丁上瘾风险,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/1/traits/11,酒精依赖倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/1/traits/12,甜食渴求度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/13,咸食偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传倾向#/genetic_profile/categories/1/traits/15,暴饮暴食风险,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/16,运动积极性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传倾向#/genetic_profile/categories/1/traits/17,冒险/求新倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传倾向#/genetic_profile/categories/1/traits/18,风险规避倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传倾向#/genetic_profile/categories/1/traits/19,睡眠剥夺耐受力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/20,深度睡眠倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/22,磨牙倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/24,规律锻炼持久力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/25,电视成瘾倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/27,晚睡倾向 (夜型人),遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/1/traits/29,碳酸饮料偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/1/traits/31,蔬菜摄入意愿,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/32,饮用水偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/33,对辛辣食物的耐受,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/34,社交活跃度偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/1/traits/38,交通工具晕动症风险,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/1/traits/42,维生素补充剂偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/1/traits/43,工作压力应对模式,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/0,教育成就,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/2/traits/1,科学创造力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/2,管理创造力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/3,职业成就,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/5,非认知教育成就,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/7,逻辑推理能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传倾向#/genetic_profile/categories/2/traits/8,语言表达潜力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/9,空间想象力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/10,数学计算潜能,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/12,专注力时长,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/13,多任务处理能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/14,记忆力广度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/15,动作技能学习速度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/16,情绪调节能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/17,共情能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/18,风险评估准确度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/19,解决复杂问题潜力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/25,学习敏锐度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/26,批判性思维潜力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/28,任务计划性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/30,决策速度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/31,抽象思考能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/32,视觉记忆力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/2/traits/33,听觉学习偏好,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/0,端粒长度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/3/traits/1,衰弱倾向性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传倾向#/genetic_profile/categories/3/traits/2,长寿倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/3/traits/3,基础心率,遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/3/traits/4,肺活量潜力,遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/3/traits/5,骨密度基础,遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/3/traits/6,肌肉流失速度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/8,听力损耗倾向,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/3/traits/9,痛感敏感度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/10,炎症反应敏感度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/11,自由基清除效率,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/12,细胞凋亡效率,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/13,DNA 修复能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/14,绝经年龄预测,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/3/traits/15,男性性激素下降速度,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/16,关节灵活性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/17,免疫细胞活性基准,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/18,肾小球滤过率基准,遗传倾向,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传倾向#/genetic_profile/categories/3/traits/19,肝脏解毒能力基准,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/20,血糖调节稳定性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/21,血管弹性基准,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/22,抗压韧性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/25,动作协调性,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/3/traits/26,握力强度潜力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传倾向#/genetic_profile/categories/3/traits/27,软组织修复能力,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/28,基础代谢率 (BMR) 波动,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传倾向#/genetic_profile/categories/3/traits/29,全身系统生物学年龄偏差,遗传倾向,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/0,抗晒黑反应能力 (UV敏感度),皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+皮肤特性#/skin_health_profile/categories/0/traits/1,抗雀斑能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/2,抵御日晒斑能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/3,抵御老年斑能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/4,皮肤抗光老化能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/5,黑色素合成速率,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/7,肤色深浅遗传基础,皮肤特性,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+皮肤特性#/skin_health_profile/categories/0/traits/9,皮肤对紫外线的红斑反应,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/11,白癜风易感倾向,皮肤特性,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+皮肤特性#/skin_health_profile/categories/0/traits/12,痣的形成倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/14,黑色素瘤遗传风险基础,皮肤特性,weighted,observed_full_model_index,False,False,presentation_index_not_clinical_risk_grade,3
+皮肤特性#/skin_health_profile/categories/1/traits/1,皮肤抗皱能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/1/traits/2,抗眼睑松弛能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/1/traits/3,胶原蛋白降解速度,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/1/traits/4,弹性蛋白维持能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/1/traits/6,抵御鱼尾纹倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/1/traits/8,额头纹形成倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/1/traits/10,皮肤自我再生潜力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/1/traits/12,皮肤对自由基的清除效率,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/1/traits/13,线粒体功能与皮肤活力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/2/traits/0,皮肤保湿能力 (丝聚蛋白水平),皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/2/traits/1,皮肤控油能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/2/traits/2,抗氧化能力 (内源性酶活性),皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/2/traits/3,经皮失水率 (TEWL) 倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+皮肤特性#/skin_health_profile/categories/2/traits/4,抵御毛孔粗大能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/2/traits/7,皮肤天然屏障强度,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/2/traits/10,神经酰胺合成效率,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/2/traits/11,汗腺分泌调节能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/2/traits/13,透明质酸（玻尿酸）生成能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/3/traits/0,抵御粉刺（痤疮）能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/3/traits/1,抵御酒糟鼻（玫瑰痤疮）能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/3/traits/2,特应性皮炎（湿疹）倾向,皮肤特性,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+皮肤特性#/skin_health_profile/categories/3/traits/3,银屑病遗传风险,皮肤特性,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+皮肤特性#/skin_health_profile/categories/3/traits/4,自发性荨麻疹倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/3/traits/5,接触性皮炎敏感度,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+皮肤特性#/skin_health_profile/categories/3/traits/6,抵御脂溢性皮炎能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/3/traits/7,皮肤对金属（如镍）过敏倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/3/traits/10,抵御单纯疱疹倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/3/traits/11,皮肤炎症因子调控水平,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/3/traits/12,抵御闭口粉刺倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/4/traits/0,抵御静脉曲张能力,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/4/traits/2,抵御黑眼圈能力 (血管型),皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/4/traits/3,面部红血丝（毛细血管扩张）倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/4/traits/4,皮肤微循环效率,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/4/traits/6,淋巴引流效率倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/4/traits/7,皮肤冷刺激反应 (如冻疮倾向),皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/4/traits/8,皮肤受损后的血管修复速度,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/4/traits/9,血管内皮生长因子 (VEGF) 水平,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/5/traits/1,瘢痕瘤（增生性瘢痕）风险,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/5/traits/2,伤口愈合速度,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/5/traits/3,雄性激素脱发敏感性,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+皮肤特性#/skin_health_profile/categories/5/traits/4,斑秃风险倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/5/traits/5,头发粗细与质地遗传,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/5/traits/6,早期白发遗传风险,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/5/traits/7,腋臭（狐臭）倾向,皮肤特性,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+皮肤特性#/skin_health_profile/categories/5/traits/8,指甲强度与厚度,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/5/traits/9,头皮屑产生倾向,皮肤特性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/0/items/0,一级降解,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/0/items/1,乙醛清除,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/0/items/2,脸红反应,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/1/items/0,代谢速度,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+营养代谢#/nutritional_metabolism/categories/0/traits/1/items/1,焦虑感应,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/1/items/2,睡眠干扰度,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/2/items/0,乳糖不耐受,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/2/items/1,淀粉消化,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/2/items/2,果糖耐受,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+营养代谢#/nutritional_metabolism/categories/0/traits/3/items/0,尼古丁代谢,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,6
+营养代谢#/nutritional_metabolism/categories/0/traits/3/items/1,盐敏感性,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/3/items/2,甜味剂敏感,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/0/traits/3/items/3,反式脂肪代谢,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/0/items/0,叶酸活性转化,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,5
+营养代谢#/nutritional_metabolism/categories/1/traits/0/items/1,B12 吸收,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,9
+营养代谢#/nutritional_metabolism/categories/1/traits/0/items/2,B6 需求,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/0/items/3,维C维持,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,7
+营养代谢#/nutritional_metabolism/categories/1/traits/1/items/0,维D结合,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/1/items/1,维A转化,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/1/items/2,维E抗氧化,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/1/items/3,维K凝血,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/2/items/1,B2,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+营养代谢#/nutritional_metabolism/categories/1/traits/2/items/2,B3,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/2/items/3,B5,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/2/items/4,B7,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/1/traits/2/items/5,B9,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,5
+营养代谢#/nutritional_metabolism/categories/2/traits/0/items/0,铁代谢,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/2/traits/0/items/1,钙吸收,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/2/traits/0/items/2,镁需求,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/2/traits/0/items/3,锌转运,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/2/traits/0/items/4,铜稳态,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,6
+营养代谢#/nutritional_metabolism/categories/2/traits/0/items/5,硒蛋白,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/2/traits/1/items/0,砷代谢,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/2/traits/1/items/1,镉积累,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/2/traits/1/items/2,铅排出,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/2/traits/1/items/3,汞毒性,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/3/traits/0/items/0,自由基清除,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/3/traits/0/items/1,谷胱甘肽合成,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+营养代谢#/nutritional_metabolism/categories/3/traits/1/items/0,Omega-3 利用,营养代谢,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+营养代谢#/nutritional_metabolism/categories/3/traits/1/items/1,Omega-6 炎症,营养代谢,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/0/traits/0/items/0,血清甘油三酯,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/0/traits/0/items/1,血清总胆固醇,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/0/traits/0/items/2,高密度脂蛋白胆固醇,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/0/traits/0/items/3,低密度脂蛋白胆固醇,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/0/traits/0/items/4,载脂蛋白 A1,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/0/traits/0/items/5,载脂蛋白 B,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/0/traits/0/items/6,脂蛋白(a),体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/0/traits/0/items/7,极低密度脂蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/0/traits/0/items/9,磷脂水平,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/0/traits/0/items/10,胆固醇酯,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/0/traits/0/items/11,非高密度脂蛋白胆固醇,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/0/traits/0/items/12,ApoB/ApoA1 比值,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/0/traits/0/items/14,同型半胱氨酸,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/1/traits/0/items/0,红细胞计数,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/0/items/1,血红蛋白浓度,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/0/items/2,红细胞压积,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/0/items/3,平均红细胞体积,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/0/items/4,平均红细胞血红蛋白量,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/0/items/5,平均红细胞血红蛋白浓度,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/0/items/6,红细胞体积分布宽度,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/0,白细胞计数,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/1,中性粒细胞百分比,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/2,淋巴细胞百分比,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/3,单核细胞百分比,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/4,嗜酸性粒细胞百分比,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/5,嗜碱性粒细胞百分比,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/6,中性粒细胞绝对值,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/7,淋巴细胞绝对值,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/8,单核细胞绝对值,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/9,嗜酸性粒细胞绝对值,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/10,嗜碱性粒细胞绝对值,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/1/items/11,未成熟粒细胞,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/1/traits/2/items/0,血小板计数,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/2/items/1,平均血小板体积,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/1/traits/2/items/2,血小板压积,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/1/traits/2/items/3,血小板分布宽度,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/2/traits/0/items/0,空腹血糖,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/2/traits/0/items/1,糖化血红蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/2/traits/0/items/2,胰岛素,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/2/traits/0/items/3,C-反应蛋白,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/2/traits/0/items/4,尿酸,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/3/traits/0/items/0,谷丙转氨酶,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/3/traits/0/items/1,谷草转氨酶,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/3/traits/0/items/2,碱性磷酸酶,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/3/traits/0/items/3,γ-谷氨酰转移酶,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/3/traits/0/items/4,总胆红素,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/3/traits/0/items/5,直接胆红素,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/3/traits/0/items/7,总蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/3/traits/0/items/8,白蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/3/traits/0/items/9,球蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/3/traits/0/items/10,白球比,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/3/traits/1/items/0,肌酐,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/3/traits/1/items/1,尿素氮,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/3/traits/1/items/2,估算肾小球滤过率,体检分析助手,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+体检分析助手#/lab_categories/categories/4/traits/0/items/0,肌酸激酶,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/4/traits/0/items/1,肌酸激酶同工酶,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/4/traits/0/items/2,肌红蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/4/traits/0/items/3,心肌肌钙蛋白 I,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/4/traits/1/items/0,乳酸脱氢酶,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/4/traits/1/items/1,淀粉酶,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/4/traits/1/items/2,脂肪酶,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/4/traits/1/items/3,胆碱酯酶,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/5/traits/0/items/0,超敏C反应蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/5/traits/0/items/1,血沉,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/5/traits/0/items/3,类风湿因子,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/5/traits/0/items/4,免疫球蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+体检分析助手#/lab_categories/categories/5/traits/1/items/0,补体 C3,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/5/traits/1/items/1,补体 C4,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/5/traits/1/items/2,铁蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+体检分析助手#/lab_categories/categories/5/traits/1/items/3,转铁蛋白,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+体检分析助手#/lab_categories/categories/5/traits/1/items/4,总铁结合力,体检分析助手,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/0,肝炎病毒 (乙肝/丙肝) 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+感染抗性#/infection_immunity_profile/categories/0/traits/1,诺如病毒 感染风险 (FUT2基因相关),感染抗性,genotype_rule,single_variant_relative_odds_index,False,False,presentation_index_not_clinical_risk_grade,3
+感染抗性#/infection_immunity_profile/categories/0/traits/3,人类乳头瘤病毒 (HPV) 持续感染风险 (男/女),感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/4,流感病毒 易感性及严重程度倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/5,新型冠状病毒 重症风险倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+感染抗性#/infection_immunity_profile/categories/0/traits/6,单纯疱疹病毒 (HSV) 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/7,带状疱疹病毒 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+感染抗性#/infection_immunity_profile/categories/0/traits/9,登革热病毒 重症倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/12,呼吸道合胞病毒 (RSV) 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/14,脊髓灰质炎病毒抗性基础,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/17,慢性病毒携带倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/18,干扰素合成能力 (对病毒的通用防御),感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/0/traits/19,疫苗诱导的抗体产生水平 (如乙肝疫苗接种效果预测),感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/0,结核分枝杆菌 (结核病) 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/1,麻风分枝杆菌 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/2,幽门螺杆菌 感染及胃炎风险,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/3,肺炎链球菌 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/4,脑膜炎奈瑟菌 (流脑) 风险,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/5,金黄色葡萄球菌定植倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/6,伤寒沙门氏菌易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/9,牙周致病菌敏感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/10,尿路感染 (大肠杆菌) 重复发生风险,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/11,细菌性痢疾易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/12,莱姆病 (伯氏疏螺旋体) 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/13,炭疽杆菌毒素敏感度,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/14,细菌性败血症演变倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/2/traits/0,念珠菌 (鹅口疮/阴道炎) 易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/2/traits/1,隐球菌 感染风险,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/2/traits/3,足癣（脚气）重复感染倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/2/traits/4,甲真菌病（灰指甲）遗传风险,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/3/traits/1,疟原虫 (疟疾) 感染风险 (与达菲抗原相关),感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/3/traits/2,弓形虫感染及慢性化倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/3/traits/6,利什曼原虫易感性,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/3/traits/7,锥虫病风险,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/4/traits/0,败血症相关的器官衰竭风险,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/4/traits/1,细胞因子风暴 (Cytokine Storm) 遗传风险,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/4/traits/3,粘膜免疫球蛋白 (IgA) 基础水平,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/4/traits/4,巨噬细胞杀菌效率倾向,感染抗性,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/0,总热量摄入倾向,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/0/traits/1,碳水化合物摄入倾向,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,9
+运动基因#/sports_nutrition_profile/categories/0/traits/2,饱和脂肪敏感性,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/4,咖啡因敏感性,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/5,蛋白质摄入倾向,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/7,零食/间食渴求度,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/8,糖分代谢速率,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/10,饥饿感产生速度,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/11,进食饱腹感灵敏度,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/12,基础代谢率 (BMR) 高低,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/0/traits/13,静息能量消耗,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/14,欧米伽脂肪酸转化效率,运动基因,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/0/traits/16,铁储备消耗速度,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/17,水分流失速率,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/0/traits/18,电解质平衡调节,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/1/traits/0,"爆发力潜力 (ACTN3 ""速度基因"")",运动基因,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/1/traits/2,肌肉力量基准,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+运动基因#/sports_nutrition_profile/categories/1/traits/3,最大摄氧量 (VO2max) 遗传基础,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/1/traits/4,肌肉增长潜力 (肌肥大倾向),运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/1/traits/6,快肌纤维比例,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/1/traits/7,核心稳定性潜力,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/1/traits/8,关节灵活性/柔韧性,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/1/traits/9,握力强度潜力,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/1/traits/10,垂直纵跳能力倾向,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/1/traits/11,动作协调性,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/1/traits/12,反应速度 (神经传导速率),运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/1/traits/13,肺活量潜力,运动基因,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+运动基因#/sports_nutrition_profile/categories/1/traits/14,骨密度遗传强度,运动基因,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+运动基因#/sports_nutrition_profile/categories/2/traits/0,运动对体重的影响 (减脂效率),运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/2/traits/1,饮食对体重的影响,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/2/traits/3,内脏脂肪蓄积风险,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/2/traits/7,瘦素受体敏感度,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/2/traits/8,能量存储倾向 (易胖/易瘦体质),运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/3/traits/0,运动后心率改善效率,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/3/traits/1,最大摄氧量提升空间,运动基因,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/3/traits/2,运动积极性 (多巴胺驱动),运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+运动基因#/sports_nutrition_profile/categories/3/traits/3,肌肉耐劳度提升潜力,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/3/traits/4,运动时体温升高速度,运动基因,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/3/traits/5,乳酸清除速率,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/3/traits/6,运动后炎症反应程度,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/3/traits/7,运动诱发性氧化应激,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/3/traits/9,训练后皮质醇恢复速度,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/3/traits/10,运动后血糖平稳能力,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/3/traits/14,汗腺分泌调节,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/3/traits/17,胰岛素敏感性对运动的响应,运动基因,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/4/traits/0,膝盖前交叉韧带 (ACL) 受伤风险,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/4/traits/1,跟腱受伤风险,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/4/traits/2,骨折易感性,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+运动基因#/sports_nutrition_profile/categories/4/traits/3,椎间盘退变风险,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/4/traits/4,肩袖损伤倾向,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/4/traits/5,软骨磨损速度,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/4/traits/7,踝关节扭伤风险,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/4/traits/9,"炎症因子 (IL-6, TNF) 调节水平",运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+运动基因#/sports_nutrition_profile/categories/4/traits/11,胶原蛋白合成速率,运动基因,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/0/items/0,氯吡格雷,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/0/items/1,华法林,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/0/items/2,替格瑞洛,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/0/items/3,普拉格雷,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,8
+药物指南#/medication_categories/categories/0/traits/1/items/0,阿托伐他汀,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/1/items/1,瑞舒伐他汀,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,10
+药物指南#/medication_categories/categories/0/traits/1/items/2,辛伐他汀,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+药物指南#/medication_categories/categories/0/traits/1/items/3,普伐他汀,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+药物指南#/medication_categories/categories/0/traits/1/items/4,非诺贝特,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/2/items/2,地高辛,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,6
+药物指南#/medication_categories/categories/0/traits/3/items/1,多巴酚丁胺,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/4/items/0,呋塞米,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/4/items/1,氢氯噻嗪,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/4/items/2,螺内酯,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/5/items/0,美托洛尔,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/5/items/1,氨氯地平,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/5/items/2,氯沙坦,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/5/items/3,厄贝沙坦,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/5/items/4,卡托普利,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/5/items/5,依那普利,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/0/traits/5/items/6,缬沙坦,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/1/traits/1/items/2,红霉素,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/1/traits/3/items/0,环丙沙星,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/1/traits/3/items/1,左氧氟沙星,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/1/traits/3/items/2,莫西沙星,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/1/traits/5/items/2,达托霉素,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/1/traits/6/items/1,伏立康唑,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,10
+药物指南#/medication_categories/categories/1/traits/7/items/1,奥司他韦,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/1/traits/7/items/2,利巴韦林,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,5
+药物指南#/medication_categories/categories/2/traits/0/items/0,氟替卡松,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/2/traits/0/items/1,布地奈德,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/2/traits/0/items/2,倍氯米松,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/2/traits/1/items/0,沙丁胺醇,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/2/traits/1/items/1,沙美特罗,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/2/traits/2/items/1,噻托溴铵,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/2/traits/3/items/0,孟鲁司特,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/2/traits/5/items/1,可待因,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,5
+药物指南#/medication_categories/categories/3/traits/0/items/0,奥美拉唑,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,10
+药物指南#/medication_categories/categories/3/traits/0/items/1,艾司奥美拉唑,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,10
+药物指南#/medication_categories/categories/3/traits/0/items/2,泮托拉唑,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,10
+药物指南#/medication_categories/categories/4/traits/1/items/0,二甲双胍,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/4/traits/1/items/1,西格列汀,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/4/traits/1/items/3,格列齐特,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,5
+药物指南#/medication_categories/categories/4/traits/3/items/0,甲巯咪唑,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/4/traits/3/items/1,丙硫氧嘧啶,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/4/traits/4/items/0,泼尼松,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/4/traits/4/items/1,地塞米松,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/0/items/0,地西泮,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,10
+药物指南#/medication_categories/categories/5/traits/1/items/0,卡马西平,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/1/items/1,丙戊酸钠,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,8
+药物指南#/medication_categories/categories/5/traits/1/items/2,拉莫三嗪,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/2/items/0,左旋多巴,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/3/items/0,奥氮平,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/3/items/1,利培酮,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/4/items/0,氟西汀,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,10
+药物指南#/medication_categories/categories/5/traits/4/items/1,舍曲林,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+药物指南#/medication_categories/categories/5/traits/4/items/2,文拉法辛,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/5/items/0,吗啡,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/5/items/1,芬太尼,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+药物指南#/medication_categories/categories/5/traits/5/items/2,曲马多,药物指南,weighted,,False,False,presentation_index_not_clinical_risk_grade,7
+暴露风险#/exposure_risk_assessment/categories/0/traits/2,噪音 (听力损耗敏感),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/0/traits/8,矿物粉尘 (硅尘/石棉),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/0/traits/12,铅及其化合物,暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/0/traits/13,汞暴露 (神经毒性敏感),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/0/traits/14,镉暴露 (肾毒性敏感),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/0/traits/15,砷 (饮用水/工业源),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/0/traits/23,高温环境工作,暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/1/traits/4,花粉 (季节性过敏),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/1/traits/9,气候寒冷 (冻疮/雷诺氏现象),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/1/traits/10,空气污染 (PM2.5/臭氧),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/1/traits/11,二手烟暴露,暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/2/traits/0,紫外线 (UVA/UVB 损伤风险),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/2/traits/3,非甾体抗炎药 (胃黏膜损伤敏感),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/2/traits/4,皮质激素 (皮肤变薄/骨质疏松风险),暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+暴露风险#/exposure_risk_assessment/categories/2/traits/8,镍/铬等金属首饰,暴露风险,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+饮食偏好#/food_preferences/categories/0/traits/0,可颂偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/1,披萨偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/2,薯条偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/3,薯片偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/4,燕麦粥偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/5,玉米片偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/6,白面包偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/7,咸味饼干偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/8,全谷物麦片偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+饮食偏好#/food_preferences/categories/0/traits/9,咸碱水结面包偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/0/traits/11,意面偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/0,培根偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/1,火腿偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/2,炸鸡偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/3,烤鸡偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/4,牛肉偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/5,猪肉偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/6,羊肉偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/7,香肠偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/8,鸡蛋偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/9,烧烤肉类偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/10,萨拉米香肠偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/1/traits/12,鹅肝/动物内脏偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/0,明虾偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/1,炸鱼偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/2,熏鱼偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/3,鲭鱼偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/4,鲱鱼偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/5,三文鱼偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/6,明太鱼偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/7,沙丁鱼偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/8,黑线鳕偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/9,罐装金枪鱼偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/2/traits/11,扇贝/生蚝偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/0,大蒜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/1,洋葱偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/2,洋蓟偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/4,番茄偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/5,芜菁偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/6,芦笋偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/7,茄子偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/8,菜花偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/9,菠菜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/10,蘑菇偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/11,蚕豆偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/12,香菜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/13,黄瓜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/14,卷心菜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/15,西兰花偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/16,青橄榄偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/17,黑橄榄偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/18,奶油南瓜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/19,生胡萝卜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/20,甜菜根偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/3/traits/26,扁豆/豌豆偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/0,干果偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/1,李子偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/2,柠檬偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,5
+饮食偏好#/food_preferences/categories/4/traits/3,梨子偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/4,樱桃偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/5,橙子偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/6,苹果偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+饮食偏好#/food_preferences/categories/4/traits/7,西柚偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/8,香蕉偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,5
+饮食偏好#/food_preferences/categories/4/traits/9,牛油果偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/11,草莓偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/4/traits/17,猕猴桃偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+饮食偏好#/food_preferences/categories/5/traits/0,蛋糕偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/1,蜂蜜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/2,冰淇淋偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/3,杏仁膏偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/4,山羊奶酪偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/5,芝士蛋糕偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/6,蓝纹奶酪偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/7,蛋糕糖霜偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/8,黑巧克力偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/5/traits/9,牛奶巧克力偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/0,橙汁/苹果汁偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+饮食偏好#/food_preferences/categories/6/traits/1,加糖/无糖茶偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/2,加糖/无糖咖啡偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/3,威士忌/红白葡萄酒偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/4,拉格/艾尔啤酒偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/5,碳酸饮料偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/6,咖喱偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/7,辣椒/芥末偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/8,醋/盐偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+饮食偏好#/food_preferences/categories/6/traits/9,沙拉酱/番茄酱偏好,饮食偏好,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+研究项目#/genetic_traits_categories/categories/0/traits/0/items/2,足弓高度,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/0/traits/1/items/0,包皮过长,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/0/traits/2/items/0,双眼皮显隐性,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/0/traits/3/items/2,脊柱侧弯遗传倾向,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/1/traits/0/items/0,见光喷嚏,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/1/traits/1/items/1,恐音症,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+研究项目#/genetic_traits_categories/categories/1/traits/1/items/2,晕动症严重程度,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/1/traits/2/items/1,痛感缺失/极度敏感,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/1/traits/2/items/3,冷敏感性,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+研究项目#/genetic_traits_categories/categories/2/traits/0/items/0,左撇子,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/2/traits/0/items/6,手速/点击反应频率,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/2/traits/1/items/1,阅读障碍遗传风险,研究项目,weighted,observed_subset_index,False,False,presentation_index_not_clinical_risk_grade,3
+研究项目#/genetic_traits_categories/categories/3/traits/0/items/1,香菜厌恶,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/3/traits/0/items/3,味觉地图差异,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/3/traits/1/items/0,吃完芦笋后的尿液气味感知,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/3/traits/1/items/1,酒精代谢后的“宿醉”严重度,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+研究项目#/genetic_traits_categories/categories/3/traits/1/items/2,嗜甜症/嗜盐症,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,9
+研究项目#/genetic_traits_categories/categories/3/traits/1/items/4,对特定香水成分的嗅盲,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/4/traits/0/items/1,长寿老人的共性基因图谱,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+研究项目#/genetic_traits_categories/categories/4/traits/1/items/1,低氧耐受,研究项目,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/0/traits/0,情绪稳定性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/0/traits/1,外向性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/0/traits/2,宜人性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/0/traits/3,尽责性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/0/traits/4,经验开放性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/0/traits/5,乐观主义倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/6,悲观主义倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/8,冒险精神,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/0/traits/9,谨慎度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/10,自尊感水平倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/12,冲动性倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/0/traits/13,刚毅/坚韧度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/14,依赖性倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/16,情感敏感度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/17,好奇心程度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/18,组织条理性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/22,焦虑特质基准,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/0/traits/23,抑郁特质倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/0,风险承担意愿,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/1/traits/1,延迟享受能力 (棉花糖测试遗传基础),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/2,抗情绪化暴食能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/1/traits/3,抗过度囤积能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/4,奖赏敏感度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/5,损失厌恶程度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/6,决策速度倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/7,直觉型/逻辑型决策倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/8,消费冲动性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/9,投资风险偏好,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/11,跨期选择倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/12,寻求新颖性倾向 (Novelty Seeking),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/1/traits/13,伤害回避倾向 (Harm Avoidance),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/15,适应能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/17,灵活切换能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/1/traits/19,自我控制力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/0,执行能力 (Executive Function),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/2/traits/1,综合认知能力 (General Intelligence),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/2/traits/2,数字记忆能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/3,空间记忆能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/2/traits/4,情景记忆能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/2/traits/5,言语记忆能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/2/traits/6,逻辑推理潜力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+心理特质#/psychological_profile/categories/2/traits/7,专注力时长,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/8,信息处理速度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/9,注意力分配能力 (多任务处理),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/10,视觉空间构思,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/11,词汇理解潜力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/12,动作记忆能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/13,学习敏锐度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/14,工作记忆广度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/15,阅读理解潜力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/16,抽象思维能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/17,创造性思维潜力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/18,认知灵活性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/2/traits/19,模式识别能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/0,主观幸福感 (Subjective Well-being),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/3/traits/2,抗焦虑能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/3,积极情感程度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/3/traits/4,抗压能力 (Resilience),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/5,情绪调节能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/6,抗抑郁心理韧性,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/7,愤怒控制能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/8,挫折耐受度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/9,心理复原力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/10,生活满意度感受力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/3/traits/11,情感稳定性波动,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/12,对积极反馈的敏感度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/3/traits/14,心理安全感倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/0,共情能力 (Empathy),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/1,抗暴力行为能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/3,特立独行性 (Non-conformity),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/4,抗孤独能力,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+心理特质#/psychological_profile/categories/4/traits/5,社交恐惧感倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/7,利他行为倾向 (Altruism),心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/9,攻击性倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/12,信任他人倾向,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/13,社交活跃度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+心理特质#/psychological_profile/categories/4/traits/18,对社会拒绝的敏感度,心理特质,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/0/traits/0,耳垢类型,遗传特征,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/1,酒精性脸红,遗传特征,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/2,腋臭（狐臭）倾向,遗传特征,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/0/traits/3,雀斑倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/4,肤色深浅,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/0/traits/5,晒伤敏感度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传特征#/genetic_profile/categories/0/traits/6,男性型脱发风险,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/0/traits/7,头发卷曲度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/8,头发粗细,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/9,发色深浅,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/0/traits/10,早期白发倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/11,眼睛颜色,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/12,虹膜纹路,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/0/traits/13,皮肤抗皱能力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/15,皮肤弹性,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/17,瘢痕修复能力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/18,指纹模式,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/19,指长比,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/20,成年身高潜力,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/0/traits/21,腰臀比倾向,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/0/traits/22,腿长比例倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/23,牙齿发育排列,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/0/traits/24,骨架大小倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/0,苦味敏感度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/1,香菜味觉,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/2,甜味偏好,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/3,咸味觉阈值,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/4,鲜味敏感度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/5,脂肪味觉敏感,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/1/traits/6,酒精耐受度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/1/traits/7,咖啡因敏感度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/8,见光喷嚏,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/9,嗅觉灵敏度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/11,节奏感,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,10
+遗传特征#/genetic_profile/categories/1/traits/12,近视遗传倾向,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/1/traits/13,散光倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/15,晕车/晕船倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/1/traits/17,痛感敏感度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/1/traits/18,蚊子叮咬偏好,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/0,吸烟成瘾风险,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/2/traits/1,避错倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/2/traits/2,风险追求/冒险精神,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传特征#/genetic_profile/categories/2/traits/3,压力应对能力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/4,社交能力/共情力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/5,记忆力潜能,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/6,数学逻辑潜力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/7,语言表达能力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/8,创造性思维,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/10,乐观/悲观倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/12,物质依赖倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/2/traits/13,专注力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/14,晨型人倾向,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/2/traits/15,夜型人倾向,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/2/traits/17,愤怒控制能力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/18,抗挫折能力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/20,空间想象力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/21,阅读理解潜力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/22,动作学习速度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/2/traits/23,孤独感倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/2/traits/24,多任务处理能力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/3/traits/0,深度睡眠时长,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/3/traits/1,磨牙倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/3/traits/3,睡眠需求量,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传特征#/genetic_profile/categories/3/traits/4,爆发力潜能,遗传特征,marker_count,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/3/traits/5,耐力表现,遗传特征,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/6,肌肉力量潜力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传特征#/genetic_profile/categories/3/traits/7,软组织损伤风险,遗传特征,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/8,运动积极性,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,11
+遗传特征#/genetic_profile/categories/3/traits/9,运动后恢复速度,遗传特征,marker_count,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/10,骨密度基础,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/3/traits/11,核心稳定性,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/3/traits/12,最大摄氧量潜力,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/3/traits/13,基础代谢率,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/14,空腹血糖水平,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/3/traits/17,APOE 分型,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/18,血红蛋白水平倾向,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/3/traits/19,胆固醇基础水平,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/3/traits/20,甘油三酯基础水平,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/3/traits/21,尿酸水平倾向,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/3/traits/22,血压基础水平,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/23,肺活量潜力,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/3/traits/24,基础心率,遗传特征,weighted,weighted_genetic_component_index,False,False,presentation_index_not_clinical_risk_grade,5
+遗传特征#/genetic_profile/categories/3/traits/25,握力强度,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/26,寿命倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/27,绝经年龄倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+遗传特征#/genetic_profile/categories/3/traits/28,睾酮水平倾向,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+遗传特征#/genetic_profile/categories/3/traits/29,甲状腺激素基础,遗传特征,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+生活指导#/lifestyle_gene_interaction/categories/0/traits/2,吸烟对食管癌,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/0/traits/6,吸烟对高血压,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/0/traits/7,吸烟对肺癌,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/0/traits/10,吸烟对克罗恩病（炎症性肠病）,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/0/traits/13,二手烟暴露对呼吸道损伤的敏感度,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/1/traits/2,饮酒对结直肠癌,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/1/traits/4,饮酒对高血压,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/2/traits/0,运动对 2 型糖尿病的保护作用,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+生活指导#/lifestyle_gene_interaction/categories/2/traits/8,运动对提高胰岛素敏感性的实际获益,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,3
+生活指导#/lifestyle_gene_interaction/categories/3/traits/0,高盐饮食对高血压风险的提升权重,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/3/traits/3,红肉摄入对结直肠癌风险的修正,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/3/traits/7,深海鱼油 (Omega-3) 对血脂调节的遗传反应,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/4/traits/4,空气污染 (PM2.5) 对肺功能的遗传敏感性,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+生活指导#/lifestyle_gene_interaction/categories/4/traits/7,噪声暴露对听力损耗的敏感度,生活指导,weighted,,False,False,presentation_index_not_clinical_risk_grade,4
+皮肤特性#/skin_health_profile/categories/0/traits/8,抵御黄褐斑能力,皮肤特性,source_association_group,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/1/traits/8,布鲁氏菌病倾向,感染抗性,source_association_group,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/2/traits/6,卡氏肺孢子虫肺炎风险,感染抗性,source_association_group,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/2/traits/9,真菌性角膜炎风险,感染抗性,source_association_group,,False,False,presentation_index_not_clinical_risk_grade,4
+感染抗性#/infection_immunity_profile/categories/3/traits/0,痢疾阿米巴虫 感染风险,感染抗性,source_association_group,,False,False,presentation_index_not_clinical_risk_grade,4

@@ -1,0 +1,1329 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "leukemia",
+ "name_cn": "白血病",
+ "group": "oncology",
+ "outcome_candidate": "首次发生白血病（ICD-10 C91–C95）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "TP53",
+   "RUNX1",
+   "CEBPA",
+   "GATA2",
+   "ETV6",
+   "PAX5",
+   "IKZF1"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": true,
+  "has_age_specific_incidence": true,
+  "measure_type": "incidence",
+  "china_2022_estimate": {
+   "new_cases": 81946,
+   "cumulative_risk_0_74_percent": 0.41,
+   "deaths": 50074,
+   "five_year_prevalence_cases": 244630,
+   "national_rank_by_cases": 13,
+   "globocan_label": "Leukaemia",
+   "note": null
+  },
+  "source": {
+   "source_name": "GLOBOCAN 2022 中国情况表（IARC Global Cancer Observatory）",
+   "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/160-china-fact-sheet.pdf",
+   "version": "Globocan 2022 (version 1.1) - 08.02.2024",
+   "incidence_source": "919 个次国家级登记处的最近期率加权/简单平均后应用于 2022 年人口",
+   "mortality_source": "无中国登记死亡数据，由发病估计经生存模型推导的死亡/发病比建模得到",
+   "population": "中国，2022，全年龄"
+  },
+  "ncc_source": {
+   "source_name": "国家癌症中心《2022 年中国恶性肿瘤流行情况分析》(Zheng RS, et al. 中华肿瘤杂志 2024; JNCC 2024)",
+   "url": "https://doi.org/10.1016/j.jncc.2024.01.006",
+   "pmid": "38468501",
+   "method": "700 个肿瘤登记处 2018 年数据 + 106 个连续监测登记处 2010–2018 年数据，按性别、城乡分层建立年龄-时期-队列模型外推 2022 年率，再乘以 2022 年人口",
+   "nature": "全国模型估计值，非逐个体观测值；国家癌症中心与 IARC GLOBOCAN 2022 中国数据同步发布且口径一致",
+   "population": "中国大陆全人群，2022 年",
+   "limitation": "年龄标准化率不能当作某个人的年龄别率；23 类癌种以外未单独估计"
+  },
+  "age_specific": {
+   "status": "complete",
+   "has_5year_age_band_rates": true,
+   "age_groups": [
+    "0-4",
+    "5-9",
+    "10-14",
+    "15-19",
+    "20-24",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64",
+    "65-69",
+    "70-74",
+    "75+"
+   ],
+   "source": {
+    "source_name": "IARC Global Cancer Observatory（GLOBOCAN 2022 v1.1）官方 API",
+    "endpoint": "/data/rate/{types}/{sexes}/{populations}/{cancers}/?ages_group={start}_{end}",
+    "retrieved_at_utc": "2026-09-27T16:49:43Z",
+    "unit": "每 10 万人年（crude rate）",
+    "note": "GLOBOCAN 2022 中国数据为基于登记处数据的模型估计值，非直接观测；全国口径，不分城乡、不分省份。"
+   },
+   "incidence_rate_per_100k": {
+    "0|0": {
+     "0-4": {
+      "cases": 3117,
+      "population": 61357618,
+      "rate_per_100k": 5.08
+     },
+     "5-9": {
+      "cases": 2995,
+      "population": 89439256,
+      "rate_per_100k": 3.35
+     },
+     "10-14": {
+      "cases": 2433,
+      "population": 89656877,
+      "rate_per_100k": 2.71
+     },
+     "15-19": {
+      "cases": 1747,
+      "population": 77217723,
+      "rate_per_100k": 2.26
+     },
+     "20-24": {
+      "cases": 1333,
+      "population": 72226979,
+      "rate_per_100k": 1.85
+     },
+     "25-29": {
+      "cases": 2051,
+      "population": 83526353,
+      "rate_per_100k": 2.46
+     },
+     "30-34": {
+      "cases": 3008,
+      "population": 115097913,
+      "rate_per_100k": 2.61
+     },
+     "35-39": {
+      "cases": 2673,
+      "population": 106845689,
+      "rate_per_100k": 2.5
+     },
+     "40-44": {
+      "cases": 2932,
+      "population": 96240220,
+      "rate_per_100k": 3.05
+     },
+     "45-49": {
+      "cases": 4286,
+      "population": 102989746,
+      "rate_per_100k": 4.16
+     },
+     "50-54": {
+      "cases": 7593,
+      "population": 124558145,
+      "rate_per_100k": 6.1
+     },
+     "55-59": {
+      "cases": 7404,
+      "population": 115239326,
+      "rate_per_100k": 6.42
+     },
+     "60-64": {
+      "cases": 7017,
+      "population": 69109028,
+      "rate_per_100k": 10.15
+     },
+     "65-69": {
+      "cases": 10307,
+      "population": 77900608,
+      "rate_per_100k": 13.23
+     },
+     "70-74": {
+      "cases": 9179,
+      "population": 56593463,
+      "rate_per_100k": 16.22
+     },
+     "75+": {
+      "cases": 13871,
+      "population": 73751062,
+      "rate_per_100k": 18.81
+     }
+    },
+    "0|1": {
+     "0-4": {
+      "cases": 1766,
+      "population": 32119805,
+      "rate_per_100k": 5.5
+     },
+     "5-9": {
+      "cases": 1676,
+      "population": 47320238,
+      "rate_per_100k": 3.54
+     },
+     "10-14": {
+      "cases": 1364,
+      "population": 47906771,
+      "rate_per_100k": 2.85
+     },
+     "15-19": {
+      "cases": 1131,
+      "population": 41446383,
+      "rate_per_100k": 2.73
+     },
+     "20-24": {
+      "cases": 793,
+      "population": 38468244,
+      "rate_per_100k": 2.06
+     },
+     "25-29": {
+      "cases": 1161,
+      "population": 43963680,
+      "rate_per_100k": 2.64
+     },
+     "30-34": {
+      "cases": 1760,
+      "population": 59597721,
+      "rate_per_100k": 2.95
+     },
+     "35-39": {
+      "cases": 1513,
+      "population": 54894672,
+      "rate_per_100k": 2.76
+     },
+     "40-44": {
+      "cases": 1597,
+      "population": 49368805,
+      "rate_per_100k": 3.23
+     },
+     "45-49": {
+      "cases": 2406,
+      "population": 52527554,
+      "rate_per_100k": 4.58
+     },
+     "50-54": {
+      "cases": 4384,
+      "population": 62939059,
+      "rate_per_100k": 6.97
+     },
+     "55-59": {
+      "cases": 4145,
+      "population": 57826022,
+      "rate_per_100k": 7.17
+     },
+     "60-64": {
+      "cases": 3910,
+      "population": 34403876,
+      "rate_per_100k": 11.36
+     },
+     "65-69": {
+      "cases": 5876,
+      "population": 38269903,
+      "rate_per_100k": 15.35
+     },
+     "70-74": {
+      "cases": 5510,
+      "population": 27257737,
+      "rate_per_100k": 20.21
+     },
+     "75+": {
+      "cases": 7984,
+      "population": 32696542,
+      "rate_per_100k": 24.42
+     }
+    },
+    "0|2": {
+     "0-4": {
+      "cases": 1351,
+      "population": 29237813,
+      "rate_per_100k": 4.62
+     },
+     "5-9": {
+      "cases": 1319,
+      "population": 42119018,
+      "rate_per_100k": 3.13
+     },
+     "10-14": {
+      "cases": 1069,
+      "population": 41750106,
+      "rate_per_100k": 2.56
+     },
+     "15-19": {
+      "cases": 616,
+      "population": 35771340,
+      "rate_per_100k": 1.72
+     },
+     "20-24": {
+      "cases": 540,
+      "population": 33758735,
+      "rate_per_100k": 1.6
+     },
+     "25-29": {
+      "cases": 890,
+      "population": 39562673,
+      "rate_per_100k": 2.25
+     },
+     "30-34": {
+      "cases": 1248,
+      "population": 55500192,
+      "rate_per_100k": 2.25
+     },
+     "35-39": {
+      "cases": 1160,
+      "population": 51951017,
+      "rate_per_100k": 2.23
+     },
+     "40-44": {
+      "cases": 1335,
+      "population": 46871415,
+      "rate_per_100k": 2.85
+     },
+     "45-49": {
+      "cases": 1880,
+      "population": 50462192,
+      "rate_per_100k": 3.73
+     },
+     "50-54": {
+      "cases": 3209,
+      "population": 61619086,
+      "rate_per_100k": 5.21
+     },
+     "55-59": {
+      "cases": 3259,
+      "population": 57413304,
+      "rate_per_100k": 5.68
+     },
+     "60-64": {
+      "cases": 3107,
+      "population": 34705152,
+      "rate_per_100k": 8.95
+     },
+     "65-69": {
+      "cases": 4431,
+      "population": 39630705,
+      "rate_per_100k": 11.18
+     },
+     "70-74": {
+      "cases": 3669,
+      "population": 29335726,
+      "rate_per_100k": 12.51
+     },
+     "75+": {
+      "cases": 5887,
+      "population": 41054520,
+      "rate_per_100k": 14.34
+     }
+    }
+   },
+   "mortality_rate_per_100k": {
+    "1|0": {
+     "0-4": {
+      "cases": 749,
+      "population": 61357618,
+      "rate_per_100k": 1.22
+     },
+     "5-9": {
+      "cases": 926,
+      "population": 89439256,
+      "rate_per_100k": 1.04
+     },
+     "10-14": {
+      "cases": 972,
+      "population": 89656877,
+      "rate_per_100k": 1.08
+     },
+     "15-19": {
+      "cases": 877,
+      "population": 77217723,
+      "rate_per_100k": 1.14
+     },
+     "20-24": {
+      "cases": 654,
+      "population": 72226979,
+      "rate_per_100k": 0.91
+     },
+     "25-29": {
+      "cases": 948,
+      "population": 83526353,
+      "rate_per_100k": 1.13
+     },
+     "30-34": {
+      "cases": 1274,
+      "population": 115097913,
+      "rate_per_100k": 1.11
+     },
+     "35-39": {
+      "cases": 1201,
+      "population": 106845689,
+      "rate_per_100k": 1.12
+     },
+     "40-44": {
+      "cases": 1340,
+      "population": 96240220,
+      "rate_per_100k": 1.39
+     },
+     "45-49": {
+      "cases": 2120,
+      "population": 102989746,
+      "rate_per_100k": 2.06
+     },
+     "50-54": {
+      "cases": 3890,
+      "population": 124558145,
+      "rate_per_100k": 3.12
+     },
+     "55-59": {
+      "cases": 4179,
+      "population": 115239326,
+      "rate_per_100k": 3.63
+     },
+     "60-64": {
+      "cases": 4409,
+      "population": 69109028,
+      "rate_per_100k": 6.38
+     },
+     "65-69": {
+      "cases": 7193,
+      "population": 77900608,
+      "rate_per_100k": 9.23
+     },
+     "70-74": {
+      "cases": 7073,
+      "population": 56593463,
+      "rate_per_100k": 12.5
+     },
+     "75+": {
+      "cases": 12269,
+      "population": 73751062,
+      "rate_per_100k": 16.64
+     }
+    },
+    "1|1": {
+     "0-4": {
+      "cases": 419,
+      "population": 32119805,
+      "rate_per_100k": 1.3
+     },
+     "5-9": {
+      "cases": 540,
+      "population": 47320238,
+      "rate_per_100k": 1.14
+     },
+     "10-14": {
+      "cases": 574,
+      "population": 47906771,
+      "rate_per_100k": 1.2
+     },
+     "15-19": {
+      "cases": 523,
+      "population": 41446383,
+      "rate_per_100k": 1.26
+     },
+     "20-24": {
+      "cases": 428,
+      "population": 38468244,
+      "rate_per_100k": 1.11
+     },
+     "25-29": {
+      "cases": 579,
+      "population": 43963680,
+      "rate_per_100k": 1.32
+     },
+     "30-34": {
+      "cases": 782,
+      "population": 59597721,
+      "rate_per_100k": 1.31
+     },
+     "35-39": {
+      "cases": 718,
+      "population": 54894672,
+      "rate_per_100k": 1.31
+     },
+     "40-44": {
+      "cases": 761,
+      "population": 49368805,
+      "rate_per_100k": 1.54
+     },
+     "45-49": {
+      "cases": 1249,
+      "population": 52527554,
+      "rate_per_100k": 2.38
+     },
+     "50-54": {
+      "cases": 2276,
+      "population": 62939059,
+      "rate_per_100k": 3.62
+     },
+     "55-59": {
+      "cases": 2440,
+      "population": 57826022,
+      "rate_per_100k": 4.22
+     },
+     "60-64": {
+      "cases": 2523,
+      "population": 34403876,
+      "rate_per_100k": 7.33
+     },
+     "65-69": {
+      "cases": 4083,
+      "population": 38269903,
+      "rate_per_100k": 10.67
+     },
+     "70-74": {
+      "cases": 4167,
+      "population": 27257737,
+      "rate_per_100k": 15.29
+     },
+     "75+": {
+      "cases": 7096,
+      "population": 32696542,
+      "rate_per_100k": 21.7
+     }
+    },
+    "1|2": {
+     "0-4": {
+      "cases": 330,
+      "population": 29237813,
+      "rate_per_100k": 1.13
+     },
+     "5-9": {
+      "cases": 386,
+      "population": 42119018,
+      "rate_per_100k": 0.92
+     },
+     "10-14": {
+      "cases": 398,
+      "population": 41750106,
+      "rate_per_100k": 0.95
+     },
+     "15-19": {
+      "cases": 354,
+      "population": 35771340,
+      "rate_per_100k": 0.99
+     },
+     "20-24": {
+      "cases": 226,
+      "population": 33758735,
+      "rate_per_100k": 0.67
+     },
+     "25-29": {
+      "cases": 369,
+      "population": 39562673,
+      "rate_per_100k": 0.93
+     },
+     "30-34": {
+      "cases": 492,
+      "population": 55500192,
+      "rate_per_100k": 0.89
+     },
+     "35-39": {
+      "cases": 483,
+      "population": 51951017,
+      "rate_per_100k": 0.93
+     },
+     "40-44": {
+      "cases": 579,
+      "population": 46871415,
+      "rate_per_100k": 1.24
+     },
+     "45-49": {
+      "cases": 871,
+      "population": 50462192,
+      "rate_per_100k": 1.73
+     },
+     "50-54": {
+      "cases": 1614,
+      "population": 61619086,
+      "rate_per_100k": 2.62
+     },
+     "55-59": {
+      "cases": 1739,
+      "population": 57413304,
+      "rate_per_100k": 3.03
+     },
+     "60-64": {
+      "cases": 1886,
+      "population": 34705152,
+      "rate_per_100k": 5.43
+     },
+     "65-69": {
+      "cases": 3110,
+      "population": 39630705,
+      "rate_per_100k": 7.85
+     },
+     "70-74": {
+      "cases": 2906,
+      "population": 29335726,
+      "rate_per_100k": 9.91
+     },
+     "75+": {
+      "cases": 5173,
+      "population": 41054520,
+      "rate_per_100k": 12.6
+     }
+    }
+   },
+   "all_ages": {
+    "0|0": {
+     "cases": 81946,
+     "population": 1411750006,
+     "rate_per_100k": 5.8
+    },
+    "0|1": {
+     "cases": 46976,
+     "population": 721007012,
+     "rate_per_100k": 6.52
+    },
+    "0|2": {
+     "cases": 34970,
+     "population": 690742994,
+     "rate_per_100k": 5.06
+    },
+    "1|0": {
+     "cases": 50074,
+     "population": 1411750006,
+     "rate_per_100k": 3.55
+    },
+    "1|1": {
+     "cases": 29158,
+     "population": 721007012,
+     "rate_per_100k": 4.04
+    },
+    "1|2": {
+     "cases": 20916,
+     "population": 690742994,
+     "rate_per_100k": 3.03
+    }
+   },
+   "all_cancer_reference": {
+    "source": {
+     "source_name": "国家癌症中心《2022 年中国恶性肿瘤流行情况分析》(Zheng RS, et al. 中华肿瘤杂志 2024; JNCC 2024)",
+     "url": "https://doi.org/10.1016/j.jncc.2024.01.006",
+     "pmid": "38468501",
+     "method": "700 个肿瘤登记处 2018 年数据 + 106 个连续监测登记处 2010–2018 年数据，按性别、城乡分层建立年龄-时期-队列模型外推 2022 年率，再乘以 2022 年人口",
+     "nature": "全国模型估计值，非逐个体观测值；国家癌症中心与 IARC GLOBOCAN 2022 中国数据同步发布且口径一致",
+     "population": "中国大陆全人群，2022 年",
+     "limitation": "年龄标准化率不能当作某个人的年龄别率；23 类癌种以外未单独估计"
+    },
+    "incidence": {
+     "0_34": "相对较低（原文未给单一数值）",
+     "35_39": 125.24,
+     "peak_age_group": "80–84",
+     "peak_rate": 1461.63,
+     "note": "男性 25–54 岁低于女性，60 岁以上高于女性"
+    },
+    "mortality": {
+     "rise_from": "40–44 岁组之后明显上升",
+     "peak_age_group": "85+",
+     "peak_rate": 1449.71
+    },
+    "unit": "per_100000"
+   },
+   "age_band_case_counts_2016": {
+    "source": {
+     "source_name": "国家癌症中心《Cancer incidence and mortality in China, 2016》(Zheng RS, et al. J Natl Cancer Cent 2022;2(1):1-9)",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000047",
+     "secondary_aggregation": "https://www.cancerfacts.cn/zh/cancer-burden-china-2016/",
+     "method": "682 个登记处提交、487 个质控合格（城市 287、农村 200）纳入，覆盖 3.82 亿人（占全国 27.6%）；全国数由登记处率外推",
+     "verification": "本轮的逐癌种数值来自公开二手汇总页（cancerfacts.cn）；总量（4,064,000 新发、2,413,500 死亡、ASIR 186.46）与原论文一致，但**逐癌种数值仍需回原论文表 2/表 3 逐条核对后才能入库**",
+     "note": "ASIR/ASMR 均按 Segi 世界标准人口；无中国 2000 标准人口口径"
+    },
+    "note": "2016 年报告的 5 个大年龄组（0-14/15-44/45-59/60-79/80+）分性别前 5 位癌种**新发病例数**；是病例数不是率，缺人口分母，只能用于量级核对。",
+    "male": {
+     "0-14": [
+      [
+       "leukemia",
+       4770
+      ],
+      [
+       "brain_cns",
+       2150
+      ],
+      [
+       "lymphoma",
+       1040
+      ],
+      [
+       "bone",
+       610
+      ],
+      [
+       "renal_cancer",
+       430
+      ]
+     ],
+     "15-44": [
+      [
+       "liver_cancer",
+       29070
+      ],
+      [
+       "thyroid_cancer",
+       22920
+      ],
+      [
+       "lung_cancer",
+       13980
+      ],
+      [
+       "colorectal_cancer",
+       12180
+      ],
+      [
+       "leukemia",
+       9810
+      ]
+     ],
+     "45-59": [
+      [
+       "lung_cancer",
+       123070
+      ],
+      [
+       "liver_cancer",
+       107780
+      ],
+      [
+       "gastric_cancer",
+       61970
+      ],
+      [
+       "colorectal_cancer",
+       60900
+      ],
+      [
+       "esophageal_cancer",
+       40780
+      ]
+     ],
+     "60-79": [
+      [
+       "lung_cancer",
+       338360
+      ],
+      [
+       "gastric_cancer",
+       171830
+      ],
+      [
+       "colorectal_cancer",
+       133990
+      ],
+      [
+       "liver_cancer",
+       129040
+      ],
+      [
+       "esophageal_cancer",
+       119270
+      ]
+     ],
+     "80+": [
+      [
+       "lung_cancer",
+       74260
+      ],
+      [
+       "gastric_cancer",
+       33800
+      ],
+      [
+       "colorectal_cancer",
+       31410
+      ],
+      [
+       "liver_cancer",
+       22550
+      ],
+      [
+       "prostate_cancer",
+       22310
+      ]
+     ]
+    },
+    "female": {
+     "0-14": [
+      [
+       "leukemia",
+       3470
+      ],
+      [
+       "brain_cns",
+       1510
+      ],
+      [
+       "lymphoma",
+       490
+      ],
+      [
+       "bone",
+       460
+      ],
+      [
+       "ovarian_cancer",
+       290
+      ]
+     ],
+     "15-44": [
+      [
+       "breast_cancer",
+       63140
+      ],
+      [
+       "thyroid_cancer",
+       60600
+      ],
+      [
+       "cervical_cancer",
+       26980
+      ],
+      [
+       "lung_cancer",
+       12600
+      ],
+      [
+       "ovarian_cancer",
+       10220
+      ]
+     ],
+     "45-59": [
+      [
+       "breast_cancer",
+       145540
+      ],
+      [
+       "thyroid_cancer",
+       66790
+      ],
+      [
+       "lung_cancer",
+       65260
+      ],
+      [
+       "cervical_cancer",
+       59360
+      ],
+      [
+       "colorectal_cancer",
+       40210
+      ]
+     ],
+     "60-79": [
+      [
+       "lung_cancer",
+       151020
+      ],
+      [
+       "colorectal_cancer",
+       90170
+      ],
+      [
+       "breast_cancer",
+       87750
+      ],
+      [
+       "gastric_cancer",
+       63610
+      ],
+      [
+       "liver_cancer",
+       53400
+      ]
+     ],
+     "80+": [
+      [
+       "lung_cancer",
+       49420
+      ],
+      [
+       "colorectal_cancer",
+       28880
+      ],
+      [
+       "gastric_cancer",
+       21680
+      ],
+      [
+       "liver_cancer",
+       17750
+      ],
+      [
+       "esophageal_cancer",
+       15610
+      ]
+     ]
+    }
+   }
+  },
+  "china_2016_by_sex": {
+   "source": {
+    "source_name": "国家癌症中心《Cancer incidence and mortality in China, 2016》(Zheng RS, et al. J Natl Cancer Cent 2022;2(1):1-9)",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000047",
+    "secondary_aggregation": "https://www.cancerfacts.cn/zh/cancer-burden-china-2016/",
+    "method": "682 个登记处提交、487 个质控合格（城市 287、农村 200）纳入，覆盖 3.82 亿人（占全国 27.6%）；全国数由登记处率外推",
+    "verification": "本轮的逐癌种数值来自公开二手汇总页（cancerfacts.cn）；总量（4,064,000 新发、2,413,500 死亡、ASIR 186.46）与原论文一致，但**逐癌种数值仍需回原论文表 2/表 3 逐条核对后才能入库**",
+    "note": "ASIR/ASMR 均按 Segi 世界标准人口；无中国 2000 标准人口口径"
+   },
+   "site_row": {
+    "cases": 85800,
+    "asir": 5.1,
+    "male_cases": 49400,
+    "male_asir": 5.77,
+    "female_cases": 36400,
+    "female_asir": 4.42,
+    "deaths": 55700,
+    "asmr": 2.98
+   },
+   "national_totals": {
+    "cases": 4064000,
+    "asir": 186.46,
+    "male_cases": 2234300,
+    "male_asir": 207.03,
+    "female_cases": 1829600,
+    "female_asir": 168.14,
+    "deaths": 2413500,
+    "asmr": 105.19
+   },
+   "note": "世界标化率（Segi）不能当个人年龄别率；用于与 2022 估计做趋势与量级交叉核对。"
+  },
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": true,
+  "only_proxy_traits_available": false,
+  "same_outcome_score_count": 13,
+  "with_east_asian_evaluation": 0,
+  "ontology_traits_matched": [
+   {
+    "id": "MONDO_0004948",
+    "label": "B-cell chronic lymphocytic leukemia"
+   },
+   {
+    "id": "MONDO_0004967",
+    "label": "acute lymphoblastic leukemia"
+   },
+   {
+    "id": "MONDO_0005059",
+    "label": "leukemia"
+   }
+  ],
+  "top_candidates": [
+   {
+    "pgs_id": "PGS000874",
+    "pgs_name": "PRS41_CLL",
+    "reported_trait": "Chronic lymphocytic leukemia",
+    "mapped_efo_label": "B-cell chronic lymphocytic leukemia",
+    "match_class": "core_outcome",
+    "match_rule": "\\bleukemia\\b",
+    "n_variants": "41",
+    "weight_type": "log(OR)",
+    "original_genome_build": "hg19",
+    "development_method": "Representative SNPs from chronic lymphocytic leukemia susceptibility loci",
+    "ancestry_gwas": "European:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "Not Reported:50|European:25|African:12.5|Multi-ancestry (including European):12.5",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000874/ScoringFiles/PGS000874.txt.gz",
+    "doi": "10.1182/blood-2017-11-814608",
+    "PMID": "29674426",
+    "release_date": "2021-08-26",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS003448",
+    "pgs_name": "PRS15_ALL",
+    "reported_trait": "Acute lymphoblastic leukemia",
+    "mapped_efo_label": "acute lymphoblastic leukemia",
+    "match_class": "core_outcome",
+    "match_rule": "\\bleukemia\\b",
+    "n_variants": "15",
+    "weight_type": "log(OR)",
+    "original_genome_build": "hg19",
+    "development_method": "Genome-wide significant SNPs",
+    "ancestry_gwas": "European:80.7|Hispanic or Latin American:14|African:5.3",
+    "ancestry_training": "",
+    "ancestry_evaluation": "European:100",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS003448/ScoringFiles/PGS003448.txt.gz",
+    "doi": "10.1038/s41375-022-01711-0",
+    "PMID": "36273105",
+    "release_date": "2023-03-24",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS003453",
+    "pgs_name": "PRS43_CLL",
+    "reported_trait": "Chronic lymphocytic leukemia",
+    "mapped_efo_label": "B-cell chronic lymphocytic leukemia",
+    "match_class": "core_outcome",
+    "match_rule": "\\bleukemia\\b",
+    "n_variants": "43",
+    "weight_type": "log(OR)",
+    "original_genome_build": "hg19",
+    "development_method": "Genome-wide significant SNPs",
+    "ancestry_gwas": "European:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "European:100",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS003453/ScoringFiles/PGS003453.txt.gz",
+    "doi": "10.1038/s41375-022-01711-0",
+    "PMID": "36273105",
+    "release_date": "2023-03-24",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS000077",
+    "pgs_name": "CC_LL",
+    "reported_trait": "Lymphocytic leukemia",
+    "mapped_efo_label": "lymphoid leukemia",
+    "match_class": "core_outcome",
+    "match_rule": "\\bleukemia\\b",
+    "n_variants": "75",
+    "weight_type": "NR",
+    "original_genome_build": "GRCh37",
+    "development_method": "Genome-wide significant variants",
+    "ancestry_gwas": "European:84.3|Hispanic or Latin American:9|African:3.7|Multi-ancestry (excluding European):3",
+    "ancestry_training": "",
+    "ancestry_evaluation": "European:100",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000077/ScoringFiles/PGS000077.txt.gz",
+    "doi": "10.1038/s41467-021-21288-z",
+    "PMID": "33579919",
+    "release_date": "2020-02-12",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS002305",
+    "pgs_name": "PRS43_CLL",
+    "reported_trait": "Chronic lymphoid leukemia",
+    "mapped_efo_label": "lymphoid leukemia",
+    "match_class": "core_outcome",
+    "match_rule": "\\bleukemia\\b",
+    "n_variants": "43",
+    "weight_type": "NR",
+    "original_genome_build": "hg19",
+    "development_method": "Genome-wide significant variants",
+    "ancestry_gwas": "European:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "European:100",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS002305/ScoringFiles/PGS002305.txt.gz",
+    "doi": "10.1002/ijc.33176",
+    "PMID": "32588423",
+    "release_date": "2022-06-09",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   }
+  ],
+  "east_asian_reported_performance": [],
+  "proxy_scores_if_no_same_outcome": [],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#leukemia",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 13,
+  "clingen_hint_gene_hits": 2,
+  "curations": [
+   {
+    "gene": "CEBPA",
+    "hgnc": "HGNC:1833",
+    "disease_label": "acute myeloid leukemia",
+    "mondo": "MONDO:0018874",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP6",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_4234367e-149b-4f13-9243-341396fb4ccf-2019-08-18T155916.225Z",
+    "classification_date": "2019-08-18T15:59:16.225Z",
+    "gcep": "Hereditary Cancer Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "PAX5",
+    "hgnc": "HGNC:8619",
+    "disease_label": "leukemia, acute lymphoblastic, susceptibility to, 3",
+    "mondo": "MONDO:0014241",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c07565cc-41ae-4a36-b4fe-30b0509130bd-2025-05-13T160000.000Z",
+    "classification_date": "2025-05-13T16:00:00.000Z",
+    "gcep": "Childhood, Adolescent and Young Adult Cancer Predisposition Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "DNAJC21",
+    "hgnc": "HGNC:27030",
+    "disease_label": "bone marrow failure syndrome 3",
+    "mondo": "MONDO:0014887",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ff6cd8ae-86bd-4dc5-a2ca-ddca284c826c-2025-03-11T160000.000Z",
+    "classification_date": "2025-03-11T16:00:00.000Z",
+    "gcep": "Childhood, Adolescent and Young Adult Cancer Predisposition Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ERCC6L2",
+    "hgnc": "HGNC:26922",
+    "disease_label": "bone marrow failure syndrome",
+    "mondo": "MONDO:0000159",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP12",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_27c476cf-2010-4415-a33b-fd75a619817c-2026-09-14T160000.000Z",
+    "classification_date": "2026-09-14T16:00:00.000Z",
+    "gcep": "SCID-CID Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "FLT3",
+    "hgnc": "HGNC:3765",
+    "disease_label": "leukemia, acute myeloid, susceptibility to",
+    "mondo": "MONDO:0100173",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_73bb5185-d4b9-47e2-9e25-62ed3224e302-2025-11-18T170000.000Z",
+    "classification_date": "2025-11-18T17:00:00.000Z",
+    "gcep": "Childhood, Adolescent and Young Adult Cancer Predisposition Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MDM4",
+    "hgnc": "HGNC:6974",
+    "disease_label": "bone marrow failure syndrome 6",
+    "mondo": "MONDO:0030015",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_5c4e0701-22d0-4e73-bf76-a23e9472fe3d-2024-12-10T170000.000Z",
+    "classification_date": "2024-12-10T17:00:00.000Z",
+    "gcep": "Childhood, Adolescent and Young Adult Cancer Predisposition Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "MYSM1",
+    "hgnc": "HGNC:29401",
+    "disease_label": "bone marrow failure syndrome 4",
+    "mondo": "MONDO:0020856",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_ee22e44c-4239-47f4-b971-c8b5012b8a1c-2024-06-07T170000.000Z",
+    "classification_date": "2024-06-07T17:00:00.000Z",
+    "gcep": "SCID-CID Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "NAF1",
+    "hgnc": "HGNC:25126",
+    "disease_label": "pulmonary fibrosis and/or bone marrow failure syndrome, telomere-related, 7",
+    "mondo": "MONDO:0957261",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_40f2a012-9098-4d27-9080-655ff76a1827-2025-03-18T100000.000Z",
+    "classification_date": "2025-03-18T10:00:00.000Z",
+    "gcep": "Interstitial Lung Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "NOP10",
+    "hgnc": "HGNC:14378",
+    "disease_label": "pulmonary fibrosis and/or bone marrow failure syndrome, telomere-related, 9",
+    "mondo": "MONDO:0957294",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9746cfcc-b3b2-485d-8bf7-6bd1272ed3b2-2025-03-18T190000.000Z",
+    "classification_date": "2025-03-18T19:00:00.000Z",
+    "gcep": "Interstitial Lung Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "NPM1",
+    "hgnc": "HGNC:7910",
+    "disease_label": "bone marrow failure syndrome",
+    "mondo": "MONDO:0000159",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP11",
+    "classification": "Limited",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_53473fb7-51bd-4ce9-b447-9113dfa8bb70-2025-04-08T160000.000Z",
+    "classification_date": "2025-04-08T16:00:00.000Z",
+    "gcep": "Childhood, Adolescent and Young Adult Cancer Predisposition Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "PARN",
+    "hgnc": "HGNC:8609",
+    "disease_label": "pulmonary fibrosis and/or bone marrow failure, Telomere-related, 4",
+    "mondo": "MONDO:0014612",
+    "mode_of_inheritance": "SD",
+    "sop": "SOP10",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_41fad60d-6ec1-4888-9072-f5135b68aad6-2024-10-25T160000.000Z",
+    "classification_date": "2024-10-25T16:00:00.000Z",
+    "gcep": "Interstitial Lung Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RTEL1",
+    "hgnc": "HGNC:15888",
+    "disease_label": "pulmonary fibrosis and/or bone marrow failure, Telomere-related, 3",
+    "mondo": "MONDO:0014613",
+    "mode_of_inheritance": "SD",
+    "sop": "SOP11",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d4ffc091-9706-4722-97c8-dfdc6e3084a6-2025-12-16T170000.000Z",
+    "classification_date": "2025-12-16T17:00:00.000Z",
+    "gcep": "Interstitial Lung Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "ZCCHC8",
+    "hgnc": "HGNC:25265",
+    "disease_label": "pulmonary fibrosis and/or bone marrow failure, telomere-related, 5",
+    "mondo": "MONDO:0032865",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP10",
+    "classification": "Moderate",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_c0a97a49-6f40-4009-9215-2c61901d8087-2024-10-17T190000.000Z",
+    "classification_date": "2024-10-17T19:00:00.000Z",
+    "gcep": "Interstitial Lung Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   }
+  ],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "可研究复现",
+  "reason": "有同结局评分可复现，但目录中没有该评分在东亚人群的评估样本记录，迁移到中国目标人群缺乏证据；只能做研究性复现，不能评级。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "是",
+   "detail": "已取得中国全国分癌种 × 5 岁年龄组发病率（GLOBOCAN 2022，逐年龄组含病例数与人口分母，各年龄组之和与全年龄合计完全吻合）。**待补**：GLOBOCAN 为模型估计值，正式上线前应替换为《中国肿瘤登记年报》或 GBD 2021 的中国观测口径，并补 75–79/80–84/85+ 的分组（当前 75+ 为合并组）。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "目录层面的变异数/权重类型/构建版本已登记（见 prs 字段与评分文件登记表），但尚未对本项目 WGS 调用集做位点匹配率、等位基因方向与质控核对。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 1
+}

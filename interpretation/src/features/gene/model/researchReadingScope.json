@@ -1,0 +1,1620 @@
+{
+  "ids": {
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/0": "1b6945c75d245d7f2077",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/1": "067f9e36141cdb84c658",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/10": "3ac71ca7bad91779db69",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/11": "53c8d00265638efc198e",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/12": "758b39af5a8f115dfdc2",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/14": "77cd1b8babf39ef7cd74",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/2": "73b683a7df0e7c3df7ae",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/3": "375cf9bf5313ba9dcb53",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/4": "25fbb5dfe5c42c0b838d",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/5": "1ffbbc62cd3d009be5ca",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/6": "41186cf7ef46732c1c87",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/7": "a4804f0de0d33de4e449",
+    "体检分析助手#/lab_categories/categories/0/traits/0/items/9": "a89239b1e81d7c020abf",
+    "体检分析助手#/lab_categories/categories/1/traits/0/items/0": "5b4438434befdf67a6cf",
+    "体检分析助手#/lab_categories/categories/1/traits/0/items/1": "8846ee24c288812fbc5c",
+    "体检分析助手#/lab_categories/categories/1/traits/0/items/2": "c2f96ab25cd0e6fe6c66",
+    "体检分析助手#/lab_categories/categories/1/traits/0/items/3": "cf7b9e3e0147a09fc5c1",
+    "体检分析助手#/lab_categories/categories/1/traits/0/items/4": "80041b565be447dc577c",
+    "体检分析助手#/lab_categories/categories/1/traits/0/items/5": "f1e058e35b791719b846",
+    "体检分析助手#/lab_categories/categories/1/traits/0/items/6": "945c6cd32f90bf77d6fa",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/0": "d71cf0e0294468ba5862",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/1": "3be06d372f3386cdf902",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/10": "eec39835432c2efc0a79",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/11": "64c3c591e9284e23fa14",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/2": "1bca8e86fea698d59e8e",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/3": "ae83152dabd1f83ca5c2",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/4": "b62fab8ac8d89d0f0deb",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/5": "d1998fa0e94e1986e139",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/6": "1d213aeb49d851de32d5",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/7": "d340d2ad9ec35625b411",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/8": "2b0f67b699a6980ce0d3",
+    "体检分析助手#/lab_categories/categories/1/traits/1/items/9": "e7370654b0c860a11d06",
+    "体检分析助手#/lab_categories/categories/1/traits/2/items/0": "ed8dd20db35f49b8c10d",
+    "体检分析助手#/lab_categories/categories/1/traits/2/items/1": "4e887b2ece5a5d44cad1",
+    "体检分析助手#/lab_categories/categories/1/traits/2/items/2": "3016d09729de202ab649",
+    "体检分析助手#/lab_categories/categories/1/traits/2/items/3": "77251d3d9334c06b30b2",
+    "体检分析助手#/lab_categories/categories/2/traits/0/items/0": "689290d405293faf73dd",
+    "体检分析助手#/lab_categories/categories/2/traits/0/items/1": "7320fa9a4080e61cf9ce",
+    "体检分析助手#/lab_categories/categories/2/traits/0/items/2": "acb0316ac2a536b03460",
+    "体检分析助手#/lab_categories/categories/2/traits/0/items/3": "5b14ca1e6b456ed349c1",
+    "体检分析助手#/lab_categories/categories/2/traits/0/items/4": "8f5a3567a748f90474b4",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/0": "5a2ccbf8f3a0ba869508",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/1": "20e4f7a9c0dea6813a95",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/10": "023bdd8251ea03f628d8",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/2": "089565211b05aad541f3",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/3": "e6e60cbf98450a041426",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/4": "f206e5f169a8b27e00c0",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/5": "4a62c3e84547b339f3bc",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/7": "4070c362723087de0325",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/8": "b8de7bb73cc82aa0d225",
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/9": "7457240dc994253a4a5b",
+    "体检分析助手#/lab_categories/categories/3/traits/1/items/0": "44a1686f008bb661bbeb",
+    "体检分析助手#/lab_categories/categories/3/traits/1/items/1": "83f2a03ad3f415984593",
+    "体检分析助手#/lab_categories/categories/3/traits/1/items/2": "88491b3ec81612cc9ad2",
+    "体检分析助手#/lab_categories/categories/4/traits/0/items/0": "72ea06321b2c8dbfb977",
+    "体检分析助手#/lab_categories/categories/4/traits/0/items/1": "b7d805ff9239045ec9a6",
+    "体检分析助手#/lab_categories/categories/4/traits/0/items/2": "e8b5372ad3aa7dc545f2",
+    "体检分析助手#/lab_categories/categories/4/traits/0/items/3": "d5248e91f0a0948093fa",
+    "体检分析助手#/lab_categories/categories/4/traits/1/items/0": "cbe7f600d53c9c512050",
+    "体检分析助手#/lab_categories/categories/4/traits/1/items/1": "82469974ed66e40d2f2f",
+    "体检分析助手#/lab_categories/categories/4/traits/1/items/2": "1ee4f247157c150feb71",
+    "体检分析助手#/lab_categories/categories/4/traits/1/items/3": "ab7ec2ebb5b07fdadb59",
+    "体检分析助手#/lab_categories/categories/5/traits/0/items/0": "779f0bbf8346d0be37bc",
+    "体检分析助手#/lab_categories/categories/5/traits/0/items/1": "49f0d3db98366352f10d",
+    "体检分析助手#/lab_categories/categories/5/traits/0/items/3": "090d86acde9ad076a36a",
+    "体检分析助手#/lab_categories/categories/5/traits/0/items/4": "10ccfc051f6ddd10babc",
+    "体检分析助手#/lab_categories/categories/5/traits/1/items/0": "8cae2310e2e7e36a324b",
+    "体检分析助手#/lab_categories/categories/5/traits/1/items/1": "e15d1c2f0070643400d9",
+    "体检分析助手#/lab_categories/categories/5/traits/1/items/2": "29426d480276168909b0",
+    "体检分析助手#/lab_categories/categories/5/traits/1/items/3": "5a7ec6bfb555b3f62a72",
+    "体检分析助手#/lab_categories/categories/5/traits/1/items/4": "10f4841352b7bd054691",
+    "健康风险#/health_risk/categories/0/traits/0": "6acf5c76a2c8b22f6b06",
+    "健康风险#/health_risk/categories/0/traits/1": "e06443f0bc9995fe18e2",
+    "健康风险#/health_risk/categories/0/traits/10": "6588c2e0d0ab944d7608",
+    "健康风险#/health_risk/categories/0/traits/11": "e802341baca694487785",
+    "健康风险#/health_risk/categories/0/traits/12": "ea47f0bbe09d380fd8d7",
+    "健康风险#/health_risk/categories/0/traits/13": "3533e4d84a6616365ad3",
+    "健康风险#/health_risk/categories/0/traits/14": "4910cbe677ebebdf2371",
+    "健康风险#/health_risk/categories/0/traits/15": "e07571e7e8469ebed4c4",
+    "健康风险#/health_risk/categories/0/traits/16": "e765b9c7b4b58c5a8fa0",
+    "健康风险#/health_risk/categories/0/traits/17": "3d6e7c801e35edc01103",
+    "健康风险#/health_risk/categories/0/traits/18": "5acb2c36fccba738e74d",
+    "健康风险#/health_risk/categories/0/traits/19": "e680f7c55ff9fcaf29a2",
+    "健康风险#/health_risk/categories/0/traits/2": "194b8b3aa4707525c88a",
+    "健康风险#/health_risk/categories/0/traits/3": "9d00fdbd00903757a99f",
+    "健康风险#/health_risk/categories/0/traits/4": "3dfd929fd8f3cb9bd64b",
+    "健康风险#/health_risk/categories/0/traits/5": "cac07d58202e202e5f02",
+    "健康风险#/health_risk/categories/0/traits/6": "232bcb23441426faa993",
+    "健康风险#/health_risk/categories/0/traits/7": "9b9a73ff4ec9e7c47c80",
+    "健康风险#/health_risk/categories/0/traits/8": "6ead6d47dae100c305dc",
+    "健康风险#/health_risk/categories/0/traits/9": "6aaefeac5d9c31d656e3",
+    "健康风险#/health_risk/categories/1/traits/0": "2be8bab1102b08a5f2cf",
+    "健康风险#/health_risk/categories/1/traits/1": "ba810a489eee7bac0190",
+    "健康风险#/health_risk/categories/1/traits/10": "ed7debe86191f5d8243d",
+    "健康风险#/health_risk/categories/1/traits/11": "3f7e93b4915655ceeaa6",
+    "健康风险#/health_risk/categories/1/traits/12": "641459f18c26335b6017",
+    "健康风险#/health_risk/categories/1/traits/13": "86b30f4fabf65f47014a",
+    "健康风险#/health_risk/categories/1/traits/14": "3da1dceb83fd107ac3a3",
+    "健康风险#/health_risk/categories/1/traits/2": "fad8efe259f014c12cef",
+    "健康风险#/health_risk/categories/1/traits/3": "4b92bb9689bc436b79cc",
+    "健康风险#/health_risk/categories/1/traits/4": "5483d057fc773d82c00d",
+    "健康风险#/health_risk/categories/1/traits/5": "ab23e1a41e2448b8d46e",
+    "健康风险#/health_risk/categories/1/traits/6": "0915672c05f4e6503888",
+    "健康风险#/health_risk/categories/1/traits/7": "9c1692b2b8eec4b1595c",
+    "健康风险#/health_risk/categories/1/traits/8": "c4c99f6fd229d3059f17",
+    "健康风险#/health_risk/categories/1/traits/9": "2cb80f939bca7e03e76d",
+    "心理特质#/psychological_profile/categories/0/traits/0": "00682dcb759308d85a0f",
+    "心理特质#/psychological_profile/categories/0/traits/1": "d800050332f2be6ce53f",
+    "心理特质#/psychological_profile/categories/0/traits/10": "9c45226c13b11da68f62",
+    "心理特质#/psychological_profile/categories/0/traits/12": "222045f2bf1686acca70",
+    "心理特质#/psychological_profile/categories/0/traits/13": "125f15937391f5258acb",
+    "心理特质#/psychological_profile/categories/0/traits/14": "65c66fd434d7f7465bcb",
+    "心理特质#/psychological_profile/categories/0/traits/16": "fd6cfc15700b98dac42b",
+    "心理特质#/psychological_profile/categories/0/traits/17": "9ef79fae77d75219d084",
+    "心理特质#/psychological_profile/categories/0/traits/18": "c93ca10bbe2e14fc68ef",
+    "心理特质#/psychological_profile/categories/0/traits/2": "f4a42bc9d37c45beae0f",
+    "心理特质#/psychological_profile/categories/0/traits/22": "9e156d90541ff704bb47",
+    "心理特质#/psychological_profile/categories/0/traits/23": "1b32ff923609bb8b4e3c",
+    "心理特质#/psychological_profile/categories/0/traits/3": "4721b0531b1406db364c",
+    "心理特质#/psychological_profile/categories/0/traits/4": "84f9b28008c341fc471c",
+    "心理特质#/psychological_profile/categories/0/traits/5": "fb7ce2622510e3827858",
+    "心理特质#/psychological_profile/categories/0/traits/6": "2417190cc3db578b6815",
+    "心理特质#/psychological_profile/categories/0/traits/8": "705d88e383d0eb12e306",
+    "心理特质#/psychological_profile/categories/0/traits/9": "a6b23cfef07bec724466",
+    "心理特质#/psychological_profile/categories/1/traits/0": "fcdc4f6c1063aafe43a4",
+    "心理特质#/psychological_profile/categories/1/traits/1": "bafb8954543ff9360f97",
+    "心理特质#/psychological_profile/categories/1/traits/11": "16822f363e1ecd1b706a",
+    "心理特质#/psychological_profile/categories/1/traits/12": "1177657f1811119a3111",
+    "心理特质#/psychological_profile/categories/1/traits/13": "5b088e0c403a0945d3af",
+    "心理特质#/psychological_profile/categories/1/traits/15": "ffb23ef00feb14c111ca",
+    "心理特质#/psychological_profile/categories/1/traits/17": "7278b69706a4a7c5b211",
+    "心理特质#/psychological_profile/categories/1/traits/19": "dad2021b7367e08f06af",
+    "心理特质#/psychological_profile/categories/1/traits/2": "e00c6431dbbe7459857e",
+    "心理特质#/psychological_profile/categories/1/traits/3": "2ab6c102099ed39ca57b",
+    "心理特质#/psychological_profile/categories/1/traits/4": "c5e26d1013e426848247",
+    "心理特质#/psychological_profile/categories/1/traits/5": "f1d0ca66e03a5912436f",
+    "心理特质#/psychological_profile/categories/1/traits/6": "42724ee19ce04b98d373",
+    "心理特质#/psychological_profile/categories/1/traits/7": "af21ba8efbbd558d4465",
+    "心理特质#/psychological_profile/categories/1/traits/8": "42043cce5ba3e230f5e8",
+    "心理特质#/psychological_profile/categories/1/traits/9": "d37349095c98e7014e97",
+    "心理特质#/psychological_profile/categories/2/traits/0": "15b239573d066f84a78d",
+    "心理特质#/psychological_profile/categories/2/traits/1": "f9cbcc0a71719381f55b",
+    "心理特质#/psychological_profile/categories/2/traits/10": "5d32e0b448c02c4f844a",
+    "心理特质#/psychological_profile/categories/2/traits/11": "3d34522b1fdeb5e330cf",
+    "心理特质#/psychological_profile/categories/2/traits/12": "a4caeb87c13be4fbca88",
+    "心理特质#/psychological_profile/categories/2/traits/13": "065e2b91eb9ccf1ed4e4",
+    "心理特质#/psychological_profile/categories/2/traits/14": "552d62059a20c01c0542",
+    "心理特质#/psychological_profile/categories/2/traits/15": "3dbabf1b3921001c168d",
+    "心理特质#/psychological_profile/categories/2/traits/16": "9cf796598832dd17f3dc",
+    "心理特质#/psychological_profile/categories/2/traits/17": "cff415af41a75f41ab52",
+    "心理特质#/psychological_profile/categories/2/traits/18": "bf477909686d8cb0266d",
+    "心理特质#/psychological_profile/categories/2/traits/19": "9939a24743e928dafee6",
+    "心理特质#/psychological_profile/categories/2/traits/2": "aef522647afb6f92c1b5",
+    "心理特质#/psychological_profile/categories/2/traits/3": "0be34e5a318e766d7678",
+    "心理特质#/psychological_profile/categories/2/traits/4": "e15e020ee46228ec8212",
+    "心理特质#/psychological_profile/categories/2/traits/5": "3833265a9b5251b50bc2",
+    "心理特质#/psychological_profile/categories/2/traits/6": "6b74cb44e8d34f7ce6d5",
+    "心理特质#/psychological_profile/categories/2/traits/7": "bc20c1d09e5507bc9b5c",
+    "心理特质#/psychological_profile/categories/2/traits/8": "d1a1f4df9f36e20ce6e4",
+    "心理特质#/psychological_profile/categories/2/traits/9": "58e29110fc8c716844b8",
+    "心理特质#/psychological_profile/categories/3/traits/0": "58692dd492ccf6a7510a",
+    "心理特质#/psychological_profile/categories/3/traits/10": "a21bcb440f0c5201d03b",
+    "心理特质#/psychological_profile/categories/3/traits/11": "f1e9a9305690a7d206ae",
+    "心理特质#/psychological_profile/categories/3/traits/12": "1baeb147525a316eb28c",
+    "心理特质#/psychological_profile/categories/3/traits/14": "74d906fe6d1f447c701f",
+    "心理特质#/psychological_profile/categories/3/traits/2": "ca96eea972148f83baf0",
+    "心理特质#/psychological_profile/categories/3/traits/3": "77128190923fab0f70a4",
+    "心理特质#/psychological_profile/categories/3/traits/4": "5728cbdb436d9c8011c1",
+    "心理特质#/psychological_profile/categories/3/traits/5": "a575548a97dc0ca07a5c",
+    "心理特质#/psychological_profile/categories/3/traits/6": "79a46a1d444168346ac6",
+    "心理特质#/psychological_profile/categories/3/traits/7": "7c6db471c8ce2891eb89",
+    "心理特质#/psychological_profile/categories/3/traits/8": "c4ae79e9a141835e2928",
+    "心理特质#/psychological_profile/categories/3/traits/9": "4ef7d4505b92a84d9f5c",
+    "心理特质#/psychological_profile/categories/4/traits/0": "bbf0ac49c6d3f04132e3",
+    "心理特质#/psychological_profile/categories/4/traits/1": "2048aa3020ade0a8e811",
+    "心理特质#/psychological_profile/categories/4/traits/12": "e517a9945e1fe7d0e1e1",
+    "心理特质#/psychological_profile/categories/4/traits/13": "3a478d50d7b858351997",
+    "心理特质#/psychological_profile/categories/4/traits/18": "3d1bd7ce884b8693b220",
+    "心理特质#/psychological_profile/categories/4/traits/3": "5560e44cf5a1d6303d53",
+    "心理特质#/psychological_profile/categories/4/traits/4": "77cbaa710cd9d54c584c",
+    "心理特质#/psychological_profile/categories/4/traits/5": "6f79b4f5bb13935bc0f5",
+    "心理特质#/psychological_profile/categories/4/traits/7": "17e3c473b74383bd480e",
+    "心理特质#/psychological_profile/categories/4/traits/9": "7eb7728c7090d6aece67",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/0": "9d9f29c6d56dad3e8bd8",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/1": "fa7c05d86a22eff726e2",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/12": "0f3e4c55a8f3d617dff2",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/14": "2222b5055cbabc5cc6e2",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/17": "91ef8d68408983f765fe",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/18": "0e50a29720b12184a476",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/19": "e11de7c1f08ccebda178",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/3": "3910a434471d0bc8dda0",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/4": "8872740c03749ac2a49c",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/5": "208c8fbee35302740464",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/6": "3931014d687495ce7d35",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/7": "621e7c45e7c659c6ee73",
+    "感染抗性#/infection_immunity_profile/categories/0/traits/9": "83eb47b642f8540a9cd0",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/0": "d6c9744100acfa569945",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/1": "f1ef8bd1b8907b5b9bfa",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/10": "e69abd1614fc57b65e88",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/11": "c9574f4f63357ddea9e3",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/12": "f3c0196a101f429e443e",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/13": "df68c6862d4249e81521",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/14": "be15a95b642273ac8bb7",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/2": "c531a5e3e9694b181104",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/3": "e21cc60631e9d2be3408",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/4": "53053ccdbb543c61ef88",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/5": "18a1c803b7215e695e37",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/6": "746e4814dd0556b1dca3",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/8": "9a97cc926c7717689c97",
+    "感染抗性#/infection_immunity_profile/categories/1/traits/9": "3ef3a360fd8160e8ef9e",
+    "感染抗性#/infection_immunity_profile/categories/2/traits/0": "e7fb88c5934975f5f573",
+    "感染抗性#/infection_immunity_profile/categories/2/traits/1": "ddd8b5e71ba8f7b1fa2d",
+    "感染抗性#/infection_immunity_profile/categories/2/traits/3": "f4fe61e2924c462379a7",
+    "感染抗性#/infection_immunity_profile/categories/2/traits/4": "a6cdd805b8fea09fa39b",
+    "感染抗性#/infection_immunity_profile/categories/2/traits/6": "87eb5740aab413093ed7",
+    "感染抗性#/infection_immunity_profile/categories/2/traits/9": "b8e81222d2b4672302ba",
+    "感染抗性#/infection_immunity_profile/categories/3/traits/0": "db8bac6c1c17c52e36b3",
+    "感染抗性#/infection_immunity_profile/categories/3/traits/1": "f09e6674dd2371eda3f7",
+    "感染抗性#/infection_immunity_profile/categories/3/traits/2": "eac08278f29bb2995281",
+    "感染抗性#/infection_immunity_profile/categories/3/traits/6": "8b91a3ca6882ff62ad37",
+    "感染抗性#/infection_immunity_profile/categories/3/traits/7": "c10d110a7cfe2dd142a2",
+    "感染抗性#/infection_immunity_profile/categories/4/traits/0": "4e33fc8a0f1148666005",
+    "感染抗性#/infection_immunity_profile/categories/4/traits/1": "4e5d93ef75020d9b1bd7",
+    "感染抗性#/infection_immunity_profile/categories/4/traits/3": "dc4857c2b78517634d00",
+    "感染抗性#/infection_immunity_profile/categories/4/traits/4": "d5511375082988a3b9d5",
+    "暴露风险#/exposure_risk_assessment/categories/0/traits/12": "7fdb4f5cdaebba897618",
+    "暴露风险#/exposure_risk_assessment/categories/0/traits/13": "65b19cb947b431479e0c",
+    "暴露风险#/exposure_risk_assessment/categories/0/traits/14": "ce963d6219a0c79f9a37",
+    "暴露风险#/exposure_risk_assessment/categories/0/traits/15": "6525e786631741ab333a",
+    "暴露风险#/exposure_risk_assessment/categories/0/traits/2": "4c03e36079e545c3600b",
+    "暴露风险#/exposure_risk_assessment/categories/0/traits/23": "ba122a358163ddbe36d9",
+    "暴露风险#/exposure_risk_assessment/categories/0/traits/8": "c55d5ba83646b08284ef",
+    "暴露风险#/exposure_risk_assessment/categories/1/traits/10": "421ea516fed651215c5d",
+    "暴露风险#/exposure_risk_assessment/categories/1/traits/11": "990886017c496de37b8a",
+    "暴露风险#/exposure_risk_assessment/categories/1/traits/4": "c2bde35906361fb6fc5c",
+    "暴露风险#/exposure_risk_assessment/categories/1/traits/9": "915b6609e773b1b3b08e",
+    "暴露风险#/exposure_risk_assessment/categories/2/traits/0": "7aca2f96a42385081a71",
+    "暴露风险#/exposure_risk_assessment/categories/2/traits/3": "101d64d9251a1d582c0f",
+    "暴露风险#/exposure_risk_assessment/categories/2/traits/4": "1b27b8cf49b97e76535d",
+    "暴露风险#/exposure_risk_assessment/categories/2/traits/8": "3a3391c9daf900f403e0",
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/10": "834e3f67b160d228a1f1",
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/13": "15f39763fc6e108e36fe",
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/2": "dca46abfa14f198934d7",
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/6": "a2a4cc556a2319c967c8",
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/7": "841553b391b9a569ffcc",
+    "生活指导#/lifestyle_gene_interaction/categories/1/traits/2": "dae7945a0fef6aca86f3",
+    "生活指导#/lifestyle_gene_interaction/categories/1/traits/4": "380b8f1f0dea0be302ba",
+    "生活指导#/lifestyle_gene_interaction/categories/2/traits/0": "71c4660de297c52e59b0",
+    "生活指导#/lifestyle_gene_interaction/categories/2/traits/8": "dee1370b54b3461f373d",
+    "生活指导#/lifestyle_gene_interaction/categories/3/traits/0": "c127187c328cc305a76b",
+    "生活指导#/lifestyle_gene_interaction/categories/3/traits/3": "c2ea8b83f84f7302950f",
+    "生活指导#/lifestyle_gene_interaction/categories/3/traits/7": "10a45fcb28e6739f3e5c",
+    "生活指导#/lifestyle_gene_interaction/categories/4/traits/4": "792707d2f01095de385b",
+    "生活指导#/lifestyle_gene_interaction/categories/4/traits/7": "6e5429004da2a03417fc",
+    "皮肤特性#/skin_health_profile/categories/0/traits/0": "3bfaf10d5c054e6ea0cf",
+    "皮肤特性#/skin_health_profile/categories/0/traits/1": "cb595eb1953546352f3c",
+    "皮肤特性#/skin_health_profile/categories/0/traits/11": "17c38c28483e97396dea",
+    "皮肤特性#/skin_health_profile/categories/0/traits/12": "cde9fcbcaa16cb69f337",
+    "皮肤特性#/skin_health_profile/categories/0/traits/14": "4910cbe677ebebdf2371",
+    "皮肤特性#/skin_health_profile/categories/0/traits/2": "1f3e18de1576cda7cfa7",
+    "皮肤特性#/skin_health_profile/categories/0/traits/3": "e414e894da50a4666ee6",
+    "皮肤特性#/skin_health_profile/categories/0/traits/4": "0eb2d2a432e563fdaa76",
+    "皮肤特性#/skin_health_profile/categories/0/traits/5": "c37db4c3815e8b95ce91",
+    "皮肤特性#/skin_health_profile/categories/0/traits/7": "3f0a5be56f6fbb98f6ed",
+    "皮肤特性#/skin_health_profile/categories/0/traits/8": "04d835803946a635d062",
+    "皮肤特性#/skin_health_profile/categories/0/traits/9": "91c6344dc956ed9019b4",
+    "皮肤特性#/skin_health_profile/categories/1/traits/1": "5dd8cfc7280261da697f",
+    "皮肤特性#/skin_health_profile/categories/1/traits/10": "a348604efbd2f591e4af",
+    "皮肤特性#/skin_health_profile/categories/1/traits/12": "77dc834097f52cfb3003",
+    "皮肤特性#/skin_health_profile/categories/1/traits/13": "f6e79cba57ce5adac392",
+    "皮肤特性#/skin_health_profile/categories/1/traits/2": "e82272a828ada9ead07a",
+    "皮肤特性#/skin_health_profile/categories/1/traits/3": "6fdd712e12101febab23",
+    "皮肤特性#/skin_health_profile/categories/1/traits/4": "a0617c7f1259f599772a",
+    "皮肤特性#/skin_health_profile/categories/1/traits/6": "75ef847ab69e19f11e11",
+    "皮肤特性#/skin_health_profile/categories/1/traits/8": "bc0c46fe38be26af88e8",
+    "皮肤特性#/skin_health_profile/categories/2/traits/0": "dc9f3269c55be77a32f6",
+    "皮肤特性#/skin_health_profile/categories/2/traits/1": "2d2182b63a75998935ac",
+    "皮肤特性#/skin_health_profile/categories/2/traits/10": "8b1146412f909ba4becf",
+    "皮肤特性#/skin_health_profile/categories/2/traits/11": "828e241d3f13111f955b",
+    "皮肤特性#/skin_health_profile/categories/2/traits/13": "750acf8fb96fca266f68",
+    "皮肤特性#/skin_health_profile/categories/2/traits/2": "61fa52bd5c33541e5657",
+    "皮肤特性#/skin_health_profile/categories/2/traits/3": "4a3456cb8b8d770f506c",
+    "皮肤特性#/skin_health_profile/categories/2/traits/4": "1f6ef033d8ab3ad95541",
+    "皮肤特性#/skin_health_profile/categories/2/traits/7": "b94a1bc538d187ba28b8",
+    "皮肤特性#/skin_health_profile/categories/3/traits/0": "7a914423e59c15c82917",
+    "皮肤特性#/skin_health_profile/categories/3/traits/1": "3d3349ece087392eba22",
+    "皮肤特性#/skin_health_profile/categories/3/traits/10": "19ef1c3ebf096801a09c",
+    "皮肤特性#/skin_health_profile/categories/3/traits/11": "47f298bc9e8b31722e33",
+    "皮肤特性#/skin_health_profile/categories/3/traits/12": "e496592e9e8e26170cde",
+    "皮肤特性#/skin_health_profile/categories/3/traits/2": "5c81e80c190b0389117a",
+    "皮肤特性#/skin_health_profile/categories/3/traits/3": "c86bfee4aa88f0439d22",
+    "皮肤特性#/skin_health_profile/categories/3/traits/4": "e364c10d15511eafb196",
+    "皮肤特性#/skin_health_profile/categories/3/traits/5": "2e751f856c54817db3af",
+    "皮肤特性#/skin_health_profile/categories/3/traits/6": "885f2bf95d5a2aa21f47",
+    "皮肤特性#/skin_health_profile/categories/3/traits/7": "d32d56fbb10ec5c404c1",
+    "皮肤特性#/skin_health_profile/categories/4/traits/0": "c76a0ad79ae2684b83de",
+    "皮肤特性#/skin_health_profile/categories/4/traits/2": "5fe750f2007d990cdddd",
+    "皮肤特性#/skin_health_profile/categories/4/traits/3": "4c43f05b7b2bae6e9865",
+    "皮肤特性#/skin_health_profile/categories/4/traits/4": "9d6c8d533a4aabd5eca3",
+    "皮肤特性#/skin_health_profile/categories/4/traits/6": "808d644813e147956965",
+    "皮肤特性#/skin_health_profile/categories/4/traits/7": "fc7ffd28438a6cec1d31",
+    "皮肤特性#/skin_health_profile/categories/4/traits/8": "fa8adeda2d8243f324b6",
+    "皮肤特性#/skin_health_profile/categories/4/traits/9": "5bdc788b918e8599ac00",
+    "皮肤特性#/skin_health_profile/categories/5/traits/1": "d1b15c8875360813a0dc",
+    "皮肤特性#/skin_health_profile/categories/5/traits/2": "0ae4c7f8b5c2010727e7",
+    "皮肤特性#/skin_health_profile/categories/5/traits/3": "6b722c07a051f34870e1",
+    "皮肤特性#/skin_health_profile/categories/5/traits/4": "92a121e7796ea00d8e25",
+    "皮肤特性#/skin_health_profile/categories/5/traits/5": "f4fa9829b41ed47b587b",
+    "皮肤特性#/skin_health_profile/categories/5/traits/6": "b3fc657f44aa2e16fd0b",
+    "皮肤特性#/skin_health_profile/categories/5/traits/7": "726361243fd431381da1",
+    "皮肤特性#/skin_health_profile/categories/5/traits/8": "8ff9709a7c1bea5e5021",
+    "皮肤特性#/skin_health_profile/categories/5/traits/9": "7879fd20a45da70bb8e4",
+    "研究项目#/genetic_traits_categories/categories/0/traits/0/items/2": "3f9efd8aea6d8b5f5d11",
+    "研究项目#/genetic_traits_categories/categories/0/traits/1/items/0": "7f696b379115ce2c61bd",
+    "研究项目#/genetic_traits_categories/categories/0/traits/2/items/0": "92c14f4f8c170cafb379",
+    "研究项目#/genetic_traits_categories/categories/0/traits/3/items/2": "0f3833fec637d7f15cf6",
+    "研究项目#/genetic_traits_categories/categories/1/traits/0/items/0": "640f463f434e51739074",
+    "研究项目#/genetic_traits_categories/categories/1/traits/1/items/1": "9881a80eb0705e7aded2",
+    "研究项目#/genetic_traits_categories/categories/1/traits/1/items/2": "319f1b92d95101bab5a0",
+    "研究项目#/genetic_traits_categories/categories/1/traits/2/items/1": "c481adf1eeabc2edf3df",
+    "研究项目#/genetic_traits_categories/categories/1/traits/2/items/3": "5a958a6a93626c26f5e9",
+    "研究项目#/genetic_traits_categories/categories/2/traits/0/items/0": "343f476709ba77816ac7",
+    "研究项目#/genetic_traits_categories/categories/2/traits/0/items/6": "23167a967bef720e6fbe",
+    "研究项目#/genetic_traits_categories/categories/2/traits/1/items/1": "3f7e93b4915655ceeaa6",
+    "研究项目#/genetic_traits_categories/categories/3/traits/0/items/1": "9d92421abd7e5f87d05b",
+    "研究项目#/genetic_traits_categories/categories/3/traits/0/items/3": "079fb255e10be2ca4cd0",
+    "研究项目#/genetic_traits_categories/categories/3/traits/1/items/0": "5c9fe21239c83c5cb2c2",
+    "研究项目#/genetic_traits_categories/categories/3/traits/1/items/1": "8b6be6bee6e54966a847",
+    "研究项目#/genetic_traits_categories/categories/3/traits/1/items/2": "6506e269baff026371e9",
+    "研究项目#/genetic_traits_categories/categories/3/traits/1/items/4": "d89be7158b29c26e8073",
+    "研究项目#/genetic_traits_categories/categories/4/traits/0/items/1": "e700dd7c3644faabc944",
+    "研究项目#/genetic_traits_categories/categories/4/traits/1/items/1": "a01519c8797d86387e81",
+    "药物指南#/medication_categories/categories/0/traits/0/items/0": "2cd0da81dde9ba88614e",
+    "药物指南#/medication_categories/categories/0/traits/0/items/1": "e01f9e323b00e5e38591",
+    "药物指南#/medication_categories/categories/0/traits/0/items/2": "9655033a7e6b7f056ca1",
+    "药物指南#/medication_categories/categories/0/traits/0/items/3": "40479925d42438d4d6ee",
+    "药物指南#/medication_categories/categories/0/traits/1/items/0": "1f5a05d5bd992c32ad01",
+    "药物指南#/medication_categories/categories/0/traits/1/items/1": "cd20e529ff5b31d012dd",
+    "药物指南#/medication_categories/categories/0/traits/1/items/2": "b68a508f1f8ec2ffd68f",
+    "药物指南#/medication_categories/categories/0/traits/1/items/3": "cfb14e81d888e4a4c9de",
+    "药物指南#/medication_categories/categories/0/traits/1/items/4": "38a5370187c8f55f35ca",
+    "药物指南#/medication_categories/categories/0/traits/2/items/2": "9de0e9057bef6334a9db",
+    "药物指南#/medication_categories/categories/0/traits/3/items/1": "dd179a2d4d6b30a5b9cd",
+    "药物指南#/medication_categories/categories/0/traits/4/items/0": "3305e214205e9d86e23d",
+    "药物指南#/medication_categories/categories/0/traits/4/items/1": "ea43ac620d3a8219ae10",
+    "药物指南#/medication_categories/categories/0/traits/4/items/2": "bf373aaf66018cd8edeb",
+    "药物指南#/medication_categories/categories/0/traits/5/items/0": "780dd3370eda30baed8d",
+    "药物指南#/medication_categories/categories/0/traits/5/items/1": "0aeda239a3b02db79de8",
+    "药物指南#/medication_categories/categories/0/traits/5/items/2": "952f4acc4416576e539b",
+    "药物指南#/medication_categories/categories/0/traits/5/items/3": "2dfd597d8bdeac1343a3",
+    "药物指南#/medication_categories/categories/0/traits/5/items/4": "d0f6a83f1c95f176ad15",
+    "药物指南#/medication_categories/categories/0/traits/5/items/5": "ef0f0d8c84a56b2b9863",
+    "药物指南#/medication_categories/categories/0/traits/5/items/6": "a202300482edce3ebb06",
+    "药物指南#/medication_categories/categories/1/traits/1/items/2": "cb7ca8128ac351c70a73",
+    "药物指南#/medication_categories/categories/1/traits/3/items/0": "58046c833db12d24dae4",
+    "药物指南#/medication_categories/categories/1/traits/3/items/1": "c198957f050a6d54a566",
+    "药物指南#/medication_categories/categories/1/traits/3/items/2": "3797b21a9d8be3690b48",
+    "药物指南#/medication_categories/categories/1/traits/5/items/2": "9b92c44d618226900bb5",
+    "药物指南#/medication_categories/categories/1/traits/6/items/1": "77070cb3a251252bdaed",
+    "药物指南#/medication_categories/categories/1/traits/7/items/1": "247e9bf75a9a0468fa16",
+    "药物指南#/medication_categories/categories/1/traits/7/items/2": "019bea82e0363858aac8",
+    "药物指南#/medication_categories/categories/2/traits/0/items/0": "181b041bce2434f86350",
+    "药物指南#/medication_categories/categories/2/traits/0/items/1": "5af92e9d5d9b86f30770",
+    "药物指南#/medication_categories/categories/2/traits/0/items/2": "702e434f39718c919bc0",
+    "药物指南#/medication_categories/categories/2/traits/1/items/0": "4a4c246c361980095fcf",
+    "药物指南#/medication_categories/categories/2/traits/1/items/1": "7e5d0d837381e2b38f9b",
+    "药物指南#/medication_categories/categories/2/traits/2/items/1": "96d8bfdf2fcf1d5fc1da",
+    "药物指南#/medication_categories/categories/2/traits/3/items/0": "d7db45abc71854998365",
+    "药物指南#/medication_categories/categories/2/traits/5/items/1": "456f0ddf318d6b809d1b",
+    "药物指南#/medication_categories/categories/3/traits/0/items/0": "08112ad64433e7aeecaa",
+    "药物指南#/medication_categories/categories/3/traits/0/items/1": "c0bebeaff78c03b8b494",
+    "药物指南#/medication_categories/categories/3/traits/0/items/2": "e358008ed41a053f8b84",
+    "药物指南#/medication_categories/categories/4/traits/1/items/0": "ce378a810bd72c581658",
+    "药物指南#/medication_categories/categories/4/traits/1/items/1": "b416635712245a9043af",
+    "药物指南#/medication_categories/categories/4/traits/1/items/3": "57dc65838c96d6414ce8",
+    "药物指南#/medication_categories/categories/4/traits/3/items/0": "54ad68b73ba2cbc7835a",
+    "药物指南#/medication_categories/categories/4/traits/3/items/1": "2c024ee816b6aa91b406",
+    "药物指南#/medication_categories/categories/4/traits/4/items/0": "a920f90912ebf1e29ea7",
+    "药物指南#/medication_categories/categories/4/traits/4/items/1": "90775f9374a8eda2719d",
+    "药物指南#/medication_categories/categories/5/traits/0/items/0": "e519f8591104abb1f00d",
+    "药物指南#/medication_categories/categories/5/traits/1/items/0": "600bf34e603385f41698",
+    "药物指南#/medication_categories/categories/5/traits/1/items/1": "c44ab3ec7e08d834849d",
+    "药物指南#/medication_categories/categories/5/traits/1/items/2": "067d9f35ad7b5a1953a8",
+    "药物指南#/medication_categories/categories/5/traits/2/items/0": "6387807810caaa3f445f",
+    "药物指南#/medication_categories/categories/5/traits/3/items/0": "5c57c1b135d6396423e2",
+    "药物指南#/medication_categories/categories/5/traits/3/items/1": "52abbc513f563d8fde53",
+    "药物指南#/medication_categories/categories/5/traits/4/items/0": "d3d40a6bfbb101166896",
+    "药物指南#/medication_categories/categories/5/traits/4/items/1": "055e951034b701316d4a",
+    "药物指南#/medication_categories/categories/5/traits/4/items/2": "c31e48f885316953d460",
+    "药物指南#/medication_categories/categories/5/traits/5/items/0": "5e2c00f45104ec984fd0",
+    "药物指南#/medication_categories/categories/5/traits/5/items/1": "512e8b83a9454abbf6d1",
+    "药物指南#/medication_categories/categories/5/traits/5/items/2": "221936fd86cddf0743be",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/0/items/0": "795380696cb65e566f64",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/0/items/1": "1caef37040601ddb72e2",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/0/items/2": "17f27b1ff544553c7d80",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/1/items/0": "233783aafaf53bbc3859",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/1/items/1": "c6520677bec3df1bb276",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/1/items/2": "18712d11d4c37d6fa205",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/2/items/0": "6e60a7b8cdf2582612e8",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/2/items/1": "b6db15d824e096dcdf68",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/2/items/2": "26bd43f4296283c1902b",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/3/items/0": "d1313415845f5b4e1fca",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/3/items/1": "dc5c27310f7e45e35852",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/3/items/2": "bbd7ee5f062dbdad7f72",
+    "营养代谢#/nutritional_metabolism/categories/0/traits/3/items/3": "2eb1b886d9c956a6e969",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/0": "75c7523ecf72f38f1ad6",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/1": "69909307e8a7ee21b181",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/2": "4966791eb8571163c11e",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/3": "c4a55eb373d17c30ad29",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/0": "f872429d54e90094eaff",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/1": "4e48ed52336b44457bb3",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/2": "798242621584c022e18d",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/3": "7139a30666fec0dfe26d",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/1": "15e7bdfc6c5a22ebb4e7",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/2": "3644b7b85c84b770dea8",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/3": "0ab1c3f58f9a9c2cabd3",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/4": "036e0a2fe28845b48819",
+    "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/5": "544db4500d9665105158",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/0": "3b790d645cb238d5e185",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/1": "11a046fcd118b0d42812",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/2": "ac1433eb6f752533fe1e",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/3": "4b7dee38af144aeb0945",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/4": "1d5d5564e10caf7620f8",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/5": "299cd063d144e6e97223",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/0": "23b78c19e3201f92517f",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/1": "51f4095ebe198321fab7",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/2": "4464095f7870d54b35be",
+    "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/3": "635223b37f4f812b2be8",
+    "营养代谢#/nutritional_metabolism/categories/3/traits/0/items/0": "cb39c406ed1161b163cf",
+    "营养代谢#/nutritional_metabolism/categories/3/traits/0/items/1": "399bc308f2d7bffd4b97",
+    "营养代谢#/nutritional_metabolism/categories/3/traits/1/items/0": "04457786fb1a27d7f5f1",
+    "营养代谢#/nutritional_metabolism/categories/3/traits/1/items/1": "b75fc9a10c378e849c62",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/0": "acac39284b2957ebad47",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/1": "2313156d6f09eaa6727b",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/10": "3777a72107c4015d9bff",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/11": "0939e7e524c7da705e7e",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/12": "f69022ab0ce2c6867c24",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/13": "8224643da422a2bb7d82",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/14": "1686cf8acd2e8a700c39",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/16": "8a1feb30203ec7759227",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/17": "e2338f01a2e9269e296e",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/18": "b1083054674da4bcbeea",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/2": "3c62ee9945feca334b1c",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/4": "5f388987864502b658e4",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/5": "28c2fc67dbb16ba3a0df",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/7": "b6ab92e4e8a3fd9e1ba9",
+    "运动基因#/sports_nutrition_profile/categories/0/traits/8": "f9cfe1e11f09f812b725",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/0": "fc678de643a04a32058c",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/10": "a091b92ca644ad8644b6",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/11": "0e62f9aab5c66859e8d4",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/12": "00b19f331f9f0d8ca3f3",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/13": "b1d09d8e278275eb3370",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/14": "e8bc80b898361a1bc47c",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/2": "eae0dac16e2408eaa9c2",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/3": "6837c2cee48c08269144",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/4": "785f8419412bf4e666e2",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/6": "d7578ed65540002f6d1d",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/7": "16cdd983c1a0fc2f8de3",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/8": "ae951120c004b898a55f",
+    "运动基因#/sports_nutrition_profile/categories/1/traits/9": "4bd52a8af8048015ab37",
+    "运动基因#/sports_nutrition_profile/categories/2/traits/0": "68125685436d3da602b2",
+    "运动基因#/sports_nutrition_profile/categories/2/traits/1": "8e6f2efd85b6e5b936d4",
+    "运动基因#/sports_nutrition_profile/categories/2/traits/3": "035f86eb6d377c85bc07",
+    "运动基因#/sports_nutrition_profile/categories/2/traits/7": "c4f88b82abdf298ec231",
+    "运动基因#/sports_nutrition_profile/categories/2/traits/8": "defe603f1d3ed183343a",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/0": "ca67169df2168feaf795",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/1": "49a9cc704202ea84d21a",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/10": "e0eab5d093dfb12a6c0a",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/14": "828e241d3f13111f955b",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/17": "681084b979fa8a1bd7f7",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/2": "f983986c3799c73febf2",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/3": "fd746bc6466caf62617f",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/4": "53853e1c6f3f69981708",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/5": "96d02b127f64e8a5df03",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/6": "30792fc385113c035198",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/7": "4818dd7a7c42c0c04740",
+    "运动基因#/sports_nutrition_profile/categories/3/traits/9": "67e77c9ce62404a25410",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/0": "d91168b2fd43bd3b0663",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/1": "347ea4e228ea843093fb",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/11": "0eb2d8ffacc74340f72c",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/2": "aa6997963677bb2d912c",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/3": "5e32565db725f2c0f464",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/4": "40c9b695312645644b19",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/5": "5e5c3884b9f414b57369",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/7": "63d12e086f54452575d5",
+    "运动基因#/sports_nutrition_profile/categories/4/traits/9": "b58cc6b218ceb4ec0ce5",
+    "遗传倾向#/genetic_profile/categories/0/traits/0": "77d2b0a11e6233b8f7f3",
+    "遗传倾向#/genetic_profile/categories/0/traits/1": "1976479187d1360ed491",
+    "遗传倾向#/genetic_profile/categories/0/traits/10": "3f0a5be56f6fbb98f6ed",
+    "遗传倾向#/genetic_profile/categories/0/traits/11": "f8908eef7ed9b39b4c02",
+    "遗传倾向#/genetic_profile/categories/0/traits/12": "0373ffc4f7cd11737fa8",
+    "遗传倾向#/genetic_profile/categories/0/traits/13": "7ac31bb4ffa463e26b4b",
+    "遗传倾向#/genetic_profile/categories/0/traits/15": "4930de4a30bf4b7dc843",
+    "遗传倾向#/genetic_profile/categories/0/traits/16": "9b4fa4cd3c684debd4bd",
+    "遗传倾向#/genetic_profile/categories/0/traits/17": "f3a9a3220d642fb170b3",
+    "遗传倾向#/genetic_profile/categories/0/traits/18": "b3fc657f44aa2e16fd0b",
+    "遗传倾向#/genetic_profile/categories/0/traits/19": "5dd8cfc7280261da697f",
+    "遗传倾向#/genetic_profile/categories/0/traits/2": "92c14f4f8c170cafb379",
+    "遗传倾向#/genetic_profile/categories/0/traits/20": "89defc8c181565ff066a",
+    "遗传倾向#/genetic_profile/categories/0/traits/22": "cab9417e499a62a12cb8",
+    "遗传倾向#/genetic_profile/categories/0/traits/23": "726361243fd431381da1",
+    "遗传倾向#/genetic_profile/categories/0/traits/24": "e046ca658a3abad29be3",
+    "遗传倾向#/genetic_profile/categories/0/traits/25": "1d537d4abb04477d4436",
+    "遗传倾向#/genetic_profile/categories/0/traits/26": "0293665edeea2d7447b6",
+    "遗传倾向#/genetic_profile/categories/0/traits/27": "356da3916ffc9d33497b",
+    "遗传倾向#/genetic_profile/categories/0/traits/28": "016921b97eed28c91d00",
+    "遗传倾向#/genetic_profile/categories/0/traits/30": "6d9b0e74be8b94d3bc5c",
+    "遗传倾向#/genetic_profile/categories/0/traits/32": "e2b3346dcb5645208068",
+    "遗传倾向#/genetic_profile/categories/0/traits/33": "6b722c07a051f34870e1",
+    "遗传倾向#/genetic_profile/categories/0/traits/34": "864db2d8bce399f86067",
+    "遗传倾向#/genetic_profile/categories/0/traits/35": "ccb5acb1f09de6483d55",
+    "遗传倾向#/genetic_profile/categories/0/traits/36": "3d3cc41f7ff6017390df",
+    "遗传倾向#/genetic_profile/categories/0/traits/37": "173374540e8e6022f42a",
+    "遗传倾向#/genetic_profile/categories/0/traits/39": "374ae0fc75debc42bf23",
+    "遗传倾向#/genetic_profile/categories/0/traits/4": "ed9b221de2a903ce32e3",
+    "遗传倾向#/genetic_profile/categories/0/traits/5": "d114789ed1fccf22ffa4",
+    "遗传倾向#/genetic_profile/categories/0/traits/6": "8733017a0fa9ad44fc71",
+    "遗传倾向#/genetic_profile/categories/0/traits/7": "0c1d6ddede31aa07b71f",
+    "遗传倾向#/genetic_profile/categories/0/traits/8": "0dd51fb224ed04cdb4c7",
+    "遗传倾向#/genetic_profile/categories/0/traits/9": "320654d0ec829664d4ce",
+    "遗传倾向#/genetic_profile/categories/1/traits/0": "fce2dedade42e316ca82",
+    "遗传倾向#/genetic_profile/categories/1/traits/1": "84fe588e5bdae611951e",
+    "遗传倾向#/genetic_profile/categories/1/traits/10": "d056c98c94d057e7d24a",
+    "遗传倾向#/genetic_profile/categories/1/traits/11": "47f1504dcfc90e9ca58d",
+    "遗传倾向#/genetic_profile/categories/1/traits/12": "65ff75ec203454181ac8",
+    "遗传倾向#/genetic_profile/categories/1/traits/13": "723cf70349bf0e792ecc",
+    "遗传倾向#/genetic_profile/categories/1/traits/15": "28e8595a2b50fdc090c9",
+    "遗传倾向#/genetic_profile/categories/1/traits/16": "f983986c3799c73febf2",
+    "遗传倾向#/genetic_profile/categories/1/traits/17": "de9e896c79a999fc7594",
+    "遗传倾向#/genetic_profile/categories/1/traits/18": "d69eea9cbc3f67580731",
+    "遗传倾向#/genetic_profile/categories/1/traits/19": "11e20ed433a9faa286a9",
+    "遗传倾向#/genetic_profile/categories/1/traits/2": "8230842e858574e668c3",
+    "遗传倾向#/genetic_profile/categories/1/traits/20": "89a9ec601d7cc41d5c19",
+    "遗传倾向#/genetic_profile/categories/1/traits/22": "51b2e783dbafbb2ad5e5",
+    "遗传倾向#/genetic_profile/categories/1/traits/24": "d74428b354e4910b1995",
+    "遗传倾向#/genetic_profile/categories/1/traits/25": "32135e3927cdc25d3856",
+    "遗传倾向#/genetic_profile/categories/1/traits/27": "4be3d38b22e4595a2a87",
+    "遗传倾向#/genetic_profile/categories/1/traits/29": "4679b5069def583b7574",
+    "遗传倾向#/genetic_profile/categories/1/traits/3": "222567617b358534c038",
+    "遗传倾向#/genetic_profile/categories/1/traits/31": "a6be0fcca73d0393b5b3",
+    "遗传倾向#/genetic_profile/categories/1/traits/32": "bbf6d88842461dc6c0fb",
+    "遗传倾向#/genetic_profile/categories/1/traits/33": "715636cdc6432fccbf65",
+    "遗传倾向#/genetic_profile/categories/1/traits/34": "f4969609dc9751d9d1ae",
+    "遗传倾向#/genetic_profile/categories/1/traits/38": "5d539df8bb0123915522",
+    "遗传倾向#/genetic_profile/categories/1/traits/4": "43f7d9629a8ec70cb039",
+    "遗传倾向#/genetic_profile/categories/1/traits/42": "82e9e7dafb80048e98ba",
+    "遗传倾向#/genetic_profile/categories/1/traits/43": "7c346c63978e055ae08b",
+    "遗传倾向#/genetic_profile/categories/1/traits/5": "9b53623638fa792628a3",
+    "遗传倾向#/genetic_profile/categories/1/traits/7": "3f9ae13c80b2df760571",
+    "遗传倾向#/genetic_profile/categories/1/traits/8": "010aabc974799d4f15d8",
+    "遗传倾向#/genetic_profile/categories/1/traits/9": "bcf58d439cd14c47d85f",
+    "遗传倾向#/genetic_profile/categories/2/traits/0": "7c2ae2e059c23764c9bd",
+    "遗传倾向#/genetic_profile/categories/2/traits/1": "3534cab945708180f9e6",
+    "遗传倾向#/genetic_profile/categories/2/traits/10": "4a2a44556b655abc7196",
+    "遗传倾向#/genetic_profile/categories/2/traits/12": "bc20c1d09e5507bc9b5c",
+    "遗传倾向#/genetic_profile/categories/2/traits/13": "792b5a639d11ef030bd2",
+    "遗传倾向#/genetic_profile/categories/2/traits/14": "31065a6d2029182c8f75",
+    "遗传倾向#/genetic_profile/categories/2/traits/15": "3f8c63ad9ec6ae01e457",
+    "遗传倾向#/genetic_profile/categories/2/traits/16": "a575548a97dc0ca07a5c",
+    "遗传倾向#/genetic_profile/categories/2/traits/17": "bbf0ac49c6d3f04132e3",
+    "遗传倾向#/genetic_profile/categories/2/traits/18": "335688f8f55018ffdbcb",
+    "遗传倾向#/genetic_profile/categories/2/traits/19": "ffe85a9a565ff199f76e",
+    "遗传倾向#/genetic_profile/categories/2/traits/2": "80d2d56e2318edca2ee6",
+    "遗传倾向#/genetic_profile/categories/2/traits/25": "065e2b91eb9ccf1ed4e4",
+    "遗传倾向#/genetic_profile/categories/2/traits/26": "9b6af79493e2a5b7497b",
+    "遗传倾向#/genetic_profile/categories/2/traits/28": "4958ae0e37650acebad8",
+    "遗传倾向#/genetic_profile/categories/2/traits/3": "bd716d6abe706f5b4da2",
+    "遗传倾向#/genetic_profile/categories/2/traits/30": "c974b9ceb5884b96f335",
+    "遗传倾向#/genetic_profile/categories/2/traits/31": "c83f03b84944cdf0b814",
+    "遗传倾向#/genetic_profile/categories/2/traits/32": "cb18b083109c650dfa3a",
+    "遗传倾向#/genetic_profile/categories/2/traits/33": "3ade730923a9db6c350e",
+    "遗传倾向#/genetic_profile/categories/2/traits/5": "010bce682fe0b719ffe5",
+    "遗传倾向#/genetic_profile/categories/2/traits/7": "b2862d00ca306728d1b1",
+    "遗传倾向#/genetic_profile/categories/2/traits/8": "b75a8093a5f14701a174",
+    "遗传倾向#/genetic_profile/categories/2/traits/9": "13e718e17c9d230c3973",
+    "遗传倾向#/genetic_profile/categories/3/traits/0": "b5e2f46f5c43f02cfe87",
+    "遗传倾向#/genetic_profile/categories/3/traits/1": "b96085281aed507256a2",
+    "遗传倾向#/genetic_profile/categories/3/traits/10": "f533723ff8ae030cfad3",
+    "遗传倾向#/genetic_profile/categories/3/traits/11": "5c2a66c52629b9d5b672",
+    "遗传倾向#/genetic_profile/categories/3/traits/12": "13a36a78560565bc1baf",
+    "遗传倾向#/genetic_profile/categories/3/traits/13": "426401b48c407b311c24",
+    "遗传倾向#/genetic_profile/categories/3/traits/14": "ac9c95e0b5ad094bd2d5",
+    "遗传倾向#/genetic_profile/categories/3/traits/15": "16e48862103dc0c71c4d",
+    "遗传倾向#/genetic_profile/categories/3/traits/16": "ae951120c004b898a55f",
+    "遗传倾向#/genetic_profile/categories/3/traits/17": "aecc7587ceee0631c1ed",
+    "遗传倾向#/genetic_profile/categories/3/traits/18": "88491b3ec81612cc9ad2",
+    "遗传倾向#/genetic_profile/categories/3/traits/19": "b45616830e6f010aef06",
+    "遗传倾向#/genetic_profile/categories/3/traits/2": "a8ffca6c0936ef1fd36f",
+    "遗传倾向#/genetic_profile/categories/3/traits/20": "95bd9d3c4a4333676db3",
+    "遗传倾向#/genetic_profile/categories/3/traits/21": "eb8c1a6395c122df76a1",
+    "遗传倾向#/genetic_profile/categories/3/traits/22": "963ea31ef00f9fc34f6c",
+    "遗传倾向#/genetic_profile/categories/3/traits/25": "0e62f9aab5c66859e8d4",
+    "遗传倾向#/genetic_profile/categories/3/traits/26": "4bd52a8af8048015ab37",
+    "遗传倾向#/genetic_profile/categories/3/traits/27": "573c52286adb5fe65b8b",
+    "遗传倾向#/genetic_profile/categories/3/traits/28": "0f56de1ccd3ea5ec1b15",
+    "遗传倾向#/genetic_profile/categories/3/traits/29": "6c91c17509c6b7af4ee3",
+    "遗传倾向#/genetic_profile/categories/3/traits/3": "9ed169610c48e77172dd",
+    "遗传倾向#/genetic_profile/categories/3/traits/4": "b1d09d8e278275eb3370",
+    "遗传倾向#/genetic_profile/categories/3/traits/5": "e8bc80b898361a1bc47c",
+    "遗传倾向#/genetic_profile/categories/3/traits/6": "7507475677b205bc8e2a",
+    "遗传倾向#/genetic_profile/categories/3/traits/8": "29531065210dd40b3cb5",
+    "遗传倾向#/genetic_profile/categories/3/traits/9": "3b406c9ab81f89c95ffa",
+    "遗传性疾病#/genetic_disorder/categories/0/traits/0": "fed2cc781b9e54cafc52",
+    "遗传性疾病#/genetic_disorder/categories/0/traits/2": "21da154bbddc86befcd8",
+    "遗传性疾病#/genetic_disorder/categories/0/traits/3": "27c120a257b137778316",
+    "遗传性疾病#/genetic_disorder/categories/0/traits/4": "b1587ccb28ff9cfb0d9e",
+    "遗传性疾病#/genetic_disorder/categories/1/traits/0": "8cbc7d44f0bfc3b1e393",
+    "遗传性疾病#/genetic_disorder/categories/1/traits/1": "4a905be5bda57b8d66e8",
+    "遗传性疾病#/genetic_disorder/categories/1/traits/2": "f6d62217a00a3b369547",
+    "遗传性疾病#/genetic_disorder/categories/1/traits/3": "fcabaa255995b2425259",
+    "遗传性疾病#/genetic_disorder/categories/1/traits/4": "65638ad184ddcba63335",
+    "遗传性疾病#/genetic_disorder/categories/2/traits/0": "a7106b2d549fed48a788",
+    "遗传性疾病#/genetic_disorder/categories/2/traits/1": "30fe6121545451801f63",
+    "遗传性疾病#/genetic_disorder/categories/2/traits/2": "cbd60a1de122a0f8266d",
+    "遗传性疾病#/genetic_disorder/categories/2/traits/3": "c5e060e9ceed9387e873",
+    "遗传性疾病#/genetic_disorder/categories/3/traits/0": "c923fab3eef3032c8ea2",
+    "遗传性疾病#/genetic_disorder/categories/3/traits/1": "666c9866f071874e95ea",
+    "遗传性疾病#/genetic_disorder/categories/3/traits/2": "dd1f7f59ffc484f7078d",
+    "遗传性疾病#/genetic_disorder/categories/3/traits/3": "3e112d4fa47726114781",
+    "遗传性疾病#/genetic_disorder/categories/3/traits/4": "027d1e5b653c150d75ee",
+    "遗传性疾病#/genetic_disorder/categories/4/traits/0": "1937ec00d277ef1f15a6",
+    "遗传性疾病#/genetic_disorder/categories/4/traits/1": "a71ee6a1cd2d4f2e8cb4",
+    "遗传性疾病#/genetic_disorder/categories/4/traits/2": "b865f77f2e91a99e1e40",
+    "遗传性疾病#/genetic_disorder/categories/4/traits/3": "128121c7af8f43714bef",
+    "遗传性疾病#/genetic_disorder/categories/5/traits/1": "37704f32a041353023ac",
+    "遗传性疾病#/genetic_disorder/categories/5/traits/2": "922e5ece58ecf3d44903",
+    "遗传性疾病#/genetic_disorder/categories/5/traits/3": "9ad4cdf1cab59a6b31fb",
+    "遗传性疾病#/genetic_disorder/categories/6/traits/0": "2dc31b3b75f520d3047f",
+    "遗传性疾病#/genetic_disorder/categories/6/traits/1": "a7422b1d8e505ef6cc7c",
+    "遗传性疾病#/genetic_disorder/categories/6/traits/2": "649ba49d8297be9bd4d8",
+    "遗传性疾病#/genetic_disorder/categories/6/traits/3": "9057e9c4d888726473a0",
+    "遗传特征#/genetic_profile/categories/0/traits/0": "e046ca658a3abad29be3",
+    "遗传特征#/genetic_profile/categories/0/traits/1": "17f27b1ff544553c7d80",
+    "遗传特征#/genetic_profile/categories/0/traits/10": "b3fc657f44aa2e16fd0b",
+    "遗传特征#/genetic_profile/categories/0/traits/11": "7ac31bb4ffa463e26b4b",
+    "遗传特征#/genetic_profile/categories/0/traits/12": "011993f3fecefe7525fb",
+    "遗传特征#/genetic_profile/categories/0/traits/13": "5dd8cfc7280261da697f",
+    "遗传特征#/genetic_profile/categories/0/traits/15": "89defc8c181565ff066a",
+    "遗传特征#/genetic_profile/categories/0/traits/17": "b969e1ddd8fff7d7aaa4",
+    "遗传特征#/genetic_profile/categories/0/traits/18": "502339e62311e28475bb",
+    "遗传特征#/genetic_profile/categories/0/traits/19": "320654d0ec829664d4ce",
+    "遗传特征#/genetic_profile/categories/0/traits/2": "726361243fd431381da1",
+    "遗传特征#/genetic_profile/categories/0/traits/20": "0293665edeea2d7447b6",
+    "遗传特征#/genetic_profile/categories/0/traits/21": "0dd51fb224ed04cdb4c7",
+    "遗传特征#/genetic_profile/categories/0/traits/22": "3d3cc41f7ff6017390df",
+    "遗传特征#/genetic_profile/categories/0/traits/23": "7c7bd2ecb386b7cec567",
+    "遗传特征#/genetic_profile/categories/0/traits/24": "356da3916ffc9d33497b",
+    "遗传特征#/genetic_profile/categories/0/traits/3": "f8908eef7ed9b39b4c02",
+    "遗传特征#/genetic_profile/categories/0/traits/4": "3f0a5be56f6fbb98f6ed",
+    "遗传特征#/genetic_profile/categories/0/traits/5": "0373ffc4f7cd11737fa8",
+    "遗传特征#/genetic_profile/categories/0/traits/6": "aa588476d3475458b372",
+    "遗传特征#/genetic_profile/categories/0/traits/7": "1976479187d1360ed491",
+    "遗传特征#/genetic_profile/categories/0/traits/8": "29ac26b898e615a6a961",
+    "遗传特征#/genetic_profile/categories/0/traits/9": "5bf95ee6abf28e458b0f",
+    "遗传特征#/genetic_profile/categories/1/traits/0": "7d004ad5204c0d6e81fc",
+    "遗传特征#/genetic_profile/categories/1/traits/1": "6c8b0fe28a11860372c4",
+    "遗传特征#/genetic_profile/categories/1/traits/11": "a0e1923f8d203e3bc47e",
+    "遗传特征#/genetic_profile/categories/1/traits/12": "efb7f0f6015c988eab53",
+    "遗传特征#/genetic_profile/categories/1/traits/13": "30a6bc4043db82de9d9e",
+    "遗传特征#/genetic_profile/categories/1/traits/15": "5d539df8bb0123915522",
+    "遗传特征#/genetic_profile/categories/1/traits/17": "3b406c9ab81f89c95ffa",
+    "遗传特征#/genetic_profile/categories/1/traits/18": "7887dab854c0af80635f",
+    "遗传特征#/genetic_profile/categories/1/traits/2": "7acde3383b97462ea9f8",
+    "遗传特征#/genetic_profile/categories/1/traits/3": "7cdbf83f706279bb9543",
+    "遗传特征#/genetic_profile/categories/1/traits/4": "370e6e61e5515ecc976a",
+    "遗传特征#/genetic_profile/categories/1/traits/5": "85ee521171caa391d5bd",
+    "遗传特征#/genetic_profile/categories/1/traits/6": "67d8dd722281e6731c9f",
+    "遗传特征#/genetic_profile/categories/1/traits/7": "5f388987864502b658e4",
+    "遗传特征#/genetic_profile/categories/1/traits/8": "640f463f434e51739074",
+    "遗传特征#/genetic_profile/categories/1/traits/9": "262c5d1f779a9ea6588c",
+    "遗传特征#/genetic_profile/categories/2/traits/0": "d056c98c94d057e7d24a",
+    "遗传特征#/genetic_profile/categories/2/traits/1": "e82b12b1353ef5a5a04d",
+    "遗传特征#/genetic_profile/categories/2/traits/10": "3b815072fcfdb0a05481",
+    "遗传特征#/genetic_profile/categories/2/traits/12": "7f5b6794c581f19e0ce4",
+    "遗传特征#/genetic_profile/categories/2/traits/13": "827319c02c36625f92a1",
+    "遗传特征#/genetic_profile/categories/2/traits/14": "56e72b621ac3e9aae732",
+    "遗传特征#/genetic_profile/categories/2/traits/15": "04fbe5dc04af87035f37",
+    "遗传特征#/genetic_profile/categories/2/traits/17": "7c6db471c8ce2891eb89",
+    "遗传特征#/genetic_profile/categories/2/traits/18": "50c690a94c22801bb92b",
+    "遗传特征#/genetic_profile/categories/2/traits/2": "b97e11e0d6fff74cd48c",
+    "遗传特征#/genetic_profile/categories/2/traits/20": "13e718e17c9d230c3973",
+    "遗传特征#/genetic_profile/categories/2/traits/21": "3dbabf1b3921001c168d",
+    "遗传特征#/genetic_profile/categories/2/traits/22": "3f8c63ad9ec6ae01e457",
+    "遗传特征#/genetic_profile/categories/2/traits/23": "8d80b2617dbefe44cab5",
+    "遗传特征#/genetic_profile/categories/2/traits/24": "792b5a639d11ef030bd2",
+    "遗传特征#/genetic_profile/categories/2/traits/3": "504d8a9088c17d341839",
+    "遗传特征#/genetic_profile/categories/2/traits/4": "084f6278dfa777618254",
+    "遗传特征#/genetic_profile/categories/2/traits/5": "ec7d219db1423aa8fef2",
+    "遗传特征#/genetic_profile/categories/2/traits/6": "91226f4ce2888b6b5d78",
+    "遗传特征#/genetic_profile/categories/2/traits/7": "b75a8093a5f14701a174",
+    "遗传特征#/genetic_profile/categories/2/traits/8": "cff415af41a75f41ab52",
+    "遗传特征#/genetic_profile/categories/3/traits/0": "5058100e5b996b120a59",
+    "遗传特征#/genetic_profile/categories/3/traits/1": "51b2e783dbafbb2ad5e5",
+    "遗传特征#/genetic_profile/categories/3/traits/10": "e8bc80b898361a1bc47c",
+    "遗传特征#/genetic_profile/categories/3/traits/11": "16cdd983c1a0fc2f8de3",
+    "遗传特征#/genetic_profile/categories/3/traits/12": "6837c2cee48c08269144",
+    "遗传特征#/genetic_profile/categories/3/traits/13": "f69022ab0ce2c6867c24",
+    "遗传特征#/genetic_profile/categories/3/traits/14": "689290d405293faf73dd",
+    "遗传特征#/genetic_profile/categories/3/traits/17": "bbf35fed5f3342661662",
+    "遗传特征#/genetic_profile/categories/3/traits/18": "8846ee24c288812fbc5c",
+    "遗传特征#/genetic_profile/categories/3/traits/19": "067f9e36141cdb84c658",
+    "遗传特征#/genetic_profile/categories/3/traits/20": "1b6945c75d245d7f2077",
+    "遗传特征#/genetic_profile/categories/3/traits/21": "8f5a3567a748f90474b4",
+    "遗传特征#/genetic_profile/categories/3/traits/22": "b207bafc0a7303dd0e48",
+    "遗传特征#/genetic_profile/categories/3/traits/23": "b1d09d8e278275eb3370",
+    "遗传特征#/genetic_profile/categories/3/traits/24": "9ed169610c48e77172dd",
+    "遗传特征#/genetic_profile/categories/3/traits/25": "4bd52a8af8048015ab37",
+    "遗传特征#/genetic_profile/categories/3/traits/26": "a8ffca6c0936ef1fd36f",
+    "遗传特征#/genetic_profile/categories/3/traits/27": "ac9c95e0b5ad094bd2d5",
+    "遗传特征#/genetic_profile/categories/3/traits/28": "16bbb8be21809d0928cd",
+    "遗传特征#/genetic_profile/categories/3/traits/29": "310aa5463348d3450cd9",
+    "遗传特征#/genetic_profile/categories/3/traits/3": "92334d29473bbba1c8d8",
+    "遗传特征#/genetic_profile/categories/3/traits/4": "fc678de643a04a32058c",
+    "遗传特征#/genetic_profile/categories/3/traits/5": "92e1601974034f455e44",
+    "遗传特征#/genetic_profile/categories/3/traits/6": "eae0dac16e2408eaa9c2",
+    "遗传特征#/genetic_profile/categories/3/traits/7": "e1a9d12e1c3a08a0d6ac",
+    "遗传特征#/genetic_profile/categories/3/traits/8": "f983986c3799c73febf2",
+    "遗传特征#/genetic_profile/categories/3/traits/9": "b91fc784d64feb51f94a",
+    "饮食偏好#/food_preferences/categories/0/traits/0": "57e65116a8480f97765f",
+    "饮食偏好#/food_preferences/categories/0/traits/1": "ad5c32b181be2ba53bd8",
+    "饮食偏好#/food_preferences/categories/0/traits/11": "c00cea394f2dc4a46810",
+    "饮食偏好#/food_preferences/categories/0/traits/2": "40d0b73fa4637808572b",
+    "饮食偏好#/food_preferences/categories/0/traits/3": "00ee74c17d98fe180b9e",
+    "饮食偏好#/food_preferences/categories/0/traits/4": "367a2e100869e755930a",
+    "饮食偏好#/food_preferences/categories/0/traits/5": "09f6c85318b9dd813f20",
+    "饮食偏好#/food_preferences/categories/0/traits/6": "0653bffa4571440a8968",
+    "饮食偏好#/food_preferences/categories/0/traits/7": "1aaa33939bfb879bed35",
+    "饮食偏好#/food_preferences/categories/0/traits/8": "e37c9d23e272ca5a9a80",
+    "饮食偏好#/food_preferences/categories/0/traits/9": "2db6bc1c26c17f8ff29f",
+    "饮食偏好#/food_preferences/categories/1/traits/0": "4dd6a5cf722a8f5a8088",
+    "饮食偏好#/food_preferences/categories/1/traits/1": "bd6d5280fae0f2f3256d",
+    "饮食偏好#/food_preferences/categories/1/traits/10": "7a5b337fccfd6989ace0",
+    "饮食偏好#/food_preferences/categories/1/traits/12": "ed7157f8850394835a07",
+    "饮食偏好#/food_preferences/categories/1/traits/2": "6190aa897bc92fb42bfd",
+    "饮食偏好#/food_preferences/categories/1/traits/3": "bfe159d7f8d537d1ac99",
+    "饮食偏好#/food_preferences/categories/1/traits/4": "980398be06f3edfc66f3",
+    "饮食偏好#/food_preferences/categories/1/traits/5": "b58c0ed2606286713ff1",
+    "饮食偏好#/food_preferences/categories/1/traits/6": "1811460c428692c48401",
+    "饮食偏好#/food_preferences/categories/1/traits/7": "cf55483128dd0094345f",
+    "饮食偏好#/food_preferences/categories/1/traits/8": "eca03702b5f67ecedd4d",
+    "饮食偏好#/food_preferences/categories/1/traits/9": "8eb1611705b411235417",
+    "饮食偏好#/food_preferences/categories/2/traits/0": "00dda2c84f5569ef1454",
+    "饮食偏好#/food_preferences/categories/2/traits/1": "ff5adee3ec6497ea72d1",
+    "饮食偏好#/food_preferences/categories/2/traits/11": "32d34432e3e57207dd86",
+    "饮食偏好#/food_preferences/categories/2/traits/2": "9db35e58bba4d47e425b",
+    "饮食偏好#/food_preferences/categories/2/traits/3": "21ce4f880b507f563a4d",
+    "饮食偏好#/food_preferences/categories/2/traits/4": "f10ce252a32fd89eaeac",
+    "饮食偏好#/food_preferences/categories/2/traits/5": "bec999d6e279805f22df",
+    "饮食偏好#/food_preferences/categories/2/traits/6": "3349e1913df8fa603f34",
+    "饮食偏好#/food_preferences/categories/2/traits/7": "b5e211939aa5b83983e5",
+    "饮食偏好#/food_preferences/categories/2/traits/8": "d27cd031808b39d0bffa",
+    "饮食偏好#/food_preferences/categories/2/traits/9": "8e5563601ffdf3b62bc9",
+    "饮食偏好#/food_preferences/categories/3/traits/0": "71005b586a174adfd35d",
+    "饮食偏好#/food_preferences/categories/3/traits/1": "445e0ba49c5447d03f4a",
+    "饮食偏好#/food_preferences/categories/3/traits/10": "198de9560f14412edd65",
+    "饮食偏好#/food_preferences/categories/3/traits/11": "2caf194b6cfa607e8d32",
+    "饮食偏好#/food_preferences/categories/3/traits/12": "d0342fcbc632cb2152a9",
+    "饮食偏好#/food_preferences/categories/3/traits/13": "388d98f18e5d42b30c44",
+    "饮食偏好#/food_preferences/categories/3/traits/14": "bf41288286925ea55078",
+    "饮食偏好#/food_preferences/categories/3/traits/15": "c62929ee2b1f5c622259",
+    "饮食偏好#/food_preferences/categories/3/traits/16": "f5ed6bccc9c9cde136ec",
+    "饮食偏好#/food_preferences/categories/3/traits/17": "38d1af3a96080b04cae6",
+    "饮食偏好#/food_preferences/categories/3/traits/18": "904f168d42cb9a6e990e",
+    "饮食偏好#/food_preferences/categories/3/traits/19": "fe79f456052b9422b194",
+    "饮食偏好#/food_preferences/categories/3/traits/2": "4a5e4140d8ade2b79af7",
+    "饮食偏好#/food_preferences/categories/3/traits/20": "073d1af265a68fbdc86e",
+    "饮食偏好#/food_preferences/categories/3/traits/26": "d5c614ab421cc8ee9b4d",
+    "饮食偏好#/food_preferences/categories/3/traits/4": "a3628bdd7372db73e66a",
+    "饮食偏好#/food_preferences/categories/3/traits/5": "b8236f9c3cf539b3bf08",
+    "饮食偏好#/food_preferences/categories/3/traits/6": "d68242b3a5abbffe13df",
+    "饮食偏好#/food_preferences/categories/3/traits/7": "a9c60b5b472ddc90e143",
+    "饮食偏好#/food_preferences/categories/3/traits/8": "085acacc2735a944bc37",
+    "饮食偏好#/food_preferences/categories/3/traits/9": "ae338b64545bc7326114",
+    "饮食偏好#/food_preferences/categories/4/traits/0": "9ee3da42ff55b8d05015",
+    "饮食偏好#/food_preferences/categories/4/traits/1": "24f44050e5fb812cefc1",
+    "饮食偏好#/food_preferences/categories/4/traits/11": "aa1b1c5c70e32b5fde51",
+    "饮食偏好#/food_preferences/categories/4/traits/17": "ce64f26fb21f74488de6",
+    "饮食偏好#/food_preferences/categories/4/traits/2": "5bc0494dc6d26b889fe3",
+    "饮食偏好#/food_preferences/categories/4/traits/3": "b9d83fbc07cbb8792be2",
+    "饮食偏好#/food_preferences/categories/4/traits/4": "6e69d00f5a79c63581ee",
+    "饮食偏好#/food_preferences/categories/4/traits/5": "496eaa7799c2eea36a36",
+    "饮食偏好#/food_preferences/categories/4/traits/6": "cdcd9b548e1b1564352b",
+    "饮食偏好#/food_preferences/categories/4/traits/7": "b2428ece1703362c8583",
+    "饮食偏好#/food_preferences/categories/4/traits/8": "b43c93209481bd0985fa",
+    "饮食偏好#/food_preferences/categories/4/traits/9": "2a4a62db41e702a298bc",
+    "饮食偏好#/food_preferences/categories/5/traits/0": "a7dd49f2fdee640d35f2",
+    "饮食偏好#/food_preferences/categories/5/traits/1": "385dd2fc378ac2e9af53",
+    "饮食偏好#/food_preferences/categories/5/traits/2": "7818530f211869a03c09",
+    "饮食偏好#/food_preferences/categories/5/traits/3": "08d3a7a5c84063acbb70",
+    "饮食偏好#/food_preferences/categories/5/traits/4": "bd230cdac9662f75543d",
+    "饮食偏好#/food_preferences/categories/5/traits/5": "1e6b485be691044c4a97",
+    "饮食偏好#/food_preferences/categories/5/traits/6": "0472481c4533ba9803db",
+    "饮食偏好#/food_preferences/categories/5/traits/7": "dde582567874ebb4f051",
+    "饮食偏好#/food_preferences/categories/5/traits/8": "28cff7db31d33a398d2a",
+    "饮食偏好#/food_preferences/categories/5/traits/9": "5a1217548144306e7e5c",
+    "饮食偏好#/food_preferences/categories/6/traits/0": "bdd8e8af22be161e1bc0",
+    "饮食偏好#/food_preferences/categories/6/traits/1": "77eae13b7b77a3c69e84",
+    "饮食偏好#/food_preferences/categories/6/traits/2": "518429a755b662ace49a",
+    "饮食偏好#/food_preferences/categories/6/traits/3": "fd4ab18792b2d0c8d991",
+    "饮食偏好#/food_preferences/categories/6/traits/4": "f79262c4fa256ed44aff",
+    "饮食偏好#/food_preferences/categories/6/traits/5": "4679b5069def583b7574",
+    "饮食偏好#/food_preferences/categories/6/traits/6": "3a03c1349fd55b6e33b2",
+    "饮食偏好#/food_preferences/categories/6/traits/7": "b8bfb673475bcadcd7b8",
+    "饮食偏好#/food_preferences/categories/6/traits/8": "a15b02c82a8cf6d89afd",
+    "饮食偏好#/food_preferences/categories/6/traits/9": "17150da9de56d7cb28ad"
+  },
+  "observations": {
+    "233783aafaf53bbc3859": {
+      "alt": "A",
+      "coordinate": "chr15:74749576",
+      "copy": [
+        "这意味着：在吸烟人群的研究中，您的这项遗传结果与咖啡因分解较慢有关。",
+        "这意味着：在吸烟人群的研究中，您的这项遗传结果与咖啡因分解较慢有关。",
+        "这意味着：在吸烟人群的研究中，您的这项遗传结果与咖啡因分解较快有关。"
+      ],
+      "gene": "未注释",
+      "ref": "C",
+      "rs": "rs762551"
+    },
+    "5a958a6a93626c26f5e9": {
+      "alt": "C",
+      "coordinate": "chr2:233916448",
+      "copy": [
+        "这意味着：在一项受控冷刺激研究中，这类遗传结果对应的人群通常在较高温度下感到冷痛。",
+        "这意味着：在一项受控冷刺激研究中，这类遗传结果对应的人群冷痛反应更接近研究中的常见类型。",
+        "这意味着：在一项受控冷刺激研究中，这类遗传结果对应的人群通常在较低温度下感到冷痛。"
+      ],
+      "gene": "TRPM8",
+      "ref": "T",
+      "rs": "rs10166942"
+    },
+    "8b6be6bee6e54966a847": {
+      "alt": "A",
+      "coordinate": "chr12:111803962",
+      "copy": [
+        "这意味着：从这项遗传线索看，您的乙醛分解功能受到的影响较小。",
+        "这意味着：从这项遗传线索看，您的乙醛分解功能有降低的倾向。",
+        "这意味着：从这项遗传线索看，您的乙醛分解功能有明显降低的倾向。"
+      ],
+      "gene": "ALDH2",
+      "ref": "G",
+      "rs": "rs671"
+    },
+    "a01519c8797d86387e81": {
+      "alt": "T",
+      "coordinate": "chr6:165653494",
+      "copy": [
+        "这意味着：在巴瑶族人群的研究中，这类遗传记录对应的脾脏大小相对较小。",
+        "这意味着：在巴瑶族人群的研究中，这类遗传记录对应的脾脏大小处于比较组中间。",
+        "这意味着：在巴瑶族人群的研究中，这类遗传记录对应的脾脏大小相对较大。"
+      ],
+      "gene": "PDE10A",
+      "ref": "C",
+      "rs": "rs3008052"
+    },
+    "d7578ed65540002f6d1d": {
+      "alt": "T",
+      "coordinate": "chr11:66560624",
+      "copy": [
+        "从基因看，您的爆发力潜力较好：ACTN3为R/R型，两份基因都能制造快肌纤维里的α-辅肌动蛋白-3。",
+        "从基因看，您的爆发力潜力处于中等水平：ACTN3为R/X型，介于更擅长爆发用力的R/R型和较弱的X/X型之间。",
+        "从基因看，您的爆发力潜力偏弱：ACTN3为X/X型，快肌纤维里缺少α-辅肌动蛋白-3。"
+      ],
+      "gene": "ACTN3",
+      "ref": "C",
+      "rs": "rs1815739"
+    },
+    "fc678de643a04a32058c": {
+      "alt": "T",
+      "coordinate": "chr11:66560624",
+      "copy": [
+        "从基因看，您的爆发力潜力较好：ACTN3为R/R型，两份基因都能制造快肌纤维里的α-辅肌动蛋白-3。",
+        "从基因看，您的爆发力潜力处于中等水平：ACTN3为R/X型，介于更擅长爆发用力的R/R型和较弱的X/X型之间。",
+        "从基因看，您的爆发力潜力偏弱：ACTN3为X/X型，快肌纤维里缺少α-辅肌动蛋白-3。"
+      ],
+      "gene": "ACTN3",
+      "ref": "C",
+      "rs": "rs1815739"
+    }
+  },
+  "rules": {
+    "体检分析助手#/lab_categories/categories/3/traits/0/items/10": {
+      "kind": "marker",
+      "note": "",
+      "subject": "白球比"
+    },
+    "体检分析助手#/lab_categories/categories/4/traits/0/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "肌酸激酶水平"
+    },
+    "体检分析助手#/lab_categories/categories/4/traits/0/items/2": {
+      "kind": "marker",
+      "note": "",
+      "subject": "肌红蛋白"
+    },
+    "心理特质#/psychological_profile/categories/0/traits/10": {
+      "kind": "marker",
+      "note": "",
+      "subject": "自我否定感受倾向"
+    },
+    "心理特质#/psychological_profile/categories/0/traits/14": {
+      "kind": "marker",
+      "note": "",
+      "subject": "孤独感倾向"
+    },
+    "心理特质#/psychological_profile/categories/0/traits/22": {
+      "kind": "marker",
+      "note": "",
+      "subject": "焦虑感受倾向"
+    },
+    "心理特质#/psychological_profile/categories/1/traits/2": {
+      "kind": "inverse",
+      "note": "",
+      "subject": "情绪性进食倾向"
+    },
+    "心理特质#/psychological_profile/categories/1/traits/6": {
+      "kind": "marker",
+      "note": "",
+      "subject": "反应用时"
+    },
+    "心理特质#/psychological_profile/categories/1/traits/7": {
+      "kind": "marker",
+      "note": "",
+      "subject": "新问题推理任务表现"
+    },
+    "心理特质#/psychological_profile/categories/2/traits/12": {
+      "kind": "marker",
+      "note": "",
+      "subject": "右手相对操作优势"
+    },
+    "心理特质#/psychological_profile/categories/2/traits/16": {
+      "kind": "marker",
+      "note": "",
+      "subject": "新问题推理任务表现"
+    },
+    "心理特质#/psychological_profile/categories/2/traits/19": {
+      "kind": "marker",
+      "note": "",
+      "subject": "新问题推理任务表现"
+    },
+    "心理特质#/psychological_profile/categories/3/traits/2": {
+      "kind": "marker",
+      "note": "",
+      "subject": "焦虑感受倾向"
+    },
+    "心理特质#/psychological_profile/categories/4/traits/12": {
+      "kind": "marker",
+      "note": "",
+      "subject": "信任他人倾向"
+    },
+    "心理特质#/psychological_profile/categories/4/traits/18": {
+      "kind": "group",
+      "note": "来源为自评拒绝敏感度和OPRM1分组记录，未生成疾病或人格诊断。",
+      "subject": "对被拒绝的敏感感受"
+    },
+    "心理特质#/psychological_profile/categories/4/traits/7": {
+      "kind": "marker",
+      "note": "",
+      "subject": "无偿帮助他人的投入时间"
+    },
+    "感染抗性#/infection_immunity_profile/categories/0/traits/12": {
+      "kind": "marker",
+      "note": "",
+      "subject": "呼吸道合胞病毒肽抗体阳性"
+    },
+    "感染抗性#/infection_immunity_profile/categories/0/traits/19": {
+      "kind": "marker",
+      "note": "",
+      "subject": "乙肝疫苗接种后的抗体反应"
+    },
+    "感染抗性#/infection_immunity_profile/categories/0/traits/4": {
+      "kind": "marker",
+      "note": "",
+      "subject": "甲型H1N1流感重症"
+    },
+    "感染抗性#/infection_immunity_profile/categories/0/traits/6": {
+      "kind": "marker",
+      "note": "",
+      "subject": "口唇疱疹"
+    },
+    "感染抗性#/infection_immunity_profile/categories/0/traits/9": {
+      "kind": "marker",
+      "note": "",
+      "subject": "登革热休克综合征"
+    },
+    "感染抗性#/infection_immunity_profile/categories/1/traits/11": {
+      "kind": "marker",
+      "note": "",
+      "subject": "志贺菌相关腹泻"
+    },
+    "感染抗性#/infection_immunity_profile/categories/1/traits/3": {
+      "kind": "marker",
+      "note": "",
+      "subject": "肺炎链球菌肽抗体阳性"
+    },
+    "感染抗性#/infection_immunity_profile/categories/2/traits/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "艾滋病毒感染者发生隐球菌病"
+    },
+    "感染抗性#/infection_immunity_profile/categories/3/traits/2": {
+      "kind": "marker",
+      "note": "",
+      "subject": "弓形虫IgG抗体阳性"
+    },
+    "暴露风险#/exposure_risk_assessment/categories/0/traits/15": {
+      "kind": "marker",
+      "note": "",
+      "subject": "尿液砷代谢物构成"
+    },
+    "暴露风险#/exposure_risk_assessment/categories/1/traits/10": {
+      "kind": "marker",
+      "note": "",
+      "subject": "儿童哮喘的PM2.5相关急性加重"
+    },
+    "暴露风险#/exposure_risk_assessment/categories/1/traits/11": {
+      "kind": "interaction",
+      "note": "",
+      "subject": "二手烟接触后的肺功能降低倾向"
+    },
+    "暴露风险#/exposure_risk_assessment/categories/2/traits/3": {
+      "kind": "marker",
+      "note": "",
+      "subject": "阿司匹林诱发消化性溃疡"
+    },
+    "暴露风险#/exposure_risk_assessment/categories/2/traits/4": {
+      "kind": "marker",
+      "note": "",
+      "subject": "吸入皮质激素相关肾上腺抑制"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/10": {
+      "kind": "marker",
+      "note": "",
+      "subject": "吸烟相关克罗恩病遗传倾向"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/13": {
+      "kind": "interaction",
+      "note": "",
+      "subject": "二手烟条件下的肺功能反应"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/2": {
+      "kind": "interaction",
+      "note": "",
+      "subject": "吸烟相关食管腺癌遗传倾向"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/6": {
+      "kind": "interaction",
+      "note": "",
+      "subject": "吸烟条件下收缩压反应"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/0/traits/7": {
+      "kind": "interaction",
+      "note": "",
+      "subject": "吸烟相关肺癌遗传倾向"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/1/traits/2": {
+      "kind": "marker",
+      "note": "",
+      "subject": "饮酒相关结直肠癌遗传倾向"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/1/traits/4": {
+      "kind": "interaction",
+      "note": "",
+      "subject": "饮酒条件下舒张压反应"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/3/traits/3": {
+      "kind": "marker",
+      "note": "",
+      "subject": "饮食条件下结直肠癌遗传倾向"
+    },
+    "生活指导#/lifestyle_gene_interaction/categories/4/traits/4": {
+      "kind": "interaction",
+      "note": "",
+      "subject": "儿童哮喘研究中的二氧化氮与肺功能"
+    },
+    "皮肤特性#/skin_health_profile/categories/0/traits/8": {
+      "kind": "scope",
+      "note": "研究是MC1R与黄褐斑的关联，当前来源未建立三档等级规则。",
+      "subject": "黄褐斑发生倾向"
+    },
+    "皮肤特性#/skin_health_profile/categories/1/traits/10": {
+      "kind": "marker",
+      "note": "FGF2是一种参与生长信号传递的蛋白。",
+      "subject": "FGF2蛋白水平"
+    },
+    "皮肤特性#/skin_health_profile/categories/1/traits/4": {
+      "kind": "marker",
+      "note": "这项研究观察面颊皮肤弹性，测量皮肤受力后的回弹表现。",
+      "subject": "面颊皮肤弹性指标（R5）"
+    },
+    "皮肤特性#/skin_health_profile/categories/1/traits/6": {
+      "kind": "marker",
+      "note": "这项研究观察眼角鱼尾纹的明显程度。",
+      "subject": "鱼尾纹明显程度"
+    },
+    "皮肤特性#/skin_health_profile/categories/2/traits/1": {
+      "kind": "marker",
+      "note": "这项研究观察眉间皮脂量，也就是两眉之间皮肤表面的油脂。",
+      "subject": "眉间皮脂量"
+    },
+    "皮肤特性#/skin_health_profile/categories/2/traits/4": {
+      "kind": "marker",
+      "note": "这项研究观察皮肤表面毛孔大小。",
+      "subject": "皮肤毛孔大小"
+    },
+    "皮肤特性#/skin_health_profile/categories/3/traits/10": {
+      "kind": "marker",
+      "note": "唇部疱疹可在口唇周围出现水疱。",
+      "subject": "唇疱疹发生倾向"
+    },
+    "皮肤特性#/skin_health_profile/categories/4/traits/2": {
+      "kind": "marker",
+      "note": "这项研究观察眼睛下方的眼下皱纹。",
+      "subject": "眼下皱纹明显程度"
+    },
+    "皮肤特性#/skin_health_profile/categories/5/traits/5": {
+      "kind": "edar",
+      "note": "发丝粗细描述单根头发直径的差异。",
+      "subject": "头发粗细倾向"
+    },
+    "皮肤特性#/skin_health_profile/categories/5/traits/6": {
+      "kind": "marker",
+      "note": "白发描述头发颜色变白的表现。",
+      "subject": "头发变白倾向"
+    },
+    "皮肤特性#/skin_health_profile/categories/5/traits/8": {
+      "kind": "marker",
+      "note": "角蛋白16是一种与上皮细胞结构有关的蛋白。",
+      "subject": "角蛋白16水平"
+    },
+    "研究项目#/genetic_traits_categories/categories/1/traits/2/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "疼痛强度感受"
+    },
+    "研究项目#/genetic_traits_categories/categories/1/traits/2/items/3": {
+      "kind": "observation",
+      "note": "",
+      "subject": "冷痛阈值"
+    },
+    "研究项目#/genetic_traits_categories/categories/2/traits/0/items/6": {
+      "kind": "marker",
+      "note": "反应时间是从出现刺激到作出反应之间的间隔。",
+      "subject": "反应时间"
+    },
+    "研究项目#/genetic_traits_categories/categories/3/traits/1/items/1": {
+      "kind": "observation",
+      "note": "",
+      "subject": "宿醉倾向"
+    },
+    "研究项目#/genetic_traits_categories/categories/4/traits/0/items/1": {
+      "kind": "marker",
+      "note": "本项来源研究关注寿命差异。",
+      "subject": "寿命相关遗传线索"
+    },
+    "研究项目#/genetic_traits_categories/categories/4/traits/1/items/1": {
+      "kind": "observation",
+      "note": "",
+      "subject": "潜水人群的脾脏大小"
+    },
+    "药物指南#/medication_categories/categories/0/traits/0/items/1": {
+      "kind": "dose",
+      "note": "本项研究维持抗凝治疗所用的华法林剂量，以及与这一剂量指标有关的遗传记录。",
+      "subject": "华法林维持剂量需求"
+    },
+    "药物指南#/medication_categories/categories/0/traits/1/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "瑞舒伐他汀相关肌肉不适"
+    },
+    "药物指南#/medication_categories/categories/0/traits/1/items/2": {
+      "kind": "marker",
+      "note": "",
+      "subject": "辛伐他汀相关肌肉不适"
+    },
+    "药物指南#/medication_categories/categories/0/traits/1/items/3": {
+      "kind": "marker",
+      "note": "",
+      "subject": "普伐他汀相关肌肉不适"
+    },
+    "药物指南#/medication_categories/categories/0/traits/1/items/4": {
+      "kind": "marker",
+      "note": "",
+      "subject": "非诺贝特治疗后甘油三酯变化"
+    },
+    "药物指南#/medication_categories/categories/0/traits/5/items/4": {
+      "kind": "marker",
+      "note": "本项来源关注使用ACE抑制剂后出现咳嗽的情况。",
+      "subject": "ACE抑制剂相关咳嗽"
+    },
+    "药物指南#/medication_categories/categories/0/traits/5/items/5": {
+      "kind": "marker",
+      "note": "本项来源关注使用ACE抑制剂后出现咳嗽的情况。",
+      "subject": "ACE抑制剂相关咳嗽"
+    },
+    "药物指南#/medication_categories/categories/1/traits/3/items/0": {
+      "kind": "marker",
+      "note": "本项来源研究关注氟喹诺酮类药物相关肝损伤。",
+      "subject": "氟喹诺酮类药物相关肝损伤"
+    },
+    "药物指南#/medication_categories/categories/1/traits/3/items/1": {
+      "kind": "marker",
+      "note": "本项来源研究关注氟喹诺酮类药物相关肝损伤。",
+      "subject": "氟喹诺酮类药物相关肝损伤"
+    },
+    "药物指南#/medication_categories/categories/1/traits/3/items/2": {
+      "kind": "marker",
+      "note": "本项来源研究关注氟喹诺酮类药物相关肝损伤。",
+      "subject": "氟喹诺酮类药物相关肝损伤"
+    },
+    "药物指南#/medication_categories/categories/1/traits/6/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "伏立康唑代谢速度"
+    },
+    "药物指南#/medication_categories/categories/2/traits/0/items/0": {
+      "kind": "marker",
+      "note": "本项来源研究记录哮喘患者吸入糖皮质激素后的第一秒用力呼气量（FEV1）变化。",
+      "subject": "吸入糖皮质激素后肺功能变化"
+    },
+    "药物指南#/medication_categories/categories/2/traits/0/items/1": {
+      "kind": "marker",
+      "note": "本项来源研究记录哮喘患者吸入糖皮质激素后的第一秒用力呼气量（FEV1）变化。",
+      "subject": "吸入糖皮质激素后肺功能变化"
+    },
+    "药物指南#/medication_categories/categories/2/traits/0/items/2": {
+      "kind": "marker",
+      "note": "本项来源研究记录哮喘患者吸入糖皮质激素后的第一秒用力呼气量（FEV1）变化。",
+      "subject": "吸入糖皮质激素后肺功能变化"
+    },
+    "药物指南#/medication_categories/categories/2/traits/1/items/0": {
+      "kind": "marker",
+      "note": "本项来源研究关注哮喘患者的支气管扩张药物反应。",
+      "subject": "支气管扩张药物反应"
+    },
+    "药物指南#/medication_categories/categories/3/traits/0/items/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "奥美拉唑代谢速度"
+    },
+    "药物指南#/medication_categories/categories/3/traits/0/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "艾司奥美拉唑代谢速度"
+    },
+    "药物指南#/medication_categories/categories/3/traits/0/items/2": {
+      "kind": "marker",
+      "note": "",
+      "subject": "泮托拉唑代谢速度"
+    },
+    "药物指南#/medication_categories/categories/4/traits/3/items/1": {
+      "kind": "marker",
+      "note": "本项来源研究关注抗甲状腺药诱发的粒细胞缺乏。",
+      "subject": "抗甲状腺药相关粒细胞缺乏"
+    },
+    "药物指南#/medication_categories/categories/4/traits/4/items/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "糖皮质激素相关肾上腺抑制"
+    },
+    "药物指南#/medication_categories/categories/4/traits/4/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "糖皮质激素相关肾上腺抑制"
+    },
+    "药物指南#/medication_categories/categories/5/traits/0/items/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "地西泮代谢速度"
+    },
+    "药物指南#/medication_categories/categories/5/traits/1/items/0": {
+      "kind": "marker",
+      "note": "本项来源研究记录癫痫患者使用卡马西平后出现低钠血症的情况。",
+      "subject": "卡马西平相关低钠血症"
+    },
+    "药物指南#/medication_categories/categories/5/traits/4/items/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "氟西汀代谢速度"
+    },
+    "药物指南#/medication_categories/categories/5/traits/4/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "舍曲林代谢速度"
+    },
+    "药物指南#/medication_categories/categories/5/traits/5/items/0": {
+      "kind": "marker",
+      "note": "本项来源研究关注扁桃体和腺样体手术中的吗啡剂量需求。",
+      "subject": "扁桃体及腺样体手术中吗啡剂量需求"
+    },
+    "药物指南#/medication_categories/categories/5/traits/5/items/1": {
+      "kind": "marker",
+      "note": "本项来源研究记录腹腔镜辅助结肠手术后前24小时的芬太尼用量。",
+      "subject": "结肠手术后24小时芬太尼用量需求"
+    },
+    "药物指南#/medication_categories/categories/5/traits/5/items/2": {
+      "kind": "dose",
+      "note": "本项来源研究比较疼痛治疗中曲马多的用量，以及与剂量降低有关的SLC22A1指定DNA版本。",
+      "subject": "曲马多剂量需求"
+    },
+    "营养代谢#/nutritional_metabolism/categories/0/traits/1/items/0": {
+      "kind": "observation",
+      "note": "",
+      "subject": "咖啡因代谢速度"
+    },
+    "营养代谢#/nutritional_metabolism/categories/0/traits/2/items/2": {
+      "kind": "marker",
+      "note": "",
+      "subject": "果糖代谢异常倾向"
+    },
+    "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "叶酸转化酶活性"
+    },
+    "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/2": {
+      "kind": "marker",
+      "note": "",
+      "subject": "血液维生素B6水平"
+    },
+    "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/3": {
+      "kind": "marker",
+      "note": "",
+      "subject": "血浆维生素C水平"
+    },
+    "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "胡萝卜素转化为维生素A的效率"
+    },
+    "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/3": {
+      "kind": "marker",
+      "note": "",
+      "subject": "维生素K1分解速度"
+    },
+    "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "维生素B2参与的叶酸代谢酶活性"
+    },
+    "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/3": {
+      "kind": "marker",
+      "note": "",
+      "subject": "血液锌水平"
+    },
+    "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/4": {
+      "kind": "marker",
+      "note": "",
+      "subject": "红细胞铜含量"
+    },
+    "营养代谢#/nutritional_metabolism/categories/2/traits/1/items/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "尿液砷代谢物构成"
+    },
+    "营养代谢#/nutritional_metabolism/categories/3/traits/1/items/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "血浆DHA比例"
+    },
+    "运动基因#/sports_nutrition_profile/categories/0/traits/14": {
+      "kind": "marker",
+      "note": "",
+      "subject": "血浆DHA比例"
+    },
+    "运动基因#/sports_nutrition_profile/categories/1/traits/0": {
+      "kind": "observation",
+      "note": "",
+      "subject": "短时快速发力倾向"
+    },
+    "运动基因#/sports_nutrition_profile/categories/1/traits/12": {
+      "kind": "marker",
+      "note": "",
+      "subject": "反应时间"
+    },
+    "运动基因#/sports_nutrition_profile/categories/1/traits/6": {
+      "kind": "observation",
+      "note": "",
+      "subject": "IIx型快肌纤维比例"
+    },
+    "运动基因#/sports_nutrition_profile/categories/1/traits/7": {
+      "kind": "marker",
+      "note": "",
+      "subject": "躯干去脂体重"
+    },
+    "运动基因#/sports_nutrition_profile/categories/1/traits/8": {
+      "kind": "joint",
+      "note": "",
+      "subject": "非优势侧膝关节过伸幅度"
+    },
+    "运动基因#/sports_nutrition_profile/categories/2/traits/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "休闲身体活动与BMI的交互变化"
+    },
+    "运动基因#/sports_nutrition_profile/categories/2/traits/1": {
+      "kind": "interaction",
+      "note": "",
+      "subject": "肉类饮食与BMI的交互变化"
+    },
+    "运动基因#/sports_nutrition_profile/categories/3/traits/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "有氧训练后最大摄氧量改善幅度"
+    },
+    "运动基因#/sports_nutrition_profile/categories/3/traits/17": {
+      "kind": "marker",
+      "note": "",
+      "subject": "耐力训练后胰岛素敏感性改善幅度"
+    },
+    "运动基因#/sports_nutrition_profile/categories/3/traits/4": {
+      "kind": "marker",
+      "note": "",
+      "subject": "有氧运动中体温变化幅度"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "连眉倾向"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/13": {
+      "kind": "scope",
+      "note": "来源是眼睛颜色，当前记录没有明确高中低对应的颜色顺序。",
+      "subject": "眼睛颜色相关记录"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/15": {
+      "kind": "scope",
+      "note": "来源描述面部形态，现有记录没有定义圆润、宽窄等具体维度。",
+      "subject": "面部形态相关记录"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/16": {
+      "kind": "scope",
+      "note": "来源描述鼻部形态，现有记录没有定义鼻梁高度等具体维度。",
+      "subject": "鼻部形态相关记录"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/18": {
+      "kind": "marker",
+      "note": "白发描述头发颜色变白的表现。",
+      "subject": "头发变白倾向"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/28": {
+      "kind": "marker",
+      "note": "",
+      "subject": "鼻根至下巴的距离"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/34": {
+      "kind": "scope",
+      "note": "来源描述额头形态，现有记录没有定义额头宽度等具体维度。",
+      "subject": "额头形态相关记录"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/4": {
+      "kind": "marker",
+      "note": "",
+      "subject": "头发形态相关记录"
+    },
+    "遗传倾向#/genetic_profile/categories/0/traits/6": {
+      "kind": "marker",
+      "note": "",
+      "subject": "游离耳垂倾向"
+    },
+    "遗传倾向#/genetic_profile/categories/1/traits/0": {
+      "kind": "marker",
+      "note": "这项研究关注看电视时长，展示的是与这一指标相关的遗传记录。",
+      "subject": "看电视时长"
+    },
+    "遗传倾向#/genetic_profile/categories/1/traits/19": {
+      "kind": "scope",
+      "note": "",
+      "subject": "夜间睡眠特征相关记录"
+    },
+    "遗传倾向#/genetic_profile/categories/1/traits/20": {
+      "kind": "scope",
+      "note": "来源同时涉及睡眠时长、入睡时间和睡眠质量，未单独定义深睡眠。",
+      "subject": "夜间睡眠特征相关记录"
+    },
+    "遗传倾向#/genetic_profile/categories/1/traits/22": {
+      "kind": "marker",
+      "note": "",
+      "subject": "睡眠磨牙倾向"
+    },
+    "遗传倾向#/genetic_profile/categories/1/traits/25": {
+      "kind": "marker",
+      "note": "这项研究关注看电视时长，展示的是与这一指标相关的遗传记录。",
+      "subject": "看电视时长"
+    },
+    "遗传倾向#/genetic_profile/categories/1/traits/7": {
+      "kind": "marker",
+      "note": "这项研究关注休闲电脑使用时长，展示的是与这一指标相关的遗传记录。",
+      "subject": "休闲电脑使用时长"
+    },
+    "遗传倾向#/genetic_profile/categories/1/traits/8": {
+      "kind": "marker",
+      "note": "这项研究关注看电视时长，展示的是与这一指标相关的遗传记录。",
+      "subject": "看电视时长"
+    },
+    "遗传倾向#/genetic_profile/categories/2/traits/18": {
+      "kind": "marker",
+      "note": "这项研究关注新问题的推理任务表现，展示的是与这一指标相关的遗传记录。",
+      "subject": "新问题推理任务表现"
+    },
+    "遗传倾向#/genetic_profile/categories/2/traits/19": {
+      "kind": "marker",
+      "note": "这项研究关注新问题的推理任务表现，展示的是与这一指标相关的遗传记录。",
+      "subject": "新问题推理任务表现"
+    },
+    "遗传倾向#/genetic_profile/categories/2/traits/26": {
+      "kind": "marker",
+      "note": "这项研究关注新问题的推理任务表现，展示的是与这一指标相关的遗传记录。",
+      "subject": "新问题推理任务表现"
+    },
+    "遗传倾向#/genetic_profile/categories/2/traits/30": {
+      "kind": "marker",
+      "note": "",
+      "subject": "反应时间"
+    },
+    "遗传倾向#/genetic_profile/categories/2/traits/31": {
+      "kind": "marker",
+      "note": "这项研究关注新问题的推理任务表现，展示的是与这一指标相关的遗传记录。",
+      "subject": "新问题推理任务表现"
+    },
+    "遗传倾向#/genetic_profile/categories/3/traits/16": {
+      "kind": "joint",
+      "note": "",
+      "subject": "非优势侧膝关节过伸幅度"
+    },
+    "遗传倾向#/genetic_profile/categories/3/traits/9": {
+      "kind": "marker",
+      "note": "",
+      "subject": "疼痛强度感受"
+    },
+    "遗传特征#/genetic_profile/categories/0/traits/10": {
+      "kind": "marker",
+      "note": "白发描述头发颜色变白的表现。",
+      "subject": "头发变白倾向"
+    },
+    "遗传特征#/genetic_profile/categories/0/traits/11": {
+      "kind": "scope",
+      "note": "来源是眼睛颜色，当前记录没有明确高中低对应的颜色顺序。",
+      "subject": "眼睛颜色相关记录"
+    },
+    "遗传特征#/genetic_profile/categories/0/traits/12": {
+      "kind": "scope",
+      "note": "来源仅为虹膜隐窝关联位点，不是完整虹膜花纹分类。",
+      "subject": "虹膜隐窝特征"
+    },
+    "遗传特征#/genetic_profile/categories/0/traits/8": {
+      "kind": "edar",
+      "note": "",
+      "subject": "发丝粗细"
+    },
+    "遗传特征#/genetic_profile/categories/0/traits/9": {
+      "kind": "scope",
+      "note": "来源是发色分类，当前记录没有明确高中低对应的颜色顺序。",
+      "subject": "发色相关记录"
+    },
+    "遗传特征#/genetic_profile/categories/1/traits/17": {
+      "kind": "marker",
+      "note": "",
+      "subject": "疼痛强度感受"
+    },
+    "遗传特征#/genetic_profile/categories/1/traits/5": {
+      "kind": "marker",
+      "note": "",
+      "subject": "脂肪味觉感受"
+    },
+    "遗传特征#/genetic_profile/categories/2/traits/1": {
+      "kind": "scope",
+      "note": "",
+      "subject": "负反馈回避学习表现"
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/0": {
+      "kind": "scope",
+      "note": "来源混合睡眠时长、入睡时间与睡眠质量，未单独定义深睡眠时长。",
+      "subject": "夜间睡眠特征相关记录"
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/1": {
+      "kind": "marker",
+      "note": "",
+      "subject": "睡眠磨牙倾向"
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/11": {
+      "kind": "marker",
+      "note": "",
+      "subject": "躯干去脂体重"
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/22": {
+      "kind": "scope",
+      "note": "来源仅标注血压，当前记录未明确对应收缩压或舒张压。",
+      "subject": "血压相关记录"
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/4": {
+      "kind": "observation",
+      "note": "",
+      "subject": "短时快速发力倾向"
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/5": {
+      "kind": "marker",
+      "note": "",
+      "subject": "耐力相关特征"
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/7": {
+      "kind": "marker",
+      "note": "",
+      "subject": "软组织损伤倾向"
+    },
+    "遗传特征#/genetic_profile/categories/3/traits/9": {
+      "kind": "marker",
+      "note": "",
+      "subject": "运动后恢复相关特征"
+    },
+    "饮食偏好#/food_preferences/categories/6/traits/0": {
+      "kind": "marker",
+      "note": "",
+      "subject": "橙汁喜好"
+    }
+  }
+}

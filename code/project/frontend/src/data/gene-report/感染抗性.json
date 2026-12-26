@@ -1,0 +1,407 @@
+{
+  "infection_immunity_profile": {
+    "name_cn": "感染抗性",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "病毒感染易感性",
+        "name_en": "Viral Infection Susceptibility",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "hepatitis_virus_susceptibility",
+            "name_cn": "肝炎病毒 (乙肝/丙肝) 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "norovirus_risk",
+            "name_cn": "诺如病毒 感染风险 (FUT2基因相关)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hiv_infection_risk",
+            "name_cn": "人类免疫缺陷病毒 (HIV) 感染风险 (CCR5-Δ32)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hpv_persistence_risk",
+            "name_cn": "人类乳头瘤病毒 (HPV) 持续感染风险 (男/女)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "influenza_susceptibility",
+            "name_cn": "流感病毒 易感性及严重程度倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "covid_severity_risk",
+            "name_cn": "新型冠状病毒 重症风险倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "herpes_simplex_susceptibility",
+            "name_cn": "单纯疱疹病毒 (HSV) 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "shingles_susceptibility",
+            "name_cn": "带状疱疹病毒 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ebv_disease_risk",
+            "name_cn": "EB 病毒 相关疾病风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dengue_severity_risk",
+            "name_cn": "登革热病毒 重症倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "zika_susceptibility",
+            "name_cn": "塞卡病毒易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "rotavirus_enteritis",
+            "name_cn": "轮状病毒肠炎风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "rs_vsusceptibility",
+            "name_cn": "呼吸道合胞病毒 (RSV) 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hantavirus_risk",
+            "name_cn": "汉坦病毒风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "polio_resistance",
+            "name_cn": "脊髓灰质炎病毒抗性基础",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "viral_myocarditis_risk",
+            "name_cn": "病毒性心肌炎遗传风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "viral_encephalitis_susceptibility",
+            "name_cn": "病毒性脑炎易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "chronic_viral_carrier_tendency",
+            "name_cn": "慢性病毒携带倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "interferon_synthesis",
+            "name_cn": "干扰素合成能力 (对病毒的通用防御)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vaccine_response_level",
+            "name_cn": "疫苗诱导的抗体产生水平 (如乙肝疫苗接种效果预测)",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "细菌感染易感性",
+        "name_en": "Bacterial Infection Susceptibility",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "tb_susceptibility",
+            "name_cn": "结核分枝杆菌 (结核病) 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "leprosy_susceptibility",
+            "name_cn": "麻风分枝杆菌 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "h_pylori_risk",
+            "name_cn": "幽门螺杆菌 感染及胃炎风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pneumococcus_susceptibility",
+            "name_cn": "肺炎链球菌 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "meningococcus_risk",
+            "name_cn": "脑膜炎奈瑟菌 (流脑) 风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "staphylococcus_colonization",
+            "name_cn": "金黄色葡萄球菌定植倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "typhoid_susceptibility",
+            "name_cn": "伤寒沙门氏菌易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cholera_sensitivity",
+            "name_cn": "霍乱弧菌感染敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "brucellosis_tendency",
+            "name_cn": "布鲁氏菌病倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "periodontal_pathogen_sensitivity",
+            "name_cn": "牙周致病菌敏感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "uti_recurrence_risk",
+            "name_cn": "尿路感染 (大肠杆菌) 重复发生风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bacillary_dysentery_susceptibility",
+            "name_cn": "细菌性痢疾易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lyme_disease_susceptibility",
+            "name_cn": "莱姆病 (伯氏疏螺旋体) 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "anthrax_toxin_sensitivity",
+            "name_cn": "炭疽杆菌毒素敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sepsis_evolution_tendency",
+            "name_cn": "细菌性败血症演变倾向",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "真菌感染易感性",
+        "name_en": "Fungal Infection Susceptibility",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "candida_susceptibility",
+            "name_cn": "念珠菌 (鹅口疮/阴道炎) 易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cryptococcus_risk",
+            "name_cn": "隐球菌 感染风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "aspergillosis_susceptibility",
+            "name_cn": "曲霉菌易感性 (呼吸道真菌)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "athlete_foot_recurrence",
+            "name_cn": "足癣（脚气）重复感染倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "onychomycosis_risk",
+            "name_cn": "甲真菌病（灰指甲）遗传风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sporotrichosis_tendency",
+            "name_cn": "孢子丝菌病倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pcp_risk",
+            "name_cn": "卡氏肺孢子虫肺炎风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "histoplasmosis_sensitivity",
+            "name_cn": "组织胞浆菌病敏感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fungal_skin_barrier",
+            "name_cn": "皮肤真菌屏障强度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fungal_keratitis_risk",
+            "name_cn": "真菌性角膜炎风险",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "寄生虫感染易感性",
+        "name_en": "Parasitic Infection Susceptibility",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "amebiasis_risk",
+            "name_cn": "痢疾阿米巴虫 感染风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "malaria_risk",
+            "name_cn": "疟原虫 (疟疾) 感染风险 (与达菲抗原相关)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "toxoplasma_persistence",
+            "name_cn": "弓形虫感染及慢性化倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "schistosomiasis_susceptibility",
+            "name_cn": "血吸虫病易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "giardia_risk",
+            "name_cn": "贾第鞭毛虫风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "intestinal_parasite_tendency",
+            "name_cn": "钩虫/蛔虫等肠道寄生虫感染倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "leishmania_susceptibility",
+            "name_cn": "利什曼原虫易感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "trypanosomiasis_risk",
+            "name_cn": "锥虫病风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "parasite_allergy_intensity",
+            "name_cn": "寄生虫诱发的过敏反应强度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cutaneous_leishmania_healing",
+            "name_cn": "皮肤利什曼病愈合能力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "免疫防御与炎症特性",
+        "name_en": "Immune Defense & Inflammation",
+        "trait_count": 5,
+        "traits": [
+          {
+            "trait_id": "sepsis_organ_failure_risk",
+            "name_cn": "败血症相关的器官衰竭风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cytokine_storm_risk",
+            "name_cn": "细胞因子风暴 (Cytokine Storm) 遗传风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "post_infectious_autoimmunity",
+            "name_cn": "感染诱发的自身免疫反应倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "iga_base_level",
+            "name_cn": "粘膜免疫球蛋白 (IgA) 基础水平",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "macrophage_bactericidal_efficiency",
+            "name_cn": "巨噬细胞杀菌效率倾向",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

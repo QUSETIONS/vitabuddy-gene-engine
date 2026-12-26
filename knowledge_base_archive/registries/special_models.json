@@ -1,0 +1,4347 @@
+{
+  "GWAS_NONREF_COUNT_GCST90296383_9c51faa2": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST90296383_9c51faa2",
+    "source_endpoint": "Probable sleep bruxism explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Probable sleep bruxism",
+    "source_sha256": "a64104de3860ae6ce649355dba9cdbb65eb7b45c0f8f147a44dd0abae5349e4a",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_37140068.json",
+    "source_row_count": 1,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/37140068",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90296383_9c51faa2:rs10193179",
+        "rsid": "rs10193179",
+        "effect_allele": "A",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119084953; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 119084953,
+        "original_source_row": {
+          "association_id": 119084953,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -8,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[1.05-1.11]",
+          "or_per_copy_num": 1.08,
+          "or_value": "1.08",
+          "beta": "-",
+          "p_value": 2e-08,
+          "efo_traits": [
+            {
+              "efo_id": "MONDO_0002443",
+              "efo_trait": "bruxism"
+            }
+          ],
+          "reported_trait": [
+            "Probable sleep bruxism"
+          ],
+          "accession_id": "GCST90296383",
+          "locations": [
+            "2:170577791"
+          ],
+          "mapped_genes": [
+            "MYO3B"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37140068",
+          "first_author": "Strausz T",
+          "ci_lower": 1.05,
+          "ci_upper": 1.11,
+          "snp_effect_allele": [
+            "rs10193179-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs10193179",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119084953"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/119084953/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs10193179"
+            }
+          }
+        },
+        "source_locations": [
+          "2:170577791"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "A",
+          "T"
+        ],
+        "chromosome": "2",
+        "position": 170577791,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "2",
+          "start": 170577791,
+          "end": 170577791,
+          "strand": 1,
+          "allele_string": "C/A/T",
+          "dbsnp_contig": "NC_000002.12",
+          "dbsnp_record_id": "rs10193179"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST90502795_50dac641": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST90502795_50dac641",
+    "source_endpoint": "Skin pore size explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Skin pore size",
+    "source_sha256": "7a5bf743255611884b8ceaa17c60161dcd00b4ade05a5b1befa147d14957bb5d",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_40010489.json",
+    "source_row_count": 1,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/40010489",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90502795_50dac641:rs7023333",
+        "rsid": "rs7023333",
+        "effect_allele": "A",
+        "other_allele": "G",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/191174074; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 191174074,
+        "original_source_row": {
+          "association_id": 191174074,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -8,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[0.054-0.108]",
+          "beta": "0.081 unit increase",
+          "p_value": 2e-08,
+          "efo_traits": [
+            {
+              "efo_id": "OBA_2055810",
+              "efo_trait": "skin pore size"
+            }
+          ],
+          "reported_trait": [
+            "Skin pore size"
+          ],
+          "accession_id": "GCST90502795",
+          "locations": [
+            "9:27988746"
+          ],
+          "mapped_genes": [
+            "LINGO2"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "40010489",
+          "first_author": "Moon H",
+          "ci_lower": 0.054,
+          "ci_upper": 0.108,
+          "snp_effect_allele": [
+            "rs7023333-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs7023333",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/191174074"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/191174074/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs7023333"
+            }
+          }
+        },
+        "source_locations": [
+          "9:27988746"
+        ],
+        "count_reference_allele": "G",
+        "count_effect_alleles": [
+          "A",
+          "C"
+        ],
+        "chromosome": "9",
+        "position": 27988746,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "9",
+          "start": 27988746,
+          "end": 27988746,
+          "strand": 1,
+          "allele_string": "G/A/C",
+          "dbsnp_contig": "NC_000009.12",
+          "dbsnp_record_id": "rs7023333"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST90012047_f56073b2": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST90012047_f56073b2",
+    "source_endpoint": "Myoglobin levels explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Myoglobin levels",
+    "source_sha256": "22c4bbade08313bcab8d8960039694b219c22eba8f0de6250db56325e2d228bb",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_33067605.json",
+    "source_row_count": 2,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/33067605",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90012047_f56073b2:rs10741929",
+        "rsid": "rs10741929",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/63372519; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 63372519,
+        "original_source_row": {
+          "association_id": 63372519,
+          "risk_frequency": "0.33",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -18,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "0.0783 unit decrease",
+          "p_value": 2e-18,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0005057",
+              "efo_trait": "myoglobin measurement"
+            }
+          ],
+          "reported_trait": [
+            "Myoglobin levels"
+          ],
+          "accession_id": "GCST90012047",
+          "locations": [
+            "11:22200238"
+          ],
+          "mapped_genes": [
+            "ANO5"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "33067605",
+          "first_author": "Folkersen L",
+          "snp_effect_allele": [
+            "rs10741929-A"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs10741929",
+              "effect_allele": "A"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/63372519"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/63372519/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs10741929"
+            }
+          }
+        },
+        "source_locations": [
+          "11:22200238"
+        ],
+        "count_reference_allele": "A",
+        "count_effect_alleles": [
+          "C",
+          "T"
+        ],
+        "chromosome": "11",
+        "position": 22200238,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "11",
+          "start": 22200238,
+          "end": 22200238,
+          "strand": 1,
+          "allele_string": "A/C/T",
+          "dbsnp_contig": "NC_000011.10",
+          "dbsnp_record_id": "rs10741929"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST90295245_37564eed": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST90295245_37564eed",
+    "source_endpoint": "Seropositivity for human respiratory syncytial virus peptide (twist_39179) explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Seropositivity for human respiratory syncytial virus peptide (twist_39179)",
+    "source_sha256": "cfc0cd4cc575e03881997b4ae48e902218441ddf2ffae40379620642e99e0a3e",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_37164013.json",
+    "source_row_count": 1,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/37164013",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295245_37564eed:rs10505956",
+        "rsid": "rs10505956",
+        "effect_allele": "A",
+        "other_allele": "T",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127916301; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127916301,
+        "original_source_row": {
+          "association_id": 127916301,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -9,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "5.964 z score increase",
+          "p_value": 2e-09,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803687",
+              "efo_trait": "respiratory syncytial virus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for human respiratory syncytial virus peptide (twist_39179)"
+          ],
+          "accession_id": "GCST90295245",
+          "locations": [
+            "12:24997578"
+          ],
+          "mapped_genes": [
+            "LINC02909"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs10505956-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs10505956",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127916301"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127916301/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs10505956"
+            }
+          }
+        },
+        "source_locations": [
+          "12:24997578"
+        ],
+        "count_reference_allele": "T",
+        "count_effect_alleles": [
+          "A",
+          "C"
+        ],
+        "chromosome": "12",
+        "position": 24997578,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "12",
+          "start": 24997578,
+          "end": 24997578,
+          "strand": 1,
+          "allele_string": "T/A/C",
+          "dbsnp_contig": "NC_000012.12",
+          "dbsnp_record_id": "rs10505956"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST90295773_16baa395": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST90295773_16baa395",
+    "source_endpoint": "Seropositivity for streptococcus pneumoniae peptide (agilent_223208) explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)",
+    "source_sha256": "cfc0cd4cc575e03881997b4ae48e902218441ddf2ffae40379620642e99e0a3e",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_37164013.json",
+    "source_row_count": 26,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/37164013",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs200992",
+        "rsid": "rs200992",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947956; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947956,
+        "original_source_row": {
+          "association_id": 127947956,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 5,
+          "pvalue_exponent": -8,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "5.455 z score increase",
+          "p_value": 5e-08,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:27846899"
+          ],
+          "mapped_genes": [
+            "H2BC15"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs200992-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs200992",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947956"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947956/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs200992"
+            }
+          }
+        },
+        "source_locations": [
+          "6:27846899"
+        ],
+        "count_reference_allele": "A",
+        "count_effect_alleles": [
+          "C",
+          "G",
+          "T"
+        ],
+        "chromosome": "6",
+        "position": 27846899,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 27846899,
+          "end": 27846899,
+          "strand": 1,
+          "allele_string": "A/C/G/T",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs200992"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs3094066",
+        "rsid": "rs3094066",
+        "effect_allele": "G",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947918; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947918,
+        "original_source_row": {
+          "association_id": 127947918,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -10,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "6.375 z score increase",
+          "p_value": 2e-10,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:30310968"
+          ],
+          "mapped_genes": [
+            "HCG18"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs3094066-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs3094066",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947918"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947918/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs3094066"
+            }
+          }
+        },
+        "source_locations": [
+          "6:30310968"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "G",
+          "T"
+        ],
+        "chromosome": "6",
+        "position": 30310968,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 30310968,
+          "end": 30310968,
+          "strand": 1,
+          "allele_string": "C/G/T",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs3094066"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs3095327",
+        "rsid": "rs3095327",
+        "effect_allele": "A",
+        "other_allele": "G",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947899; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947899,
+        "original_source_row": {
+          "association_id": 127947899,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 4,
+          "pvalue_exponent": -11,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "6.623 z score increase",
+          "p_value": 4e-11,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:30731245"
+          ],
+          "mapped_genes": [
+            "FLOT1"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs3095327-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs3095327",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947899"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947899/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs3095327"
+            }
+          }
+        },
+        "source_locations": [
+          "6:30731245"
+        ],
+        "count_reference_allele": "G",
+        "count_effect_alleles": [
+          "A",
+          "C"
+        ],
+        "chromosome": "6",
+        "position": 30731245,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 30731245,
+          "end": 30731245,
+          "strand": 1,
+          "allele_string": "G/A/C",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs3095327"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs3132685",
+        "rsid": "rs3132685",
+        "effect_allele": "A",
+        "other_allele": "G",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947931; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947931,
+        "original_source_row": {
+          "association_id": 127947931,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -9,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "5.994 z score increase",
+          "p_value": 2e-09,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:29978172"
+          ],
+          "mapped_genes": [
+            "HCG9",
+            "POLR1HASP"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs3132685-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs3132685",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947931"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947931/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs3132685"
+            }
+          }
+        },
+        "source_locations": [
+          "6:29978172"
+        ],
+        "count_reference_allele": "G",
+        "count_effect_alleles": [
+          "A",
+          "C",
+          "T"
+        ],
+        "chromosome": "6",
+        "position": 29978172,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 29978172,
+          "end": 29978172,
+          "strand": 1,
+          "allele_string": "G/A/C/T",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs3132685"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs3130288",
+        "rsid": "rs3130288",
+        "effect_allele": "A",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947788; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947788,
+        "original_source_row": {
+          "association_id": 127947788,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 5,
+          "pvalue_exponent": -20,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "9.158 z score increase",
+          "p_value": 5e-20,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:32128224"
+          ],
+          "mapped_genes": [
+            "ATF6B"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs3130288-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs3130288",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947788"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947788/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs3130288"
+            }
+          }
+        },
+        "source_locations": [
+          "6:32128224"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "A",
+          "G",
+          "T"
+        ],
+        "chromosome": "6",
+        "position": 32128224,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 32128224,
+          "end": 32128224,
+          "strand": 1,
+          "allele_string": "C/A/G/T",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs3130288"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs2734583",
+        "rsid": "rs2734583",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947843; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947843,
+        "original_source_row": {
+          "association_id": 127947843,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 4,
+          "pvalue_exponent": -16,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "8.151 z score increase",
+          "p_value": 4e-16,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:31537703"
+          ],
+          "mapped_genes": [
+            "ATP6V1G2-DDX39B",
+            "DDX39B"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs2734583-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs2734583",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947843"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947843/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2734583"
+            }
+          }
+        },
+        "source_locations": [
+          "6:31537703"
+        ],
+        "count_reference_allele": "A",
+        "count_effect_alleles": [
+          "C",
+          "G",
+          "T"
+        ],
+        "chromosome": "6",
+        "position": 31537703,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 31537703,
+          "end": 31537703,
+          "strand": 1,
+          "allele_string": "A/C/G/T",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs2734583"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs3129953",
+        "rsid": "rs3129953",
+        "effect_allele": "A",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947874; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947874,
+        "original_source_row": {
+          "association_id": 127947874,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 1,
+          "pvalue_exponent": -13,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "7.41 z score increase",
+          "p_value": 1e-13,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:32394044"
+          ],
+          "mapped_genes": [
+            "BTNL2",
+            "TSBP1-AS1"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs3129953-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs3129953",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947874"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947874/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs3129953"
+            }
+          }
+        },
+        "source_locations": [
+          "6:32394044"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "A",
+          "T"
+        ],
+        "chromosome": "6",
+        "position": 32394044,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 32394044,
+          "end": 32394044,
+          "strand": 1,
+          "allele_string": "C/A/T",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs3129953"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs2523729",
+        "rsid": "rs2523729",
+        "effect_allele": "A",
+        "other_allele": "G",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947925; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947925,
+        "original_source_row": {
+          "association_id": 127947925,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 3,
+          "pvalue_exponent": -10,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "6.323 z score increase",
+          "p_value": 3e-10,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:30169610"
+          ],
+          "mapped_genes": [
+            "TRIM15"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs2523729-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs2523729",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947925"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947925/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2523729"
+            }
+          }
+        },
+        "source_locations": [
+          "6:30169610"
+        ],
+        "count_reference_allele": "G",
+        "count_effect_alleles": [
+          "A",
+          "C"
+        ],
+        "chromosome": "6",
+        "position": 30169610,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 30169610,
+          "end": 30169610,
+          "strand": 1,
+          "allele_string": "G/A/C",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs2523729"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs501942",
+        "rsid": "rs501942",
+        "effect_allele": "A",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947800; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947800,
+        "original_source_row": {
+          "association_id": 127947800,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -19,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "9.014 z score increase",
+          "p_value": 2e-19,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:31872700"
+          ],
+          "mapped_genes": [
+            "SLC44A4"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs501942-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs501942",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947800"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947800/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs501942"
+            }
+          }
+        },
+        "source_locations": [
+          "6:31872700"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "A",
+          "T"
+        ],
+        "chromosome": "6",
+        "position": 31872700,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 31872700,
+          "end": 31872700,
+          "strand": 1,
+          "allele_string": "C/A/T",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs501942"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90295773_16baa395:rs3101017",
+        "rsid": "rs3101017",
+        "effect_allele": "C",
+        "other_allele": "T",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947794; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 127947794,
+        "original_source_row": {
+          "association_id": 127947794,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 8,
+          "pvalue_exponent": -20,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "-",
+          "beta": "9.117 z score increase",
+          "p_value": 8e-20,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0803651",
+              "efo_trait": "streptococcus seropositivity"
+            }
+          ],
+          "reported_trait": [
+            "Seropositivity for streptococcus pneumoniae peptide (agilent_223208)"
+          ],
+          "accession_id": "GCST90295773",
+          "locations": [
+            "6:31765689"
+          ],
+          "mapped_genes": [
+            "VWA7"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "37164013",
+          "first_author": "Andreu-Sanchez S",
+          "snp_effect_allele": [
+            "rs3101017-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs3101017",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947794"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/127947794/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs3101017"
+            }
+          }
+        },
+        "source_locations": [
+          "6:31765689"
+        ],
+        "count_reference_allele": "T",
+        "count_effect_alleles": [
+          "C",
+          "G"
+        ],
+        "chromosome": "6",
+        "position": 31765689,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 31765689,
+          "end": 31765689,
+          "strand": 1,
+          "allele_string": "T/C/G",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs3101017"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST011560_71de6f4f": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST011560_71de6f4f",
+    "source_endpoint": "Trunk lean mass explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Trunk lean mass",
+    "source_sha256": "c6a901d9af7a29b34ca6b0eb3d464f81064141b02adb89e47b133d714802e1ea",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_32929176.json",
+    "source_row_count": 1,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/32929176",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST011560_71de6f4f:rs489693",
+        "rsid": "rs489693",
+        "effect_allele": "A",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/80603522; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 80603522,
+        "original_source_row": {
+          "association_id": 80603522,
+          "risk_frequency": "0.68",
+          "pvalue_description": "",
+          "pvalue_mantissa": 9,
+          "pvalue_exponent": -113,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[0.043-0.051]",
+          "beta": "0.047 unit decrease",
+          "p_value": 9e-113,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0004995",
+              "efo_trait": "lean body mass"
+            }
+          ],
+          "reported_trait": [
+            "Trunk lean mass"
+          ],
+          "accession_id": "GCST011560",
+          "locations": [
+            "18:60215554"
+          ],
+          "mapped_genes": [
+            "MC4R",
+            "RNU4-17P"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "32929176",
+          "first_author": "Feng GJ",
+          "ci_lower": 0.043,
+          "ci_upper": 0.051,
+          "snp_effect_allele": [
+            "rs489693-C"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs489693",
+              "effect_allele": "C"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/80603522"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/80603522/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs489693"
+            }
+          }
+        },
+        "source_locations": [
+          "18:60215554"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "A",
+          "G",
+          "T"
+        ],
+        "chromosome": "18",
+        "position": 60215554,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "18",
+          "start": 60215554,
+          "end": 60215554,
+          "strand": 1,
+          "allele_string": "C/A/G/T",
+          "dbsnp_contig": "NC_000018.10",
+          "dbsnp_record_id": "rs489693"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST008853_d7c28de6": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST008853_d7c28de6",
+    "source_endpoint": "Depressive symptom (low self-esteem) (ordinal trait) explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Depressive symptom (low self-esteem) (ordinal trait)",
+    "source_sha256": "1d8e65398adf68bd57b6bf1d45f9354db3e1a35433e2b6f4000dc006ac1f118d",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_31530331.json",
+    "source_row_count": 1,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/31530331",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST008853_d7c28de6:rs61824384",
+        "rsid": "rs61824384",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/47869154; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 47869154,
+        "original_source_row": {
+          "association_id": 47869154,
+          "risk_frequency": "0.636",
+          "pvalue_description": "",
+          "pvalue_mantissa": 4,
+          "pvalue_exponent": -8,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[0.0081-0.0159]",
+          "beta": "0.012 unit increase",
+          "p_value": 4e-08,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0007006",
+              "efo_trait": "depressive symptom measurement"
+            }
+          ],
+          "reported_trait": [
+            "Depressive symptom (low self-esteem) (ordinal trait)"
+          ],
+          "accession_id": "GCST008853",
+          "locations": [
+            "1:201890085"
+          ],
+          "mapped_genes": [
+            "SHISA4"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "31530331",
+          "first_author": "Thorp JG",
+          "ci_lower": 0.0081,
+          "ci_upper": 0.0159,
+          "snp_effect_allele": [
+            "rs61824384-A"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs61824384",
+              "effect_allele": "A"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/47869154"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/47869154/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs61824384"
+            }
+          }
+        },
+        "source_locations": [
+          "1:201890085"
+        ],
+        "count_reference_allele": "A",
+        "count_effect_alleles": [
+          "G",
+          "T"
+        ],
+        "chromosome": "1",
+        "position": 201890085,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "1",
+          "start": 201890085,
+          "end": 201890085,
+          "strand": 1,
+          "allele_string": "A/G/T",
+          "dbsnp_contig": "NC_000001.11",
+          "dbsnp_record_id": "rs61824384"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST003527_67855510": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST003527_67855510",
+    "source_endpoint": "Anti-thyroid drug induced agranulocytosis explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Anti-thyroid drug induced agranulocytosis",
+    "source_sha256": "8d63196c3bd0d6d35be9cf76bc09b0e2f11087253896993e1b27aeec79a6f982",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_27157822.json",
+    "source_row_count": 4,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/27157822",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST003527_67855510:rs652888",
+        "rsid": "rs652888",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17346568; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 17346568,
+        "original_source_row": {
+          "association_id": 17346568,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -11,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[3.00-7.44]",
+          "or_per_copy_num": 4.73,
+          "or_value": "4.73",
+          "beta": "-",
+          "p_value": 2e-11,
+          "efo_traits": [
+            {
+              "efo_id": "HP_0012235",
+              "efo_trait": "drug-induced agranulocytosis"
+            },
+            {
+              "efo_id": "EFO_0007838",
+              "efo_trait": "response to anti-thyroid drug"
+            }
+          ],
+          "reported_trait": [
+            "Anti-thyroid drug induced agranulocytosis"
+          ],
+          "accession_id": "GCST003527",
+          "locations": [
+            "6:31883457"
+          ],
+          "mapped_genes": [
+            "EHMT2",
+            "EHMT2-AS1"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "27157822",
+          "first_author": "Hallberg P",
+          "ci_lower": 3.0,
+          "ci_upper": 7.44,
+          "snp_effect_allele": [
+            "rs652888-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs652888",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17346568"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17346568/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs652888"
+            }
+          }
+        },
+        "source_locations": [
+          "6:31883457"
+        ],
+        "count_reference_allele": "A",
+        "count_effect_alleles": [
+          "C",
+          "G",
+          "T"
+        ],
+        "chromosome": "6",
+        "position": 31883457,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 31883457,
+          "end": 31883457,
+          "strand": 1,
+          "allele_string": "A/C/G/T",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs652888"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST003527_67855510:rs1071816",
+        "rsid": "rs1071816",
+        "effect_allele": "A",
+        "other_allele": "T",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17346890; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 17346890,
+        "original_source_row": {
+          "association_id": 17346890,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -9,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[3.06-9.10]",
+          "or_per_copy_num": 5.27,
+          "or_value": "5.27",
+          "beta": "-",
+          "p_value": 2e-09,
+          "efo_traits": [
+            {
+              "efo_id": "HP_0012235",
+              "efo_trait": "drug-induced agranulocytosis"
+            },
+            {
+              "efo_id": "EFO_0007838",
+              "efo_trait": "response to anti-thyroid drug"
+            }
+          ],
+          "reported_trait": [
+            "Anti-thyroid drug induced agranulocytosis"
+          ],
+          "accession_id": "GCST003527",
+          "locations": [
+            "6:31356759"
+          ],
+          "mapped_genes": [
+            "HLA-B"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "27157822",
+          "first_author": "Hallberg P",
+          "ci_lower": 3.06,
+          "ci_upper": 9.1,
+          "snp_effect_allele": [
+            "rs1071816-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs1071816",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17346890"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17346890/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs1071816"
+            }
+          }
+        },
+        "source_locations": [
+          "6:31356759"
+        ],
+        "count_reference_allele": "T",
+        "count_effect_alleles": [
+          "A",
+          "C",
+          "G"
+        ],
+        "chromosome": "6",
+        "position": 31356759,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 31356759,
+          "end": 31356759,
+          "strand": 1,
+          "allele_string": "T/A/C/G",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs1071816"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST005927_04fd2a33": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST005927_04fd2a33",
+    "source_endpoint": "Corticosteroid-induced adrenal suppression (peak cortisol < 350 nmol/L) explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Corticosteroid-induced adrenal suppression (peak cortisol < 350 nmol/L)",
+    "source_sha256": "cf1c93428c3cad3255a15aea78045cde521ffef946986ae91b79d130e63cae79",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_29551627.json",
+    "source_row_count": 1,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/29551627",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST005927_04fd2a33:rs591118",
+        "rsid": "rs591118",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/30525722; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 30525722,
+        "original_source_row": {
+          "association_id": 30525722,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 4,
+          "pvalue_exponent": -9,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[2.97-11.68]",
+          "or_per_copy_num": 5.89,
+          "or_value": "5.89",
+          "beta": "-",
+          "p_value": 4e-09,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0009176",
+              "efo_trait": "adrenal suppression measurement"
+            },
+            {
+              "efo_id": "GO_0031960",
+              "efo_trait": "response to corticosteroid"
+            }
+          ],
+          "reported_trait": [
+            "Corticosteroid-induced adrenal suppression (peak cortisol < 350 nmol/L)"
+          ],
+          "accession_id": "GCST005927",
+          "locations": [
+            "11:104095993"
+          ],
+          "mapped_genes": [
+            "PDGFD"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "29551627",
+          "first_author": "Hawcutt DB",
+          "ci_lower": 2.97,
+          "ci_upper": 11.68,
+          "snp_effect_allele": [
+            "rs591118-A"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs591118",
+              "effect_allele": "A"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/30525722"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/30525722/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs591118"
+            }
+          }
+        },
+        "source_locations": [
+          "11:104095993"
+        ],
+        "count_reference_allele": "A",
+        "count_effect_alleles": [
+          "C",
+          "G",
+          "T"
+        ],
+        "chromosome": "11",
+        "position": 104095993,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "11",
+          "start": 104095993,
+          "end": 104095993,
+          "strand": 1,
+          "allele_string": "A/C/G/T",
+          "dbsnp_contig": "NC_000011.10",
+          "dbsnp_record_id": "rs591118"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST002472_05c6aeeb": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST002472_05c6aeeb",
+    "source_endpoint": "Morphine dose requirement in tonsillectomy and adenoidectomy surgery explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Morphine dose requirement in tonsillectomy and adenoidectomy surgery",
+    "source_sha256": "f7c02a2e9e32c123dfe0b24c8f29015374c6f6fc57311209aa34dfd140bd5eec",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_24909733.json",
+    "source_row_count": 1,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/24909733",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST002472_05c6aeeb:rs795484",
+        "rsid": "rs795484",
+        "effect_allele": "A",
+        "other_allele": "T",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/42688; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 42688,
+        "original_source_row": {
+          "association_id": 42688,
+          "risk_frequency": "0.34",
+          "pvalue_description": "",
+          "pvalue_mantissa": 3,
+          "pvalue_exponent": -7,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[10.0-21.1]",
+          "beta": "16.1 unit increase",
+          "p_value": 3e-07,
+          "efo_traits": [
+            {
+              "efo_id": "GO_0043278",
+              "efo_trait": "response to morphine"
+            }
+          ],
+          "reported_trait": [
+            "Morphine dose requirement in tonsillectomy and adenoidectomy surgery"
+          ],
+          "accession_id": "GCST002472",
+          "locations": [
+            "12:118152057"
+          ],
+          "mapped_genes": [
+            "TAOK3"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "24909733",
+          "first_author": "Cook-Sather SD",
+          "ci_lower": 10.0,
+          "ci_upper": 21.1,
+          "snp_effect_allele": [
+            "rs795484-A"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs795484",
+              "effect_allele": "A"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/42688"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/42688/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs795484"
+            }
+          }
+        },
+        "source_locations": [
+          "12:118152057"
+        ],
+        "count_reference_allele": "T",
+        "count_effect_alleles": [
+          "A",
+          "C",
+          "G"
+        ],
+        "chromosome": "12",
+        "position": 118152057,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "12",
+          "start": 118152057,
+          "end": 118152057,
+          "strand": 1,
+          "allele_string": "T/A/C/G",
+          "dbsnp_contig": "NC_000012.12",
+          "dbsnp_record_id": "rs795484"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST003873_ae7cbf51": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST003873_ae7cbf51",
+    "source_endpoint": "Colorectal cancer (alcohol consumption interaction) explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Colorectal cancer (alcohol consumption interaction)",
+    "source_sha256": "d01d1c429e548b7449ef6bc4ee5f4dcb498c11c5b13b1efe3152d61504b206a3",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_27723779.json",
+    "source_row_count": 2,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/27723779",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST003873_ae7cbf51:rs9409565",
+        "rsid": "rs9409565",
+        "effect_allele": "A",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17430510; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 17430510,
+        "original_source_row": {
+          "association_id": 17430510,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -8,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[1.21-1.49]",
+          "or_per_copy_num": 1.35,
+          "or_value": "1.35",
+          "beta": "-",
+          "p_value": 2e-08,
+          "efo_traits": [
+            {
+              "efo_id": "OBA_1000840",
+              "efo_trait": "alcohol consumption quality"
+            },
+            {
+              "efo_id": "MONDO_0005575",
+              "efo_trait": "colorectal cancer"
+            }
+          ],
+          "reported_trait": [
+            "Colorectal cancer (alcohol consumption interaction)"
+          ],
+          "accession_id": "GCST003873",
+          "locations": [
+            "9:94488752"
+          ],
+          "mapped_genes": [
+            "MFSD14B",
+            "RNU6-669P"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "27723779",
+          "first_author": "Gong J",
+          "ci_lower": 1.21,
+          "ci_upper": 1.49,
+          "snp_effect_allele": [
+            "rs9409565-C"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs9409565",
+              "effect_allele": "C"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17430510"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/17430510/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs9409565"
+            }
+          }
+        },
+        "source_locations": [
+          "9:94488752"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "A",
+          "G",
+          "T"
+        ],
+        "chromosome": "9",
+        "position": 94488752,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "9",
+          "start": 94488752,
+          "end": 94488752,
+          "strand": 1,
+          "allele_string": "C/A/G/T",
+          "dbsnp_contig": "NC_000009.12",
+          "dbsnp_record_id": "rs9409565"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST90094806_0bdd8e22": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST90094806_0bdd8e22",
+    "source_endpoint": "Orange juice liking explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Orange juice liking",
+    "source_sha256": "1b175d5fc5d1de59db77f75e021a2f011241a4c55ae4a545c812c50eb4463167",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_35585065.json",
+    "source_row_count": 2,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/35585065",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90094806_0bdd8e22:rs12149574",
+        "rsid": "rs12149574",
+        "effect_allele": "A",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/98382801; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 98382801,
+        "original_source_row": {
+          "association_id": 98382801,
+          "risk_frequency": "0.4145",
+          "pvalue_description": "",
+          "pvalue_mantissa": 2,
+          "pvalue_exponent": -20,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[0.026-0.04]",
+          "beta": "0.03336 unit decrease",
+          "p_value": 2e-20,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0010155",
+              "efo_trait": "taste liking measurement"
+            }
+          ],
+          "reported_trait": [
+            "Orange juice liking"
+          ],
+          "accession_id": "GCST90094806",
+          "locations": [
+            "16:53806613"
+          ],
+          "mapped_genes": [
+            "FTO"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "35585065",
+          "first_author": "May-Wilson S",
+          "ci_lower": 0.026,
+          "ci_upper": 0.04,
+          "snp_effect_allele": [
+            "rs12149574-G"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs12149574",
+              "effect_allele": "G"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/98382801"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/98382801/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs12149574"
+            }
+          }
+        },
+        "source_locations": [
+          "16:53806613"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "A",
+          "G",
+          "T"
+        ],
+        "chromosome": "16",
+        "position": 53806613,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "16",
+          "start": 53806613,
+          "end": 53806613,
+          "strand": 1,
+          "allele_string": "C/A/G/T",
+          "dbsnp_contig": "NC_000016.10",
+          "dbsnp_record_id": "rs12149574"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST003200_e78ca171": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST003200_e78ca171",
+    "source_endpoint": "Fentanyl consumption in laparoscopic-assisted colectomy (first 24 hours) explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Fentanyl consumption in laparoscopic-assisted colectomy (first 24 hours)",
+    "source_sha256": "231a07296fa40b090a328685427b865caba2180be6bdd3655bcca8cf42c1824e",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_26566055.json",
+    "source_row_count": 1,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/26566055",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST003200_e78ca171:rs2076222",
+        "rsid": "rs2076222",
+        "effect_allele": "C",
+        "other_allele": "G",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/12973695; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 12973695,
+        "original_source_row": {
+          "association_id": 12973695,
+          "risk_frequency": "0.24",
+          "pvalue_description": "",
+          "pvalue_mantissa": 3,
+          "pvalue_exponent": -7,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[NR]",
+          "beta": "0.3876 unit decrease",
+          "p_value": 3e-07,
+          "efo_traits": [
+            {
+              "efo_id": "EFO_0007770",
+              "efo_trait": "post-operative fentanyl consumption measurement"
+            }
+          ],
+          "reported_trait": [
+            "Fentanyl consumption in laparoscopic-assisted colectomy (first 24 hours)"
+          ],
+          "accession_id": "GCST003200",
+          "locations": [
+            "1:209618584"
+          ],
+          "mapped_genes": [
+            "LAMB3"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "26566055",
+          "first_author": "Mieda T",
+          "snp_effect_allele": [
+            "rs2076222-A"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs2076222",
+              "effect_allele": "A"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/12973695"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/12973695/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs2076222"
+            }
+          }
+        },
+        "source_locations": [
+          "1:209618584"
+        ],
+        "count_reference_allele": "G",
+        "count_effect_alleles": [
+          "C",
+          "T"
+        ],
+        "chromosome": "1",
+        "position": 209618584,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "1",
+          "start": 209618584,
+          "end": 209618584,
+          "strand": 1,
+          "allele_string": "G/C/T",
+          "dbsnp_contig": "NC_000001.11",
+          "dbsnp_record_id": "rs2076222"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "GWAS_NONREF_COUNT_GCST90137949_d47b776c": {
+    "pgs_id": "GWAS_NONREF_COUNT_GCST90137949_d47b776c",
+    "source_endpoint": "Crohn's disease x smoking status (never vs ever smoking) interaction explicitly defined nonreference SNV copies",
+    "source_association_endpoint": "Crohn's disease x smoking status (never vs ever smoking) interaction",
+    "source_sha256": "6dbedc61b8a96346252cb858525f57ee388b566b5364bb752d67d22210cf3b8e",
+    "source_path": "${VB_WORKSPACE}/deliverables/冲刺1000项评分_第十二轮_20261009/公开来源/SELECTED_GWAS_28506689.json",
+    "source_row_count": 2,
+    "source_url": "https://www.ebi.ac.uk/gwas/publications/28506689",
+    "weight_type": "physical all-specified-nonreference copy count only; no disease-effect weight",
+    "loci": [
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90137949_d47b776c:rs3817966",
+        "rsid": "rs3817966",
+        "effect_allele": "A",
+        "other_allele": "T",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100519014; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 100519014,
+        "original_source_row": {
+          "association_id": 100519014,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 3,
+          "pvalue_exponent": -6,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[1.09-1.23]",
+          "or_per_copy_num": 1.16,
+          "or_value": "1.16",
+          "beta": "-",
+          "p_value": 3e-06,
+          "efo_traits": [
+            {
+              "efo_id": "MONDO_0005011",
+              "efo_trait": "Crohn disease"
+            },
+            {
+              "efo_id": "EFO_0006527",
+              "efo_trait": "smoking status measurement"
+            }
+          ],
+          "reported_trait": [
+            "Crohn's disease x smoking status (never vs ever smoking) interaction"
+          ],
+          "accession_id": "GCST90137949",
+          "locations": [
+            "6:32400070"
+          ],
+          "mapped_genes": [
+            "BTNL2",
+            "TSBP1-AS1"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "28506689",
+          "first_author": "Yadav P",
+          "ci_lower": 1.09,
+          "ci_upper": 1.23,
+          "snp_effect_allele": [
+            "rs3817966-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs3817966",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100519014"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100519014/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs3817966"
+            }
+          }
+        },
+        "source_locations": [
+          "6:32400070"
+        ],
+        "count_reference_allele": "T",
+        "count_effect_alleles": [
+          "A",
+          "C",
+          "G"
+        ],
+        "chromosome": "6",
+        "position": 32400070,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 32400070,
+          "end": 32400070,
+          "strand": 1,
+          "allele_string": "T/A/C/G",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs3817966"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      },
+      {
+        "key": "GWAS_NONREF_COUNT_GCST90137949_d47b776c:rs74580656",
+        "rsid": "rs74580656",
+        "effect_allele": "A",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "specified_allele_count_unit",
+        "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2",
+        "needs_reference_alt_definition": false,
+        "specified_forward_reference_alt": true,
+        "direction_source": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100519007; linked variant identity only; GRCh38 reference ALT defined separately; no disease-effect sign inferred; V2 counts ALL explicitly listed nonreference SNV alleles, no phenotype-effect direction",
+        "source_row": 100519007,
+        "original_source_row": {
+          "association_id": 100519007,
+          "risk_frequency": "NR",
+          "pvalue_description": "",
+          "pvalue_mantissa": 5,
+          "pvalue_exponent": -6,
+          "multi_snp_haplotype": false,
+          "snp_interaction": false,
+          "range": "[1.09-1.23]",
+          "or_per_copy_num": 1.16,
+          "or_value": "1.16",
+          "beta": "-",
+          "p_value": 4.9999999999999996e-06,
+          "efo_traits": [
+            {
+              "efo_id": "MONDO_0005011",
+              "efo_trait": "Crohn disease"
+            },
+            {
+              "efo_id": "EFO_0006527",
+              "efo_trait": "smoking status measurement"
+            }
+          ],
+          "reported_trait": [
+            "Crohn's disease x smoking status (never vs ever smoking) interaction"
+          ],
+          "accession_id": "GCST90137949",
+          "locations": [
+            "2:25228920"
+          ],
+          "mapped_genes": [
+            "DNMT3A"
+          ],
+          "bg_efo_traits": [],
+          "pubmed_id": "28506689",
+          "first_author": "Yadav P",
+          "ci_lower": 1.09,
+          "ci_upper": 1.23,
+          "snp_effect_allele": [
+            "rs74580656-?"
+          ],
+          "snp_allele": [
+            {
+              "rs_id": "rs74580656",
+              "effect_allele": "?"
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100519007"
+            },
+            "loci": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/100519007/loci"
+            },
+            "snp": {
+              "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs74580656"
+            }
+          }
+        },
+        "source_locations": [
+          "2:25228920"
+        ],
+        "count_reference_allele": "C",
+        "count_effect_alleles": [
+          "A",
+          "G",
+          "T"
+        ],
+        "chromosome": "2",
+        "position": 25228920,
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "2",
+          "start": 25228920,
+          "end": 25228920,
+          "strand": 1,
+          "allele_string": "C/A/G/T",
+          "dbsnp_contig": "NC_000002.12",
+          "dbsnp_record_id": "rs74580656"
+        },
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join"
+      }
+    ],
+    "count_only": true,
+    "selection": "source SNP panel and complete forward GRCh38 nonreference SNV allele set before genotype; each physical position counted once",
+    "clinical_risk_generated": false,
+    "count_rule_id": "VB_OBSERVED_NONREFERENCE_COPY_COUNT_V2"
+  },
+  "CLINPGX_024bb136dd08": {
+    "pgs_id": "CLINPGX_024bb136dd08",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "prasugrel / Efficacy / Efficacy:inhibition of ADP-induced platelet aggregation / in healthy individuals",
+    "source_sha256": "c0ae89281f7c4a51e1c145aff8321a7ffc2be6c13a29534e0582a76593a952c0",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_024bb136dd08.json",
+    "source_row_count": 6,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/23859572/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_024bb136dd08:rs12407843",
+        "rsid": "rs12407843",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1183616447",
+        "source_row": "1183616447",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1183616447",
+          "Variant/Haplotypes": "rs12407843",
+          "Gene": "PEAR1",
+          "Drug(s)": "prasugrel",
+          "PMID": "23859572",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "As measured by the percentage inhibition of P2Y12 reaction units 24 hours after a 30mg dose of drug.",
+          "Sentence": "Genotype AA is associated with decreased inhibition of ADP-induced platelet aggregation when treated with prasugrel in healthy individuals as compared to genotypes AG + GG.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "Side effect/efficacy/other": "",
+          "Phenotype": "Efficacy:inhibition of ADP-induced platelet aggregation",
+          "Multiple phenotypes And/or": "",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AG + GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "1:156903935"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AG",
+          "GG"
+        ],
+        "chromosome": "1",
+        "position": 156903935,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "1",
+          "start": 156903935,
+          "end": 156903935,
+          "strand": 1,
+          "allele_string": "G/A/C/T",
+          "dbsnp_contig": "NC_000001.11",
+          "dbsnp_record_id": "rs12407843"
+        }
+      },
+      {
+        "key": "CLINPGX_024bb136dd08:rs77235035",
+        "rsid": "rs77235035",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1183616453",
+        "source_row": "1183616453",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1183616453",
+          "Variant/Haplotypes": "rs77235035",
+          "Gene": "PEAR1",
+          "Drug(s)": "prasugrel",
+          "PMID": "23859572",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "As measured by the percentage inhibition of P2Y12 reaction units 24 hours after a 30mg dose of drug.",
+          "Sentence": "Genotype AA is associated with decreased inhibition of ADP-induced platelet aggregation when treated with prasugrel in healthy individuals as compared to genotypes AC + CC.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "Side effect/efficacy/other": "",
+          "Phenotype": "Efficacy:inhibition of ADP-induced platelet aggregation",
+          "Multiple phenotypes And/or": "",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AC + CC",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AC",
+          "CC"
+        ],
+        "chromosome": "1",
+        "position": 156908005,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "coord_system": "chromosome",
+          "assembly_name": "GRCh38",
+          "ancestral_allele": "C",
+          "location": "1:156908005-156908005",
+          "start": 156908005,
+          "strand": 1,
+          "end": 156908005,
+          "allele_string": "C/A/T",
+          "seq_region_name": "1"
+        }
+      },
+      {
+        "key": "CLINPGX_024bb136dd08:rs3737224",
+        "rsid": "rs3737224",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1183616457",
+        "source_row": "1183616457",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1183616457",
+          "Variant/Haplotypes": "rs3737224",
+          "Gene": "PEAR1",
+          "Drug(s)": "prasugrel",
+          "PMID": "23859572",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "As measured by the percentage inhibition of P2Y12 reaction units 24 hours after a 30mg dose of drug. This SNP was in complete LD with rs3737224, rs11264580 and rs6671392.",
+          "Sentence": "Genotype TT is associated with decreased inhibition of ADP-induced platelet aggregation when treated with prasugrel in healthy individuals as compared to genotypes CC + CT.",
+          "Alleles": "TT",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "Side effect/efficacy/other": "",
+          "Phenotype": "Efficacy:inhibition of ADP-induced platelet aggregation",
+          "Multiple phenotypes And/or": "",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "CC + CT",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "T",
+        "other_allele": "C",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "TT"
+        ],
+        "comparison_genotypes": [
+          "CC",
+          "CT"
+        ],
+        "chromosome": "1",
+        "position": 156909788,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "start": 156909788,
+          "end": 156909788,
+          "seq_region_name": "1",
+          "allele_string": "C/T",
+          "strand": 1,
+          "location": "1:156909788-156909788",
+          "coord_system": "chromosome",
+          "ancestral_allele": "C",
+          "assembly_name": "GRCh38"
+        }
+      },
+      {
+        "key": "CLINPGX_024bb136dd08:rs41273215",
+        "rsid": "rs41273215",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1183616462",
+        "source_row": "1183616462",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1183616462",
+          "Variant/Haplotypes": "rs41273215",
+          "Gene": "PEAR1",
+          "Drug(s)": "prasugrel",
+          "PMID": "23859572",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "As measured by the percentage inhibition of P2Y12 reaction units 24 hours after a 30mg dose of drug.",
+          "Sentence": "Genotype TT is associated with decreased inhibition of ADP-induced platelet aggregation when treated with prasugrel in healthy individuals as compared to genotypes CC + CT.",
+          "Alleles": "TT",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "Side effect/efficacy/other": "",
+          "Phenotype": "Efficacy:inhibition of ADP-induced platelet aggregation",
+          "Multiple phenotypes And/or": "",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "CC + CT",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "1:156912167"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "T",
+        "other_allele": "C",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "TT"
+        ],
+        "comparison_genotypes": [
+          "CC",
+          "CT"
+        ],
+        "chromosome": "1",
+        "position": 156912167,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "1",
+          "start": 156912167,
+          "end": 156912167,
+          "strand": 1,
+          "allele_string": "C/A/G/T",
+          "dbsnp_contig": "NC_000001.11",
+          "dbsnp_record_id": "rs41273215"
+        }
+      },
+      {
+        "key": "CLINPGX_024bb136dd08:rs822441",
+        "rsid": "rs822441",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1183616466",
+        "source_row": "1183616466",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1183616466",
+          "Variant/Haplotypes": "rs822441",
+          "Gene": "PEAR1",
+          "Drug(s)": "prasugrel",
+          "PMID": "23859572",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "As measured by the percentage inhibition of P2Y12 reaction units 24 hours after a 30mg dose of drug.",
+          "Sentence": "Genotype CC is associated with decreased inhibition of ADP-induced platelet aggregation when treated with prasugrel in healthy individuals as compared to genotypes CG + GG.",
+          "Alleles": "CC",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "Side effect/efficacy/other": "",
+          "Phenotype": "Efficacy:inhibition of ADP-induced platelet aggregation",
+          "Multiple phenotypes And/or": "",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "CG + GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "1:156913204"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "C",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "CC"
+        ],
+        "comparison_genotypes": [
+          "CG",
+          "GG"
+        ],
+        "chromosome": "1",
+        "position": 156913204,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "1",
+          "start": 156913204,
+          "end": 156913204,
+          "strand": 1,
+          "allele_string": "G/A/C/T",
+          "dbsnp_contig": "NC_000001.11",
+          "dbsnp_record_id": "rs822441"
+        }
+      },
+      {
+        "key": "CLINPGX_024bb136dd08:rs822442",
+        "rsid": "rs822442",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1183616471",
+        "source_row": "1183616471",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1183616471",
+          "Variant/Haplotypes": "rs822442",
+          "Gene": "PEAR1",
+          "Drug(s)": "prasugrel",
+          "PMID": "23859572",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "As measured by the percentage inhibition of P2Y12 reaction units 24 hours after a 30mg dose of drug.",
+          "Sentence": "Genotype AA is associated with decreased inhibition of ADP-induced platelet aggregation when treated with prasugrel in healthy individuals as compared to genotypes AC + CC.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "Side effect/efficacy/other": "",
+          "Phenotype": "Efficacy:inhibition of ADP-induced platelet aggregation",
+          "Multiple phenotypes And/or": "",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AC + CC",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AC",
+          "CC"
+        ],
+        "chromosome": "1",
+        "position": 156913423,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "start": 156913423,
+          "strand": 1,
+          "coord_system": "chromosome",
+          "assembly_name": "GRCh38",
+          "ancestral_allele": "C",
+          "location": "1:156913423-156913423",
+          "allele_string": "C/A/T",
+          "end": 156913423,
+          "seq_region_name": "1"
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_78d4a6b6b3c9": {
+    "pgs_id": "CLINPGX_78d4a6b6b3c9",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "digoxin / Metabolism/PK / clearance of / in healthy individuals",
+    "source_sha256": "974d245004c94d5b2d223cd386fe6e7bda08ebac6fa7706824cf2cb67577931f",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_78d4a6b6b3c9.json",
+    "source_row_count": 3,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/18810246/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_78d4a6b6b3c9:rs1128503",
+        "rsid": "rs1128503",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/982044755",
+        "source_row": "982044755",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "982044755",
+          "Variant/Haplotypes": "rs1128503",
+          "Gene": "ABCB1",
+          "Drug(s)": "digoxin",
+          "PMID": "18810246",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "When in combination with rs2032582 CC and rs1045642 GG genotypes, and as compared with AA and rs2032582 AA and rs1045642 AA genotypes. That is, the haplotype ACG-GCG (rs1128503, rs2032582, rs1045642 respectively) is associated with decreased peak plasma concentration (Cmax; units = ug/l) and area under the plasma concentration-time curve between 0 and 4 hours (AUC0-4; units = ug*h/l), and increased time taken to reach Cmax (tmax; units = h), as compared to those with the haplotype AAA-AAA. Please note alleles have been complemented to the plus chromosomal strand.",
+          "Sentence": "Genotype AG is associated with decreased clearance of digoxin in healthy individuals as compared to genotype AA.",
+          "Alleles": "AG",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "PD/PK terms": "clearance of",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AA",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "AG"
+        ],
+        "comparison_genotypes": [
+          "AA"
+        ],
+        "chromosome": "7",
+        "position": 87550285,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "strand": 1,
+          "allele_string": "A/G",
+          "ancestral_allele": "G",
+          "location": "7:87550285-87550285",
+          "seq_region_name": "7",
+          "start": 87550285,
+          "end": 87550285,
+          "coord_system": "chromosome"
+        }
+      },
+      {
+        "key": "CLINPGX_78d4a6b6b3c9:rs2032582",
+        "rsid": "rs2032582",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/982044767",
+        "source_row": "982044767",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "982044767",
+          "Variant/Haplotypes": "rs2032582",
+          "Gene": "ABCB1",
+          "Drug(s)": "digoxin",
+          "PMID": "18810246",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "When in combination with rs1128503 AG and rs1045642 GG genotypes, and as compared with AA and rs1128503 AA and rs1045642 AA genotypes. That is, the haplotype ACG-GCG (rs1128503, rs2032582, rs1045642 respectively) is associated with decreased peak plasma concentration (Cmax; units = ug/l) and area under the plasma concentration-time curve between 0 and 4 hours (AUC0-4; units = ug*h/l), and increased time taken to reach Cmax (tmax; units = h), as compared to those with the haplotype AAA-AAA. Please note alleles have been complemented to the plus chromosomal strand.",
+          "Sentence": "Genotype CC is associated with increased clearance of digoxin in healthy individuals as compared to genotype AA.",
+          "Alleles": "CC",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "clearance of",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AA",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "7:87531302"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "CC"
+        ],
+        "comparison_genotypes": [
+          "AA"
+        ],
+        "chromosome": "7",
+        "position": 87531302,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "7",
+          "start": 87531302,
+          "end": 87531302,
+          "strand": 1,
+          "allele_string": "A/C/T",
+          "dbsnp_contig": "NC_000007.14",
+          "dbsnp_record_id": "rs2032582"
+        }
+      },
+      {
+        "key": "CLINPGX_78d4a6b6b3c9:rs1045642",
+        "rsid": "rs1045642",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/982044781",
+        "source_row": "982044781",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "982044781",
+          "Variant/Haplotypes": "rs1045642",
+          "Gene": "ABCB1",
+          "Drug(s)": "digoxin",
+          "PMID": "18810246",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "When in combination with rs1128503 AG and rs2032582 CC genotypes, and as compared with AA and rs1128503 AA and rs2032582 AA genotypes. That is, the haplotype ACG-GCG (rs1128503, rs2032582, rs1045642 respectively) is associated with decreased peak plasma concentration (Cmax; units = ug/l) and area under the plasma concentration-time curve between 0 and 4 hours (AUC0-4; units = ug*h/l), and increased time taken to reach Cmax (tmax; units = h), as compared to those with the haplotype AAA-AAA. Please note alleles have been complemented to the plus chromosomal strand.",
+          "Sentence": "Genotype GG is associated with increased clearance of digoxin in healthy individuals as compared to genotype AA.",
+          "Alleles": "GG",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "clearance of",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AA",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "GG"
+        ],
+        "comparison_genotypes": [
+          "AA"
+        ],
+        "chromosome": "7",
+        "position": 87509329,
+        "coordinate_source": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1045642",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "7",
+          "start": 87509329,
+          "end": 87509329,
+          "strand": 1,
+          "allele_string": "A/C/G/T",
+          "ncbi_sequence": "NC_000007.14",
+          "ncbi_SPDI_zero_based_position": 87509328
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_5067ba905e85": {
+    "pgs_id": "CLINPGX_5067ba905e85",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "dobutamine / Efficacy / response to / in healthy individuals",
+    "source_sha256": "42e67ab83d9cf7c6aee1f7c1fb8379df4fd668210dd14753a3bb8830f10fe866",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_5067ba905e85.json",
+    "source_row_count": 2,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/15564877/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_5067ba905e85:rs1801253",
+        "rsid": "rs1801253",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/982034981",
+        "source_row": "982034981",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "982034981",
+          "Variant/Haplotypes": "rs1801253",
+          "Gene": "ADRB1",
+          "Drug(s)": "dobutamine",
+          "PMID": "15564877",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "Healthy male individuals with the CC genotype had a greater increase in fractional shortening (FS) after cumulative doses of dobutamine, compared to G allele carriers. Response in FS was compared by calculating the area under the curve (AUC) of the dose-response relationship of GG and GC+CC. The AUC of the dose-response curves for GG and GC+CC were significantly different.",
+          "Sentence": "Genotype CC is associated with increased response to dobutamine in healthy individuals as compared to genotypes CG + GG.",
+          "Alleles": "CC",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "response to",
+          "Multiple drugs And/or": "",
+          "Population types": "in healthy individuals",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "CG + GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "10:114045297"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "C",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "CC"
+        ],
+        "comparison_genotypes": [
+          "CG",
+          "GG"
+        ],
+        "chromosome": "10",
+        "position": 114045297,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "10",
+          "start": 114045297,
+          "end": 114045297,
+          "strand": 1,
+          "allele_string": "G/A/C",
+          "dbsnp_contig": "NC_000010.11",
+          "dbsnp_record_id": "rs1801253"
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_fd3d84943de9": {
+    "pgs_id": "CLINPGX_fd3d84943de9",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "spironolactone / Efficacy / response to / in people with / Other:Hypertension",
+    "source_sha256": "d3aa3a32dd8797772f91d081b4e98f2ad387c7c10e5a483b5b8f9a29c416a3e9",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_fd3d84943de9.json",
+    "source_row_count": 1,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25064769/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_fd3d84943de9:rs3890011",
+        "rsid": "rs3890011",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1450821104",
+        "source_row": "1450821104",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1450821104",
+          "Variant/Haplotypes": "rs3890011",
+          "Gene": "CYP4A11",
+          "Drug(s)": "spironolactone",
+          "PMID": "25064769",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "This variant was in complete disequilibrium with rs1126742. Alleles are reported as described in the paper however, because this is a G/C SNP, users should be aware that there is ambiguity as to whether the alleles are reported as on the positive strand. Patients with the CC genotype and receiving spironolactone monotherapy did not have a reduction in systolic or diastolic blood pressure while those with the CG or GG genotypes did.",
+          "Sentence": "Genotype CC is associated with decreased response to spironolactone in people with Hypertension as compared to genotypes CG + GG.",
+          "Alleles": "CC",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "PD/PK terms": "response to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:Hypertension",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "CG + GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "C",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "CC"
+        ],
+        "comparison_genotypes": [
+          "CG",
+          "GG"
+        ],
+        "chromosome": "1",
+        "position": 46933071,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "strand": 1,
+          "location": "1:46933071-46933071",
+          "ancestral_allele": null,
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "end": 46933071,
+          "allele_string": "G/C",
+          "seq_region_name": "1",
+          "start": 46933071
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_43f56ad61047": {
+    "pgs_id": "CLINPGX_43f56ad61047",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "oseltamivir / Toxicity / risk of / Side Effect:Depression, Side Effect:Gastritis, Side Effect:Hypersensitivity / in people with / Other:acute respiratory diseases, Other:suspected influenza A/H1N1 infection",
+    "source_sha256": "5d760cbb132f9253a7c122ce8c4e5ed16932a5f5381371eddbc91ee192c7edc9",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_43f56ad61047.json",
+    "source_row_count": 1,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/32015454/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_43f56ad61047:rs1045642",
+        "rsid": "rs1045642",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1451412500",
+        "source_row": "1451412500",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1451412500",
+          "Variant/Haplotypes": "rs1045642",
+          "Gene": "ABCB1",
+          "Drug(s)": "oseltamivir",
+          "PMID": "32015454",
+          "Phenotype Category": "Toxicity",
+          "Significance": "yes",
+          "Notes": "Alleles were complemented to the positive strand.",
+          "Sentence": "Genotypes AG + GG are associated with increased risk of Depression, Gastritis or Hypersensitivity when treated with oseltamivir in people with acute respiratory diseases and suspected influenza A/H1N1 infection as compared to genotype AA.",
+          "Alleles": "AG + GG",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Are",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "Side effect/efficacy/other": "risk of",
+          "Phenotype": "Side Effect:Depression, Side Effect:Gastritis, Side Effect:Hypersensitivity",
+          "Multiple phenotypes And/or": "or",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:acute respiratory diseases, Other:suspected influenza A/H1N1 infection",
+          "Multiple phenotypes or diseases And/or": "and",
+          "Comparison Allele(s) or Genotype(s)": "AA",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "AG",
+          "GG"
+        ],
+        "comparison_genotypes": [
+          "AA"
+        ],
+        "chromosome": "7",
+        "position": 87509329,
+        "coordinate_source": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1045642",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "7",
+          "start": 87509329,
+          "end": 87509329,
+          "strand": 1,
+          "allele_string": "A/C/G/T",
+          "ncbi_sequence": "NC_000007.14",
+          "ncbi_SPDI_zero_based_position": 87509328
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_ffbf9c51aac0": {
+    "pgs_id": "CLINPGX_ffbf9c51aac0",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "ribavirin / Toxicity / likelihood of / Side Effect:Hemolytic Anemia / in people with / Disease:Hepatitis C virus infection",
+    "source_sha256": "51dbe7c0e2fd9984c75d3a284a8528ca530e2d2873534e49fd5b5fb5fb823037",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_ffbf9c51aac0.json",
+    "source_row_count": 2,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/26438033/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_ffbf9c51aac0:rs1127354",
+        "rsid": "rs1127354",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1448532142",
+        "source_row": "1448532142",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1448532142",
+          "Variant/Haplotypes": "rs1127354",
+          "Gene": "ITPA",
+          "Drug(s)": "ribavirin",
+          "PMID": "26438033",
+          "Phenotype Category": "Toxicity",
+          "Significance": "yes",
+          "Notes": "",
+          "Sentence": "Genotype CC is associated with increased likelihood of Anemia, Hemolytic when treated with ribavirin in people with Hepatitis C as compared to genotypes AA + AC.",
+          "Alleles": "CC",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "Side effect/efficacy/other": "likelihood of",
+          "Phenotype": "Side Effect:Hemolytic Anemia",
+          "Multiple phenotypes And/or": "and",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Disease:Hepatitis C virus infection",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AA + AC",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "20:3213196"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "CC"
+        ],
+        "comparison_genotypes": [
+          "AA",
+          "AC"
+        ],
+        "chromosome": "20",
+        "position": 3213196,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "20",
+          "start": 3213196,
+          "end": 3213196,
+          "strand": 1,
+          "allele_string": "C/A/G/T",
+          "dbsnp_contig": "NC_000020.11",
+          "dbsnp_record_id": "rs1127354"
+        }
+      },
+      {
+        "key": "CLINPGX_ffbf9c51aac0:rs7270101",
+        "rsid": "rs7270101",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1448532157",
+        "source_row": "1448532157",
+        "original_source_row": {
+          "source_file": "var_pheno_ann.tsv",
+          "Variant Annotation ID": "1448532157",
+          "Variant/Haplotypes": "rs7270101",
+          "Gene": "ITPA",
+          "Drug(s)": "ribavirin",
+          "PMID": "26438033",
+          "Phenotype Category": "Toxicity",
+          "Significance": "yes",
+          "Notes": "",
+          "Sentence": "Genotype AA is associated with increased likelihood of Anemia, Hemolytic when treated with ribavirin in people with Hepatitis C as compared to genotypes AC + CC.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "Side effect/efficacy/other": "likelihood of",
+          "Phenotype": "Side Effect:Hemolytic Anemia",
+          "Multiple phenotypes And/or": "and",
+          "When treated with/exposed to/when assayed with": "when treated with",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Disease:Hepatitis C virus infection",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AC + CC",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "20:3213247"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AC",
+          "CC"
+        ],
+        "chromosome": "20",
+        "position": 3213247,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "20",
+          "start": 3213247,
+          "end": 3213247,
+          "strand": 1,
+          "allele_string": "A/C/T",
+          "dbsnp_contig": "NC_000020.11",
+          "dbsnp_record_id": "rs7270101"
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_ebfc6d02c1e6": {
+    "pgs_id": "CLINPGX_ebfc6d02c1e6",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "salmeterol / Efficacy / response to / in people with / Disease:Asthma",
+    "source_sha256": "a502f283806ca3af25b96d28a9b93ae3d0254a6dd53bf594ac887b3b22b76604",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_ebfc6d02c1e6.json",
+    "source_row_count": 1,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/16322642/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_ebfc6d02c1e6:rs1042713",
+        "rsid": "rs1042713",
+        "weight_text": "-1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/699639135",
+        "source_row": "699639135",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "699639135",
+          "Variant/Haplotypes": "rs1042713",
+          "Gene": "ADRB2",
+          "Drug(s)": "salmeterol",
+          "PMID": "16322642",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "",
+          "Sentence": "Genotype AA is associated with decreased response to salmeterol in people with Asthma as compared to genotype GG.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "decreased",
+          "PD/PK terms": "response to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Disease:Asthma",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "decrease",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "GG"
+        ],
+        "chromosome": "5",
+        "position": 148826877,
+        "coordinate_source": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1042713",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "5",
+          "start": 148826877,
+          "end": 148826877,
+          "strand": 1,
+          "allele_string": "G/A/C",
+          "ncbi_sequence": "NC_000005.10",
+          "ncbi_SPDI_zero_based_position": 148826876
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_a16c57d02300": {
+    "pgs_id": "CLINPGX_a16c57d02300",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "tiotropium / Efficacy / response to / in people with / Disease:Asthma",
+    "source_sha256": "7c6dbf67f6b597f1508646af7c0e26c9507c8637015931bedf8d9dc9651ad617",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_a16c57d02300.json",
+    "source_row_count": 1,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/19183167/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_a16c57d02300:rs1042713",
+        "rsid": "rs1042713",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1184749219",
+        "source_row": "1184749219",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1184749219",
+          "Variant/Haplotypes": "rs1042713",
+          "Gene": "ADRB2",
+          "Drug(s)": "tiotropium",
+          "PMID": "19183167",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "Response defined as improvement on the forced expiratory volume in 1 second (FEV1) by >=15% (or 200 ml) for at least 8 successive weeks after addition of tiotropium to conventional therapy.",
+          "Sentence": "Genotype AA is associated with increased response to tiotropium in people with Asthma as compared to genotypes AG + GG.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "response to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Disease:Asthma",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AG + GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AG",
+          "GG"
+        ],
+        "chromosome": "5",
+        "position": 148826877,
+        "coordinate_source": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1042713",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "5",
+          "start": 148826877,
+          "end": 148826877,
+          "strand": 1,
+          "allele_string": "G/A/C",
+          "ncbi_sequence": "NC_000005.10",
+          "ncbi_SPDI_zero_based_position": 148826876
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_d6b8f22a0a02": {
+    "pgs_id": "CLINPGX_d6b8f22a0a02",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "sitagliptin / Efficacy / clinical benefit to / in people with / Other:Hypertension, Other:Diabetes Mellitus",
+    "source_sha256": "4e973dc69f2dca65b17d3340780d85cd7b9c74f6bc37a69165d574c1086f4023",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_d6b8f22a0a02.json",
+    "source_row_count": 1,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/33001556/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_d6b8f22a0a02:rs6923761",
+        "rsid": "rs6923761",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1454230001",
+        "source_row": "1454230001",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1454230001",
+          "Variant/Haplotypes": "rs6923761",
+          "Gene": "GLP1R",
+          "Drug(s)": "sitagliptin",
+          "PMID": "33001556",
+          "Phenotype Category": "Efficacy",
+          "Significance": "yes",
+          "Notes": "\" In contrast, sitagliptin lowered postprandial glucose to a greater degree in GG as compared with GA/AA individuals (P = 0.035). \"",
+          "Sentence": "Genotype GG is associated with increased clinical benefit to sitagliptin in people with Hypertension and Diabetes Mellitus as compared to genotypes AA + AG.",
+          "Alleles": "GG",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "clinical benefit to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:Hypertension, Other:Diabetes Mellitus",
+          "Multiple phenotypes or diseases And/or": "and",
+          "Comparison Allele(s) or Genotype(s)": "AA + AG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "6:39066296"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "GG"
+        ],
+        "comparison_genotypes": [
+          "AA",
+          "AG"
+        ],
+        "chromosome": "6",
+        "position": 39066296,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "6",
+          "start": 39066296,
+          "end": 39066296,
+          "strand": 1,
+          "allele_string": "G/A/C",
+          "dbsnp_contig": "NC_000006.12",
+          "dbsnp_record_id": "rs6923761"
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_3c7f4efe734c": {
+    "pgs_id": "CLINPGX_3c7f4efe734c",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "valproic acid / Metabolism/PK / exposure to / in people with / Other:Epilepsy",
+    "source_sha256": "66bcc75ec0fc4ae4d4dea770f4438ae929678f27b7df6d5d1e7d4ff0e034aff7",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_3c7f4efe734c.json",
+    "source_row_count": 6,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/36718958/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_3c7f4efe734c:rs6759892",
+        "rsid": "rs6759892",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1452018400",
+        "source_row": "1452018400",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1452018400",
+          "Variant/Haplotypes": "rs6759892",
+          "Gene": "UGT1A6",
+          "Drug(s)": "valproic acid",
+          "PMID": "36718958",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "as measured by concentration to dose ratio of valproic acid (\"CDRV\"), where high CDRV= increased exposure. When they look at TT v GG it was not significant but there are only 2 GG individuals. Dose for TT was also lower than GG+GT.Authors do not discuss linkage but appears that rs6759892, rs2070959 and rs1105879 are likely in high LD.",
+          "Sentence": "Genotype TT is associated with increased exposure to valproic acid in people with Epilepsy as compared to genotypes GG + GT.",
+          "Alleles": "TT",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "exposure to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:Epilepsy",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "GG + GT",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "2:233693023"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "T",
+        "other_allele": "G",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "TT"
+        ],
+        "comparison_genotypes": [
+          "GG",
+          "GT"
+        ],
+        "chromosome": "2",
+        "position": 233693023,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "2",
+          "start": 233693023,
+          "end": 233693023,
+          "strand": 1,
+          "allele_string": "T/A/G",
+          "dbsnp_contig": "NC_000002.12",
+          "dbsnp_record_id": "rs6759892"
+        }
+      },
+      {
+        "key": "CLINPGX_3c7f4efe734c:rs2070959",
+        "rsid": "rs2070959",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1452018421",
+        "source_row": "1452018421",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1452018421",
+          "Variant/Haplotypes": "rs2070959",
+          "Gene": "UGT1A6",
+          "Drug(s)": "valproic acid",
+          "PMID": "36718958",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "as measured by concentration to dose ratio of valproic acid (\"CDRV\"), where high CDRV= increased exposure. When they look at AA v GG it was not significant but there are only 2 GG individuals. Dose for AA was also lower than AG+GG. Authors do not discuss linkage but appears that rs6759892, rs2070959 and rs1105879 are likely in high LD.",
+          "Sentence": "Genotype AA is associated with increased exposure to valproic acid in people with Epilepsy as compared to genotypes AG + GG.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "exposure to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:Epilepsy",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AG + GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "2:233693545"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AG",
+          "GG"
+        ],
+        "chromosome": "2",
+        "position": 233693545,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "2",
+          "start": 233693545,
+          "end": 233693545,
+          "strand": 1,
+          "allele_string": "A/G",
+          "dbsnp_contig": "NC_000002.12",
+          "dbsnp_record_id": "rs2070959"
+        }
+      },
+      {
+        "key": "CLINPGX_3c7f4efe734c:rs1105879",
+        "rsid": "rs1105879",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1452018427",
+        "source_row": "1452018427",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1452018427",
+          "Variant/Haplotypes": "rs1105879",
+          "Gene": "UGT1A6",
+          "Drug(s)": "valproic acid",
+          "PMID": "36718958",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "as measured by concentration to dose ratio of valproic acid (\"CDRV\"), where high CDRV= increased exposure. When they look at AA v CC it was not significant but there are only 2 CC individuals. Dose for AA was also lower than AC+CC. Authors do not discuss linkage but appears that rs6759892, rs2070959 and rs1105879 are likely in high LD.",
+          "Sentence": "Genotype AA is associated with increased exposure to valproic acid in people with Epilepsy as compared to genotypes AC + CC.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "exposure to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:Epilepsy",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AC + CC",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [
+          "2:233693556"
+        ],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "C",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AC",
+          "CC"
+        ],
+        "chromosome": "2",
+        "position": 233693556,
+        "coordinate_source": "NCBI dbSNP GRCh38.p14; exact source-location and rsID join",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "2",
+          "start": 233693556,
+          "end": 233693556,
+          "strand": 1,
+          "allele_string": "A/C/G/T",
+          "dbsnp_contig": "NC_000002.12",
+          "dbsnp_record_id": "rs1105879"
+        }
+      },
+      {
+        "key": "CLINPGX_3c7f4efe734c:rs4918758",
+        "rsid": "rs4918758",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1452018560",
+        "source_row": "1452018560",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1452018560",
+          "Variant/Haplotypes": "rs4918758",
+          "Gene": "CYP2C9",
+          "Drug(s)": "valproic acid",
+          "PMID": "36718958",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "as measured by concentration to dose ratio of valproic acid (\"CDRV\"), where high CDRV= increased exposure. Dose was also significantly higher for TT vs CT and TT vs CC.",
+          "Sentence": "Genotypes CC + CT is associated with increased exposure to valproic acid in people with Epilepsy as compared to genotype TT.",
+          "Alleles": "CC + CT",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "exposure to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:Epilepsy",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "TT",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "T",
+        "other_allele": "C",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "CC",
+          "CT"
+        ],
+        "comparison_genotypes": [
+          "TT"
+        ],
+        "chromosome": "10",
+        "position": 94937495,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "location": "10:94937495-94937495",
+          "strand": 1,
+          "ancestral_allele": null,
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "start": 94937495,
+          "end": 94937495,
+          "allele_string": "T/A/C/G",
+          "seq_region_name": "10"
+        }
+      },
+      {
+        "key": "CLINPGX_3c7f4efe734c:rs4244285",
+        "rsid": "rs4244285",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1452018600",
+        "source_row": "1452018600",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1452018600",
+          "Variant/Haplotypes": "rs4244285",
+          "Gene": "CYP2C19",
+          "Drug(s)": "valproic acid",
+          "PMID": "36718958",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "as measured by concentration to dose ratio of valproic acid (\"CDRV\"), where high CDRV= increased exposure. Dose was also significantly higher for GG vs AG and GG vs AA.",
+          "Sentence": "Genotypes AA + AG is associated with increased exposure to valproic acid in people with Epilepsy as compared to genotype GG.",
+          "Alleles": "AA + AG",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "exposure to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:Epilepsy",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "AA",
+          "AG"
+        ],
+        "comparison_genotypes": [
+          "GG"
+        ],
+        "chromosome": "10",
+        "position": 94781859,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "strand": 1,
+          "location": "10:94781859-94781859",
+          "coord_system": "chromosome",
+          "ancestral_allele": "G",
+          "assembly_name": "GRCh38",
+          "start": 94781859,
+          "end": 94781859,
+          "seq_region_name": "10",
+          "allele_string": "G/A/C/T"
+        }
+      },
+      {
+        "key": "CLINPGX_3c7f4efe734c:rs1731017",
+        "rsid": "rs1731017",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1452018607",
+        "source_row": "1452018607",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1452018607",
+          "Variant/Haplotypes": "rs1731017",
+          "Gene": "ABAT",
+          "Drug(s)": "valproic acid",
+          "PMID": "36718958",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "as measured by concentration to dose ratio of valproic acid (\"CDRV\"), where high CDRV= increased exposure. Authors did not show GG v AA+AG or G v A. AA v AG was not significant.",
+          "Sentence": "Genotype GG is associated with increased exposure to valproic acid in people with Epilepsy as compared to genotype AA.",
+          "Alleles": "GG",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "exposure to",
+          "Multiple drugs And/or": "",
+          "Population types": "in people with",
+          "Population Phenotypes or diseases": "Other:Epilepsy",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AA",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "GG"
+        ],
+        "comparison_genotypes": [
+          "AA"
+        ],
+        "chromosome": "16",
+        "position": 8746097,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "allele_string": "A/G/T",
+          "ancestral_allele": "G",
+          "strand": 1,
+          "seq_region_name": "16",
+          "assembly_name": "GRCh38",
+          "end": 8746097,
+          "start": 8746097,
+          "coord_system": "chromosome",
+          "location": "16:8746097-8746097"
+        }
+      }
+    ],
+    "selection": "single exact drug, study, phenotype endpoint, population context and contrast type; maximum unique source SNPs before genotype; conflicting contrasts excluded; custom magnitude one",
+    "clinical_risk_generated": false
+  },
+  "CLINPGX_DAPTO_1445585092": {
+    "pgs_id": "CLINPGX_DAPTO_1445585092",
+    "source_type": "ClinPGx_variant_annotation_direction_only",
+    "source_endpoint": "daptomycin / dose-normalized AUC0-24 / AA versus AG + GG / treated patients",
+    "source_sha256": "2e333dff01802f7583f1c14674462e709969212cab35331c6f850d9a0d3c1a14",
+    "source_path": "${VB_WORKSPACE}/deliverables/直接位点权重补分_第十三轮_20261009/公开来源/CLINPGX_DAPTO_1445585092.json",
+    "source_row_count": 1,
+    "source_url": "https://pubmed.ncbi.nlm.nih.gov/25239468/",
+    "weight_type": "custom_equal_magnitude_source_direction_only",
+    "custom_weight_rule": "literal_genotype_contrast",
+    "effect_unit": "direction_only_unit_index_not_published_effect_size",
+    "loci": [
+      {
+        "key": "CLINPGX_DAPTO_1445585092:rs1045642",
+        "rsid": "rs1045642",
+        "weight_text": "1",
+        "direction_source": "https://www.clinpgx.org/variantAnnotation/1445585092",
+        "source_row": "1445585092",
+        "original_source_row": {
+          "source_file": "var_drug_ann.tsv",
+          "Variant Annotation ID": "1445585092",
+          "Variant/Haplotypes": "rs1045642",
+          "Gene": "ABCB1",
+          "Drug(s)": "daptomycin",
+          "PMID": "25239468",
+          "Phenotype Category": "Metabolism/PK",
+          "Significance": "yes",
+          "Notes": "The median dose-normalized area under the concentration-time curve from 0-24 hours (AUC0-24) was higher in patients with the AA genotype as compared to those with the AG or GG genotype. This was significant in multiple regression. Please note that alleles have been complemented to the plus chromosomal strand.",
+          "Sentence": "Genotype AA is associated with increased concentrations of daptomycin as compared to genotypes AG + GG.",
+          "Alleles": "AA",
+          "Specialty Population": "",
+          "Metabolizer types": "",
+          "isPlural": "Is",
+          "Is/Is Not associated": "Associated with",
+          "Direction of effect": "increased",
+          "PD/PK terms": "concentrations of",
+          "Multiple drugs And/or": "",
+          "Population types": "",
+          "Population Phenotypes or diseases": "",
+          "Multiple phenotypes or diseases And/or": "",
+          "Comparison Allele(s) or Genotype(s)": "AG + GG",
+          "Comparison Metabolizer types": ""
+        },
+        "source_locations": [],
+        "source_forward_strand_confirmed": true,
+        "source_forward_strand_policy_url": "https://www.clinpgx.org/variantAnnotations",
+        "effect_allele": "G",
+        "other_allele": "A",
+        "weight_origin": "custom_genotype_contrast_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "direction": "increase",
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AG",
+          "GG"
+        ],
+        "chromosome": "7",
+        "position": 87509329,
+        "coordinate_source": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1045642",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "coord_system": "chromosome",
+          "seq_region_name": "7",
+          "start": 87509329,
+          "end": 87509329,
+          "strand": 1,
+          "allele_string": "A/C/G/T",
+          "ncbi_sequence": "NC_000007.14",
+          "ncbi_SPDI_zero_based_position": 87509328
+        }
+      }
+    ],
+    "selection": "one exact drug, one primary study, one literal genotype contrast; human context in Notes independently confirmed by original publisher; weight magnitude one is custom",
+    "clinical_risk_generated": false
+  },
+  "PMC9778334_LITERAL_KNEE_GENOTYPE_SCORE": {
+    "pgs_id": "PMC9778334_LITERAL_KNEE_GENOTYPE_SCORE",
+    "source_type": "primary_literal_genotype_score",
+    "source_endpoint": "Non-dominant knee extension associated COL5A1/COL11A1/COL11A2 literal genotype score",
+    "source_sha256": "1387925f72e6f85fb82a4ad69d6057698b59d36763f34722ad0a4b437dc52f4e",
+    "source_path": "${VB_WORKSPACE}/deliverables/原始补充表补分_第十五轮_20261010/公开来源/原文四位点基因型规则.json",
+    "source_row_count": 4,
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9778334/",
+    "weight_type": "original_literal_genotype_rule_2_vs_0",
+    "effect_unit": "published_genotype_score_points",
+    "loci": [
+      {
+        "key": "PMC9778334_LITERAL_KNEE_GENOTYPE_SCORE:rs12722",
+        "rsid": "rs12722",
+        "effect_allele": "T",
+        "other_allele": "C",
+        "weight_text": "1",
+        "weight_origin": "source_genotype_score_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "source_formula_id": "PMC9778334_LITERAL_2_VS_0_V1",
+        "source_case_points": 2,
+        "source_comparison_points": 0,
+        "case_genotypes": [
+          "CC"
+        ],
+        "comparison_genotypes": [
+          "CT",
+          "TT"
+        ],
+        "source_row": "Table1:rs12722",
+        "original_source_row": {
+          "record_id": "Table1:rs12722",
+          "rsid": "rs12722",
+          "source_pair": [
+            "C",
+            "T"
+          ],
+          "case_genotypes": [
+            "CC"
+          ],
+          "comparison_genotypes": [
+            "CT",
+            "TT"
+          ],
+          "case_points": 2,
+          "comparison_points": 0,
+          "source_table_footnote": "CI = confidence interval; SE β = standard error of the coefficient; R2 = coefficient of determination. Units are shown in parentheses. The α1(V) (COL5A1), α1(XI) (COL11A1) and α2(XI) (COL11A2) collagen genotyping score coding: 0, 2 and 4 or 6. Participants received a genotype score of 2 for the COL5A1 rs12722 CC, COL11A1 rs3753841 CC, COL11A1 rs1676486 TT and/or COL11A1 rs1799907 AA genotypes and 0 for all other genotypes. Genotype scores, therefore, ranged from 0 (none of the injury protective genotypes) to 8 (all four injury protective genotypes). None of the participants had a genotype score of 8. An increase in the measurement of genu recurvatum in degrees indicates decrease in the amount of hyperextension."
+        },
+        "direction_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9778334/#genes-13-02359-t001",
+        "effect_unit": "published_genotype_score_points",
+        "allow_unambiguous_nonpalindromic_complement": true,
+        "source_allele_harmonization": "direct_source_pair_matches_forward_GRCh38",
+        "chromosome": "9",
+        "position": 134842570,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "location": "9:134842570-134842570",
+          "strand": 1,
+          "coord_system": "chromosome",
+          "ancestral_allele": "C",
+          "assembly_name": "GRCh38",
+          "end": 134842570,
+          "seq_region_name": "9",
+          "allele_string": "C/T",
+          "start": 134842570
+        }
+      },
+      {
+        "key": "PMC9778334_LITERAL_KNEE_GENOTYPE_SCORE:rs3753841",
+        "rsid": "rs3753841",
+        "effect_allele": "A",
+        "other_allele": "G",
+        "weight_text": "1",
+        "weight_origin": "source_genotype_score_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "source_formula_id": "PMC9778334_LITERAL_2_VS_0_V1",
+        "source_case_points": 2,
+        "source_comparison_points": 0,
+        "case_genotypes": [
+          "GG"
+        ],
+        "comparison_genotypes": [
+          "AA",
+          "AG"
+        ],
+        "source_row": "Table1:rs3753841",
+        "original_source_row": {
+          "record_id": "Table1:rs3753841",
+          "rsid": "rs3753841",
+          "source_pair": [
+            "C",
+            "T"
+          ],
+          "case_genotypes": [
+            "CC"
+          ],
+          "comparison_genotypes": [
+            "CT",
+            "TT"
+          ],
+          "case_points": 2,
+          "comparison_points": 0,
+          "source_table_footnote": "CI = confidence interval; SE β = standard error of the coefficient; R2 = coefficient of determination. Units are shown in parentheses. The α1(V) (COL5A1), α1(XI) (COL11A1) and α2(XI) (COL11A2) collagen genotyping score coding: 0, 2 and 4 or 6. Participants received a genotype score of 2 for the COL5A1 rs12722 CC, COL11A1 rs3753841 CC, COL11A1 rs1676486 TT and/or COL11A1 rs1799907 AA genotypes and 0 for all other genotypes. Genotype scores, therefore, ranged from 0 (none of the injury protective genotypes) to 8 (all four injury protective genotypes). None of the participants had a genotype score of 8. An increase in the measurement of genu recurvatum in degrees indicates decrease in the amount of hyperextension."
+        },
+        "direction_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9778334/#genes-13-02359-t001",
+        "effect_unit": "published_genotype_score_points",
+        "allow_unambiguous_nonpalindromic_complement": true,
+        "source_original_allele_pair": [
+          "T",
+          "C"
+        ],
+        "source_original_case_genotypes": [
+          "CC"
+        ],
+        "source_original_comparison_genotypes": [
+          "CT",
+          "TT"
+        ],
+        "source_allele_harmonization": "unique_nonpalindromic_reverse_complement_to_forward_GRCh38",
+        "chromosome": "1",
+        "position": 102914362,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "assembly_name": "GRCh38",
+          "ancestral_allele": "G",
+          "coord_system": "chromosome",
+          "location": "1:102914362-102914362",
+          "strand": 1,
+          "allele_string": "G/A/C",
+          "seq_region_name": "1",
+          "end": 102914362,
+          "start": 102914362
+        }
+      },
+      {
+        "key": "PMC9778334_LITERAL_KNEE_GENOTYPE_SCORE:rs1676486",
+        "rsid": "rs1676486",
+        "effect_allele": "A",
+        "other_allele": "G",
+        "weight_text": "1",
+        "weight_origin": "source_genotype_score_unit",
+        "custom_rule_id": "VB_EQUAL_GENOTYPE_CONTRAST_V1",
+        "source_formula_id": "PMC9778334_LITERAL_2_VS_0_V1",
+        "source_case_points": 2,
+        "source_comparison_points": 0,
+        "case_genotypes": [
+          "AA"
+        ],
+        "comparison_genotypes": [
+          "AG",
+          "GG"
+        ],
+        "source_row": "Table1:rs1676486",
+        "original_source_row": {
+          "record_id": "Table1:rs1676486",
+          "rsid": "rs1676486",
+          "source_pair": [
+            "C",
+            "T"
+          ],
+          "case_genotypes": [
+            "TT"
+          ],
+          "comparison_genotypes": [
+            "CC",
+            "CT"
+          ],
+          "case_points": 2,
+          "comparison_points": 0,
+          "source_table_footnote": "CI = confidence interval; SE β = standard error of the coefficient; R2 = coefficient of determination. Units are shown in parentheses. The α1(V) (COL5A1), α1(XI) (COL11A1) and α2(XI) (COL11A2) collagen genotyping score coding: 0, 2 and 4 or 6. Participants received a genotype score of 2 for the COL5A1 rs12722 CC, COL11A1 rs3753841 CC, COL11A1 rs1676486 TT and/or COL11A1 rs1799907 AA genotypes and 0 for all other genotypes. Genotype scores, therefore, ranged from 0 (none of the injury protective genotypes) to 8 (all four injury protective genotypes). None of the participants had a genotype score of 8. An increase in the measurement of genu recurvatum in degrees indicates decrease in the amount of hyperextension."
+        },
+        "direction_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9778334/#genes-13-02359-t001",
+        "effect_unit": "published_genotype_score_points",
+        "allow_unambiguous_nonpalindromic_complement": true,
+        "source_original_allele_pair": [
+          "T",
+          "C"
+        ],
+        "source_original_case_genotypes": [
+          "TT"
+        ],
+        "source_original_comparison_genotypes": [
+          "CC",
+          "CT"
+        ],
+        "source_allele_harmonization": "unique_nonpalindromic_reverse_complement_to_forward_GRCh38",
+        "chromosome": "1",
+        "position": 102888582,
+        "coordinate_source": "https://rest.ensembl.org/variation/human",
+        "coordinate_response_mapping": {
+          "start": 102888582,
+          "end": 102888582,
+          "allele_string": "A/G/T",
+          "seq_region_name": "1",
+          "location": "1:102888582-102888582",
+          "strand": 1,
+          "assembly_name": "GRCh38",
+          "ancestral_allele": "G",
+          "coord_system": "chromosome"
+        }
+      }
+    ],
+    "clinical_risk_generated": false,
+    "selection": "Four literal genotype rules from Table1 footnote; fixed before this new source model is called; not an allele-additive beta or reconstructed clinical model"
+  }
+}

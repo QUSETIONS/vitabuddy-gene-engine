@@ -1,0 +1,206 @@
+{
+  "心理特质#/psychological_profile/categories/0/traits/6": {
+    "axis": "主观幸福感",
+    "category": "心理特质",
+    "id": "2417190cc3db578b6815",
+    "name": "悲观主义倾向"
+  },
+  "心理特质#/psychological_profile/categories/1/traits/1": {
+    "axis": "即时回报偏好",
+    "category": "心理特质",
+    "id": "bafb8954543ff9360f97",
+    "name": "延迟享受能力 (棉花糖测试遗传基础)"
+  },
+  "心理特质#/psychological_profile/categories/1/traits/19": {
+    "axis": "非计划性冲动",
+    "category": "心理特质",
+    "id": "dad2021b7367e08f06af",
+    "name": "自我控制力"
+  },
+  "心理特质#/psychological_profile/categories/1/traits/3": {
+    "axis": "丢弃物品困难倾向",
+    "category": "心理特质",
+    "id": "2ab6c102099ed39ca57b",
+    "name": "抗过度囤积能力"
+  },
+  "心理特质#/psychological_profile/categories/3/traits/6": {
+    "axis": "低落情绪与兴趣减退倾向",
+    "category": "心理特质",
+    "id": "79a46a1d444168346ac6",
+    "name": "抗抑郁心理韧性"
+  },
+  "心理特质#/psychological_profile/categories/3/traits/7": {
+    "axis": "易怒倾向",
+    "category": "心理特质",
+    "id": "7c6db471c8ce2891eb89",
+    "name": "愤怒控制能力"
+  },
+  "心理特质#/psychological_profile/categories/4/traits/1": {
+    "axis": "儿童青少年期攻击性反应倾向",
+    "category": "心理特质",
+    "id": "2048aa3020ade0a8e811",
+    "name": "抗暴力行为能力"
+  },
+  "心理特质#/psychological_profile/categories/4/traits/4": {
+    "axis": "孤独感倾向",
+    "category": "心理特质",
+    "id": "77cbaa710cd9d54c584c",
+    "name": "抗孤独能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/0/traits/0": {
+    "axis": "晒黑倾向",
+    "category": "皮肤特性",
+    "id": "3bfaf10d5c054e6ea0cf",
+    "name": "抗晒黑反应能力 (UV敏感度)"
+  },
+  "皮肤特性#/skin_health_profile/categories/0/traits/1": {
+    "axis": "雀斑形成倾向",
+    "category": "皮肤特性",
+    "id": "cb595eb1953546352f3c",
+    "name": "抗雀斑能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/0/traits/3": {
+    "axis": "老年斑形成倾向",
+    "category": "皮肤特性",
+    "id": "e414e894da50a4666ee6",
+    "name": "抵御老年斑能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/0/traits/4": {
+    "axis": "日晒后晒伤倾向",
+    "category": "皮肤特性",
+    "id": "0eb2d2a432e563fdaa76",
+    "name": "皮肤抗光老化能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/0/traits/9": {
+    "axis": "日晒后晒伤倾向",
+    "category": "皮肤特性",
+    "id": "91c6344dc956ed9019b4",
+    "name": "皮肤对紫外线的红斑反应"
+  },
+  "皮肤特性#/skin_health_profile/categories/1/traits/1": {
+    "axis": "面部皱纹明显程度",
+    "category": "皮肤特性",
+    "id": "5dd8cfc7280261da697f",
+    "name": "皮肤抗皱能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/1/traits/2": {
+    "axis": "上眼睑松弛程度",
+    "category": "皮肤特性",
+    "id": "e82272a828ada9ead07a",
+    "name": "抗眼睑松弛能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/3/traits/0": {
+    "axis": "痤疮发生倾向",
+    "category": "皮肤特性",
+    "id": "7a914423e59c15c82917",
+    "name": "抵御粉刺（痤疮）能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/3/traits/1": {
+    "axis": "玫瑰痤疮症状程度",
+    "category": "皮肤特性",
+    "id": "3d3349ece087392eba22",
+    "name": "抵御酒糟鼻（玫瑰痤疮）能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/3/traits/12": {
+    "axis": "痤疮发生倾向",
+    "category": "皮肤特性",
+    "id": "e496592e9e8e26170cde",
+    "name": "抵御闭口粉刺倾向"
+  },
+  "皮肤特性#/skin_health_profile/categories/3/traits/6": {
+    "axis": "脂溢性皮炎发生倾向",
+    "category": "皮肤特性",
+    "id": "885f2bf95d5a2aa21f47",
+    "name": "抵御脂溢性皮炎能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/4/traits/0": {
+    "axis": "静脉曲张发生倾向",
+    "category": "皮肤特性",
+    "id": "c76a0ad79ae2684b83de",
+    "name": "抵御静脉曲张能力"
+  },
+  "皮肤特性#/skin_health_profile/categories/5/traits/2": {
+    "axis": "手术伤口长期不愈合倾向",
+    "category": "皮肤特性",
+    "id": "0ae4c7f8b5c2010727e7",
+    "name": "伤口愈合速度"
+  },
+  "研究项目#/genetic_traits_categories/categories/3/traits/0/items/1": {
+    "axis": "香菜喜好",
+    "category": "研究项目",
+    "id": "9d92421abd7e5f87d05b",
+    "name": "香菜厌恶"
+  },
+  "研究项目#/genetic_traits_categories/categories/3/traits/1/items/0": {
+    "axis": "闻不到芦笋后尿液气味的倾向",
+    "category": "研究项目",
+    "id": "5c9fe21239c83c5cb2c2",
+    "name": "吃完芦笋后的尿液气味感知"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/19": {
+    "axis": "面部皱纹明显程度",
+    "category": "遗传倾向",
+    "id": "5dd8cfc7280261da697f",
+    "name": "皮肤抗皱能力"
+  },
+  "遗传倾向#/genetic_profile/categories/0/traits/36": {
+    "axis": "坐高占身高比例",
+    "category": "遗传倾向",
+    "id": "3d3cc41f7ff6017390df",
+    "name": "腿长比例"
+  },
+  "遗传倾向#/genetic_profile/categories/1/traits/18": {
+    "axis": "风险承担倾向",
+    "category": "遗传倾向",
+    "id": "d69eea9cbc3f67580731",
+    "name": "风险规避倾向"
+  },
+  "遗传倾向#/genetic_profile/categories/1/traits/24": {
+    "axis": "运动干预中途退出倾向",
+    "category": "遗传倾向",
+    "id": "d74428b354e4910b1995",
+    "name": "规律锻炼持久力"
+  },
+  "遗传倾向#/genetic_profile/categories/1/traits/5": {
+    "axis": "作息偏晚倾向",
+    "category": "遗传倾向",
+    "id": "9b53623638fa792628a3",
+    "name": "早起偏好 (晨型人)"
+  },
+  "遗传倾向#/genetic_profile/categories/3/traits/21": {
+    "axis": "动脉硬度指数",
+    "category": "遗传倾向",
+    "id": "eb8c1a6395c122df76a1",
+    "name": "血管弹性基准"
+  },
+  "遗传特征#/genetic_profile/categories/0/traits/13": {
+    "axis": "面部皱纹明显程度",
+    "category": "遗传特征",
+    "id": "5dd8cfc7280261da697f",
+    "name": "皮肤抗皱能力"
+  },
+  "遗传特征#/genetic_profile/categories/0/traits/22": {
+    "axis": "坐高占身高比例",
+    "category": "遗传特征",
+    "id": "3d3cc41f7ff6017390df",
+    "name": "腿长比例倾向"
+  },
+  "遗传特征#/genetic_profile/categories/1/traits/18": {
+    "axis": "不易招蚊虫倾向",
+    "category": "遗传特征",
+    "id": "7887dab854c0af80635f",
+    "name": "蚊子叮咬偏好"
+  },
+  "遗传特征#/genetic_profile/categories/2/traits/14": {
+    "axis": "作息偏晚倾向",
+    "category": "遗传特征",
+    "id": "56e72b621ac3e9aae732",
+    "name": "晨型人倾向"
+  },
+  "遗传特征#/genetic_profile/categories/2/traits/17": {
+    "axis": "易怒倾向",
+    "category": "遗传特征",
+    "id": "7c6db471c8ce2891eb89",
+    "name": "愤怒控制能力"
+  }
+}

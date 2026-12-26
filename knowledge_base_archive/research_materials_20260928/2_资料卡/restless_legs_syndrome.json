@@ -1,0 +1,287 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "restless_legs_syndrome",
+ "name_cn": "不宁腿综合征",
+ "group": "neuro_psychiatric",
+ "outcome_candidate": "不宁腿综合征（ICD-10 G25.8）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "MEIS1",
+   "BTBD9",
+   "PTPRD",
+   "MAP2K5"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": false,
+  "has_age_specific_incidence": false,
+  "measure_type_found": [
+   "prevalence"
+  ],
+  "china_records": [
+   {
+    "measure_type": "prevalence",
+    "condition": "不宁腿综合征（成人，农村社区）",
+    "value": "1.4%",
+    "ci": "1.0–1.9",
+    "year": "2013 年 1–2 月调查，2015 年发表",
+    "population": "上海市金山区山阳镇某农村社区 2,941 名 ≥18 岁成人（联系 3,196 人，拒访率 7.98%）",
+    "source": "Shi Y, et al. PLoS ONE 2015;10(3):e0121215",
+    "url": "https://doi.org/10.1371/journal.pone.0121215",
+    "verified": true
+   },
+   {
+    "measure_type": "prevalence",
+    "condition": "不宁腿综合征（女/男）",
+    "value": "女 1.9% / 男 0.9%",
+    "ci": "女 1.3–2.7 / 男 0.5–1.5",
+    "year": "同上",
+    "population": "同上",
+    "source": "同上",
+    "url": "https://doi.org/10.1371/journal.pone.0121215",
+    "verified": true
+   },
+   {
+    "measure_type": "prevalence",
+    "condition": "不宁腿综合征（年龄组）",
+    "value": "18–39 岁 0.2%；≥70 岁 4.1%",
+    "ci": "18–39 岁 0.08–0.6；≥70 岁 2.1–7.9",
+    "year": "同上",
+    "population": "同上",
+    "source": "同上",
+    "url": "https://doi.org/10.1371/journal.pone.0121215",
+    "verified": true
+   }
+  ],
+  "verified_record_count": 3,
+  "gaps": [
+   "该研究为单地区农村社区样本，不能代表全国；全国性患病率与年龄别发病率未取得"
+  ],
+  "note": "只有 measure_type=incidence 且已核实的记录才算合格基线；患病率不能填进发病率字段。",
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": false,
+  "only_proxy_traits_available": true,
+  "same_outcome_score_count": 0,
+  "with_east_asian_evaluation": 0,
+  "ontology_traits_matched": [],
+  "top_candidates": [],
+  "east_asian_reported_performance": [],
+  "proxy_scores_if_no_same_outcome": [
+   {
+    "pgs_id": "PGS018966",
+    "reported_trait": "Parasomnia",
+    "n_variants": "5",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018967",
+    "reported_trait": "Parasomnia",
+    "n_variants": "939819",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018968",
+    "reported_trait": "Parasomnia",
+    "n_variants": "516575",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018969",
+    "reported_trait": "Parasomnia",
+    "n_variants": "983781",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018970",
+    "reported_trait": "Parasomnia",
+    "n_variants": "1011580",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018971",
+    "reported_trait": "Sleep related movement disorders",
+    "n_variants": "147703",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018972",
+    "reported_trait": "Sleep related movement disorders",
+    "n_variants": "939812",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018973",
+    "reported_trait": "Sleep related movement disorders",
+    "n_variants": "10770",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018974",
+    "reported_trait": "Sleep related movement disorders",
+    "n_variants": "983773",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018975",
+    "reported_trait": "Sleep related movement disorders",
+    "n_variants": "1002797",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018976",
+    "reported_trait": "Organic or persistent insomnia",
+    "n_variants": "246776",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018977",
+    "reported_trait": "Organic or persistent insomnia",
+    "n_variants": "939879",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018978",
+    "reported_trait": "Organic or persistent insomnia",
+    "n_variants": "23384",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018979",
+    "reported_trait": "Organic or persistent insomnia",
+    "n_variants": "983818",
+    "match_class": "related_not_outcome"
+   },
+   {
+    "pgs_id": "PGS018980",
+    "reported_trait": "Organic or persistent insomnia",
+    "n_variants": "967358",
+    "match_class": "related_not_outcome"
+   }
+  ],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#restless_legs_syndrome",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 0,
+  "clingen_hint_gene_hits": 0,
+  "curations": [],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "不可评级",
+  "reason": "PGS Catalog 全量元数据（6,991 个评分）中确认没有以该疾病为结局的评分，遗传评分环节无法建立，因此不评级。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "否",
+   "detail": "中国基线只有患病率（或仅有非年龄别发病率），缺年龄别新发率。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "无同结局评分，不适用。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 0
+}

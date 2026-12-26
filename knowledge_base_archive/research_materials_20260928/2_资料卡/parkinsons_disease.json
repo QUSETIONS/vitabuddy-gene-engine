@@ -1,0 +1,390 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "parkinsons_disease",
+ "name_cn": "帕金森病",
+ "group": "neuro_psychiatric",
+ "outcome_candidate": "帕金森病（ICD-10 G20）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": [
+   "SNCA",
+   "LRRK2",
+   "PRKN",
+   "PINK1",
+   "DJ1",
+   "GBA",
+   "VPS35"
+  ]
+ },
+ "baseline": {
+  "has_china_baseline": false,
+  "has_age_specific_incidence": false,
+  "measure_type_found": [],
+  "china_records": [],
+  "verified_record_count": 0,
+  "gaps": [
+   "已定位可用来源：Lancet Reg Health West Pac 2024《Disease burden of Parkinson's disease in China and its provinces 1990–2021》（基于 GBD 2021，含年龄别发病/患病），需下载原文表格提取中国 2021 年龄别发病率",
+   "GBD 2021 Results 工具导出需登录账号"
+  ],
+  "note": "只有 measure_type=incidence 且已核实的记录才算合格基线；患病率不能填进发病率字段。",
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": true,
+  "only_proxy_traits_available": false,
+  "same_outcome_score_count": 12,
+  "with_east_asian_evaluation": 0,
+  "ontology_traits_matched": [
+   {
+    "id": "MONDO_0005180",
+    "label": "Parkinson disease"
+   }
+  ],
+  "top_candidates": [
+   {
+    "pgs_id": "PGS001353",
+    "pgs_name": "PRS6_PD",
+    "reported_trait": "Parkinson's disease",
+    "mapped_efo_label": "Parkinson disease",
+    "match_class": "core_outcome",
+    "match_rule": "\\bparkinson",
+    "n_variants": "6",
+    "weight_type": "NR",
+    "original_genome_build": "NR",
+    "development_method": "4 Genome-wide significant SNPs, 2 Asian specific risk variants",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "Additional Asian Ancestries:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS001353/ScoringFiles/PGS001353.txt.gz",
+    "doi": "10.1002/mds.28761",
+    "PMID": "34402545",
+    "release_date": "2021-11-04",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS000902",
+    "pgs_name": "PRS90_PD",
+    "reported_trait": "Parkinson's disease",
+    "mapped_efo_label": "Parkinson disease",
+    "match_class": "core_outcome",
+    "match_rule": "\\bparkinson",
+    "n_variants": "90",
+    "weight_type": "beta",
+    "original_genome_build": "NR",
+    "development_method": "Genome-wide significant variants",
+    "ancestry_gwas": "Multi-ancestry (including European):100",
+    "ancestry_training": "Multi-ancestry (including European):100",
+    "ancestry_evaluation": "Multi-ancestry (including European):60|Not Reported:40",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000902/ScoringFiles/PGS000902.txt.gz",
+    "doi": "10.1016/s1474-4422(19)30320-5",
+    "PMID": "31701892",
+    "release_date": "2021-09-17",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS000903",
+    "pgs_name": "PRS1805_PD",
+    "reported_trait": "Parkinson's disease",
+    "mapped_efo_label": "Parkinson disease",
+    "match_class": "core_outcome",
+    "match_rule": "\\bparkinson",
+    "n_variants": "1805",
+    "weight_type": "beta",
+    "original_genome_build": "NR",
+    "development_method": "Clumping and Thresholding (C+T)",
+    "ancestry_gwas": "Multi-ancestry (including European):100",
+    "ancestry_training": "Multi-ancestry (including European):100",
+    "ancestry_evaluation": "European:33.3|Multi-ancestry (including European):33.3|South Asian:33.3",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000903/ScoringFiles/PGS000903.txt.gz",
+    "doi": "10.1016/s1474-4422(19)30320-5",
+    "PMID": "31701892",
+    "release_date": "2021-09-17",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS000123",
+    "pgs_name": "2017_PD16",
+    "reported_trait": "Parkinson's disease",
+    "mapped_efo_label": "Parkinson disease",
+    "match_class": "core_outcome",
+    "match_rule": "\\bparkinson",
+    "n_variants": "16",
+    "weight_type": "Log2(OR)",
+    "original_genome_build": "NR",
+    "development_method": "Genome-wide significant variants",
+    "ancestry_gwas": "European:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "European:100",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000123/ScoringFiles/PGS000123.txt.gz",
+    "doi": "10.1186/s12883-017-0978-z",
+    "PMID": "29141588",
+    "release_date": "2020-03-27",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   },
+   {
+    "pgs_id": "PGS001774",
+    "pgs_name": "PRS12_PD",
+    "reported_trait": "Parkinson's disease",
+    "mapped_efo_label": "Parkinson disease",
+    "match_class": "core_outcome",
+    "match_rule": "\\bparkinson",
+    "n_variants": "12",
+    "weight_type": "log(OR)",
+    "original_genome_build": "NR",
+    "development_method": "Variants associated with Parkinson's disease",
+    "ancestry_gwas": "European:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "European:100",
+    "has_east_asian_development": false,
+    "has_east_asian_evaluation": false,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS001774/ScoringFiles/PGS001774.txt.gz",
+    "doi": "10.3390/genes12081278",
+    "PMID": "34440451",
+    "release_date": "2021-11-25",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": []
+   }
+  ],
+  "east_asian_reported_performance": [],
+  "proxy_scores_if_no_same_outcome": [],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#parkinsons_disease",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 8,
+  "clingen_hint_gene_hits": 5,
+  "curations": [
+   {
+    "gene": "LRRK2",
+    "hgnc": "HGNC:18618",
+    "disease_label": "Parkinson disease",
+    "mondo": "MONDO:0005180",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_2728e13a-b95a-4c55-8cba-082260094ecd-2021-05-03T160000.000Z",
+    "classification_date": "2021-05-03T16:00:00.000Z",
+    "gcep": "Parkinson's Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "PINK1",
+    "hgnc": "HGNC:14581",
+    "disease_label": "Parkinson disease",
+    "mondo": "MONDO:0005180",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_1999e6c4-eb15-438a-a4ea-98989112dcbb-2023-01-18T190000.000Z",
+    "classification_date": "2023-01-18T19:00:00.000Z",
+    "gcep": "Parkinson's Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "PRKN",
+    "hgnc": "HGNC:8607",
+    "disease_label": "Parkinson disease",
+    "mondo": "MONDO:0005180",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_6b39c4a0-f6bd-4afc-b2a7-f234eab5a667-2023-01-18T190000.000Z",
+    "classification_date": "2023-01-18T19:00:00.000Z",
+    "gcep": "Parkinson's Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "SNCA",
+    "hgnc": "HGNC:11138",
+    "disease_label": "Parkinson disease",
+    "mondo": "MONDO:0005180",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d21593ae-ed10-4442-8167-24f96f917302-2022-05-03T134931.425Z",
+    "classification_date": "2022-05-03T13:49:31.425Z",
+    "gcep": "Parkinson's Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "VPS35",
+    "hgnc": "HGNC:13487",
+    "disease_label": "Parkinson disease",
+    "mondo": "MONDO:0005180",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_b0e546d6-8a44-4e9d-83aa-f781ec4ec166-2021-11-03T134517.796Z",
+    "classification_date": "2021-11-03T13:45:17.796Z",
+    "gcep": "Parkinson's Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": true
+   },
+   {
+    "gene": "GBA1",
+    "hgnc": "HGNC:4177",
+    "disease_label": "Parkinson disease",
+    "mondo": "MONDO:0005180",
+    "mode_of_inheritance": "AD",
+    "sop": "SOP8",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_9201c03f-10de-447c-9b84-194f14b549b6-2022-05-03T134810.206Z",
+    "classification_date": "2022-05-03T13:48:10.206Z",
+    "gcep": "Parkinson's Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "PARK7",
+    "hgnc": "HGNC:16369",
+    "disease_label": "Parkinson disease",
+    "mondo": "MONDO:0005180",
+    "mode_of_inheritance": "AR",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_d79439d2-844b-4ba6-aceb-e6b179eaaa01-2022-06-27T160000.000Z",
+    "classification_date": "2022-06-27T16:00:00.000Z",
+    "gcep": "Parkinson's Disease Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   },
+   {
+    "gene": "RAB39B",
+    "hgnc": "HGNC:16499",
+    "disease_label": "early-onset parkinsonism-intellectual disability syndrome",
+    "mondo": "MONDO:0010709",
+    "mode_of_inheritance": "XL",
+    "sop": "SOP9",
+    "classification": "Definitive",
+    "online_report": "https://search.clinicalgenome.org/kb/gene-validity/CGGV:assertion_01dc73a8-fbd2-4081-95cd-ab7cb59236d7-2018-06-04T100000.000Z",
+    "classification_date": "2018-06-04T10:00:00.000Z",
+    "gcep": "Intellectual Disability and Autism Gene Curation Expert Panel",
+    "in_project_gene_hint_list": false
+   }
+  ],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "可研究复现",
+  "reason": "有同结局评分可复现，但目录中没有该评分在东亚人群的评估样本记录，迁移到中国目标人群缺乏证据；只能做研究性复现，不能评级。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "否",
+   "detail": "中国基线只有患病率（或仅有非年龄别发病率），缺年龄别新发率。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "目录层面的变异数/权重类型/构建版本已登记（见 prs 字段与评分文件登记表），但尚未对本项目 WGS 调用集做位点匹配率、等位基因方向与质控核对。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 0
+}

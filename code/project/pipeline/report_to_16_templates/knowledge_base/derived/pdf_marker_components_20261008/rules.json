@@ -1,0 +1,1375 @@
+{
+  "schema_version": "pdf-explicit-marker-components-v1",
+  "template_hashes": {
+    "遗传性疾病.json": "91038f6f8269d4c8c43b1f6a57296577ec5df2bc7393fbf71ea09f35cefcefd7",
+    "健康风险.json": "67b93fe0550894c2f8afb125a778d9033957b3977bd576aba02617384f66df22",
+    "遗传倾向.json": "d9eda8917db93e0f3759101a7997740b9e47f9c9948099b84ead8190ea27b1d4",
+    "皮肤特性.json": "fd22bf04d3290a234775742efe6dc5035bfa21d0edecc2bcace62facdbe44faa",
+    "营养代谢.json": "00685e2946d21ff6fd35962728acf6a539930189db7bbc788d60fa541625c27c",
+    "体检分析助手.json": "6b562ff1bcae057abb141cd2cc8fb7bcbf8e54b0296b0cfd8665f23c41f8634f",
+    "感染抗性.json": "9c87af27bdfe3bef0cceeee1306dd643e5bd29f94753cade428660960842e1a7",
+    "运动基因.json": "7b0d76e74ecc28efac507cf0710efc6b1895172b88cc801d3e0656bdbd034ac4",
+    "药物指南.json": "efbf117730bdf112449b6bacd771d882e20f2b36d1e6d3bd490fb8a85517db8a",
+    "祖源分析.json": "dc06b8753f1c1c11b93e3c6cd97aaedd068369e7d90bea86dd384177e28f5ff9",
+    "暴露风险.json": "986126395dc9525204423dced1c12e45d4d05632c21b1caf2e7a99f74aed4cdb",
+    "饮食偏好.json": "a8b2227b8e68850a32d6f72451deccf55977476dfdb629e48f12b6a3fc180ed6",
+    "研究项目.json": "0155882fe0946cb7172b6f39304c668145853f751de5b1190c440e660b96a6ce",
+    "心理特质.json": "c4ccb903ac3b69e27d1d850b73d6297a71d9c79f874ce957b8909888b29e246a",
+    "遗传特征.json": "7b87f477d03f6363fc370a65cab8632c6912f21dad86f3fea7dd1c9f44a306f5",
+    "生活指导.json": "7b0fe4999b3a425dfcc6dc9ead74eae26c46d5526d0621c7b45fc967863cd950"
+  },
+  "rules": [
+    {
+      "rule_id": "ADRB2",
+      "report_project": "先天耐力",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        43,
+        45
+      ],
+      "markers": [
+        {
+          "rsid": "rs1042713",
+          "chromosome": "5",
+          "position": 148826877,
+          "reference": "G",
+          "alleles": [
+            "A",
+            "C",
+            "G"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1042713",
+          "source_sha256": "df6a03d1ffb5f3324ae60e1fb501351f4e1b09165aa5ff034a0a3f414b17d3a3",
+          "counted_allele": "A",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "遗传特征#/genetic_profile/categories/3/traits/5"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "PPARD",
+      "report_project": "运动恢复能力",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        45,
+        49
+      ],
+      "markers": [
+        {
+          "rsid": "rs2016520",
+          "chromosome": "6",
+          "position": 35411001,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2016520",
+          "source_sha256": "dbbb2b733fd4923e3b20d3b2f7c772fa3e868a0fd3a6e5214d7a1095a2fa20ca",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "遗传特征#/genetic_profile/categories/3/traits/9"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "CREB1",
+      "report_project": "运动时体温升高速度",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        58,
+        61
+      ],
+      "markers": [
+        {
+          "rsid": "rs2253206",
+          "chromosome": "2",
+          "position": 207527254,
+          "reference": "A",
+          "alleles": [
+            "A",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2253206",
+          "source_sha256": "a8f19ad531d671a91b6f5f3cd58acfe7d219d1403c586228827aef47ef3ef841",
+          "counted_allele": "A",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "运动基因#/sports_nutrition_profile/categories/3/traits/4"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "HIF1A",
+      "report_project": "最大摄氧量",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        61,
+        65
+      ],
+      "markers": [
+        {
+          "rsid": "rs11549465",
+          "chromosome": "14",
+          "position": 61740839,
+          "reference": "C",
+          "alleles": [
+            "C",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/11549465",
+          "source_sha256": "b728e986a52201fdfca04a48d23bd583563bf458cc37377800aa9190ca6f1e92",
+          "counted_allele": "T",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "运动基因#/sports_nutrition_profile/categories/3/traits/1"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/12865501/",
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "LIPC",
+      "report_project": "运动影响胰岛素敏感性",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        69,
+        73
+      ],
+      "markers": [
+        {
+          "rsid": "rs1800588",
+          "chromosome": "15",
+          "position": 58431476,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1800588",
+          "source_sha256": "719466000c39f0682427e9ef57f7cc539b7ccba8c2b2b3a7c790df804bc48e44",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "运动基因#/sports_nutrition_profile/categories/3/traits/17"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "MMP3",
+      "report_project": "软组织损伤风险",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        65,
+        69
+      ],
+      "markers": [
+        {
+          "rsid": "rs679620",
+          "chromosome": "11",
+          "position": 102842889,
+          "reference": "T",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/679620",
+          "source_sha256": "c33476e8a755fa15364781c901330e34bc1b175440a7d41a9a10e35448158f71",
+          "counted_allele": "T",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "遗传特征#/genetic_profile/categories/3/traits/7"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "CYP1A2",
+      "report_project": "咖啡因代谢能力",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        159,
+        163
+      ],
+      "markers": [
+        {
+          "rsid": "rs762551",
+          "chromosome": "15",
+          "position": 74749576,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "G"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/762551",
+          "source_sha256": "03b565079bca5924efa7dbfcf836dea6d92d39d485ed084eeb8957a24fa01142",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/0/traits/1/items/0"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/10233211/",
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "MTHFR_MTRR",
+      "report_project": "叶酸代谢能力",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        163,
+        169
+      ],
+      "markers": [
+        {
+          "rsid": "rs1801131",
+          "chromosome": "1",
+          "position": 11794419,
+          "reference": "T",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1801131",
+          "source_sha256": "5bec0b5f01ad9894fbc0c335015ce8de27b6ad029eaee16602c8dd23724428c6",
+          "counted_allele": "G",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs1801133",
+          "chromosome": "1",
+          "position": 11796321,
+          "reference": "G",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1801133",
+          "source_sha256": "53397a8cb1af5212b5cb46a8ff8519de4691024fb03ee541c413b6852c1f4d27",
+          "counted_allele": "A",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs1801394",
+          "chromosome": "5",
+          "position": 7870860,
+          "reference": "A",
+          "alleles": [
+            "A",
+            "G"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1801394",
+          "source_sha256": "001892fc84248cefc4fa6ee7fd61b78591e3e40f50e0970024150b2ebc3d4192",
+          "counted_allele": "G",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/0"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "MTHFR_B2",
+      "report_project": "维生素B2需求",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        135,
+        140
+      ],
+      "markers": [
+        {
+          "rsid": "rs1801133",
+          "chromosome": "1",
+          "position": 11796321,
+          "reference": "G",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1801133",
+          "source_sha256": "53397a8cb1af5212b5cb46a8ff8519de4691024fb03ee541c413b6852c1f4d27",
+          "counted_allele": "A",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/1/traits/2/items/1"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/23608654/",
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "NBPF3_ALPL",
+      "report_project": "维生素B6需求",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        140,
+        146
+      ],
+      "markers": [
+        {
+          "rsid": "rs4654748",
+          "chromosome": "1",
+          "position": 21459575,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/4654748",
+          "source_sha256": "da7c885974004f375faff6019618b0f26a7e1d6939eb55c6ae9999bf1e342d88",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs1256335",
+          "chromosome": "1",
+          "position": 21563893,
+          "reference": "G",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1256335",
+          "source_sha256": "4a27178da998dbe074bd7ceee082eda8240342b7bb8a2fb59a4524def81f0703",
+          "counted_allele": "G",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/2"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "SLC23",
+      "report_project": "维生素C需求",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        129,
+        134
+      ],
+      "markers": [
+        {
+          "rsid": "rs33972313",
+          "chromosome": "5",
+          "position": 139379813,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/33972313",
+          "source_sha256": "1f0754eac4af7177ca412e4db12209650b316f377af7102a113646cc8c6d6bab",
+          "counted_allele": "T",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs11950646",
+          "chromosome": "5",
+          "position": 139378785,
+          "reference": "G",
+          "alleles": [
+            "A",
+            "G"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/11950646",
+          "source_sha256": "4822757bea24d77ff535bfaa80e45fdab024828e900385f291d539bed1225057",
+          "counted_allele": "G",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs1279683",
+          "chromosome": "20",
+          "position": 5002446,
+          "reference": "G",
+          "alleles": [
+            "A",
+            "C",
+            "G"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1279683",
+          "source_sha256": "2249fb2929cc2763159dcf3a19a81f5e1064378bf93c80db71ad7f22d9951f44",
+          "counted_allele": "G",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs6053005",
+          "chromosome": "20",
+          "position": 4977054,
+          "reference": "T",
+          "alleles": [
+            "A",
+            "C",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/6053005",
+          "source_sha256": "9d27b795c64c5bd32716e73b37619ef35e9b2cf4f9c43956b44863ec089fa408",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs6133175",
+          "chromosome": "20",
+          "position": 4911113,
+          "reference": "A",
+          "alleles": [
+            "A",
+            "G"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/6133175",
+          "source_sha256": "ac447cd37565d70941d5e73fb40c37c75af21b7f3492a885f94aa7e92ea790ab",
+          "counted_allele": "A",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/1/traits/0/items/3"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "BCO1",
+      "report_project": "维生素A需求",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        184,
+        190
+      ],
+      "markers": [
+        {
+          "rsid": "rs12934922",
+          "chromosome": "16",
+          "position": 81268089,
+          "reference": "A",
+          "alleles": [
+            "A",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/12934922",
+          "source_sha256": "d73c3fd920f8bf8fa7b8085050855a069729a3d1e8591e1a40578461c95537d8",
+          "counted_allele": "T",
+          "strand_ambiguous": true
+        },
+        {
+          "rsid": "rs7501331",
+          "chromosome": "16",
+          "position": 81280891,
+          "reference": "C",
+          "alleles": [
+            "C",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/7501331",
+          "source_sha256": "4508922e659cfef597eba37ffc5b5d2f43be116e7591b42f3c7d477cf62e501f",
+          "counted_allele": "T",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/1"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "SLC30",
+      "report_project": "锌需求",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        99,
+        105
+      ],
+      "markers": [
+        {
+          "rsid": "rs11126936",
+          "chromosome": "2",
+          "position": 27260233,
+          "reference": "G",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/11126936",
+          "source_sha256": "3452e7cbc8ce5b4de7edc54953ab456d1562693e3a305d9b9d8a406d8a5489a3",
+          "counted_allele": "G",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs13266634",
+          "chromosome": "8",
+          "position": 117172544,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/13266634",
+          "source_sha256": "42f493ee4ee66aaa01a070c302ba224d8491acaa7d899854ce56f80237e5585e",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/3"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "CU_MARKERS",
+      "report_project": "铜需求",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        190,
+        195
+      ],
+      "markers": [
+        {
+          "rsid": "rs671",
+          "chromosome": "12",
+          "position": 111803962,
+          "reference": "G",
+          "alleles": [
+            "A",
+            "G"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/671",
+          "source_sha256": "a9732a144f124f52610f8f195caff31769b58da397ac157ce4980358a487df22",
+          "counted_allele": "A",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs35691438",
+          "chromosome": "3",
+          "position": 149222885,
+          "reference": "T",
+          "alleles": [
+            "A",
+            "C",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/35691438",
+          "source_sha256": "e283f76ddbf5b289cc870bdfcbc3c70761733bfee00d8e3fde4ca911a12d7cd0",
+          "counted_allele": "T",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs2769264",
+          "chromosome": "1",
+          "position": 151372265,
+          "reference": "T",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2769264",
+          "source_sha256": "b055983c308d43e01c41e590bdd6f43de464c85d30bd9f304ce0b2b717e1cc30",
+          "counted_allele": "T",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs1175550",
+          "chromosome": "1",
+          "position": 3774964,
+          "reference": "A",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1175550",
+          "source_sha256": "55895e018f1d5c48ba77a3f0216e04ed7fbd600527f4a284c54e8bbc2942794f",
+          "counted_allele": "A",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/2/traits/0/items/4"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "FADS1",
+      "report_project": "DHA需求",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        105,
+        110
+      ],
+      "markers": [
+        {
+          "rsid": "rs174547",
+          "chromosome": "11",
+          "position": 61803311,
+          "reference": "T",
+          "alleles": [
+            "C",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/174547",
+          "source_sha256": "7c3e8d5eaa11a805db5f91a850880e3c189cf314c82eb43d98d545c03a508db4",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/3/traits/1/items/0",
+        "运动基因#/sports_nutrition_profile/categories/0/traits/14"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "VKORC1_CYP4F2",
+      "report_project": "维生素K需求",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        110,
+        116
+      ],
+      "markers": [
+        {
+          "rsid": "rs9923231",
+          "chromosome": "16",
+          "position": 31096368,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/9923231",
+          "source_sha256": "080131663dad501faf0101fc1fd50b842b64d000d17c17a4222c654f4c16052a",
+          "counted_allele": "T",
+          "strand_ambiguous": false
+        },
+        {
+          "rsid": "rs2108622",
+          "chromosome": "19",
+          "position": 15879621,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2108622",
+          "source_sha256": "f5a75116cb9dfb6a470307eba4d5c3d8d6bc2b3270e4ff5167ecc1e81b061b1a",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "营养代谢#/nutritional_metabolism/categories/1/traits/1/items/3"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": null,
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "CASR_CALCIUM",
+      "report_project": "血钙基线水平",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        173,
+        179
+      ],
+      "markers": [
+        {
+          "rsid": "rs17251221",
+          "chromosome": "3",
+          "position": 122274400,
+          "reference": "A",
+          "alleles": [
+            "A",
+            "G"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/17251221",
+          "source_sha256": "26964f7609a462bb1e96a52d54a26d4d808c9f9add20e6f1de578e92f9940491",
+          "counted_allele": "G",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [],
+      "method": "published_additive_trait_component",
+      "formula": "0.015 × count(G at rs17251221)",
+      "unit": "mmol/L genetic association component, not measured calcium",
+      "numeric_coefficient": {
+        "rs17251221": "0.015"
+      },
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": false,
+      "primary_source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2951868/",
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    },
+    {
+      "rule_id": "ABCC11_BODY_ODOR",
+      "report_project": "体味",
+      "source_report_sha256": "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+      "source_pages": [
+        228,
+        229
+      ],
+      "markers": [
+        {
+          "rsid": "rs17822931",
+          "chromosome": "16",
+          "position": 48224287,
+          "reference": "C",
+          "alleles": [
+            "A",
+            "C",
+            "G",
+            "T"
+          ],
+          "genome_build": "GRCh38",
+          "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/17822931",
+          "source_sha256": "71684b3e2c3efe867023fc1c0e7cb924e0f754d0908a9483f3365ffd4bb5f344",
+          "counted_allele": "C",
+          "strand_ambiguous": false
+        }
+      ],
+      "item_bindings": [
+        "遗传特征#/genetic_profile/categories/0/traits/2",
+        "皮肤特性#/skin_health_profile/categories/5/traits/7"
+      ],
+      "method": "specified_report_allele_count",
+      "formula": "sum(count(specified allele at each distinct marker))",
+      "unit": "specified_allele_copies",
+      "numeric_coefficient": null,
+      "original_commercial_weights_recovered": false,
+      "original_commercial_percentiles_recovered": false,
+      "count_convention_not_a_trait_risk_model": true,
+      "primary_source_url": "https://pubmed.ncbi.nlm.nih.gov/39543265/",
+      "scope_note": "Report marker component only; no actual phenotype, supplement dose, sports performance, or disease grade inferred."
+    }
+  ],
+  "source_PDFs_sha256": [
+    "93533ae71d72b3071ac7127e2a5688e8cbda8179d7b6d47f2aafd920d1d58867",
+    "54c0ce7b96a8325cf0e0071317d1b9293d46cd5f57e2962cca9c9151910f6130"
+  ],
+  "reference_placements": {
+    "rs1042713": {
+      "rsid": "rs1042713",
+      "chromosome": "5",
+      "position": 148826877,
+      "reference": "G",
+      "alleles": [
+        "A",
+        "C",
+        "G"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1042713",
+      "source_sha256": "df6a03d1ffb5f3324ae60e1fb501351f4e1b09165aa5ff034a0a3f414b17d3a3"
+    },
+    "rs11126936": {
+      "rsid": "rs11126936",
+      "chromosome": "2",
+      "position": 27260233,
+      "reference": "G",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/11126936",
+      "source_sha256": "3452e7cbc8ce5b4de7edc54953ab456d1562693e3a305d9b9d8a406d8a5489a3"
+    },
+    "rs11549465": {
+      "rsid": "rs11549465",
+      "chromosome": "14",
+      "position": 61740839,
+      "reference": "C",
+      "alleles": [
+        "C",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/11549465",
+      "source_sha256": "b728e986a52201fdfca04a48d23bd583563bf458cc37377800aa9190ca6f1e92"
+    },
+    "rs1175550": {
+      "rsid": "rs1175550",
+      "chromosome": "1",
+      "position": 3774964,
+      "reference": "A",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1175550",
+      "source_sha256": "55895e018f1d5c48ba77a3f0216e04ed7fbd600527f4a284c54e8bbc2942794f"
+    },
+    "rs11950646": {
+      "rsid": "rs11950646",
+      "chromosome": "5",
+      "position": 139378785,
+      "reference": "G",
+      "alleles": [
+        "A",
+        "G"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/11950646",
+      "source_sha256": "4822757bea24d77ff535bfaa80e45fdab024828e900385f291d539bed1225057"
+    },
+    "rs1256335": {
+      "rsid": "rs1256335",
+      "chromosome": "1",
+      "position": 21563893,
+      "reference": "G",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1256335",
+      "source_sha256": "4a27178da998dbe074bd7ceee082eda8240342b7bb8a2fb59a4524def81f0703"
+    },
+    "rs1279683": {
+      "rsid": "rs1279683",
+      "chromosome": "20",
+      "position": 5002446,
+      "reference": "G",
+      "alleles": [
+        "A",
+        "C",
+        "G"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1279683",
+      "source_sha256": "2249fb2929cc2763159dcf3a19a81f5e1064378bf93c80db71ad7f22d9951f44"
+    },
+    "rs12934922": {
+      "rsid": "rs12934922",
+      "chromosome": "16",
+      "position": 81268089,
+      "reference": "A",
+      "alleles": [
+        "A",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/12934922",
+      "source_sha256": "d73c3fd920f8bf8fa7b8085050855a069729a3d1e8591e1a40578461c95537d8"
+    },
+    "rs13266634": {
+      "rsid": "rs13266634",
+      "chromosome": "8",
+      "position": 117172544,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/13266634",
+      "source_sha256": "42f493ee4ee66aaa01a070c302ba224d8491acaa7d899854ce56f80237e5585e"
+    },
+    "rs17251221": {
+      "rsid": "rs17251221",
+      "chromosome": "3",
+      "position": 122274400,
+      "reference": "A",
+      "alleles": [
+        "A",
+        "G"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/17251221",
+      "source_sha256": "26964f7609a462bb1e96a52d54a26d4d808c9f9add20e6f1de578e92f9940491"
+    },
+    "rs174547": {
+      "rsid": "rs174547",
+      "chromosome": "11",
+      "position": 61803311,
+      "reference": "T",
+      "alleles": [
+        "C",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/174547",
+      "source_sha256": "7c3e8d5eaa11a805db5f91a850880e3c189cf314c82eb43d98d545c03a508db4"
+    },
+    "rs17822931": {
+      "rsid": "rs17822931",
+      "chromosome": "16",
+      "position": 48224287,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/17822931",
+      "source_sha256": "71684b3e2c3efe867023fc1c0e7cb924e0f754d0908a9483f3365ffd4bb5f344"
+    },
+    "rs1800588": {
+      "rsid": "rs1800588",
+      "chromosome": "15",
+      "position": 58431476,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1800588",
+      "source_sha256": "719466000c39f0682427e9ef57f7cc539b7ccba8c2b2b3a7c790df804bc48e44"
+    },
+    "rs1801131": {
+      "rsid": "rs1801131",
+      "chromosome": "1",
+      "position": 11794419,
+      "reference": "T",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1801131",
+      "source_sha256": "5bec0b5f01ad9894fbc0c335015ce8de27b6ad029eaee16602c8dd23724428c6"
+    },
+    "rs1801133": {
+      "rsid": "rs1801133",
+      "chromosome": "1",
+      "position": 11796321,
+      "reference": "G",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1801133",
+      "source_sha256": "53397a8cb1af5212b5cb46a8ff8519de4691024fb03ee541c413b6852c1f4d27"
+    },
+    "rs1801394": {
+      "rsid": "rs1801394",
+      "chromosome": "5",
+      "position": 7870860,
+      "reference": "A",
+      "alleles": [
+        "A",
+        "G"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/1801394",
+      "source_sha256": "001892fc84248cefc4fa6ee7fd61b78591e3e40f50e0970024150b2ebc3d4192"
+    },
+    "rs2016520": {
+      "rsid": "rs2016520",
+      "chromosome": "6",
+      "position": 35411001,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2016520",
+      "source_sha256": "dbbb2b733fd4923e3b20d3b2f7c772fa3e868a0fd3a6e5214d7a1095a2fa20ca"
+    },
+    "rs2108622": {
+      "rsid": "rs2108622",
+      "chromosome": "19",
+      "position": 15879621,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2108622",
+      "source_sha256": "f5a75116cb9dfb6a470307eba4d5c3d8d6bc2b3270e4ff5167ecc1e81b061b1a"
+    },
+    "rs2253206": {
+      "rsid": "rs2253206",
+      "chromosome": "2",
+      "position": 207527254,
+      "reference": "A",
+      "alleles": [
+        "A",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2253206",
+      "source_sha256": "a8f19ad531d671a91b6f5f3cd58acfe7d219d1403c586228827aef47ef3ef841"
+    },
+    "rs2769264": {
+      "rsid": "rs2769264",
+      "chromosome": "1",
+      "position": 151372265,
+      "reference": "T",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/2769264",
+      "source_sha256": "b055983c308d43e01c41e590bdd6f43de464c85d30bd9f304ce0b2b717e1cc30"
+    },
+    "rs33972313": {
+      "rsid": "rs33972313",
+      "chromosome": "5",
+      "position": 139379813,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/33972313",
+      "source_sha256": "1f0754eac4af7177ca412e4db12209650b316f377af7102a113646cc8c6d6bab"
+    },
+    "rs35691438": {
+      "rsid": "rs35691438",
+      "chromosome": "3",
+      "position": 149222885,
+      "reference": "T",
+      "alleles": [
+        "A",
+        "C",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/35691438",
+      "source_sha256": "e283f76ddbf5b289cc870bdfcbc3c70761733bfee00d8e3fde4ca911a12d7cd0"
+    },
+    "rs4654748": {
+      "rsid": "rs4654748",
+      "chromosome": "1",
+      "position": 21459575,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/4654748",
+      "source_sha256": "da7c885974004f375faff6019618b0f26a7e1d6939eb55c6ae9999bf1e342d88"
+    },
+    "rs6053005": {
+      "rsid": "rs6053005",
+      "chromosome": "20",
+      "position": 4977054,
+      "reference": "T",
+      "alleles": [
+        "A",
+        "C",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/6053005",
+      "source_sha256": "9d27b795c64c5bd32716e73b37619ef35e9b2cf4f9c43956b44863ec089fa408"
+    },
+    "rs6133175": {
+      "rsid": "rs6133175",
+      "chromosome": "20",
+      "position": 4911113,
+      "reference": "A",
+      "alleles": [
+        "A",
+        "G"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/6133175",
+      "source_sha256": "ac447cd37565d70941d5e73fb40c37c75af21b7f3492a885f94aa7e92ea790ab"
+    },
+    "rs671": {
+      "rsid": "rs671",
+      "chromosome": "12",
+      "position": 111803962,
+      "reference": "G",
+      "alleles": [
+        "A",
+        "G"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/671",
+      "source_sha256": "a9732a144f124f52610f8f195caff31769b58da397ac157ce4980358a487df22"
+    },
+    "rs679620": {
+      "rsid": "rs679620",
+      "chromosome": "11",
+      "position": 102842889,
+      "reference": "T",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/679620",
+      "source_sha256": "c33476e8a755fa15364781c901330e34bc1b175440a7d41a9a10e35448158f71"
+    },
+    "rs7501331": {
+      "rsid": "rs7501331",
+      "chromosome": "16",
+      "position": 81280891,
+      "reference": "C",
+      "alleles": [
+        "C",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/7501331",
+      "source_sha256": "4508922e659cfef597eba37ffc5b5d2f43be116e7591b42f3c7d477cf62e501f"
+    },
+    "rs762551": {
+      "rsid": "rs762551",
+      "chromosome": "15",
+      "position": 74749576,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "G"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/762551",
+      "source_sha256": "03b565079bca5924efa7dbfcf836dea6d92d39d485ed084eeb8957a24fa01142"
+    },
+    "rs9923231": {
+      "rsid": "rs9923231",
+      "chromosome": "16",
+      "position": 31096368,
+      "reference": "C",
+      "alleles": [
+        "A",
+        "C",
+        "G",
+        "T"
+      ],
+      "genome_build": "GRCh38",
+      "source_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/9923231",
+      "source_sha256": "080131663dad501faf0101fc1fd50b842b64d000d17c17a4222c654f4c16052a"
+    }
+  },
+  "palindromic_rows_policy": "exclude_until_strand_is_independently_confirmed",
+  "sample_genotypes_in_plan": false,
+  "clinical_risk_generated": false
+}

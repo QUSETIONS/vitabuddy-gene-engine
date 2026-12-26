@@ -1,0 +1,18 @@
+[
+  {
+    "LocusId": "HTT",
+    "LocusStructure": "(CAG)*CAACAG(CCG)*",
+    "ReferenceRegion": [
+      "chr4:3074876-3074933",
+      "chr4:3074939-3074966"
+    ],
+    "VariantId": [
+      "HTT",
+      "HTT_CCG"
+    ],
+    "VariantType": [
+      "Repeat",
+      "Repeat"
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "assessment_label_mapping": {
+    "elevated_genetic_evidence": {
+      "level_code": "clinical_priority",
+      "level_rank": 4,
+      "risk_display": "高优先级遗传证据（需临床确认）",
+      "tendency_display": "较强遗传倾向证据",
+      "evidence_display": "一级证据：临床优先复核",
+      "explanation": "存在经复核的致病/可能致病变异，且样本基因型与已知遗传方式相容；这是临床复核优先级，不等于确诊或绝对风险。"
+    },
+    "moderate_genetic_evidence": {
+      "level_code": "review",
+      "level_rank": 3,
+      "risk_display": "中等证据提示（建议复核）",
+      "tendency_display": "中等遗传倾向证据",
+      "evidence_display": "二级证据：建议复核",
+      "explanation": "存在与本报告性状一致、但仍需确认遗传方式、分相、性别或临床背景的直接证据；不能直接解释为患病风险。"
+    },
+    "supportive_gene_level_evidence_only": {
+      "level_code": "limited_support",
+      "level_rank": 2,
+      "risk_display": "有限支持证据",
+      "tendency_display": "有限倾向证据",
+      "evidence_display": "三级证据：有限支持",
+      "explanation": "仅有携带者、未经祖源校准 PRS 汇总的 GWAS 位点或基因层面支持，不足以形成个人风险结论。"
+    },
+    "insufficient_for_high_risk_call": {
+      "level_code": "insufficient",
+      "level_rank": 1,
+      "risk_display": "证据不足（不代表低风险）",
+      "tendency_display": "暂无足够倾向证据",
+      "evidence_display": "四级证据：不足",
+      "explanation": "当前数据不足以支持个人层面的结论；不能把未检出或数据库未覆盖解释为低风险。"
+    }
+  },
+  "default_axis": "evidence",
+  "trait_axis_overrides": {},
+  "template_axis_overrides": {
+    "遗传倾向": "tendency",
+    "遗传特征": "tendency",
+    "心理特质": "tendency",
+    "皮肤特性": "tendency",
+    "营养代谢": "tendency",
+    "运动基因": "tendency",
+    "饮食偏好": "tendency",
+    "生活指导": "tendency"
+  }
+}

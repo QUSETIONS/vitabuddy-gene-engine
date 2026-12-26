@@ -1,0 +1,117 @@
+{
+  "evidence": "本机20260928资源预检文档；仅抽取资源信息，本轮未重验远端",
+  "resources": [
+    {
+      "name": "GRCh38 reference",
+      "environment_variable": "WGS_REF_GENOME",
+      "historical_relative_path": "GRCh38.fa",
+      "historical_bytes": 3273481150,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "GRCh38 FASTA；还需.fai及匹配的BWA索引"
+    },
+    {
+      "name": "dbSNP",
+      "environment_variable": "WGS_DBSNP_VCF",
+      "historical_relative_path": "vcf/dbSNP/dbsnp_hg38.vcf.gz",
+      "historical_bytes": 29552227779,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "原始库；历史compact版本约10.91GB，含tbi另迁"
+    },
+    {
+      "name": "ClinVar",
+      "environment_variable": "WGS_CLINVAR_VCF",
+      "historical_relative_path": "vcf/clinvar/clinvar.vcf.gz",
+      "historical_bytes": 198131324,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "历史20260923快照；索引与版本需一起迁移"
+    },
+    {
+      "name": "gnomAD",
+      "environment_variable": "WGS_GNOMAD_VCF",
+      "historical_relative_path": "vcf/genomad/gnomad.exomes.r2.1.1.sites.vcf.bgz",
+      "historical_bytes": 91604348731,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "版本/坐标转换来源待核；v2.1.1来源与GRCh38标签不一致，不直接启用"
+    },
+    {
+      "name": "OMIM",
+      "environment_variable": "WGS_OMIM_TXT",
+      "historical_relative_path": "txt/genemap2.txt",
+      "historical_bytes": 3452771,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "注释关系，不代替具体变异分类"
+    },
+    {
+      "name": "CTD",
+      "environment_variable": "WGS_CTD_PARQUET",
+      "historical_relative_path": "CTD/human_gene_disease.parquet",
+      "historical_bytes": 536948,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "补充关联资料"
+    },
+    {
+      "name": "COSMIC",
+      "environment_variable": "WGS_COSMIC_TSV",
+      "historical_relative_path": "tsv/cosmic/Cosmic_CancerGeneCensus_v103_GRCh38.tsv",
+      "historical_bytes": 154865,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "癌症基因清单，不是个人体细胞变异结果"
+    },
+    {
+      "name": "GWAS Catalog",
+      "environment_variable": "WGS_GWAS_TSV",
+      "historical_relative_path": "tsv/gwas/gwas-catalog-download-associations-alt-full.tsv",
+      "historical_bytes": 661736942,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "关联来源；并非每条均有可执行效应权重"
+    },
+    {
+      "name": "PharmGKB",
+      "environment_variable": "WGS_PHARMGKB_TSV",
+      "historical_relative_path": "tsv/clinical/clinical_annotations.tsv",
+      "historical_bytes": 852045,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "临床注释快照，与CPIC规则表分开"
+    },
+    {
+      "name": "HPO",
+      "environment_variable": "WGS_HPO_JSON",
+      "historical_relative_path": "json/hp-full.json",
+      "historical_bytes": 43035059,
+      "bundled": false,
+      "current_availability": "未连接原服务器核验",
+      "historical_root": null,
+      "note": "历史2026-09-01；用于表型/疾病词汇"
+    }
+  ],
+  "missing_local_release_assets": [
+    "deliverables/数据库与算法定版_v1_20261010/",
+    "既有805项报告.json",
+    "805项逐位点证据.zip",
+    "PGS Catalog候选评分完整元数据表及各候选原始权重文件"
+  ],
+  "not_bundled": [
+    "个人FASTQ/BAM/VCF和报告",
+    "身份/样本成员对照",
+    "真实数据库密码和API密钥",
+    "已停止的DRAGEN/DeepTrio实验数据与环境"
+  ]
+}

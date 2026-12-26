@@ -1,0 +1,140 @@
+[
+  {
+    "id": "CURATED:ALDOB:NC_000009.12:g.101427574C>G",
+    "conditionId": "aldob_hfi",
+    "conditionName": "遗传性果糖不耐受",
+    "gene": "ALDOB",
+    "coordinate": "chr9:101427574",
+    "ref": "C",
+    "alt": "G",
+    "classification": "pathogenic_or_likely_pathogenic",
+    "inheritance": "autosomal_recessive",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/464/",
+    "targetIds": [
+      "26bd43f4296283c1902b"
+    ],
+    "origin": "CURATED_PRIMARY",
+    "deliveryEnabled": false,
+    "reviewOnly": true
+  },
+  {
+    "id": "reviewed_20261031_usher_1705706",
+    "conditionId": "USH2A",
+    "conditionName": "Usher综合征2A型",
+    "gene": "USH2A",
+    "coordinate": "chr1:215888508",
+    "ref": "C",
+    "alt": "T",
+    "classification": "pathogenic",
+    "inheritance": "autosomal_recessive",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1705706/",
+    "targetIds": [
+      "b865f77f2e91a99e1e40"
+    ],
+    "origin": "reviewed_20261031_clinvar",
+    "deliveryEnabled": false,
+    "reviewOnly": true,
+    "sourceReviewStatus": "criteria provided, multiple submitters, no conflicts",
+    "sourceClassification": "Pathogenic"
+  },
+  {
+    "id": "reviewed_20261031_usher_1726938",
+    "conditionId": "USH2A",
+    "conditionName": "Usher综合征2A型",
+    "gene": "USH2A",
+    "coordinate": "chr1:215970751",
+    "ref": "A",
+    "alt": "T",
+    "classification": "likely_pathogenic",
+    "inheritance": "autosomal_recessive",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1726938/",
+    "targetIds": [
+      "b865f77f2e91a99e1e40"
+    ],
+    "origin": "reviewed_20261031_clinvar",
+    "deliveryEnabled": false,
+    "reviewOnly": true,
+    "sourceReviewStatus": "criteria provided, multiple submitters, no conflicts",
+    "sourceClassification": "Likely pathogenic"
+  },
+  {
+    "id": "reviewed_20261031_usher_983993",
+    "conditionId": "USH1B",
+    "conditionName": "Usher综合征1型",
+    "gene": "MYO7A",
+    "coordinate": "chr11:77211835",
+    "ref": "C",
+    "alt": "A",
+    "classification": "likely_pathogenic",
+    "inheritance": "autosomal_recessive",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/983993/",
+    "targetIds": [
+      "b865f77f2e91a99e1e40"
+    ],
+    "origin": "reviewed_20261031_clinvar",
+    "deliveryEnabled": false,
+    "reviewOnly": true,
+    "sourceReviewStatus": "criteria provided, multiple submitters, no conflicts",
+    "sourceClassification": "Likely pathogenic"
+  },
+  {
+    "id": "reviewed_20261031_itgb4_402232",
+    "conditionId": "ITGB4_EBPA",
+    "conditionName": "伴幽门闭锁的交界型大疱性表皮松解症",
+    "gene": "ITGB4",
+    "coordinate": "chr17:75743736",
+    "ref": "C",
+    "alt": "T",
+    "classification": "likely_pathogenic",
+    "inheritance": "autosomal_recessive",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/402232/",
+    "targetIds": [
+      "666c9866f071874e95ea"
+    ],
+    "origin": "reviewed_20261031_clinvar",
+    "deliveryEnabled": false,
+    "reviewOnly": true,
+    "sourceReviewStatus": "criteria provided, multiple submitters, no conflicts",
+    "sourceClassification": "Likely pathogenic"
+  },
+  {
+    "id": "reviewed_20261031_emd_433166",
+    "conditionId": "EMD_EDMD",
+    "conditionName": "X连锁Emery-Dreifuss肌营养不良",
+    "gene": "EMD",
+    "coordinate": "chrX:154379567",
+    "ref": "G",
+    "alt": "T",
+    "classification": "pathogenic",
+    "inheritance": "x_linked_recessive",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/433166/",
+    "targetIds": [
+      "27c120a257b137778316"
+    ],
+    "origin": "reviewed_20261031_clinvar",
+    "deliveryEnabled": false,
+    "reviewOnly": true,
+    "sourceReviewStatus": "criteria provided, multiple submitters, no conflicts",
+    "sourceClassification": "Pathogenic"
+  },
+  {
+    "id": "reviewed_20261031_emd_1330855",
+    "conditionId": "EMD_EDMD",
+    "conditionName": "X连锁Emery-Dreifuss肌营养不良",
+    "gene": "EMD",
+    "coordinate": "chrX:154379795",
+    "ref": "G",
+    "alt": "A",
+    "classification": "pathogenic",
+    "inheritance": "x_linked_recessive",
+    "sourceUrl": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1330855/",
+    "targetIds": [
+      "27c120a257b137778316"
+    ],
+    "origin": "reviewed_20261031_clinvar",
+    "deliveryEnabled": false,
+    "reviewOnly": true,
+    "sourceReviewStatus": "criteria provided, multiple submitters, no conflicts",
+    "sourceClassification": "Pathogenic"
+  }
+]

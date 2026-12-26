@@ -1,0 +1,45 @@
+{
+  "schema_version": "reviewed-pgs-research-assets-v1",
+  "review_date": "2026-10-05",
+  "scope": "isolated_fixed_full_genetic_score_not_current_diagnosis_or_commercial_approval",
+  "models": [
+    {
+      "condition_id": "gastric_cancer", "pgs_id": "PGS019954",
+      "source_sha256": "fe555a457af71376e7f6d466bd43ac58fd2fd88c18bcb67bc51fd79a352aed41",
+      "trait_reported": "Gastric Cancer", "trait_efo": "MONDO_0001056",
+      "variants_number": 12, "weight_type": "beta", "doi": "10.1001/jamanetworkopen.2024.13708",
+      "allele_completion_policy": "single_harmonized_other_exact_dbSNP",
+      "population_label": "published_gastric_genetic_component_target_applicability_unassigned",
+      "research_use_authorized": true, "commercial_license_cleared": false,
+      "rights_note": "User-authorized isolated research. Author restrictions and commercial clearance unresolved.",
+      "catalog_url": "https://www.pgscatalog.org/score/PGS019954/",
+      "endpoint_note": "Full twelve-SNV genetic component only, no current disease probability. All inferred other alleles require independent exact dbSNP and actual FASTA verification."
+    },
+    {
+      "condition_id": "parkinsons_disease", "pgs_id": "PGS001353",
+      "source_sha256": "edb38e965bb32a1ad18a01106ef99b13c4899b0257d1cd97cdcfa4409a03a99c",
+      "trait_reported": "Parkinson's disease", "trait_efo": "MONDO_0005180",
+      "variants_number": 6, "weight_type": "beta", "doi": "10.1002/mds.28761",
+      "allele_completion_policy": "single_harmonized_other_exact_dbSNP",
+      "population_label": "published_PD_genetic_component_target_applicability_unassigned",
+      "research_use_authorized": true, "commercial_license_cleared": false,
+      "rights_note": "User-authorized isolated research. Public score header beta differs from current Catalog web NR; preserve file identity and raw arithmetic, do not interpret weights as clinical effect sizes.",
+      "catalog_url": "https://www.pgscatalog.org/score/PGS001353/",
+      "endpoint_note": "Full six-SNV research arithmetic only, no current disease probability or clinical cutoff."
+    },
+    {
+      "condition_id": "neuroblastoma", "pgs_id": "PGS002261",
+      "source_sha256": "30561a56a462ad551ac1067596169ae12dd0c735fcb05886cc28e9347eb46928",
+      "trait_reported": "Neuroblastoma", "trait_efo": "MONDO_0005072",
+      "variants_number": 22, "weight_type": "log(OR)", "doi": "10.1158/1055-9965.epi-21-0782",
+      "population_label": "published_neuroblastoma_genetic_component_target_applicability_unassigned",
+      "research_use_authorized": true, "commercial_license_cleared": false,
+      "rights_note": "User-authorized isolated research. No target age/ancestry suitability or commercial permission inferred from public download.",
+      "catalog_url": "https://www.pgscatalog.org/score/PGS002261/",
+      "endpoint_note": "Full twenty-two-SNV genetic component only. No clinical or age-specific interpretation with background deferred."
+    }
+  ],
+  "deferred": [
+    {"pgs_id": "PGS000757", "reason": "Narcolepsy-cataplexy endpoint and study GRS construction require specific endpoint/source-method review before binding to general narcolepsy. Unit-weight parsing support does not imply model admission."}
+  ]
+}

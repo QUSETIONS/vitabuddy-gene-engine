@@ -1,0 +1,5191 @@
+{
+  "role": "历史738条展示项目的ID/名称索引，不含个人结果，不替代当前1177叶子模板",
+  "source_type": "历史模板目录抽取白名单字段",
+  "template_count": 15,
+  "item_count": 738,
+  "template_item_counts": {
+    "体检分析助手": 71,
+    "健康风险": 35,
+    "心理特质": 77,
+    "感染抗性": 42,
+    "暴露风险": 15,
+    "生活指导": 14,
+    "皮肤特性": 57,
+    "研究项目": 17,
+    "药物指南": 60,
+    "营养代谢": 40,
+    "运动基因": 53,
+    "遗传倾向": 77,
+    "遗传性疾病": 29,
+    "遗传特征": 64,
+    "饮食偏好": 87
+  },
+  "items": [
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "1b6945c75d245d7f2077",
+      "trait_id": "1b6945c75d245d7f2077",
+      "name_cn": "血清甘油三酯",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "067f9e36141cdb84c658",
+      "trait_id": "067f9e36141cdb84c658",
+      "name_cn": "血清总胆固醇",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "73b683a7df0e7c3df7ae",
+      "trait_id": "73b683a7df0e7c3df7ae",
+      "name_cn": "高密度脂蛋白胆固醇",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "375cf9bf5313ba9dcb53",
+      "trait_id": "375cf9bf5313ba9dcb53",
+      "name_cn": "低密度脂蛋白胆固醇",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "25fbb5dfe5c42c0b838d",
+      "trait_id": "25fbb5dfe5c42c0b838d",
+      "name_cn": "载脂蛋白 A1",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "1ffbbc62cd3d009be5ca",
+      "trait_id": "1ffbbc62cd3d009be5ca",
+      "name_cn": "载脂蛋白 B",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "41186cf7ef46732c1c87",
+      "trait_id": "41186cf7ef46732c1c87",
+      "name_cn": "脂蛋白(a)",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "a4804f0de0d33de4e449",
+      "trait_id": "a4804f0de0d33de4e449",
+      "name_cn": "极低密度脂蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "a89239b1e81d7c020abf",
+      "trait_id": "a89239b1e81d7c020abf",
+      "name_cn": "磷脂水平",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "3ac71ca7bad91779db69",
+      "trait_id": "3ac71ca7bad91779db69",
+      "name_cn": "胆固醇酯",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "53c8d00265638efc198e",
+      "trait_id": "53c8d00265638efc198e",
+      "name_cn": "非高密度脂蛋白胆固醇",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "758b39af5a8f115dfdc2",
+      "trait_id": "758b39af5a8f115dfdc2",
+      "name_cn": "ApoB/ApoA1 比值",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "77cd1b8babf39ef7cd74",
+      "trait_id": "77cd1b8babf39ef7cd74",
+      "name_cn": "同型半胱氨酸",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "5b4438434befdf67a6cf",
+      "trait_id": "5b4438434befdf67a6cf",
+      "name_cn": "红细胞计数",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "8846ee24c288812fbc5c",
+      "trait_id": "8846ee24c288812fbc5c",
+      "name_cn": "血红蛋白浓度",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "c2f96ab25cd0e6fe6c66",
+      "trait_id": "c2f96ab25cd0e6fe6c66",
+      "name_cn": "红细胞压积",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "cf7b9e3e0147a09fc5c1",
+      "trait_id": "cf7b9e3e0147a09fc5c1",
+      "name_cn": "平均红细胞体积",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "80041b565be447dc577c",
+      "trait_id": "80041b565be447dc577c",
+      "name_cn": "平均红细胞血红蛋白量",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "f1e058e35b791719b846",
+      "trait_id": "f1e058e35b791719b846",
+      "name_cn": "平均红细胞血红蛋白浓度",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "945c6cd32f90bf77d6fa",
+      "trait_id": "945c6cd32f90bf77d6fa",
+      "name_cn": "红细胞体积分布宽度",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "d71cf0e0294468ba5862",
+      "trait_id": "d71cf0e0294468ba5862",
+      "name_cn": "白细胞计数",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "3be06d372f3386cdf902",
+      "trait_id": "3be06d372f3386cdf902",
+      "name_cn": "中性粒细胞百分比",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "1bca8e86fea698d59e8e",
+      "trait_id": "1bca8e86fea698d59e8e",
+      "name_cn": "淋巴细胞百分比",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "ae83152dabd1f83ca5c2",
+      "trait_id": "ae83152dabd1f83ca5c2",
+      "name_cn": "单核细胞百分比",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "b62fab8ac8d89d0f0deb",
+      "trait_id": "b62fab8ac8d89d0f0deb",
+      "name_cn": "嗜酸性粒细胞百分比",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "d1998fa0e94e1986e139",
+      "trait_id": "d1998fa0e94e1986e139",
+      "name_cn": "嗜碱性粒细胞百分比",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "1d213aeb49d851de32d5",
+      "trait_id": "1d213aeb49d851de32d5",
+      "name_cn": "中性粒细胞绝对值",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "d340d2ad9ec35625b411",
+      "trait_id": "d340d2ad9ec35625b411",
+      "name_cn": "淋巴细胞绝对值",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "2b0f67b699a6980ce0d3",
+      "trait_id": "2b0f67b699a6980ce0d3",
+      "name_cn": "单核细胞绝对值",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "e7370654b0c860a11d06",
+      "trait_id": "e7370654b0c860a11d06",
+      "name_cn": "嗜酸性粒细胞绝对值",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "eec39835432c2efc0a79",
+      "trait_id": "eec39835432c2efc0a79",
+      "name_cn": "嗜碱性粒细胞绝对值",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "64c3c591e9284e23fa14",
+      "trait_id": "64c3c591e9284e23fa14",
+      "name_cn": "未成熟粒细胞",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "ed8dd20db35f49b8c10d",
+      "trait_id": "ed8dd20db35f49b8c10d",
+      "name_cn": "血小板计数",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "4e887b2ece5a5d44cad1",
+      "trait_id": "4e887b2ece5a5d44cad1",
+      "name_cn": "平均血小板体积",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "3016d09729de202ab649",
+      "trait_id": "3016d09729de202ab649",
+      "name_cn": "血小板压积",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "77251d3d9334c06b30b2",
+      "trait_id": "77251d3d9334c06b30b2",
+      "name_cn": "血小板分布宽度",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "689290d405293faf73dd",
+      "trait_id": "689290d405293faf73dd",
+      "name_cn": "空腹血糖",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "7320fa9a4080e61cf9ce",
+      "trait_id": "7320fa9a4080e61cf9ce",
+      "name_cn": "糖化血红蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "acb0316ac2a536b03460",
+      "trait_id": "acb0316ac2a536b03460",
+      "name_cn": "胰岛素",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "5b14ca1e6b456ed349c1",
+      "trait_id": "5b14ca1e6b456ed349c1",
+      "name_cn": "C-反应蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "8f5a3567a748f90474b4",
+      "trait_id": "8f5a3567a748f90474b4",
+      "name_cn": "尿酸",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "5a2ccbf8f3a0ba869508",
+      "trait_id": "5a2ccbf8f3a0ba869508",
+      "name_cn": "谷丙转氨酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "20e4f7a9c0dea6813a95",
+      "trait_id": "20e4f7a9c0dea6813a95",
+      "name_cn": "谷草转氨酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "089565211b05aad541f3",
+      "trait_id": "089565211b05aad541f3",
+      "name_cn": "碱性磷酸酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "e6e60cbf98450a041426",
+      "trait_id": "e6e60cbf98450a041426",
+      "name_cn": "γ-谷氨酰转移酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "f206e5f169a8b27e00c0",
+      "trait_id": "f206e5f169a8b27e00c0",
+      "name_cn": "总胆红素",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "4a62c3e84547b339f3bc",
+      "trait_id": "4a62c3e84547b339f3bc",
+      "name_cn": "直接胆红素",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "4070c362723087de0325",
+      "trait_id": "4070c362723087de0325",
+      "name_cn": "总蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "b8de7bb73cc82aa0d225",
+      "trait_id": "b8de7bb73cc82aa0d225",
+      "name_cn": "白蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "7457240dc994253a4a5b",
+      "trait_id": "7457240dc994253a4a5b",
+      "name_cn": "球蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "023bdd8251ea03f628d8",
+      "trait_id": "023bdd8251ea03f628d8",
+      "name_cn": "白球比",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "44a1686f008bb661bbeb",
+      "trait_id": "44a1686f008bb661bbeb",
+      "name_cn": "肌酐",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "83f2a03ad3f415984593",
+      "trait_id": "83f2a03ad3f415984593",
+      "name_cn": "尿素氮",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "88491b3ec81612cc9ad2",
+      "trait_id": "88491b3ec81612cc9ad2",
+      "name_cn": "估算肾小球滤过率",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "72ea06321b2c8dbfb977",
+      "trait_id": "72ea06321b2c8dbfb977",
+      "name_cn": "肌酸激酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "b7d805ff9239045ec9a6",
+      "trait_id": "b7d805ff9239045ec9a6",
+      "name_cn": "肌酸激酶同工酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "e8b5372ad3aa7dc545f2",
+      "trait_id": "e8b5372ad3aa7dc545f2",
+      "name_cn": "肌红蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "d5248e91f0a0948093fa",
+      "trait_id": "d5248e91f0a0948093fa",
+      "name_cn": "心肌肌钙蛋白 I",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "cbe7f600d53c9c512050",
+      "trait_id": "cbe7f600d53c9c512050",
+      "name_cn": "乳酸脱氢酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "82469974ed66e40d2f2f",
+      "trait_id": "82469974ed66e40d2f2f",
+      "name_cn": "淀粉酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "1ee4f247157c150feb71",
+      "trait_id": "1ee4f247157c150feb71",
+      "name_cn": "脂肪酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "ab7ec2ebb5b07fdadb59",
+      "trait_id": "ab7ec2ebb5b07fdadb59",
+      "name_cn": "胆碱酯酶",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "779f0bbf8346d0be37bc",
+      "trait_id": "779f0bbf8346d0be37bc",
+      "name_cn": "超敏C反应蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "49f0d3db98366352f10d",
+      "trait_id": "49f0d3db98366352f10d",
+      "name_cn": "血沉",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "090d86acde9ad076a36a",
+      "trait_id": "090d86acde9ad076a36a",
+      "name_cn": "类风湿因子",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "10ccfc051f6ddd10babc",
+      "trait_id": "10ccfc051f6ddd10babc",
+      "name_cn": "免疫球蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "8cae2310e2e7e36a324b",
+      "trait_id": "8cae2310e2e7e36a324b",
+      "name_cn": "补体 C3",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "e15d1c2f0070643400d9",
+      "trait_id": "e15d1c2f0070643400d9",
+      "name_cn": "补体 C4",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "29426d480276168909b0",
+      "trait_id": "29426d480276168909b0",
+      "name_cn": "铁蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "5a7ec6bfb555b3f62a72",
+      "trait_id": "5a7ec6bfb555b3f62a72",
+      "name_cn": "转铁蛋白",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "体检分析助手",
+      "canonical_item_id": "10f4841352b7bd054691",
+      "trait_id": "10f4841352b7bd054691",
+      "name_cn": "总铁结合力",
+      "source_schema_sha256": "a6034ef2ac9a2883096cc5554328ce08b90a2f07cd23f8b8998fb00fa49c9bb8"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "6acf5c76a2c8b22f6b06",
+      "trait_id": "6acf5c76a2c8b22f6b06",
+      "name_cn": "肺癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "e06443f0bc9995fe18e2",
+      "trait_id": "e06443f0bc9995fe18e2",
+      "name_cn": "胃癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "194b8b3aa4707525c88a",
+      "trait_id": "194b8b3aa4707525c88a",
+      "name_cn": "肝癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "9d00fdbd00903757a99f",
+      "trait_id": "9d00fdbd00903757a99f",
+      "name_cn": "结直肠癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "3dfd929fd8f3cb9bd64b",
+      "trait_id": "3dfd929fd8f3cb9bd64b",
+      "name_cn": "食管癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "cac07d58202e202e5f02",
+      "trait_id": "cac07d58202e202e5f02",
+      "name_cn": "胰腺癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "232bcb23441426faa993",
+      "trait_id": "232bcb23441426faa993",
+      "name_cn": "甲状腺癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "9b9a73ff4ec9e7c47c80",
+      "trait_id": "9b9a73ff4ec9e7c47c80",
+      "name_cn": "乳腺癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "6ead6d47dae100c305dc",
+      "trait_id": "6ead6d47dae100c305dc",
+      "name_cn": "前列腺癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "6aaefeac5d9c31d656e3",
+      "trait_id": "6aaefeac5d9c31d656e3",
+      "name_cn": "鼻咽癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "6588c2e0d0ab944d7608",
+      "trait_id": "6588c2e0d0ab944d7608",
+      "name_cn": "喉癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "e802341baca694487785",
+      "trait_id": "e802341baca694487785",
+      "name_cn": "口腔癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "ea47f0bbe09d380fd8d7",
+      "trait_id": "ea47f0bbe09d380fd8d7",
+      "name_cn": "肾癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "3533e4d84a6616365ad3",
+      "trait_id": "3533e4d84a6616365ad3",
+      "name_cn": "膀胱癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "4910cbe677ebebdf2371",
+      "trait_id": "4910cbe677ebebdf2371",
+      "name_cn": "黑色素瘤",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "e07571e7e8469ebed4c4",
+      "trait_id": "e07571e7e8469ebed4c4",
+      "name_cn": "神经母细胞瘤",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "e765b9c7b4b58c5a8fa0",
+      "trait_id": "e765b9c7b4b58c5a8fa0",
+      "name_cn": "淋巴瘤",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "3d6e7c801e35edc01103",
+      "trait_id": "3d6e7c801e35edc01103",
+      "name_cn": "白血病",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "5acb2c36fccba738e74d",
+      "trait_id": "5acb2c36fccba738e74d",
+      "name_cn": "多发性骨髓瘤",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "e680f7c55ff9fcaf29a2",
+      "trait_id": "e680f7c55ff9fcaf29a2",
+      "name_cn": "胆囊癌",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "2be8bab1102b08a5f2cf",
+      "trait_id": "2be8bab1102b08a5f2cf",
+      "name_cn": "阿尔茨海默病",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "ba810a489eee7bac0190",
+      "trait_id": "ba810a489eee7bac0190",
+      "name_cn": "帕金森病",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "fad8efe259f014c12cef",
+      "trait_id": "fad8efe259f014c12cef",
+      "name_cn": "精神分裂症",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "4b92bb9689bc436b79cc",
+      "trait_id": "4b92bb9689bc436b79cc",
+      "name_cn": "双相情感障碍",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "5483d057fc773d82c00d",
+      "trait_id": "5483d057fc773d82c00d",
+      "name_cn": "重度抑郁症",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "ab23e1a41e2448b8d46e",
+      "trait_id": "ab23e1a41e2448b8d46e",
+      "name_cn": "焦虑症",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "0915672c05f4e6503888",
+      "trait_id": "0915672c05f4e6503888",
+      "name_cn": "强迫症",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "9c1692b2b8eec4b1595c",
+      "trait_id": "9c1692b2b8eec4b1595c",
+      "name_cn": "自闭症",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "c4c99f6fd229d3059f17",
+      "trait_id": "c4c99f6fd229d3059f17",
+      "name_cn": "多动症",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "2cb80f939bca7e03e76d",
+      "trait_id": "2cb80f939bca7e03e76d",
+      "name_cn": "癫痫",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "ed7debe86191f5d8243d",
+      "trait_id": "ed7debe86191f5d8243d",
+      "name_cn": "偏头痛",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "3f7e93b4915655ceeaa6",
+      "trait_id": "3f7e93b4915655ceeaa6",
+      "name_cn": "阅读障碍",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "641459f18c26335b6017",
+      "trait_id": "641459f18c26335b6017",
+      "name_cn": "发作性睡病",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "86b30f4fabf65f47014a",
+      "trait_id": "86b30f4fabf65f47014a",
+      "name_cn": "不宁腿综合征",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "健康风险",
+      "canonical_item_id": "3da1dceb83fd107ac3a3",
+      "trait_id": "3da1dceb83fd107ac3a3",
+      "name_cn": "ALS(渐冻症)",
+      "source_schema_sha256": "f7fc9c2c080b85517c053d4c5717223df0f5a2e71c79be64083eb03d6995bf77"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "00682dcb759308d85a0f",
+      "trait_id": "00682dcb759308d85a0f",
+      "name_cn": "情绪稳定性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "d800050332f2be6ce53f",
+      "trait_id": "d800050332f2be6ce53f",
+      "name_cn": "外向性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "f4a42bc9d37c45beae0f",
+      "trait_id": "f4a42bc9d37c45beae0f",
+      "name_cn": "宜人性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "4721b0531b1406db364c",
+      "trait_id": "4721b0531b1406db364c",
+      "name_cn": "尽责性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "84f9b28008c341fc471c",
+      "trait_id": "84f9b28008c341fc471c",
+      "name_cn": "经验开放性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "fb7ce2622510e3827858",
+      "trait_id": "fb7ce2622510e3827858",
+      "name_cn": "乐观主义倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "2417190cc3db578b6815",
+      "trait_id": "2417190cc3db578b6815",
+      "name_cn": "悲观主义倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "705d88e383d0eb12e306",
+      "trait_id": "705d88e383d0eb12e306",
+      "name_cn": "冒险精神",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "a6b23cfef07bec724466",
+      "trait_id": "a6b23cfef07bec724466",
+      "name_cn": "谨慎度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "9c45226c13b11da68f62",
+      "trait_id": "9c45226c13b11da68f62",
+      "name_cn": "自尊感水平倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "222045f2bf1686acca70",
+      "trait_id": "222045f2bf1686acca70",
+      "name_cn": "冲动性倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "125f15937391f5258acb",
+      "trait_id": "125f15937391f5258acb",
+      "name_cn": "刚毅/坚韧度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "65c66fd434d7f7465bcb",
+      "trait_id": "65c66fd434d7f7465bcb",
+      "name_cn": "依赖性倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "fd6cfc15700b98dac42b",
+      "trait_id": "fd6cfc15700b98dac42b",
+      "name_cn": "情感敏感度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "9ef79fae77d75219d084",
+      "trait_id": "9ef79fae77d75219d084",
+      "name_cn": "好奇心程度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "c93ca10bbe2e14fc68ef",
+      "trait_id": "c93ca10bbe2e14fc68ef",
+      "name_cn": "组织条理性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "9e156d90541ff704bb47",
+      "trait_id": "9e156d90541ff704bb47",
+      "name_cn": "焦虑特质基准",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "1b32ff923609bb8b4e3c",
+      "trait_id": "1b32ff923609bb8b4e3c",
+      "name_cn": "抑郁特质倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "fcdc4f6c1063aafe43a4",
+      "trait_id": "fcdc4f6c1063aafe43a4",
+      "name_cn": "风险承担意愿",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "bafb8954543ff9360f97",
+      "trait_id": "bafb8954543ff9360f97",
+      "name_cn": "延迟享受能力 (棉花糖测试遗传基础)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "e00c6431dbbe7459857e",
+      "trait_id": "e00c6431dbbe7459857e",
+      "name_cn": "抗情绪化暴食能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "2ab6c102099ed39ca57b",
+      "trait_id": "2ab6c102099ed39ca57b",
+      "name_cn": "抗过度囤积能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "c5e26d1013e426848247",
+      "trait_id": "c5e26d1013e426848247",
+      "name_cn": "奖赏敏感度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "f1d0ca66e03a5912436f",
+      "trait_id": "f1d0ca66e03a5912436f",
+      "name_cn": "损失厌恶程度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "42724ee19ce04b98d373",
+      "trait_id": "42724ee19ce04b98d373",
+      "name_cn": "决策速度倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "af21ba8efbbd558d4465",
+      "trait_id": "af21ba8efbbd558d4465",
+      "name_cn": "直觉型/逻辑型决策倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "42043cce5ba3e230f5e8",
+      "trait_id": "42043cce5ba3e230f5e8",
+      "name_cn": "消费冲动性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "d37349095c98e7014e97",
+      "trait_id": "d37349095c98e7014e97",
+      "name_cn": "投资风险偏好",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "16822f363e1ecd1b706a",
+      "trait_id": "16822f363e1ecd1b706a",
+      "name_cn": "跨期选择倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "1177657f1811119a3111",
+      "trait_id": "1177657f1811119a3111",
+      "name_cn": "寻求新颖性倾向 (Novelty Seeking)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "5b088e0c403a0945d3af",
+      "trait_id": "5b088e0c403a0945d3af",
+      "name_cn": "伤害回避倾向 (Harm Avoidance)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "ffb23ef00feb14c111ca",
+      "trait_id": "ffb23ef00feb14c111ca",
+      "name_cn": "适应能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "7278b69706a4a7c5b211",
+      "trait_id": "7278b69706a4a7c5b211",
+      "name_cn": "灵活切换能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "dad2021b7367e08f06af",
+      "trait_id": "dad2021b7367e08f06af",
+      "name_cn": "自我控制力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "15b239573d066f84a78d",
+      "trait_id": "15b239573d066f84a78d",
+      "name_cn": "执行能力 (Executive Function)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "f9cbcc0a71719381f55b",
+      "trait_id": "f9cbcc0a71719381f55b",
+      "name_cn": "综合认知能力 (General Intelligence)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "aef522647afb6f92c1b5",
+      "trait_id": "aef522647afb6f92c1b5",
+      "name_cn": "数字记忆能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "0be34e5a318e766d7678",
+      "trait_id": "0be34e5a318e766d7678",
+      "name_cn": "空间记忆能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "e15e020ee46228ec8212",
+      "trait_id": "e15e020ee46228ec8212",
+      "name_cn": "情景记忆能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "3833265a9b5251b50bc2",
+      "trait_id": "3833265a9b5251b50bc2",
+      "name_cn": "言语记忆能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "6b74cb44e8d34f7ce6d5",
+      "trait_id": "6b74cb44e8d34f7ce6d5",
+      "name_cn": "逻辑推理潜力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "bc20c1d09e5507bc9b5c",
+      "trait_id": "bc20c1d09e5507bc9b5c",
+      "name_cn": "专注力时长",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "d1a1f4df9f36e20ce6e4",
+      "trait_id": "d1a1f4df9f36e20ce6e4",
+      "name_cn": "信息处理速度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "58e29110fc8c716844b8",
+      "trait_id": "58e29110fc8c716844b8",
+      "name_cn": "注意力分配能力 (多任务处理)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "5d32e0b448c02c4f844a",
+      "trait_id": "5d32e0b448c02c4f844a",
+      "name_cn": "视觉空间构思",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "3d34522b1fdeb5e330cf",
+      "trait_id": "3d34522b1fdeb5e330cf",
+      "name_cn": "词汇理解潜力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "a4caeb87c13be4fbca88",
+      "trait_id": "a4caeb87c13be4fbca88",
+      "name_cn": "动作记忆能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "065e2b91eb9ccf1ed4e4",
+      "trait_id": "065e2b91eb9ccf1ed4e4",
+      "name_cn": "学习敏锐度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "552d62059a20c01c0542",
+      "trait_id": "552d62059a20c01c0542",
+      "name_cn": "工作记忆广度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "3dbabf1b3921001c168d",
+      "trait_id": "3dbabf1b3921001c168d",
+      "name_cn": "阅读理解潜力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "9cf796598832dd17f3dc",
+      "trait_id": "9cf796598832dd17f3dc",
+      "name_cn": "抽象思维能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "cff415af41a75f41ab52",
+      "trait_id": "cff415af41a75f41ab52",
+      "name_cn": "创造性思维潜力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "bf477909686d8cb0266d",
+      "trait_id": "bf477909686d8cb0266d",
+      "name_cn": "认知灵活性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "9939a24743e928dafee6",
+      "trait_id": "9939a24743e928dafee6",
+      "name_cn": "模式识别能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "58692dd492ccf6a7510a",
+      "trait_id": "58692dd492ccf6a7510a",
+      "name_cn": "主观幸福感 (Subjective Well-being)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "ca96eea972148f83baf0",
+      "trait_id": "ca96eea972148f83baf0",
+      "name_cn": "抗焦虑能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "77128190923fab0f70a4",
+      "trait_id": "77128190923fab0f70a4",
+      "name_cn": "积极情感程度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "5728cbdb436d9c8011c1",
+      "trait_id": "5728cbdb436d9c8011c1",
+      "name_cn": "抗压能力 (Resilience)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "a575548a97dc0ca07a5c",
+      "trait_id": "a575548a97dc0ca07a5c",
+      "name_cn": "情绪调节能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "79a46a1d444168346ac6",
+      "trait_id": "79a46a1d444168346ac6",
+      "name_cn": "抗抑郁心理韧性",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "7c6db471c8ce2891eb89",
+      "trait_id": "7c6db471c8ce2891eb89",
+      "name_cn": "愤怒控制能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "c4ae79e9a141835e2928",
+      "trait_id": "c4ae79e9a141835e2928",
+      "name_cn": "挫折耐受度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "4ef7d4505b92a84d9f5c",
+      "trait_id": "4ef7d4505b92a84d9f5c",
+      "name_cn": "心理复原力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "a21bcb440f0c5201d03b",
+      "trait_id": "a21bcb440f0c5201d03b",
+      "name_cn": "生活满意度感受力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "f1e9a9305690a7d206ae",
+      "trait_id": "f1e9a9305690a7d206ae",
+      "name_cn": "情感稳定性波动",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "1baeb147525a316eb28c",
+      "trait_id": "1baeb147525a316eb28c",
+      "name_cn": "对积极反馈的敏感度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "74d906fe6d1f447c701f",
+      "trait_id": "74d906fe6d1f447c701f",
+      "name_cn": "心理安全感倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "bbf0ac49c6d3f04132e3",
+      "trait_id": "bbf0ac49c6d3f04132e3",
+      "name_cn": "共情能力 (Empathy)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "2048aa3020ade0a8e811",
+      "trait_id": "2048aa3020ade0a8e811",
+      "name_cn": "抗暴力行为能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "5560e44cf5a1d6303d53",
+      "trait_id": "5560e44cf5a1d6303d53",
+      "name_cn": "特立独行性 (Non-conformity)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "77cbaa710cd9d54c584c",
+      "trait_id": "77cbaa710cd9d54c584c",
+      "name_cn": "抗孤独能力",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "6f79b4f5bb13935bc0f5",
+      "trait_id": "6f79b4f5bb13935bc0f5",
+      "name_cn": "社交恐惧感倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "17e3c473b74383bd480e",
+      "trait_id": "17e3c473b74383bd480e",
+      "name_cn": "利他行为倾向 (Altruism)",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "7eb7728c7090d6aece67",
+      "trait_id": "7eb7728c7090d6aece67",
+      "name_cn": "攻击性倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "e517a9945e1fe7d0e1e1",
+      "trait_id": "e517a9945e1fe7d0e1e1",
+      "name_cn": "信任他人倾向",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "3a478d50d7b858351997",
+      "trait_id": "3a478d50d7b858351997",
+      "name_cn": "社交活跃度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "心理特质",
+      "canonical_item_id": "3d1bd7ce884b8693b220",
+      "trait_id": "3d1bd7ce884b8693b220",
+      "name_cn": "对社会拒绝的敏感度",
+      "source_schema_sha256": "3263531edacb98692846206ad0afb112a10ac3feba63b80bab7c0c52c0ef6fa4"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "9d9f29c6d56dad3e8bd8",
+      "trait_id": "9d9f29c6d56dad3e8bd8",
+      "name_cn": "肝炎病毒 (乙肝/丙肝) 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "fa7c05d86a22eff726e2",
+      "trait_id": "fa7c05d86a22eff726e2",
+      "name_cn": "诺如病毒 感染风险 (FUT2基因相关)",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "3910a434471d0bc8dda0",
+      "trait_id": "3910a434471d0bc8dda0",
+      "name_cn": "人类乳头瘤病毒 (HPV) 持续感染风险 (男/女)",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "8872740c03749ac2a49c",
+      "trait_id": "8872740c03749ac2a49c",
+      "name_cn": "流感病毒 易感性及严重程度倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "208c8fbee35302740464",
+      "trait_id": "208c8fbee35302740464",
+      "name_cn": "新型冠状病毒 重症风险倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "3931014d687495ce7d35",
+      "trait_id": "3931014d687495ce7d35",
+      "name_cn": "单纯疱疹病毒 (HSV) 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "621e7c45e7c659c6ee73",
+      "trait_id": "621e7c45e7c659c6ee73",
+      "name_cn": "带状疱疹病毒 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "83eb47b642f8540a9cd0",
+      "trait_id": "83eb47b642f8540a9cd0",
+      "name_cn": "登革热病毒 重症倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "0f3e4c55a8f3d617dff2",
+      "trait_id": "0f3e4c55a8f3d617dff2",
+      "name_cn": "呼吸道合胞病毒 (RSV) 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "2222b5055cbabc5cc6e2",
+      "trait_id": "2222b5055cbabc5cc6e2",
+      "name_cn": "脊髓灰质炎病毒抗性基础",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "91ef8d68408983f765fe",
+      "trait_id": "91ef8d68408983f765fe",
+      "name_cn": "慢性病毒携带倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "0e50a29720b12184a476",
+      "trait_id": "0e50a29720b12184a476",
+      "name_cn": "干扰素合成能力 (对病毒的通用防御)",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "e11de7c1f08ccebda178",
+      "trait_id": "e11de7c1f08ccebda178",
+      "name_cn": "疫苗诱导的抗体产生水平 (如乙肝疫苗接种效果预测)",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "d6c9744100acfa569945",
+      "trait_id": "d6c9744100acfa569945",
+      "name_cn": "结核分枝杆菌 (结核病) 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "f1ef8bd1b8907b5b9bfa",
+      "trait_id": "f1ef8bd1b8907b5b9bfa",
+      "name_cn": "麻风分枝杆菌 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "c531a5e3e9694b181104",
+      "trait_id": "c531a5e3e9694b181104",
+      "name_cn": "幽门螺杆菌 感染及胃炎风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "e21cc60631e9d2be3408",
+      "trait_id": "e21cc60631e9d2be3408",
+      "name_cn": "肺炎链球菌 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "53053ccdbb543c61ef88",
+      "trait_id": "53053ccdbb543c61ef88",
+      "name_cn": "脑膜炎奈瑟菌 (流脑) 风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "18a1c803b7215e695e37",
+      "trait_id": "18a1c803b7215e695e37",
+      "name_cn": "金黄色葡萄球菌定植倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "746e4814dd0556b1dca3",
+      "trait_id": "746e4814dd0556b1dca3",
+      "name_cn": "伤寒沙门氏菌易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "3ef3a360fd8160e8ef9e",
+      "trait_id": "3ef3a360fd8160e8ef9e",
+      "name_cn": "牙周致病菌敏感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "e69abd1614fc57b65e88",
+      "trait_id": "e69abd1614fc57b65e88",
+      "name_cn": "尿路感染 (大肠杆菌) 重复发生风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "c9574f4f63357ddea9e3",
+      "trait_id": "c9574f4f63357ddea9e3",
+      "name_cn": "细菌性痢疾易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "f3c0196a101f429e443e",
+      "trait_id": "f3c0196a101f429e443e",
+      "name_cn": "莱姆病 (伯氏疏螺旋体) 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "df68c6862d4249e81521",
+      "trait_id": "df68c6862d4249e81521",
+      "name_cn": "炭疽杆菌毒素敏感度",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "be15a95b642273ac8bb7",
+      "trait_id": "be15a95b642273ac8bb7",
+      "name_cn": "细菌性败血症演变倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "e7fb88c5934975f5f573",
+      "trait_id": "e7fb88c5934975f5f573",
+      "name_cn": "念珠菌 (鹅口疮/阴道炎) 易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "ddd8b5e71ba8f7b1fa2d",
+      "trait_id": "ddd8b5e71ba8f7b1fa2d",
+      "name_cn": "隐球菌 感染风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "f4fe61e2924c462379a7",
+      "trait_id": "f4fe61e2924c462379a7",
+      "name_cn": "足癣（脚气）重复感染倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "a6cdd805b8fea09fa39b",
+      "trait_id": "a6cdd805b8fea09fa39b",
+      "name_cn": "甲真菌病（灰指甲）遗传风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "f09e6674dd2371eda3f7",
+      "trait_id": "f09e6674dd2371eda3f7",
+      "name_cn": "疟原虫 (疟疾) 感染风险 (与达菲抗原相关)",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "eac08278f29bb2995281",
+      "trait_id": "eac08278f29bb2995281",
+      "name_cn": "弓形虫感染及慢性化倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "8b91a3ca6882ff62ad37",
+      "trait_id": "8b91a3ca6882ff62ad37",
+      "name_cn": "利什曼原虫易感性",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "c10d110a7cfe2dd142a2",
+      "trait_id": "c10d110a7cfe2dd142a2",
+      "name_cn": "锥虫病风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "4e33fc8a0f1148666005",
+      "trait_id": "4e33fc8a0f1148666005",
+      "name_cn": "败血症相关的器官衰竭风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "4e5d93ef75020d9b1bd7",
+      "trait_id": "4e5d93ef75020d9b1bd7",
+      "name_cn": "细胞因子风暴 (Cytokine Storm) 遗传风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "dc4857c2b78517634d00",
+      "trait_id": "dc4857c2b78517634d00",
+      "name_cn": "粘膜免疫球蛋白 (IgA) 基础水平",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "d5511375082988a3b9d5",
+      "trait_id": "d5511375082988a3b9d5",
+      "name_cn": "巨噬细胞杀菌效率倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "9a97cc926c7717689c97",
+      "trait_id": "9a97cc926c7717689c97",
+      "name_cn": "布鲁氏菌病倾向",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "87eb5740aab413093ed7",
+      "trait_id": "87eb5740aab413093ed7",
+      "name_cn": "卡氏肺孢子虫肺炎风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "b8e81222d2b4672302ba",
+      "trait_id": "b8e81222d2b4672302ba",
+      "name_cn": "真菌性角膜炎风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "感染抗性",
+      "canonical_item_id": "db8bac6c1c17c52e36b3",
+      "trait_id": "db8bac6c1c17c52e36b3",
+      "name_cn": "痢疾阿米巴虫 感染风险",
+      "source_schema_sha256": "7de0d4e20767c05e4b386473386159a1a5e1a3d864df1c6b36550b78c5d24138"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "4c03e36079e545c3600b",
+      "trait_id": "4c03e36079e545c3600b",
+      "name_cn": "噪音 (听力损耗敏感)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "c55d5ba83646b08284ef",
+      "trait_id": "c55d5ba83646b08284ef",
+      "name_cn": "矿物粉尘 (硅尘/石棉)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "7fdb4f5cdaebba897618",
+      "trait_id": "7fdb4f5cdaebba897618",
+      "name_cn": "铅及其化合物",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "65b19cb947b431479e0c",
+      "trait_id": "65b19cb947b431479e0c",
+      "name_cn": "汞暴露 (神经毒性敏感)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "ce963d6219a0c79f9a37",
+      "trait_id": "ce963d6219a0c79f9a37",
+      "name_cn": "镉暴露 (肾毒性敏感)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "6525e786631741ab333a",
+      "trait_id": "6525e786631741ab333a",
+      "name_cn": "砷 (饮用水/工业源)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "ba122a358163ddbe36d9",
+      "trait_id": "ba122a358163ddbe36d9",
+      "name_cn": "高温环境工作",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "c2bde35906361fb6fc5c",
+      "trait_id": "c2bde35906361fb6fc5c",
+      "name_cn": "花粉 (季节性过敏)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "915b6609e773b1b3b08e",
+      "trait_id": "915b6609e773b1b3b08e",
+      "name_cn": "气候寒冷 (冻疮/雷诺氏现象)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "421ea516fed651215c5d",
+      "trait_id": "421ea516fed651215c5d",
+      "name_cn": "空气污染 (PM2.5/臭氧)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "990886017c496de37b8a",
+      "trait_id": "990886017c496de37b8a",
+      "name_cn": "二手烟暴露",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "7aca2f96a42385081a71",
+      "trait_id": "7aca2f96a42385081a71",
+      "name_cn": "紫外线 (UVA/UVB 损伤风险)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "101d64d9251a1d582c0f",
+      "trait_id": "101d64d9251a1d582c0f",
+      "name_cn": "非甾体抗炎药 (胃黏膜损伤敏感)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "1b27b8cf49b97e76535d",
+      "trait_id": "1b27b8cf49b97e76535d",
+      "name_cn": "皮质激素 (皮肤变薄/骨质疏松风险)",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "暴露风险",
+      "canonical_item_id": "3a3391c9daf900f403e0",
+      "trait_id": "3a3391c9daf900f403e0",
+      "name_cn": "镍/铬等金属首饰",
+      "source_schema_sha256": "546f996f3898350490d48c48fe609a9e0ebf7559319526bd8fc606067357d9d4"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "dca46abfa14f198934d7",
+      "trait_id": "dca46abfa14f198934d7",
+      "name_cn": "吸烟对食管癌",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "a2a4cc556a2319c967c8",
+      "trait_id": "a2a4cc556a2319c967c8",
+      "name_cn": "吸烟对高血压",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "841553b391b9a569ffcc",
+      "trait_id": "841553b391b9a569ffcc",
+      "name_cn": "吸烟对肺癌",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "834e3f67b160d228a1f1",
+      "trait_id": "834e3f67b160d228a1f1",
+      "name_cn": "吸烟对克罗恩病（炎症性肠病）",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "15f39763fc6e108e36fe",
+      "trait_id": "15f39763fc6e108e36fe",
+      "name_cn": "二手烟暴露对呼吸道损伤的敏感度",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "dae7945a0fef6aca86f3",
+      "trait_id": "dae7945a0fef6aca86f3",
+      "name_cn": "饮酒对结直肠癌",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "380b8f1f0dea0be302ba",
+      "trait_id": "380b8f1f0dea0be302ba",
+      "name_cn": "饮酒对高血压",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "71c4660de297c52e59b0",
+      "trait_id": "71c4660de297c52e59b0",
+      "name_cn": "运动对 2 型糖尿病的保护作用",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "dee1370b54b3461f373d",
+      "trait_id": "dee1370b54b3461f373d",
+      "name_cn": "运动对提高胰岛素敏感性的实际获益",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "c127187c328cc305a76b",
+      "trait_id": "c127187c328cc305a76b",
+      "name_cn": "高盐饮食对高血压风险的提升权重",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "c2ea8b83f84f7302950f",
+      "trait_id": "c2ea8b83f84f7302950f",
+      "name_cn": "红肉摄入对结直肠癌风险的修正",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "10a45fcb28e6739f3e5c",
+      "trait_id": "10a45fcb28e6739f3e5c",
+      "name_cn": "深海鱼油 (Omega-3) 对血脂调节的遗传反应",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "792707d2f01095de385b",
+      "trait_id": "792707d2f01095de385b",
+      "name_cn": "空气污染 (PM2.5) 对肺功能的遗传敏感性",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "生活指导",
+      "canonical_item_id": "6e5429004da2a03417fc",
+      "trait_id": "6e5429004da2a03417fc",
+      "name_cn": "噪声暴露对听力损耗的敏感度",
+      "source_schema_sha256": "2059cd7890ea0fddc1cc2f32f5be7c43b4bad405a48710191026decc07acc2ed"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "3bfaf10d5c054e6ea0cf",
+      "trait_id": "3bfaf10d5c054e6ea0cf",
+      "name_cn": "抗晒黑反应能力 (UV敏感度)",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "cb595eb1953546352f3c",
+      "trait_id": "cb595eb1953546352f3c",
+      "name_cn": "抗雀斑能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "1f3e18de1576cda7cfa7",
+      "trait_id": "1f3e18de1576cda7cfa7",
+      "name_cn": "抵御日晒斑能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "e414e894da50a4666ee6",
+      "trait_id": "e414e894da50a4666ee6",
+      "name_cn": "抵御老年斑能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "0eb2d2a432e563fdaa76",
+      "trait_id": "0eb2d2a432e563fdaa76",
+      "name_cn": "皮肤抗光老化能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "c37db4c3815e8b95ce91",
+      "trait_id": "c37db4c3815e8b95ce91",
+      "name_cn": "黑色素合成速率",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "3f0a5be56f6fbb98f6ed",
+      "trait_id": "3f0a5be56f6fbb98f6ed",
+      "name_cn": "肤色深浅遗传基础",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "91c6344dc956ed9019b4",
+      "trait_id": "91c6344dc956ed9019b4",
+      "name_cn": "皮肤对紫外线的红斑反应",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "17c38c28483e97396dea",
+      "trait_id": "17c38c28483e97396dea",
+      "name_cn": "白癜风易感倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "cde9fcbcaa16cb69f337",
+      "trait_id": "cde9fcbcaa16cb69f337",
+      "name_cn": "痣的形成倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "5dd8cfc7280261da697f",
+      "trait_id": "5dd8cfc7280261da697f",
+      "name_cn": "皮肤抗皱能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "e82272a828ada9ead07a",
+      "trait_id": "e82272a828ada9ead07a",
+      "name_cn": "抗眼睑松弛能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "6fdd712e12101febab23",
+      "trait_id": "6fdd712e12101febab23",
+      "name_cn": "胶原蛋白降解速度",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "a0617c7f1259f599772a",
+      "trait_id": "a0617c7f1259f599772a",
+      "name_cn": "弹性蛋白维持能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "75ef847ab69e19f11e11",
+      "trait_id": "75ef847ab69e19f11e11",
+      "name_cn": "抵御鱼尾纹倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "bc0c46fe38be26af88e8",
+      "trait_id": "bc0c46fe38be26af88e8",
+      "name_cn": "额头纹形成倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "a348604efbd2f591e4af",
+      "trait_id": "a348604efbd2f591e4af",
+      "name_cn": "皮肤自我再生潜力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "77dc834097f52cfb3003",
+      "trait_id": "77dc834097f52cfb3003",
+      "name_cn": "皮肤对自由基的清除效率",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "f6e79cba57ce5adac392",
+      "trait_id": "f6e79cba57ce5adac392",
+      "name_cn": "线粒体功能与皮肤活力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "dc9f3269c55be77a32f6",
+      "trait_id": "dc9f3269c55be77a32f6",
+      "name_cn": "皮肤保湿能力 (丝聚蛋白水平)",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "2d2182b63a75998935ac",
+      "trait_id": "2d2182b63a75998935ac",
+      "name_cn": "皮肤控油能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "61fa52bd5c33541e5657",
+      "trait_id": "61fa52bd5c33541e5657",
+      "name_cn": "抗氧化能力 (内源性酶活性)",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "4a3456cb8b8d770f506c",
+      "trait_id": "4a3456cb8b8d770f506c",
+      "name_cn": "经皮失水率 (TEWL) 倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "1f6ef033d8ab3ad95541",
+      "trait_id": "1f6ef033d8ab3ad95541",
+      "name_cn": "抵御毛孔粗大能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "b94a1bc538d187ba28b8",
+      "trait_id": "b94a1bc538d187ba28b8",
+      "name_cn": "皮肤天然屏障强度",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "8b1146412f909ba4becf",
+      "trait_id": "8b1146412f909ba4becf",
+      "name_cn": "神经酰胺合成效率",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "828e241d3f13111f955b",
+      "trait_id": "828e241d3f13111f955b",
+      "name_cn": "汗腺分泌调节能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "750acf8fb96fca266f68",
+      "trait_id": "750acf8fb96fca266f68",
+      "name_cn": "透明质酸（玻尿酸）生成能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "7a914423e59c15c82917",
+      "trait_id": "7a914423e59c15c82917",
+      "name_cn": "抵御粉刺（痤疮）能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "3d3349ece087392eba22",
+      "trait_id": "3d3349ece087392eba22",
+      "name_cn": "抵御酒糟鼻（玫瑰痤疮）能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "5c81e80c190b0389117a",
+      "trait_id": "5c81e80c190b0389117a",
+      "name_cn": "特应性皮炎（湿疹）倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "c86bfee4aa88f0439d22",
+      "trait_id": "c86bfee4aa88f0439d22",
+      "name_cn": "银屑病遗传风险",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "e364c10d15511eafb196",
+      "trait_id": "e364c10d15511eafb196",
+      "name_cn": "自发性荨麻疹倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "2e751f856c54817db3af",
+      "trait_id": "2e751f856c54817db3af",
+      "name_cn": "接触性皮炎敏感度",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "885f2bf95d5a2aa21f47",
+      "trait_id": "885f2bf95d5a2aa21f47",
+      "name_cn": "抵御脂溢性皮炎能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "d32d56fbb10ec5c404c1",
+      "trait_id": "d32d56fbb10ec5c404c1",
+      "name_cn": "皮肤对金属（如镍）过敏倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "19ef1c3ebf096801a09c",
+      "trait_id": "19ef1c3ebf096801a09c",
+      "name_cn": "抵御单纯疱疹倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "47f298bc9e8b31722e33",
+      "trait_id": "47f298bc9e8b31722e33",
+      "name_cn": "皮肤炎症因子调控水平",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "e496592e9e8e26170cde",
+      "trait_id": "e496592e9e8e26170cde",
+      "name_cn": "抵御闭口粉刺倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "c76a0ad79ae2684b83de",
+      "trait_id": "c76a0ad79ae2684b83de",
+      "name_cn": "抵御静脉曲张能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "5fe750f2007d990cdddd",
+      "trait_id": "5fe750f2007d990cdddd",
+      "name_cn": "抵御黑眼圈能力 (血管型)",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "4c43f05b7b2bae6e9865",
+      "trait_id": "4c43f05b7b2bae6e9865",
+      "name_cn": "面部红血丝（毛细血管扩张）倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "9d6c8d533a4aabd5eca3",
+      "trait_id": "9d6c8d533a4aabd5eca3",
+      "name_cn": "皮肤微循环效率",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "808d644813e147956965",
+      "trait_id": "808d644813e147956965",
+      "name_cn": "淋巴引流效率倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "fc7ffd28438a6cec1d31",
+      "trait_id": "fc7ffd28438a6cec1d31",
+      "name_cn": "皮肤冷刺激反应 (如冻疮倾向)",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "fa8adeda2d8243f324b6",
+      "trait_id": "fa8adeda2d8243f324b6",
+      "name_cn": "皮肤受损后的血管修复速度",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "5bdc788b918e8599ac00",
+      "trait_id": "5bdc788b918e8599ac00",
+      "name_cn": "血管内皮生长因子 (VEGF) 水平",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "d1b15c8875360813a0dc",
+      "trait_id": "d1b15c8875360813a0dc",
+      "name_cn": "瘢痕瘤（增生性瘢痕）风险",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "0ae4c7f8b5c2010727e7",
+      "trait_id": "0ae4c7f8b5c2010727e7",
+      "name_cn": "伤口愈合速度",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "6b722c07a051f34870e1",
+      "trait_id": "6b722c07a051f34870e1",
+      "name_cn": "雄性激素脱发敏感性",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "92a121e7796ea00d8e25",
+      "trait_id": "92a121e7796ea00d8e25",
+      "name_cn": "斑秃风险倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "f4fa9829b41ed47b587b",
+      "trait_id": "f4fa9829b41ed47b587b",
+      "name_cn": "头发粗细与质地遗传",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "b3fc657f44aa2e16fd0b",
+      "trait_id": "b3fc657f44aa2e16fd0b",
+      "name_cn": "早期白发遗传风险",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "726361243fd431381da1",
+      "trait_id": "726361243fd431381da1",
+      "name_cn": "腋臭（狐臭）倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "8ff9709a7c1bea5e5021",
+      "trait_id": "8ff9709a7c1bea5e5021",
+      "name_cn": "指甲强度与厚度",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "7879fd20a45da70bb8e4",
+      "trait_id": "7879fd20a45da70bb8e4",
+      "name_cn": "头皮屑产生倾向",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "皮肤特性",
+      "canonical_item_id": "04d835803946a635d062",
+      "trait_id": "04d835803946a635d062",
+      "name_cn": "抵御黄褐斑能力",
+      "source_schema_sha256": "e56f7106216bcd4b9d54cf8d5c5e01d4d38bf86a8dbcd26af6958723602e1354"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "3f9efd8aea6d8b5f5d11",
+      "trait_id": "3f9efd8aea6d8b5f5d11",
+      "name_cn": "足弓高度",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "7f696b379115ce2c61bd",
+      "trait_id": "7f696b379115ce2c61bd",
+      "name_cn": "包皮过长",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "0f3833fec637d7f15cf6",
+      "trait_id": "0f3833fec637d7f15cf6",
+      "name_cn": "脊柱侧弯遗传倾向",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "9881a80eb0705e7aded2",
+      "trait_id": "9881a80eb0705e7aded2",
+      "name_cn": "恐音症",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "319f1b92d95101bab5a0",
+      "trait_id": "319f1b92d95101bab5a0",
+      "name_cn": "晕动症严重程度",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "c481adf1eeabc2edf3df",
+      "trait_id": "c481adf1eeabc2edf3df",
+      "name_cn": "痛感缺失/极度敏感",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "5a958a6a93626c26f5e9",
+      "trait_id": "5a958a6a93626c26f5e9",
+      "name_cn": "冷敏感性",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "343f476709ba77816ac7",
+      "trait_id": "343f476709ba77816ac7",
+      "name_cn": "左撇子",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "23167a967bef720e6fbe",
+      "trait_id": "23167a967bef720e6fbe",
+      "name_cn": "手速/点击反应频率",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "9d92421abd7e5f87d05b",
+      "trait_id": "9d92421abd7e5f87d05b",
+      "name_cn": "香菜厌恶",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "079fb255e10be2ca4cd0",
+      "trait_id": "079fb255e10be2ca4cd0",
+      "name_cn": "味觉地图差异",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "5c9fe21239c83c5cb2c2",
+      "trait_id": "5c9fe21239c83c5cb2c2",
+      "name_cn": "吃完芦笋后的尿液气味感知",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "8b6be6bee6e54966a847",
+      "trait_id": "8b6be6bee6e54966a847",
+      "name_cn": "酒精代谢后的“宿醉”严重度",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "6506e269baff026371e9",
+      "trait_id": "6506e269baff026371e9",
+      "name_cn": "嗜甜症/嗜盐症",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "d89be7158b29c26e8073",
+      "trait_id": "d89be7158b29c26e8073",
+      "name_cn": "对特定香水成分的嗅盲",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "e700dd7c3644faabc944",
+      "trait_id": "e700dd7c3644faabc944",
+      "name_cn": "长寿老人的共性基因图谱",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "研究项目",
+      "canonical_item_id": "a01519c8797d86387e81",
+      "trait_id": "a01519c8797d86387e81",
+      "name_cn": "低氧耐受",
+      "source_schema_sha256": "ceb874fb6c0a77fc5540070e2351dcf95cfdbbfcbd943ef8f65ee3985d05a829"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "2cd0da81dde9ba88614e",
+      "trait_id": "2cd0da81dde9ba88614e",
+      "name_cn": "氯吡格雷",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "e01f9e323b00e5e38591",
+      "trait_id": "e01f9e323b00e5e38591",
+      "name_cn": "华法林",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "9655033a7e6b7f056ca1",
+      "trait_id": "9655033a7e6b7f056ca1",
+      "name_cn": "替格瑞洛",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "40479925d42438d4d6ee",
+      "trait_id": "40479925d42438d4d6ee",
+      "name_cn": "普拉格雷",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "1f5a05d5bd992c32ad01",
+      "trait_id": "1f5a05d5bd992c32ad01",
+      "name_cn": "阿托伐他汀",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "cd20e529ff5b31d012dd",
+      "trait_id": "cd20e529ff5b31d012dd",
+      "name_cn": "瑞舒伐他汀",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "b68a508f1f8ec2ffd68f",
+      "trait_id": "b68a508f1f8ec2ffd68f",
+      "name_cn": "辛伐他汀",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "cfb14e81d888e4a4c9de",
+      "trait_id": "cfb14e81d888e4a4c9de",
+      "name_cn": "普伐他汀",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "38a5370187c8f55f35ca",
+      "trait_id": "38a5370187c8f55f35ca",
+      "name_cn": "非诺贝特",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "9de0e9057bef6334a9db",
+      "trait_id": "9de0e9057bef6334a9db",
+      "name_cn": "地高辛",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "dd179a2d4d6b30a5b9cd",
+      "trait_id": "dd179a2d4d6b30a5b9cd",
+      "name_cn": "多巴酚丁胺",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "3305e214205e9d86e23d",
+      "trait_id": "3305e214205e9d86e23d",
+      "name_cn": "呋塞米",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "ea43ac620d3a8219ae10",
+      "trait_id": "ea43ac620d3a8219ae10",
+      "name_cn": "氢氯噻嗪",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "bf373aaf66018cd8edeb",
+      "trait_id": "bf373aaf66018cd8edeb",
+      "name_cn": "螺内酯",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "780dd3370eda30baed8d",
+      "trait_id": "780dd3370eda30baed8d",
+      "name_cn": "美托洛尔",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "0aeda239a3b02db79de8",
+      "trait_id": "0aeda239a3b02db79de8",
+      "name_cn": "氨氯地平",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "952f4acc4416576e539b",
+      "trait_id": "952f4acc4416576e539b",
+      "name_cn": "氯沙坦",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "2dfd597d8bdeac1343a3",
+      "trait_id": "2dfd597d8bdeac1343a3",
+      "name_cn": "厄贝沙坦",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "d0f6a83f1c95f176ad15",
+      "trait_id": "d0f6a83f1c95f176ad15",
+      "name_cn": "卡托普利",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "ef0f0d8c84a56b2b9863",
+      "trait_id": "ef0f0d8c84a56b2b9863",
+      "name_cn": "依那普利",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "a202300482edce3ebb06",
+      "trait_id": "a202300482edce3ebb06",
+      "name_cn": "缬沙坦",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "cb7ca8128ac351c70a73",
+      "trait_id": "cb7ca8128ac351c70a73",
+      "name_cn": "红霉素",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "58046c833db12d24dae4",
+      "trait_id": "58046c833db12d24dae4",
+      "name_cn": "环丙沙星",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "c198957f050a6d54a566",
+      "trait_id": "c198957f050a6d54a566",
+      "name_cn": "左氧氟沙星",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "3797b21a9d8be3690b48",
+      "trait_id": "3797b21a9d8be3690b48",
+      "name_cn": "莫西沙星",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "9b92c44d618226900bb5",
+      "trait_id": "9b92c44d618226900bb5",
+      "name_cn": "达托霉素",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "77070cb3a251252bdaed",
+      "trait_id": "77070cb3a251252bdaed",
+      "name_cn": "伏立康唑",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "247e9bf75a9a0468fa16",
+      "trait_id": "247e9bf75a9a0468fa16",
+      "name_cn": "奥司他韦",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "019bea82e0363858aac8",
+      "trait_id": "019bea82e0363858aac8",
+      "name_cn": "利巴韦林",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "181b041bce2434f86350",
+      "trait_id": "181b041bce2434f86350",
+      "name_cn": "氟替卡松",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "5af92e9d5d9b86f30770",
+      "trait_id": "5af92e9d5d9b86f30770",
+      "name_cn": "布地奈德",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "702e434f39718c919bc0",
+      "trait_id": "702e434f39718c919bc0",
+      "name_cn": "倍氯米松",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "4a4c246c361980095fcf",
+      "trait_id": "4a4c246c361980095fcf",
+      "name_cn": "沙丁胺醇",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "7e5d0d837381e2b38f9b",
+      "trait_id": "7e5d0d837381e2b38f9b",
+      "name_cn": "沙美特罗",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "96d8bfdf2fcf1d5fc1da",
+      "trait_id": "96d8bfdf2fcf1d5fc1da",
+      "name_cn": "噻托溴铵",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "d7db45abc71854998365",
+      "trait_id": "d7db45abc71854998365",
+      "name_cn": "孟鲁司特",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "456f0ddf318d6b809d1b",
+      "trait_id": "456f0ddf318d6b809d1b",
+      "name_cn": "可待因",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "08112ad64433e7aeecaa",
+      "trait_id": "08112ad64433e7aeecaa",
+      "name_cn": "奥美拉唑",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "c0bebeaff78c03b8b494",
+      "trait_id": "c0bebeaff78c03b8b494",
+      "name_cn": "艾司奥美拉唑",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "e358008ed41a053f8b84",
+      "trait_id": "e358008ed41a053f8b84",
+      "name_cn": "泮托拉唑",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "ce378a810bd72c581658",
+      "trait_id": "ce378a810bd72c581658",
+      "name_cn": "二甲双胍",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "b416635712245a9043af",
+      "trait_id": "b416635712245a9043af",
+      "name_cn": "西格列汀",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "57dc65838c96d6414ce8",
+      "trait_id": "57dc65838c96d6414ce8",
+      "name_cn": "格列齐特",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "54ad68b73ba2cbc7835a",
+      "trait_id": "54ad68b73ba2cbc7835a",
+      "name_cn": "甲巯咪唑",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "2c024ee816b6aa91b406",
+      "trait_id": "2c024ee816b6aa91b406",
+      "name_cn": "丙硫氧嘧啶",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "a920f90912ebf1e29ea7",
+      "trait_id": "a920f90912ebf1e29ea7",
+      "name_cn": "泼尼松",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "90775f9374a8eda2719d",
+      "trait_id": "90775f9374a8eda2719d",
+      "name_cn": "地塞米松",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "e519f8591104abb1f00d",
+      "trait_id": "e519f8591104abb1f00d",
+      "name_cn": "地西泮",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "600bf34e603385f41698",
+      "trait_id": "600bf34e603385f41698",
+      "name_cn": "卡马西平",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "c44ab3ec7e08d834849d",
+      "trait_id": "c44ab3ec7e08d834849d",
+      "name_cn": "丙戊酸钠",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "067d9f35ad7b5a1953a8",
+      "trait_id": "067d9f35ad7b5a1953a8",
+      "name_cn": "拉莫三嗪",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "6387807810caaa3f445f",
+      "trait_id": "6387807810caaa3f445f",
+      "name_cn": "左旋多巴",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "5c57c1b135d6396423e2",
+      "trait_id": "5c57c1b135d6396423e2",
+      "name_cn": "奥氮平",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "52abbc513f563d8fde53",
+      "trait_id": "52abbc513f563d8fde53",
+      "name_cn": "利培酮",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "d3d40a6bfbb101166896",
+      "trait_id": "d3d40a6bfbb101166896",
+      "name_cn": "氟西汀",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "055e951034b701316d4a",
+      "trait_id": "055e951034b701316d4a",
+      "name_cn": "舍曲林",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "c31e48f885316953d460",
+      "trait_id": "c31e48f885316953d460",
+      "name_cn": "文拉法辛",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "5e2c00f45104ec984fd0",
+      "trait_id": "5e2c00f45104ec984fd0",
+      "name_cn": "吗啡",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "512e8b83a9454abbf6d1",
+      "trait_id": "512e8b83a9454abbf6d1",
+      "name_cn": "芬太尼",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "药物指南",
+      "canonical_item_id": "221936fd86cddf0743be",
+      "trait_id": "221936fd86cddf0743be",
+      "name_cn": "曲马多",
+      "source_schema_sha256": "552303b0990b2c53ae125f6e5efefe1984d450347f92706d1658c71a39e2ba01"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "795380696cb65e566f64",
+      "trait_id": "795380696cb65e566f64",
+      "name_cn": "一级降解",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "1caef37040601ddb72e2",
+      "trait_id": "1caef37040601ddb72e2",
+      "name_cn": "乙醛清除",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "17f27b1ff544553c7d80",
+      "trait_id": "17f27b1ff544553c7d80",
+      "name_cn": "脸红反应",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "233783aafaf53bbc3859",
+      "trait_id": "233783aafaf53bbc3859",
+      "name_cn": "代谢速度",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "c6520677bec3df1bb276",
+      "trait_id": "c6520677bec3df1bb276",
+      "name_cn": "焦虑感应",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "18712d11d4c37d6fa205",
+      "trait_id": "18712d11d4c37d6fa205",
+      "name_cn": "睡眠干扰度",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "6e60a7b8cdf2582612e8",
+      "trait_id": "6e60a7b8cdf2582612e8",
+      "name_cn": "乳糖不耐受",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "b6db15d824e096dcdf68",
+      "trait_id": "b6db15d824e096dcdf68",
+      "name_cn": "淀粉消化",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "26bd43f4296283c1902b",
+      "trait_id": "26bd43f4296283c1902b",
+      "name_cn": "果糖耐受",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "d1313415845f5b4e1fca",
+      "trait_id": "d1313415845f5b4e1fca",
+      "name_cn": "尼古丁代谢",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "dc5c27310f7e45e35852",
+      "trait_id": "dc5c27310f7e45e35852",
+      "name_cn": "盐敏感性",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "bbd7ee5f062dbdad7f72",
+      "trait_id": "bbd7ee5f062dbdad7f72",
+      "name_cn": "甜味剂敏感",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "2eb1b886d9c956a6e969",
+      "trait_id": "2eb1b886d9c956a6e969",
+      "name_cn": "反式脂肪代谢",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "75c7523ecf72f38f1ad6",
+      "trait_id": "75c7523ecf72f38f1ad6",
+      "name_cn": "叶酸活性转化",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "69909307e8a7ee21b181",
+      "trait_id": "69909307e8a7ee21b181",
+      "name_cn": "B12 吸收",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "4966791eb8571163c11e",
+      "trait_id": "4966791eb8571163c11e",
+      "name_cn": "B6 需求",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "c4a55eb373d17c30ad29",
+      "trait_id": "c4a55eb373d17c30ad29",
+      "name_cn": "维C维持",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "f872429d54e90094eaff",
+      "trait_id": "f872429d54e90094eaff",
+      "name_cn": "维D结合",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "4e48ed52336b44457bb3",
+      "trait_id": "4e48ed52336b44457bb3",
+      "name_cn": "维A转化",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "798242621584c022e18d",
+      "trait_id": "798242621584c022e18d",
+      "name_cn": "维E抗氧化",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "7139a30666fec0dfe26d",
+      "trait_id": "7139a30666fec0dfe26d",
+      "name_cn": "维K凝血",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "15e7bdfc6c5a22ebb4e7",
+      "trait_id": "15e7bdfc6c5a22ebb4e7",
+      "name_cn": "B2",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "3644b7b85c84b770dea8",
+      "trait_id": "3644b7b85c84b770dea8",
+      "name_cn": "B3",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "0ab1c3f58f9a9c2cabd3",
+      "trait_id": "0ab1c3f58f9a9c2cabd3",
+      "name_cn": "B5",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "036e0a2fe28845b48819",
+      "trait_id": "036e0a2fe28845b48819",
+      "name_cn": "B7",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "544db4500d9665105158",
+      "trait_id": "544db4500d9665105158",
+      "name_cn": "B9",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "3b790d645cb238d5e185",
+      "trait_id": "3b790d645cb238d5e185",
+      "name_cn": "铁代谢",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "11a046fcd118b0d42812",
+      "trait_id": "11a046fcd118b0d42812",
+      "name_cn": "钙吸收",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "ac1433eb6f752533fe1e",
+      "trait_id": "ac1433eb6f752533fe1e",
+      "name_cn": "镁需求",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "4b7dee38af144aeb0945",
+      "trait_id": "4b7dee38af144aeb0945",
+      "name_cn": "锌转运",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "1d5d5564e10caf7620f8",
+      "trait_id": "1d5d5564e10caf7620f8",
+      "name_cn": "铜稳态",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "299cd063d144e6e97223",
+      "trait_id": "299cd063d144e6e97223",
+      "name_cn": "硒蛋白",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "23b78c19e3201f92517f",
+      "trait_id": "23b78c19e3201f92517f",
+      "name_cn": "砷代谢",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "51f4095ebe198321fab7",
+      "trait_id": "51f4095ebe198321fab7",
+      "name_cn": "镉积累",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "4464095f7870d54b35be",
+      "trait_id": "4464095f7870d54b35be",
+      "name_cn": "铅排出",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "635223b37f4f812b2be8",
+      "trait_id": "635223b37f4f812b2be8",
+      "name_cn": "汞毒性",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "cb39c406ed1161b163cf",
+      "trait_id": "cb39c406ed1161b163cf",
+      "name_cn": "自由基清除",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "399bc308f2d7bffd4b97",
+      "trait_id": "399bc308f2d7bffd4b97",
+      "name_cn": "谷胱甘肽合成",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "04457786fb1a27d7f5f1",
+      "trait_id": "04457786fb1a27d7f5f1",
+      "name_cn": "Omega-3 利用",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "营养代谢",
+      "canonical_item_id": "b75fc9a10c378e849c62",
+      "trait_id": "b75fc9a10c378e849c62",
+      "name_cn": "Omega-6 炎症",
+      "source_schema_sha256": "6300734d4c6b5637fbff0b6cdcff531d1cb8073cf7d505ac0253713a0383e11a"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "acac39284b2957ebad47",
+      "trait_id": "acac39284b2957ebad47",
+      "name_cn": "总热量摄入倾向",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "2313156d6f09eaa6727b",
+      "trait_id": "2313156d6f09eaa6727b",
+      "name_cn": "碳水化合物摄入倾向",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "3c62ee9945feca334b1c",
+      "trait_id": "3c62ee9945feca334b1c",
+      "name_cn": "饱和脂肪敏感性",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "5f388987864502b658e4",
+      "trait_id": "5f388987864502b658e4",
+      "name_cn": "咖啡因敏感性",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "28c2fc67dbb16ba3a0df",
+      "trait_id": "28c2fc67dbb16ba3a0df",
+      "name_cn": "蛋白质摄入倾向",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "b6ab92e4e8a3fd9e1ba9",
+      "trait_id": "b6ab92e4e8a3fd9e1ba9",
+      "name_cn": "零食/间食渴求度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "f9cfe1e11f09f812b725",
+      "trait_id": "f9cfe1e11f09f812b725",
+      "name_cn": "糖分代谢速率",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "3777a72107c4015d9bff",
+      "trait_id": "3777a72107c4015d9bff",
+      "name_cn": "饥饿感产生速度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "0939e7e524c7da705e7e",
+      "trait_id": "0939e7e524c7da705e7e",
+      "name_cn": "进食饱腹感灵敏度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "f69022ab0ce2c6867c24",
+      "trait_id": "f69022ab0ce2c6867c24",
+      "name_cn": "基础代谢率 (BMR) 高低",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "8224643da422a2bb7d82",
+      "trait_id": "8224643da422a2bb7d82",
+      "name_cn": "静息能量消耗",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "1686cf8acd2e8a700c39",
+      "trait_id": "1686cf8acd2e8a700c39",
+      "name_cn": "欧米伽脂肪酸转化效率",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "8a1feb30203ec7759227",
+      "trait_id": "8a1feb30203ec7759227",
+      "name_cn": "铁储备消耗速度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "e2338f01a2e9269e296e",
+      "trait_id": "e2338f01a2e9269e296e",
+      "name_cn": "水分流失速率",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "b1083054674da4bcbeea",
+      "trait_id": "b1083054674da4bcbeea",
+      "name_cn": "电解质平衡调节",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "fc678de643a04a32058c",
+      "trait_id": "fc678de643a04a32058c",
+      "name_cn": "爆发力潜力 (ACTN3 \"速度基因\")",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "eae0dac16e2408eaa9c2",
+      "trait_id": "eae0dac16e2408eaa9c2",
+      "name_cn": "肌肉力量基准",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "6837c2cee48c08269144",
+      "trait_id": "6837c2cee48c08269144",
+      "name_cn": "最大摄氧量 (VO2max) 遗传基础",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "785f8419412bf4e666e2",
+      "trait_id": "785f8419412bf4e666e2",
+      "name_cn": "肌肉增长潜力 (肌肥大倾向)",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "d7578ed65540002f6d1d",
+      "trait_id": "d7578ed65540002f6d1d",
+      "name_cn": "快肌纤维比例",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "16cdd983c1a0fc2f8de3",
+      "trait_id": "16cdd983c1a0fc2f8de3",
+      "name_cn": "核心稳定性潜力",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "ae951120c004b898a55f",
+      "trait_id": "ae951120c004b898a55f",
+      "name_cn": "关节灵活性/柔韧性",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "4bd52a8af8048015ab37",
+      "trait_id": "4bd52a8af8048015ab37",
+      "name_cn": "握力强度潜力",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "a091b92ca644ad8644b6",
+      "trait_id": "a091b92ca644ad8644b6",
+      "name_cn": "垂直纵跳能力倾向",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "0e62f9aab5c66859e8d4",
+      "trait_id": "0e62f9aab5c66859e8d4",
+      "name_cn": "动作协调性",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "00b19f331f9f0d8ca3f3",
+      "trait_id": "00b19f331f9f0d8ca3f3",
+      "name_cn": "反应速度 (神经传导速率)",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "b1d09d8e278275eb3370",
+      "trait_id": "b1d09d8e278275eb3370",
+      "name_cn": "肺活量潜力",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "e8bc80b898361a1bc47c",
+      "trait_id": "e8bc80b898361a1bc47c",
+      "name_cn": "骨密度遗传强度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "68125685436d3da602b2",
+      "trait_id": "68125685436d3da602b2",
+      "name_cn": "运动对体重的影响 (减脂效率)",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "8e6f2efd85b6e5b936d4",
+      "trait_id": "8e6f2efd85b6e5b936d4",
+      "name_cn": "饮食对体重的影响",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "035f86eb6d377c85bc07",
+      "trait_id": "035f86eb6d377c85bc07",
+      "name_cn": "内脏脂肪蓄积风险",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "c4f88b82abdf298ec231",
+      "trait_id": "c4f88b82abdf298ec231",
+      "name_cn": "瘦素受体敏感度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "defe603f1d3ed183343a",
+      "trait_id": "defe603f1d3ed183343a",
+      "name_cn": "能量存储倾向 (易胖/易瘦体质)",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "ca67169df2168feaf795",
+      "trait_id": "ca67169df2168feaf795",
+      "name_cn": "运动后心率改善效率",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "49a9cc704202ea84d21a",
+      "trait_id": "49a9cc704202ea84d21a",
+      "name_cn": "最大摄氧量提升空间",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "f983986c3799c73febf2",
+      "trait_id": "f983986c3799c73febf2",
+      "name_cn": "运动积极性 (多巴胺驱动)",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "fd746bc6466caf62617f",
+      "trait_id": "fd746bc6466caf62617f",
+      "name_cn": "肌肉耐劳度提升潜力",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "53853e1c6f3f69981708",
+      "trait_id": "53853e1c6f3f69981708",
+      "name_cn": "运动时体温升高速度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "96d02b127f64e8a5df03",
+      "trait_id": "96d02b127f64e8a5df03",
+      "name_cn": "乳酸清除速率",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "30792fc385113c035198",
+      "trait_id": "30792fc385113c035198",
+      "name_cn": "运动后炎症反应程度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "4818dd7a7c42c0c04740",
+      "trait_id": "4818dd7a7c42c0c04740",
+      "name_cn": "运动诱发性氧化应激",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "67e77c9ce62404a25410",
+      "trait_id": "67e77c9ce62404a25410",
+      "name_cn": "训练后皮质醇恢复速度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "e0eab5d093dfb12a6c0a",
+      "trait_id": "e0eab5d093dfb12a6c0a",
+      "name_cn": "运动后血糖平稳能力",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "681084b979fa8a1bd7f7",
+      "trait_id": "681084b979fa8a1bd7f7",
+      "name_cn": "胰岛素敏感性对运动的响应",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "d91168b2fd43bd3b0663",
+      "trait_id": "d91168b2fd43bd3b0663",
+      "name_cn": "膝盖前交叉韧带 (ACL) 受伤风险",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "347ea4e228ea843093fb",
+      "trait_id": "347ea4e228ea843093fb",
+      "name_cn": "跟腱受伤风险",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "aa6997963677bb2d912c",
+      "trait_id": "aa6997963677bb2d912c",
+      "name_cn": "骨折易感性",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "5e32565db725f2c0f464",
+      "trait_id": "5e32565db725f2c0f464",
+      "name_cn": "椎间盘退变风险",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "40c9b695312645644b19",
+      "trait_id": "40c9b695312645644b19",
+      "name_cn": "肩袖损伤倾向",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "5e5c3884b9f414b57369",
+      "trait_id": "5e5c3884b9f414b57369",
+      "name_cn": "软骨磨损速度",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "63d12e086f54452575d5",
+      "trait_id": "63d12e086f54452575d5",
+      "name_cn": "踝关节扭伤风险",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "b58cc6b218ceb4ec0ce5",
+      "trait_id": "b58cc6b218ceb4ec0ce5",
+      "name_cn": "炎症因子 (IL-6, TNF) 调节水平",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "运动基因",
+      "canonical_item_id": "0eb2d8ffacc74340f72c",
+      "trait_id": "0eb2d8ffacc74340f72c",
+      "name_cn": "胶原蛋白合成速率",
+      "source_schema_sha256": "e5ad1655584c3f63c4130a993ee138b4b5bd99df9be71c5a25e173ef8965328d"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "77d2b0a11e6233b8f7f3",
+      "trait_id": "77d2b0a11e6233b8f7f3",
+      "name_cn": "连眉倾向性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "92c14f4f8c170cafb379",
+      "trait_id": "92c14f4f8c170cafb379",
+      "name_cn": "双眼皮倾向性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "ed9b221de2a903ce32e3",
+      "trait_id": "ed9b221de2a903ce32e3",
+      "name_cn": "浓密头发倾向性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "d114789ed1fccf22ffa4",
+      "trait_id": "d114789ed1fccf22ffa4",
+      "name_cn": "浓眉倾向性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "8733017a0fa9ad44fc71",
+      "trait_id": "8733017a0fa9ad44fc71",
+      "name_cn": "游离耳垂倾向性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "0c1d6ddede31aa07b71f",
+      "trait_id": "0c1d6ddede31aa07b71f",
+      "name_cn": "美人尖倾向性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "4930de4a30bf4b7dc843",
+      "trait_id": "4930de4a30bf4b7dc843",
+      "name_cn": "脸型圆润度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "9b4fa4cd3c684debd4bd",
+      "trait_id": "9b4fa4cd3c684debd4bd",
+      "name_cn": "鼻梁高度倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "f3a9a3220d642fb170b3",
+      "trait_id": "f3a9a3220d642fb170b3",
+      "name_cn": "唇部厚度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "cab9417e499a62a12cb8",
+      "trait_id": "cab9417e499a62a12cb8",
+      "name_cn": "瘢痕愈合倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "1d537d4abb04477d4436",
+      "trait_id": "1d537d4abb04477d4436",
+      "name_cn": "身体质量指数 (BMI) 基准",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "016921b97eed28c91d00",
+      "trait_id": "016921b97eed28c91d00",
+      "name_cn": "下颌突出度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "6d9b0e74be8b94d3bc5c",
+      "trait_id": "6d9b0e74be8b94d3bc5c",
+      "name_cn": "眉毛粗细",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "e2b3346dcb5645208068",
+      "trait_id": "e2b3346dcb5645208068",
+      "name_cn": "皮肤锁水能力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "864db2d8bce399f86067",
+      "trait_id": "864db2d8bce399f86067",
+      "name_cn": "额头宽度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "ccb5acb1f09de6483d55",
+      "trait_id": "ccb5acb1f09de6483d55",
+      "name_cn": "颧骨高度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "173374540e8e6022f42a",
+      "trait_id": "173374540e8e6022f42a",
+      "name_cn": "肌肉线条清晰度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "374ae0fc75debc42bf23",
+      "trait_id": "374ae0fc75debc42bf23",
+      "name_cn": "脂肪储存部位偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "fce2dedade42e316ca82",
+      "trait_id": "fce2dedade42e316ca82",
+      "name_cn": "久坐偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "84fe588e5bdae611951e",
+      "trait_id": "84fe588e5bdae611951e",
+      "name_cn": "久睡偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "8230842e858574e668c3",
+      "trait_id": "8230842e858574e668c3",
+      "name_cn": "午睡偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "222567617b358534c038",
+      "trait_id": "222567617b358534c038",
+      "name_cn": "屏幕娱乐时长",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "43f7d9629a8ec70cb039",
+      "trait_id": "43f7d9629a8ec70cb039",
+      "name_cn": "排便频率",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "9b53623638fa792628a3",
+      "trait_id": "9b53623638fa792628a3",
+      "name_cn": "早起偏好 (晨型人)",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "3f9ae13c80b2df760571",
+      "trait_id": "3f9ae13c80b2df760571",
+      "name_cn": "玩电脑偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "010aabc974799d4f15d8",
+      "trait_id": "010aabc974799d4f15d8",
+      "name_cn": "看电视偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "bcf58d439cd14c47d85f",
+      "trait_id": "bcf58d439cd14c47d85f",
+      "name_cn": "咖啡因摄入倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "47f1504dcfc90e9ca58d",
+      "trait_id": "47f1504dcfc90e9ca58d",
+      "name_cn": "酒精依赖倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "65ff75ec203454181ac8",
+      "trait_id": "65ff75ec203454181ac8",
+      "name_cn": "甜食渴求度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "723cf70349bf0e792ecc",
+      "trait_id": "723cf70349bf0e792ecc",
+      "name_cn": "咸食偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "28e8595a2b50fdc090c9",
+      "trait_id": "28e8595a2b50fdc090c9",
+      "name_cn": "暴饮暴食风险",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "de9e896c79a999fc7594",
+      "trait_id": "de9e896c79a999fc7594",
+      "name_cn": "冒险/求新倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "d69eea9cbc3f67580731",
+      "trait_id": "d69eea9cbc3f67580731",
+      "name_cn": "风险规避倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "11e20ed433a9faa286a9",
+      "trait_id": "11e20ed433a9faa286a9",
+      "name_cn": "睡眠剥夺耐受力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "89a9ec601d7cc41d5c19",
+      "trait_id": "89a9ec601d7cc41d5c19",
+      "name_cn": "深度睡眠倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "d74428b354e4910b1995",
+      "trait_id": "d74428b354e4910b1995",
+      "name_cn": "规律锻炼持久力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "32135e3927cdc25d3856",
+      "trait_id": "32135e3927cdc25d3856",
+      "name_cn": "电视成瘾倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "4be3d38b22e4595a2a87",
+      "trait_id": "4be3d38b22e4595a2a87",
+      "name_cn": "晚睡倾向 (夜型人)",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "a6be0fcca73d0393b5b3",
+      "trait_id": "a6be0fcca73d0393b5b3",
+      "name_cn": "蔬菜摄入意愿",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "bbf6d88842461dc6c0fb",
+      "trait_id": "bbf6d88842461dc6c0fb",
+      "name_cn": "饮用水偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "715636cdc6432fccbf65",
+      "trait_id": "715636cdc6432fccbf65",
+      "name_cn": "对辛辣食物的耐受",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "f4969609dc9751d9d1ae",
+      "trait_id": "f4969609dc9751d9d1ae",
+      "name_cn": "社交活跃度偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "82e9e7dafb80048e98ba",
+      "trait_id": "82e9e7dafb80048e98ba",
+      "name_cn": "维生素补充剂偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "7c346c63978e055ae08b",
+      "trait_id": "7c346c63978e055ae08b",
+      "name_cn": "工作压力应对模式",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "7c2ae2e059c23764c9bd",
+      "trait_id": "7c2ae2e059c23764c9bd",
+      "name_cn": "教育成就",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "3534cab945708180f9e6",
+      "trait_id": "3534cab945708180f9e6",
+      "name_cn": "科学创造力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "80d2d56e2318edca2ee6",
+      "trait_id": "80d2d56e2318edca2ee6",
+      "name_cn": "管理创造力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "bd716d6abe706f5b4da2",
+      "trait_id": "bd716d6abe706f5b4da2",
+      "name_cn": "职业成就",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "010bce682fe0b719ffe5",
+      "trait_id": "010bce682fe0b719ffe5",
+      "name_cn": "非认知教育成就",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "b2862d00ca306728d1b1",
+      "trait_id": "b2862d00ca306728d1b1",
+      "name_cn": "逻辑推理能力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "4a2a44556b655abc7196",
+      "trait_id": "4a2a44556b655abc7196",
+      "name_cn": "数学计算潜能",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "31065a6d2029182c8f75",
+      "trait_id": "31065a6d2029182c8f75",
+      "name_cn": "记忆力广度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "335688f8f55018ffdbcb",
+      "trait_id": "335688f8f55018ffdbcb",
+      "name_cn": "风险评估准确度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "ffe85a9a565ff199f76e",
+      "trait_id": "ffe85a9a565ff199f76e",
+      "name_cn": "解决复杂问题潜力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "9b6af79493e2a5b7497b",
+      "trait_id": "9b6af79493e2a5b7497b",
+      "name_cn": "批判性思维潜力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "4958ae0e37650acebad8",
+      "trait_id": "4958ae0e37650acebad8",
+      "name_cn": "任务计划性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "c974b9ceb5884b96f335",
+      "trait_id": "c974b9ceb5884b96f335",
+      "name_cn": "决策速度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "c83f03b84944cdf0b814",
+      "trait_id": "c83f03b84944cdf0b814",
+      "name_cn": "抽象思考能力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "cb18b083109c650dfa3a",
+      "trait_id": "cb18b083109c650dfa3a",
+      "name_cn": "视觉记忆力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "3ade730923a9db6c350e",
+      "trait_id": "3ade730923a9db6c350e",
+      "name_cn": "听觉学习偏好",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "b5e2f46f5c43f02cfe87",
+      "trait_id": "b5e2f46f5c43f02cfe87",
+      "name_cn": "端粒长度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "b96085281aed507256a2",
+      "trait_id": "b96085281aed507256a2",
+      "name_cn": "衰弱倾向性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "7507475677b205bc8e2a",
+      "trait_id": "7507475677b205bc8e2a",
+      "name_cn": "肌肉流失速度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "29531065210dd40b3cb5",
+      "trait_id": "29531065210dd40b3cb5",
+      "name_cn": "听力损耗倾向",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "f533723ff8ae030cfad3",
+      "trait_id": "f533723ff8ae030cfad3",
+      "name_cn": "炎症反应敏感度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "5c2a66c52629b9d5b672",
+      "trait_id": "5c2a66c52629b9d5b672",
+      "name_cn": "自由基清除效率",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "13a36a78560565bc1baf",
+      "trait_id": "13a36a78560565bc1baf",
+      "name_cn": "细胞凋亡效率",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "426401b48c407b311c24",
+      "trait_id": "426401b48c407b311c24",
+      "name_cn": "DNA 修复能力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "16e48862103dc0c71c4d",
+      "trait_id": "16e48862103dc0c71c4d",
+      "name_cn": "男性性激素下降速度",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "aecc7587ceee0631c1ed",
+      "trait_id": "aecc7587ceee0631c1ed",
+      "name_cn": "免疫细胞活性基准",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "b45616830e6f010aef06",
+      "trait_id": "b45616830e6f010aef06",
+      "name_cn": "肝脏解毒能力基准",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "95bd9d3c4a4333676db3",
+      "trait_id": "95bd9d3c4a4333676db3",
+      "name_cn": "血糖调节稳定性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "eb8c1a6395c122df76a1",
+      "trait_id": "eb8c1a6395c122df76a1",
+      "name_cn": "血管弹性基准",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "963ea31ef00f9fc34f6c",
+      "trait_id": "963ea31ef00f9fc34f6c",
+      "name_cn": "抗压韧性",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "573c52286adb5fe65b8b",
+      "trait_id": "573c52286adb5fe65b8b",
+      "name_cn": "软组织修复能力",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "0f56de1ccd3ea5ec1b15",
+      "trait_id": "0f56de1ccd3ea5ec1b15",
+      "name_cn": "基础代谢率 (BMR) 波动",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传倾向",
+      "canonical_item_id": "6c91c17509c6b7af4ee3",
+      "trait_id": "6c91c17509c6b7af4ee3",
+      "name_cn": "全身系统生物学年龄偏差",
+      "source_schema_sha256": "b82d0694915f66548286f461d4cf23c14b8156734a2d4f35973aa5e88a782765"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "fed2cc781b9e54cafc52",
+      "trait_id": "fed2cc781b9e54cafc52",
+      "name_cn": "杜氏肌营养不良",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "21da154bbddc86befcd8",
+      "trait_id": "21da154bbddc86befcd8",
+      "name_cn": "常染色体显性痉挛性共济失调",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "27c120a257b137778316",
+      "trait_id": "27c120a257b137778316",
+      "name_cn": "Emery-Dreifuss 肌营养不良",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "b1587ccb28ff9cfb0d9e",
+      "trait_id": "b1587ccb28ff9cfb0d9e",
+      "name_cn": "亨廷顿舞蹈症",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "8cbc7d44f0bfc3b1e393",
+      "trait_id": "8cbc7d44f0bfc3b1e393",
+      "name_cn": "3-甲基巴豆酰基辅酶A羧化酶缺乏症",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "4a905be5bda57b8d66e8",
+      "trait_id": "4a905be5bda57b8d66e8",
+      "name_cn": "肉碱棕榈酰转移酶缺乏症",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "f6d62217a00a3b369547",
+      "trait_id": "f6d62217a00a3b369547",
+      "name_cn": "苯丙酮尿症",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "fcabaa255995b2425259",
+      "trait_id": "fcabaa255995b2425259",
+      "name_cn": "枫糖尿病",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "65638ad184ddcba63335",
+      "trait_id": "65638ad184ddcba63335",
+      "name_cn": "糖原累积病",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "a7106b2d549fed48a788",
+      "trait_id": "a7106b2d549fed48a788",
+      "name_cn": "地中海贫血",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "30fe6121545451801f63",
+      "trait_id": "30fe6121545451801f63",
+      "name_cn": "血友病",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "cbd60a1de122a0f8266d",
+      "trait_id": "cbd60a1de122a0f8266d",
+      "name_cn": "镰状细胞贫血",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "c5e060e9ceed9387e873",
+      "trait_id": "c5e060e9ceed9387e873",
+      "name_cn": "严重联合免疫缺陷病",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "c923fab3eef3032c8ea2",
+      "trait_id": "c923fab3eef3032c8ea2",
+      "name_cn": "白化病",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "666c9866f071874e95ea",
+      "trait_id": "666c9866f071874e95ea",
+      "name_cn": "大疱性表皮松解症",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "dd1f7f59ffc484f7078d",
+      "trait_id": "dd1f7f59ffc484f7078d",
+      "name_cn": "少汗型外胚层异常",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "3e112d4fa47726114781",
+      "trait_id": "3e112d4fa47726114781",
+      "name_cn": "马凡综合征",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "027d1e5b653c150d75ee",
+      "trait_id": "027d1e5b653c150d75ee",
+      "name_cn": "成骨不全症",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "1937ec00d277ef1f15a6",
+      "trait_id": "1937ec00d277ef1f15a6",
+      "name_cn": "先天性耳聋",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "a71ee6a1cd2d4f2e8cb4",
+      "trait_id": "a71ee6a1cd2d4f2e8cb4",
+      "name_cn": "视网膜色素变性",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "b865f77f2e91a99e1e40",
+      "trait_id": "b865f77f2e91a99e1e40",
+      "name_cn": "Usher 综合征",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "128121c7af8f43714bef",
+      "trait_id": "128121c7af8f43714bef",
+      "name_cn": "Leber 先天性黑蒙",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "37704f32a041353023ac",
+      "trait_id": "37704f32a041353023ac",
+      "name_cn": "17-α-羟化酶缺乏症",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "922e5ece58ecf3d44903",
+      "trait_id": "922e5ece58ecf3d44903",
+      "name_cn": "先天性甲状腺功能减退",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "9ad4cdf1cab59a6b31fb",
+      "trait_id": "9ad4cdf1cab59a6b31fb",
+      "name_cn": "多囊肾",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "2dc31b3b75f520d3047f",
+      "trait_id": "2dc31b3b75f520d3047f",
+      "name_cn": "先天性腹泻",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "a7422b1d8e505ef6cc7c",
+      "trait_id": "a7422b1d8e505ef6cc7c",
+      "name_cn": "囊性纤维化",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "649ba49d8297be9bd4d8",
+      "trait_id": "649ba49d8297be9bd4d8",
+      "name_cn": "簇绒肠病",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传性疾病",
+      "canonical_item_id": "9057e9c4d888726473a0",
+      "trait_id": "9057e9c4d888726473a0",
+      "name_cn": "Wilson 病",
+      "source_schema_sha256": "c069f66f83f8e9511850dc72210a2ab1a1725af61f241a75a2056040256eaa18"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "e046ca658a3abad29be3",
+      "trait_id": "e046ca658a3abad29be3",
+      "name_cn": "耳垢类型",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "f8908eef7ed9b39b4c02",
+      "trait_id": "f8908eef7ed9b39b4c02",
+      "name_cn": "雀斑倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "0373ffc4f7cd11737fa8",
+      "trait_id": "0373ffc4f7cd11737fa8",
+      "name_cn": "晒伤敏感度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "aa588476d3475458b372",
+      "trait_id": "aa588476d3475458b372",
+      "name_cn": "男性型脱发风险",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "1976479187d1360ed491",
+      "trait_id": "1976479187d1360ed491",
+      "name_cn": "头发卷曲度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "29ac26b898e615a6a961",
+      "trait_id": "29ac26b898e615a6a961",
+      "name_cn": "头发粗细",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "5bf95ee6abf28e458b0f",
+      "trait_id": "5bf95ee6abf28e458b0f",
+      "name_cn": "发色深浅",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "7ac31bb4ffa463e26b4b",
+      "trait_id": "7ac31bb4ffa463e26b4b",
+      "name_cn": "眼睛颜色",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "011993f3fecefe7525fb",
+      "trait_id": "011993f3fecefe7525fb",
+      "name_cn": "虹膜纹路",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "89defc8c181565ff066a",
+      "trait_id": "89defc8c181565ff066a",
+      "name_cn": "皮肤弹性",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "b969e1ddd8fff7d7aaa4",
+      "trait_id": "b969e1ddd8fff7d7aaa4",
+      "name_cn": "瘢痕修复能力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "502339e62311e28475bb",
+      "trait_id": "502339e62311e28475bb",
+      "name_cn": "指纹模式",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "320654d0ec829664d4ce",
+      "trait_id": "320654d0ec829664d4ce",
+      "name_cn": "指长比",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "0293665edeea2d7447b6",
+      "trait_id": "0293665edeea2d7447b6",
+      "name_cn": "成年身高潜力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "0dd51fb224ed04cdb4c7",
+      "trait_id": "0dd51fb224ed04cdb4c7",
+      "name_cn": "腰臀比倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "3d3cc41f7ff6017390df",
+      "trait_id": "3d3cc41f7ff6017390df",
+      "name_cn": "腿长比例倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "7c7bd2ecb386b7cec567",
+      "trait_id": "7c7bd2ecb386b7cec567",
+      "name_cn": "牙齿发育排列",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "356da3916ffc9d33497b",
+      "trait_id": "356da3916ffc9d33497b",
+      "name_cn": "骨架大小倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "7d004ad5204c0d6e81fc",
+      "trait_id": "7d004ad5204c0d6e81fc",
+      "name_cn": "苦味敏感度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "6c8b0fe28a11860372c4",
+      "trait_id": "6c8b0fe28a11860372c4",
+      "name_cn": "香菜味觉",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "7acde3383b97462ea9f8",
+      "trait_id": "7acde3383b97462ea9f8",
+      "name_cn": "甜味偏好",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "7cdbf83f706279bb9543",
+      "trait_id": "7cdbf83f706279bb9543",
+      "name_cn": "咸味觉阈值",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "370e6e61e5515ecc976a",
+      "trait_id": "370e6e61e5515ecc976a",
+      "name_cn": "鲜味敏感度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "85ee521171caa391d5bd",
+      "trait_id": "85ee521171caa391d5bd",
+      "name_cn": "脂肪味觉敏感",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "67d8dd722281e6731c9f",
+      "trait_id": "67d8dd722281e6731c9f",
+      "name_cn": "酒精耐受度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "640f463f434e51739074",
+      "trait_id": "640f463f434e51739074",
+      "name_cn": "见光喷嚏",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "262c5d1f779a9ea6588c",
+      "trait_id": "262c5d1f779a9ea6588c",
+      "name_cn": "嗅觉灵敏度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "a0e1923f8d203e3bc47e",
+      "trait_id": "a0e1923f8d203e3bc47e",
+      "name_cn": "节奏感",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "efb7f0f6015c988eab53",
+      "trait_id": "efb7f0f6015c988eab53",
+      "name_cn": "近视遗传倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "30a6bc4043db82de9d9e",
+      "trait_id": "30a6bc4043db82de9d9e",
+      "name_cn": "散光倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "5d539df8bb0123915522",
+      "trait_id": "5d539df8bb0123915522",
+      "name_cn": "晕车/晕船倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "3b406c9ab81f89c95ffa",
+      "trait_id": "3b406c9ab81f89c95ffa",
+      "name_cn": "痛感敏感度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "7887dab854c0af80635f",
+      "trait_id": "7887dab854c0af80635f",
+      "name_cn": "蚊子叮咬偏好",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "d056c98c94d057e7d24a",
+      "trait_id": "d056c98c94d057e7d24a",
+      "name_cn": "吸烟成瘾风险",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "e82b12b1353ef5a5a04d",
+      "trait_id": "e82b12b1353ef5a5a04d",
+      "name_cn": "避错倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "b97e11e0d6fff74cd48c",
+      "trait_id": "b97e11e0d6fff74cd48c",
+      "name_cn": "风险追求/冒险精神",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "504d8a9088c17d341839",
+      "trait_id": "504d8a9088c17d341839",
+      "name_cn": "压力应对能力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "084f6278dfa777618254",
+      "trait_id": "084f6278dfa777618254",
+      "name_cn": "社交能力/共情力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "ec7d219db1423aa8fef2",
+      "trait_id": "ec7d219db1423aa8fef2",
+      "name_cn": "记忆力潜能",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "91226f4ce2888b6b5d78",
+      "trait_id": "91226f4ce2888b6b5d78",
+      "name_cn": "数学逻辑潜力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "b75a8093a5f14701a174",
+      "trait_id": "b75a8093a5f14701a174",
+      "name_cn": "语言表达能力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "3b815072fcfdb0a05481",
+      "trait_id": "3b815072fcfdb0a05481",
+      "name_cn": "乐观/悲观倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "7f5b6794c581f19e0ce4",
+      "trait_id": "7f5b6794c581f19e0ce4",
+      "name_cn": "物质依赖倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "827319c02c36625f92a1",
+      "trait_id": "827319c02c36625f92a1",
+      "name_cn": "专注力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "56e72b621ac3e9aae732",
+      "trait_id": "56e72b621ac3e9aae732",
+      "name_cn": "晨型人倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "04fbe5dc04af87035f37",
+      "trait_id": "04fbe5dc04af87035f37",
+      "name_cn": "夜型人倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "50c690a94c22801bb92b",
+      "trait_id": "50c690a94c22801bb92b",
+      "name_cn": "抗挫折能力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "13e718e17c9d230c3973",
+      "trait_id": "13e718e17c9d230c3973",
+      "name_cn": "空间想象力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "3f8c63ad9ec6ae01e457",
+      "trait_id": "3f8c63ad9ec6ae01e457",
+      "name_cn": "动作学习速度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "8d80b2617dbefe44cab5",
+      "trait_id": "8d80b2617dbefe44cab5",
+      "name_cn": "孤独感倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "792b5a639d11ef030bd2",
+      "trait_id": "792b5a639d11ef030bd2",
+      "name_cn": "多任务处理能力",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "5058100e5b996b120a59",
+      "trait_id": "5058100e5b996b120a59",
+      "name_cn": "深度睡眠时长",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "51b2e783dbafbb2ad5e5",
+      "trait_id": "51b2e783dbafbb2ad5e5",
+      "name_cn": "磨牙倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "92334d29473bbba1c8d8",
+      "trait_id": "92334d29473bbba1c8d8",
+      "name_cn": "睡眠需求量",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "92e1601974034f455e44",
+      "trait_id": "92e1601974034f455e44",
+      "name_cn": "耐力表现",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "e1a9d12e1c3a08a0d6ac",
+      "trait_id": "e1a9d12e1c3a08a0d6ac",
+      "name_cn": "软组织损伤风险",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "b91fc784d64feb51f94a",
+      "trait_id": "b91fc784d64feb51f94a",
+      "name_cn": "运动后恢复速度",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "bbf35fed5f3342661662",
+      "trait_id": "bbf35fed5f3342661662",
+      "name_cn": "APOE 分型",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "b207bafc0a7303dd0e48",
+      "trait_id": "b207bafc0a7303dd0e48",
+      "name_cn": "血压基础水平",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "9ed169610c48e77172dd",
+      "trait_id": "9ed169610c48e77172dd",
+      "name_cn": "基础心率",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "a8ffca6c0936ef1fd36f",
+      "trait_id": "a8ffca6c0936ef1fd36f",
+      "name_cn": "寿命倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "ac9c95e0b5ad094bd2d5",
+      "trait_id": "ac9c95e0b5ad094bd2d5",
+      "name_cn": "绝经年龄倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "16bbb8be21809d0928cd",
+      "trait_id": "16bbb8be21809d0928cd",
+      "name_cn": "睾酮水平倾向",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "遗传特征",
+      "canonical_item_id": "310aa5463348d3450cd9",
+      "trait_id": "310aa5463348d3450cd9",
+      "name_cn": "甲状腺激素基础",
+      "source_schema_sha256": "e561dcf39f502d80885366bd4b5eec17a2dee5c2fc45c8764531ee237690b429"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "57e65116a8480f97765f",
+      "trait_id": "57e65116a8480f97765f",
+      "name_cn": "可颂偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "ad5c32b181be2ba53bd8",
+      "trait_id": "ad5c32b181be2ba53bd8",
+      "name_cn": "披萨偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "40d0b73fa4637808572b",
+      "trait_id": "40d0b73fa4637808572b",
+      "name_cn": "薯条偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "00ee74c17d98fe180b9e",
+      "trait_id": "00ee74c17d98fe180b9e",
+      "name_cn": "薯片偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "367a2e100869e755930a",
+      "trait_id": "367a2e100869e755930a",
+      "name_cn": "燕麦粥偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "09f6c85318b9dd813f20",
+      "trait_id": "09f6c85318b9dd813f20",
+      "name_cn": "玉米片偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "0653bffa4571440a8968",
+      "trait_id": "0653bffa4571440a8968",
+      "name_cn": "白面包偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "1aaa33939bfb879bed35",
+      "trait_id": "1aaa33939bfb879bed35",
+      "name_cn": "咸味饼干偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "e37c9d23e272ca5a9a80",
+      "trait_id": "e37c9d23e272ca5a9a80",
+      "name_cn": "全谷物麦片偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "2db6bc1c26c17f8ff29f",
+      "trait_id": "2db6bc1c26c17f8ff29f",
+      "name_cn": "咸碱水结面包偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "c00cea394f2dc4a46810",
+      "trait_id": "c00cea394f2dc4a46810",
+      "name_cn": "意面偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "4dd6a5cf722a8f5a8088",
+      "trait_id": "4dd6a5cf722a8f5a8088",
+      "name_cn": "培根偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "bd6d5280fae0f2f3256d",
+      "trait_id": "bd6d5280fae0f2f3256d",
+      "name_cn": "火腿偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "6190aa897bc92fb42bfd",
+      "trait_id": "6190aa897bc92fb42bfd",
+      "name_cn": "炸鸡偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "bfe159d7f8d537d1ac99",
+      "trait_id": "bfe159d7f8d537d1ac99",
+      "name_cn": "烤鸡偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "980398be06f3edfc66f3",
+      "trait_id": "980398be06f3edfc66f3",
+      "name_cn": "牛肉偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "b58c0ed2606286713ff1",
+      "trait_id": "b58c0ed2606286713ff1",
+      "name_cn": "猪肉偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "1811460c428692c48401",
+      "trait_id": "1811460c428692c48401",
+      "name_cn": "羊肉偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "cf55483128dd0094345f",
+      "trait_id": "cf55483128dd0094345f",
+      "name_cn": "香肠偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "eca03702b5f67ecedd4d",
+      "trait_id": "eca03702b5f67ecedd4d",
+      "name_cn": "鸡蛋偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "8eb1611705b411235417",
+      "trait_id": "8eb1611705b411235417",
+      "name_cn": "烧烤肉类偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "7a5b337fccfd6989ace0",
+      "trait_id": "7a5b337fccfd6989ace0",
+      "name_cn": "萨拉米香肠偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "ed7157f8850394835a07",
+      "trait_id": "ed7157f8850394835a07",
+      "name_cn": "鹅肝/动物内脏偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "00dda2c84f5569ef1454",
+      "trait_id": "00dda2c84f5569ef1454",
+      "name_cn": "明虾偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "ff5adee3ec6497ea72d1",
+      "trait_id": "ff5adee3ec6497ea72d1",
+      "name_cn": "炸鱼偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "9db35e58bba4d47e425b",
+      "trait_id": "9db35e58bba4d47e425b",
+      "name_cn": "熏鱼偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "21ce4f880b507f563a4d",
+      "trait_id": "21ce4f880b507f563a4d",
+      "name_cn": "鲭鱼偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "f10ce252a32fd89eaeac",
+      "trait_id": "f10ce252a32fd89eaeac",
+      "name_cn": "鲱鱼偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "bec999d6e279805f22df",
+      "trait_id": "bec999d6e279805f22df",
+      "name_cn": "三文鱼偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "3349e1913df8fa603f34",
+      "trait_id": "3349e1913df8fa603f34",
+      "name_cn": "明太鱼偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "b5e211939aa5b83983e5",
+      "trait_id": "b5e211939aa5b83983e5",
+      "name_cn": "沙丁鱼偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "d27cd031808b39d0bffa",
+      "trait_id": "d27cd031808b39d0bffa",
+      "name_cn": "黑线鳕偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "8e5563601ffdf3b62bc9",
+      "trait_id": "8e5563601ffdf3b62bc9",
+      "name_cn": "罐装金枪鱼偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "32d34432e3e57207dd86",
+      "trait_id": "32d34432e3e57207dd86",
+      "name_cn": "扇贝/生蚝偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "71005b586a174adfd35d",
+      "trait_id": "71005b586a174adfd35d",
+      "name_cn": "大蒜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "445e0ba49c5447d03f4a",
+      "trait_id": "445e0ba49c5447d03f4a",
+      "name_cn": "洋葱偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "4a5e4140d8ade2b79af7",
+      "trait_id": "4a5e4140d8ade2b79af7",
+      "name_cn": "洋蓟偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "a3628bdd7372db73e66a",
+      "trait_id": "a3628bdd7372db73e66a",
+      "name_cn": "番茄偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "b8236f9c3cf539b3bf08",
+      "trait_id": "b8236f9c3cf539b3bf08",
+      "name_cn": "芜菁偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "d68242b3a5abbffe13df",
+      "trait_id": "d68242b3a5abbffe13df",
+      "name_cn": "芦笋偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "a9c60b5b472ddc90e143",
+      "trait_id": "a9c60b5b472ddc90e143",
+      "name_cn": "茄子偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "085acacc2735a944bc37",
+      "trait_id": "085acacc2735a944bc37",
+      "name_cn": "菜花偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "ae338b64545bc7326114",
+      "trait_id": "ae338b64545bc7326114",
+      "name_cn": "菠菜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "198de9560f14412edd65",
+      "trait_id": "198de9560f14412edd65",
+      "name_cn": "蘑菇偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "2caf194b6cfa607e8d32",
+      "trait_id": "2caf194b6cfa607e8d32",
+      "name_cn": "蚕豆偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "d0342fcbc632cb2152a9",
+      "trait_id": "d0342fcbc632cb2152a9",
+      "name_cn": "香菜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "388d98f18e5d42b30c44",
+      "trait_id": "388d98f18e5d42b30c44",
+      "name_cn": "黄瓜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "bf41288286925ea55078",
+      "trait_id": "bf41288286925ea55078",
+      "name_cn": "卷心菜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "c62929ee2b1f5c622259",
+      "trait_id": "c62929ee2b1f5c622259",
+      "name_cn": "西兰花偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "f5ed6bccc9c9cde136ec",
+      "trait_id": "f5ed6bccc9c9cde136ec",
+      "name_cn": "青橄榄偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "38d1af3a96080b04cae6",
+      "trait_id": "38d1af3a96080b04cae6",
+      "name_cn": "黑橄榄偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "904f168d42cb9a6e990e",
+      "trait_id": "904f168d42cb9a6e990e",
+      "name_cn": "奶油南瓜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "fe79f456052b9422b194",
+      "trait_id": "fe79f456052b9422b194",
+      "name_cn": "生胡萝卜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "073d1af265a68fbdc86e",
+      "trait_id": "073d1af265a68fbdc86e",
+      "name_cn": "甜菜根偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "d5c614ab421cc8ee9b4d",
+      "trait_id": "d5c614ab421cc8ee9b4d",
+      "name_cn": "扁豆/豌豆偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "9ee3da42ff55b8d05015",
+      "trait_id": "9ee3da42ff55b8d05015",
+      "name_cn": "干果偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "24f44050e5fb812cefc1",
+      "trait_id": "24f44050e5fb812cefc1",
+      "name_cn": "李子偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "5bc0494dc6d26b889fe3",
+      "trait_id": "5bc0494dc6d26b889fe3",
+      "name_cn": "柠檬偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "b9d83fbc07cbb8792be2",
+      "trait_id": "b9d83fbc07cbb8792be2",
+      "name_cn": "梨子偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "6e69d00f5a79c63581ee",
+      "trait_id": "6e69d00f5a79c63581ee",
+      "name_cn": "樱桃偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "496eaa7799c2eea36a36",
+      "trait_id": "496eaa7799c2eea36a36",
+      "name_cn": "橙子偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "cdcd9b548e1b1564352b",
+      "trait_id": "cdcd9b548e1b1564352b",
+      "name_cn": "苹果偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "b2428ece1703362c8583",
+      "trait_id": "b2428ece1703362c8583",
+      "name_cn": "西柚偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "b43c93209481bd0985fa",
+      "trait_id": "b43c93209481bd0985fa",
+      "name_cn": "香蕉偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "2a4a62db41e702a298bc",
+      "trait_id": "2a4a62db41e702a298bc",
+      "name_cn": "牛油果偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "aa1b1c5c70e32b5fde51",
+      "trait_id": "aa1b1c5c70e32b5fde51",
+      "name_cn": "草莓偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "ce64f26fb21f74488de6",
+      "trait_id": "ce64f26fb21f74488de6",
+      "name_cn": "猕猴桃偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "a7dd49f2fdee640d35f2",
+      "trait_id": "a7dd49f2fdee640d35f2",
+      "name_cn": "蛋糕偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "385dd2fc378ac2e9af53",
+      "trait_id": "385dd2fc378ac2e9af53",
+      "name_cn": "蜂蜜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "7818530f211869a03c09",
+      "trait_id": "7818530f211869a03c09",
+      "name_cn": "冰淇淋偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "08d3a7a5c84063acbb70",
+      "trait_id": "08d3a7a5c84063acbb70",
+      "name_cn": "杏仁膏偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "bd230cdac9662f75543d",
+      "trait_id": "bd230cdac9662f75543d",
+      "name_cn": "山羊奶酪偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "1e6b485be691044c4a97",
+      "trait_id": "1e6b485be691044c4a97",
+      "name_cn": "芝士蛋糕偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "0472481c4533ba9803db",
+      "trait_id": "0472481c4533ba9803db",
+      "name_cn": "蓝纹奶酪偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "dde582567874ebb4f051",
+      "trait_id": "dde582567874ebb4f051",
+      "name_cn": "蛋糕糖霜偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "28cff7db31d33a398d2a",
+      "trait_id": "28cff7db31d33a398d2a",
+      "name_cn": "黑巧克力偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "5a1217548144306e7e5c",
+      "trait_id": "5a1217548144306e7e5c",
+      "name_cn": "牛奶巧克力偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "bdd8e8af22be161e1bc0",
+      "trait_id": "bdd8e8af22be161e1bc0",
+      "name_cn": "橙汁/苹果汁偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "77eae13b7b77a3c69e84",
+      "trait_id": "77eae13b7b77a3c69e84",
+      "name_cn": "加糖/无糖茶偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "518429a755b662ace49a",
+      "trait_id": "518429a755b662ace49a",
+      "name_cn": "加糖/无糖咖啡偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "fd4ab18792b2d0c8d991",
+      "trait_id": "fd4ab18792b2d0c8d991",
+      "name_cn": "威士忌/红白葡萄酒偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "f79262c4fa256ed44aff",
+      "trait_id": "f79262c4fa256ed44aff",
+      "name_cn": "拉格/艾尔啤酒偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "4679b5069def583b7574",
+      "trait_id": "4679b5069def583b7574",
+      "name_cn": "碳酸饮料偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "3a03c1349fd55b6e33b2",
+      "trait_id": "3a03c1349fd55b6e33b2",
+      "name_cn": "咖喱偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "b8bfb673475bcadcd7b8",
+      "trait_id": "b8bfb673475bcadcd7b8",
+      "name_cn": "辣椒/芥末偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "a15b02c82a8cf6d89afd",
+      "trait_id": "a15b02c82a8cf6d89afd",
+      "name_cn": "醋/盐偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    },
+    {
+      "template_name": "饮食偏好",
+      "canonical_item_id": "17150da9de56d7cb28ad",
+      "trait_id": "17150da9de56d7cb28ad",
+      "name_cn": "沙拉酱/番茄酱偏好",
+      "source_schema_sha256": "8f28d0404d1b4b0e50b0ca03cf3a009747651821b4b45bea1e184108b60186b1"
+    }
+  ]
+}

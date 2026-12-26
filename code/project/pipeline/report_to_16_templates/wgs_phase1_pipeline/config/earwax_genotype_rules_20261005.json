@@ -1,0 +1,32 @@
+{
+  "schema_version": "non-pgs-item-rules-v1",
+  "scope": "marker_specific_research_interpretation_not_complete_phenotype_prediction",
+  "allow_user_delivery": false,
+  "rules": [
+    {
+      "rule_id": "ABCC11-rs17822931-GRCh38-trait-v1", "kind": "genotype_table", "semantic": "trait",
+      "coordinate_verified": true, "genome_build": "GRCh38", "variant_id": "16:48224287:C:T",
+      "alleles": ["C", "T"],
+      "genotype_labels": {"C/C": "rs17822931相关湿型耳垢倾向", "C/T": "rs17822931相关湿型耳垢倾向", "T/T": "rs17822931相关干型耳垢倾向"},
+      "source": {"publication_url": "https://pubmed.ncbi.nlm.nih.gov/16444273/", "doi": "10.1038/ng1733",
+        "current_variant_url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/17822931",
+        "coordinate_check": "NC_000016.10 SPDI zero-based 48224286, forward reference C; fixed A40 dbSNP C>A,G,T and actual GRCh38 FASTA C independently checked 2026-10-05",
+        "reference_sha256": "5be01555d98347fdb3714dc84c6f77c9d8bc774adcf32c6f7a8fa06f5baf5e51",
+        "dbsnp_index_sha256": "1f4119f3a30de146bee9563b5eefbb34c12a602d004fc85d06edb9db6172149a"},
+      "limitations": "Study transcript G/A maps to forward-genome C/T. Other alleles A/G and missing/failed calls are unsupported, not converted. Rare ABCC11 deletion and other influences are not assessed; output is marker-associated tendency, not observed earwax or disease risk.",
+      "commercial_license_cleared": false
+    },
+    {
+      "rule_id": "ABCC11-rs17822931-GRCh38-tendency-v1", "kind": "genotype_table", "semantic": "tendency",
+      "coordinate_verified": true, "genome_build": "GRCh38", "variant_id": "16:48224287:C:T", "alleles": ["C", "T"],
+      "genotype_labels": {"C/C": "rs17822931相关湿型耳垢倾向", "C/T": "rs17822931相关湿型耳垢倾向", "T/T": "rs17822931相关干型耳垢倾向"},
+      "source_rule_id": "ABCC11-rs17822931-GRCh38-trait-v1",
+      "limitations": "Same marker-specific trait, explicitly bound to a second template item; not a second independent score or a disease-risk result.",
+      "commercial_license_cleared": false
+    }
+  ],
+  "item_bindings": {
+    "遗传特征#/genetic_profile/categories/0/traits/0": {"rule_ids": ["ABCC11-rs17822931-GRCh38-trait-v1"]},
+    "遗传倾向#/genetic_profile/categories/0/traits/24": {"rule_ids": ["ABCC11-rs17822931-GRCh38-tendency-v1"]}
+  }
+}

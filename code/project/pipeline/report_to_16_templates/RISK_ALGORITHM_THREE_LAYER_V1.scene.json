@@ -1,0 +1,61 @@
+{
+  "title": "VitaBuddy layered disease-risk algorithm",
+  "appState": {"theme": "light", "viewBackgroundColor": "#fbfcfe"},
+  "defaults": {
+    "strokeColor": "#334155",
+    "backgroundColor": "#ffffff",
+    "fillStyle": "solid",
+    "roughness": 1.35,
+    "strokeWidth": 2,
+    "fontSize": 20,
+    "fontFamily": 5,
+    "textColor": "#172033"
+  },
+  "elements": [
+    {"kind":"text","x":100,"y":34,"width":2260,"height":52,"text":"一个人的基因和生活情况，怎样变成疾病风险提示？","fontSize":34,"fontWeight":"bold","strokeColor":"#0f172a"},
+    {"kind":"text","x":102,"y":88,"width":2200,"height":34,"text":"先做三层检查，再计算遗传分数，最后才可能显示高 / 中 / 低；任何一步资料不够，都不猜。","fontSize":19,"strokeColor":"#475569"},
+
+    {"id":"offline","kind":"frame","x":80,"y":145,"width":2300,"height":315,"text":"先做准备：每种病都要有自己的可靠资料和计算办法","strokeColor":"#94a3b8"},
+    {"id":"endpoint","kind":"rectangle","x":130,"y":220,"width":475,"height":185,"text":"1｜先说清楚要预测什么\n例如：未来 10 年得肺癌的可能性\n明确给谁算、适用年龄和器官条件","backgroundColor":"#eaf2ff","strokeColor":"#2563eb","fontSize":21,"lineHeight":1.3},
+    {"id":"population","kind":"rectangle","x":675,"y":220,"width":475,"height":185,"text":"2｜查可靠的人群数据\n不同年龄、地区的人实际发病情况\n也要知道吸烟等因素在人群中多常见","backgroundColor":"#eaf2ff","strokeColor":"#2563eb","fontSize":21,"lineHeight":1.3},
+    {"id":"effects","kind":"rectangle","x":1220,"y":220,"width":475,"height":185,"text":"3｜弄清每项因素影响多大\n遗传位点的权重和方向\n吸烟等生活因素的影响也要有依据","backgroundColor":"#eaf2ff","strokeColor":"#2563eb","fontSize":21,"lineHeight":1.3},
+    {"id":"releasegate","kind":"rectangle","x":1765,"y":220,"width":545,"height":185,"text":"4｜先用另一批人检查准不准\n确认预测和实际发病情况接近\n医生定好分界；不能为了凑人数改等级","backgroundColor":"#eaf2ff","strokeColor":"#2563eb","fontSize":20,"lineHeight":1.3},
+    {"kind":"arrow","from":"endpoint","to":"population"},
+    {"kind":"arrow","from":"population","to":"effects"},
+    {"kind":"arrow","from":"effects","to":"releasegate"},
+
+    {"id":"runtime","kind":"frame","x":80,"y":500,"width":2300,"height":2200,"text":"开始给一个人估算时：按下面顺序一步一步检查","strokeColor":"#94a3b8"},
+    {"id":"request","kind":"rectangle","x":800,"y":565,"width":860,"height":130,"text":"要算哪种病、看未来几年？这个人的年龄、相关身体情况和生活习惯是什么？\nDNA 文件要确认属于这个样本，而且位点和检测质量都合格。","backgroundColor":"#f1f5f9","strokeColor":"#64748b","fontSize":21,"lineHeight":1.3},
+    {"kind":"arrow","from":"releasegate","to":"request","text":"已审核模型注册后调用","labelX":1860,"labelY":485,"labelOffsetY":0,"strokeColor":"#64748b"},
+    {"id":"layer1","kind":"rectangle","x":620,"y":750,"width":1220,"height":195,"text":"第 1 层｜先确认这项计算适不适合这个人\n例：没有子宫的人，不会按子宫癌模型算风险；结果应写“不适用”，不是“低风险”。\n如果年龄、人群或身体情况超出模型研究范围，也不能硬套。","backgroundColor":"#fff4d6","strokeColor":"#d97706","fontSize":21,"lineHeight":1.3},
+    {"kind":"arrow","from":"request","to":"layer1"},
+    {"id":"gate","kind":"diamond","x":1040,"y":995,"width":380,"height":180,"text":"适用吗？\n资料齐吗？","backgroundColor":"#fff4d6","strokeColor":"#d97706","fontSize":21},
+    {"kind":"arrow","from":"layer1","to":"gate"},
+    {"id":"notapp","kind":"rectangle","x":130,"y":1010,"width":590,"height":170,"text":"不适用 → 到这里停止\n例如：相关器官不存在\n这不是“低风险”，而是这项病不适用","backgroundColor":"#fee2e2","strokeColor":"#dc2626","fontSize":21},
+    {"id":"needdata","kind":"rectangle","x":1740,"y":1005,"width":570,"height":185,"text":"不知道 / 超出研究范围 → 停止\n先补年龄、身体或生活情况资料\n不能把“没填”当成“没有”，也不能猜","backgroundColor":"#ffedd5","strokeColor":"#ea580c","fontSize":20},
+    {"kind":"arrow","from":"gate","to":"notapp","text":"否：条件不适用","labelX":590,"labelY":975,"labelOffsetY":0,"strokeColor":"#dc2626"},
+    {"kind":"arrow","from":"gate","to":"needdata","text":"未知或超范围","labelX":1585,"labelY":975,"labelOffsetY":0,"strokeColor":"#ea580c"},
+
+    {"id":"layer2","kind":"rectangle","x":130,"y":1270,"width":650,"height":300,"text":"第 2 层｜看这个年龄段的常见发病情况\n查和这个人同地区、同类人群中，不同年龄实际有多少人得这种病。\n如果估算未来 10 年，就随着人逐年变老，逐段用对应年龄的数据。\n这只是计算起点，不是这个人的最终风险。","backgroundColor":"#e8f5ff","strokeColor":"#0284c7","fontSize":20,"lineHeight":1.28},
+    {"id":"layer3","kind":"rectangle","x":875,"y":1270,"width":650,"height":300,"text":"第 3 层｜加入和这项病有关的生活情况\n模型若经过验证，可以纳入吸烟、吸了多少年、每天多少量、戒烟多久等。\n不同疾病看不同因素；吸烟不会自动把人判成高风险。\n资料缺失时先补资料，不能默认从不吸烟。","backgroundColor":"#eaf8ee","strokeColor":"#16a34a","fontSize":20,"lineHeight":1.28},
+    {"id":"genetics","kind":"rectangle","x":1620,"y":1270,"width":690,"height":300,"text":"再算遗传分数｜逐个位点数一数\n先确认 DNA 结果完整、样本没弄错、检测质量合格。\n每个位点看效应等位基因有 0、1 还是 2 个，再乘该位点权重并相加。\n例（虚构数字）：0×0.2 + 1×0.1 + 2×0.3 = 0.7\n这个 0.7 只是分数，不是 70% 的患病概率。","backgroundColor":"#f2eaff","strokeColor":"#9333ea","fontSize":20,"lineHeight":1.28},
+    {"kind":"arrow","from":"gate","to":"layer2","text":"是：继续","labelX":800,"labelY":1195,"labelOffsetY":0,"strokeColor":"#16a34a"},
+    {"kind":"arrow","from":"layer2","to":"layer3","text":"基线 + 年龄","labelOffsetY":-30},
+    {"kind":"arrow","from":"layer3","to":"genetics","text":"生活因素修正","labelOffsetY":-30},
+
+    {"id":"combine","kind":"rectangle","x":660,"y":1650,"width":1060,"height":195,"text":"把年龄起点、生活情况和遗传分数合在一起\n模型要先学会：这些因素分别会让风险增加多少或减少多少。\n然后按验证好的规则合并；有关联的因素不能重复算。\n基因权重未经校准时，不能直接拿来加成个人患病概率。","backgroundColor":"#f2eaff","strokeColor":"#9333ea","fontSize":21,"lineHeight":1.28},
+    {"kind":"arrow","from":"genetics","to":"combine","text":"质量合格的遗传分数","labelX":1910,"labelY":1605,"labelOffsetY":0,"strokeColor":"#9333ea"},
+    {"kind":"arrow","from":"layer3","to":"combine","text":"经过验证的生活因素","labelX":1190,"labelY":1605,"labelOffsetY":0,"strokeColor":"#16a34a"},
+    {"kind":"arrow","from":"layer2","to":"combine","text":"同年龄人群数据","labelX":520,"labelY":1605,"labelOffsetY":0,"strokeColor":"#0284c7"},
+
+    {"id":"risk","kind":"rectangle","x":660,"y":1900,"width":1060,"height":240,"text":"估算：这个人未来指定年限内，实际得病的可能性\n先从目标人群同年龄的发病情况出发，再根据生活和遗传因素调整。\n还要考虑有人可能先死于其他原因，因此不能把多年风险简单相加。\n输出的是“未来 N 年的概率”，不是基因分数，也不是诊断结果。","backgroundColor":"#e8f5ff","strokeColor":"#0284c7","fontSize":20,"lineHeight":1.28},
+    {"kind":"arrow","from":"combine","to":"risk","strokeColor":"#0284c7"},
+
+    {"id":"grade","kind":"rectangle","x":660,"y":2190,"width":1060,"height":240,"text":"最后才决定显示高、中、低\n先确认模型在类似人群中算得准，并事先定好两条有医学意义的分界线。\n估算范围完全在低线以下 → 低；完全在高线以上 → 高；\n完整落在两条线之间 → 中。\n范围碰到分界线、检测不合格或模型没验证 → 暂不评级，不猜。","backgroundColor":"#fff4d6","strokeColor":"#d97706","fontSize":20,"lineHeight":1.28},
+    {"kind":"arrow","from":"risk","to":"grade","strokeColor":"#d97706"},
+    {"id":"output","kind":"rectangle","x":820,"y":2480,"width":740,"height":130,"text":"给用户看：高 / 中 / 低 + 为什么\n算不可靠时：说明原因，暂不评级","backgroundColor":"#eaf8ee","strokeColor":"#16a34a","fontSize":22},
+    {"kind":"arrow","from":"grade","to":"output","text":"达到放行条件","labelOffsetY":-30,"strokeColor":"#16a34a"},
+
+    {"id":"current","kind":"rectangle","x":100,"y":2730,"width":2260,"height":155,"text":"我们目前做到哪一步：流程和计算程序已经搭好，并用假数据检查了程序能不能正常算；但真实疾病发病数据、经过验证的因素影响值和医学分界线还没准备齐。现在不能用这套原型给任何真实用户判高、中、低。","backgroundColor":"#f1f5f9","strokeColor":"#64748b","fontSize":20,"lineHeight":1.3}
+  ]
+}

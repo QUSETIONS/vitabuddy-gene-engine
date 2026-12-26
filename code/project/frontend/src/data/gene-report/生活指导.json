@@ -1,0 +1,467 @@
+{
+  "lifestyle_gene_interaction": {
+    "name_cn": "生活指导",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "吸烟对疾病风险的遗传修正",
+        "name_en": "Genetic Modification of Disease Risk by Smoking",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "smoking_crc_risk",
+            "name_cn": "吸烟对结直肠癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_gastric_cancer",
+            "name_cn": "吸烟对胃癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_esophageal_cancer",
+            "name_cn": "吸烟对食管癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_prostate_cancer",
+            "name_cn": "吸烟对前列腺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_bladder_cancer",
+            "name_cn": "吸烟对膀胱癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_coronary_heart_disease",
+            "name_cn": "吸烟对冠心病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_hypertension",
+            "name_cn": "吸烟对高血压",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_lung_cancer",
+            "name_cn": "吸烟对肺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_pancreatic_cancer",
+            "name_cn": "吸烟对胰腺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_oral_cancer",
+            "name_cn": "吸烟对口腔癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_crohns_disease",
+            "name_cn": "吸烟对克罗恩病（炎症性肠病）",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_rheumatoid_arthritis",
+            "name_cn": "吸烟对类风湿性关节炎",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoking_periodontitis",
+            "name_cn": "吸烟对牙周炎的加剧程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "secondhand_smoke_respiratory",
+            "name_cn": "二手烟暴露对呼吸道损伤的敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "tobacco_dna_repair",
+            "name_cn": "烟草代谢产物对 DNA 损伤的修复能力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "饮酒对疾病风险的遗传修正",
+        "name_en": "Genetic Modification of Disease Risk by Alcohol",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "drinking_esophageal_cancer",
+            "name_cn": "饮酒对食管癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_bladder_cancer",
+            "name_cn": "饮酒对膀胱癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_crc",
+            "name_cn": "饮酒对结直肠癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_coronary_heart_disease",
+            "name_cn": "饮酒对冠心病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_hypertension",
+            "name_cn": "饮酒对高血压",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_lung_cancer",
+            "name_cn": "饮酒对肺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_liver_cancer",
+            "name_cn": "饮酒对肝癌的协同风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_gastric_cancer",
+            "name_cn": "饮酒对胃癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_breast_cancer",
+            "name_cn": "饮酒对乳腺癌风险的影响（女性）",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_gout",
+            "name_cn": "饮酒对痛风发作的诱发程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_triglycerides",
+            "name_cn": "饮酒对血脂（甘油三酯）的波动影响",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_neurotoxicity",
+            "name_cn": "酒精对脑神经损伤的遗传敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_pancreatitis",
+            "name_cn": "酒精诱发急性胰腺炎的倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "drinking_alcoholic_cardiomyopathy",
+            "name_cn": "酒精性心肌病的遗传倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "alcohol_acetaldehyde_toxicity",
+            "name_cn": "酒精代谢产物（乙醛）的细胞毒性耐受力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "运动对健康的遗传保护效应",
+        "name_en": "Genetic Protective Effects of Exercise",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "exercise_diabetes",
+            "name_cn": "运动对 2 型糖尿病的保护作用",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_hypertension",
+            "name_cn": "运动对高血压的保护作用",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_coronary_heart_disease",
+            "name_cn": "运动对冠心病的保护效能",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_fatty_liver",
+            "name_cn": "运动对非酒精性脂肪肝的改善效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_alzheimers",
+            "name_cn": "运动对阿尔茨海默病的预防权重",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_depression",
+            "name_cn": "运动对抑郁倾向的缓解作用",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_bone_density",
+            "name_cn": "运动对骨密度维持的遗传增益",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_ldl",
+            "name_cn": "运动对低密度脂蛋白（LDL）的降低效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_insulin_sensitivity",
+            "name_cn": "运动对提高胰岛素敏感性的实际获益",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_telomere_longevity",
+            "name_cn": "规律运动对整体寿命延长（端粒保护）的遗传贡献",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "膳食习惯与基因交互",
+        "name_en": "Gene-Diet Interaction",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "high_salt_hypertension",
+            "name_cn": "高盐饮食对高血压风险的提升权重",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "high_sugar_diabetes",
+            "name_cn": "高糖饮食对糖尿病的遗传诱发度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "saturated_fat_fto",
+            "name_cn": "饱和脂肪摄入与肥胖基因 (FTO) 的交互",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "red_meat_crc",
+            "name_cn": "红肉摄入对结直肠癌风险的修正",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "caffeine_mi",
+            "name_cn": "咖啡因摄入对心肌梗死风险的影响 (CYP1A2相关)",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "green_tea_cancer",
+            "name_cn": "绿茶提取物（儿茶素）的抗癌获益程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dietary_fiber_blood_sugar",
+            "name_cn": "膳食纤维对降低血糖波动的效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "omega_3_lipid",
+            "name_cn": "深海鱼油 (Omega-3) 对血脂调节的遗传反应",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "calcium_osteoporosis",
+            "name_cn": "钙摄入对预防骨质疏松的遗传效率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vitamin_supplement_immunity",
+            "name_cn": "维生素补充剂对免疫系统提升的遗传权重",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pickled_food_npc",
+            "name_cn": "腌制食品对鼻咽癌风险的协同作用",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cruciferous_detox",
+            "name_cn": "十字花科蔬菜对解毒酶 (GSTM1) 缺陷的补偿效果",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fructose_uric_acid",
+            "name_cn": "果糖摄入对尿酸升高的敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cholesterol_intake",
+            "name_cn": "胆固醇摄入对血液胆固醇水平的影响程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "meal_frequency_metabolism",
+            "name_cn": "进食频率与基础代谢的遗传交互",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "压力、睡眠与环境暴露",
+        "name_en": "Stress, Sleep and Environmental Exposure",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "job_stress_chd",
+            "name_cn": "长期职业压力对冠心病的遗传放大效应",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sleep_deprivation_metabolic",
+            "name_cn": "熬夜/昼夜节律紊乱对代谢性疾病的损害程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "short_sleep_obesity",
+            "name_cn": "睡眠时长不足对肥胖基因表达的激活",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "uv_melanoma",
+            "name_cn": "紫外线暴露对皮肤黑色素瘤风险的协同影响",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pm25_lung_function",
+            "name_cn": "空气污染 (PM2.5) 对肺功能的遗传敏感性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pesticide_parkinson",
+            "name_cn": "农药/化学品暴露对帕金森病的诱发风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "social_support_stress",
+            "name_cn": "社会支持系统对心理压力缓解的遗传权重",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "noise_hearing_loss",
+            "name_cn": "噪声暴露对听力损耗的敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "radon_lung_cancer",
+            "name_cn": "室内氡气暴露对肺癌风险的修正",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "shift_work_hormone",
+            "name_cn": "轮班工作对激素平衡的干扰程度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "jet_lag_immunity",
+            "name_cn": "经常性长途旅行（时差）对免疫系统的冲击",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "blue_light_macular",
+            "name_cn": "手机/屏幕蓝光对黄斑变性的遗传交互",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "heavy_metal_kidney",
+            "name_cn": "饮用水中重金属对肾功能的潜在损害风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "formaldehyde_leukemia",
+            "name_cn": "装修材料甲醛暴露对白血病风险的敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "seasonal_chd",
+            "name_cn": "季节性气候变化对心血管事件的遗传诱发度",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

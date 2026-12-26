@@ -1,0 +1,12 @@
+name: vitabuddy-gene
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - bwa
+  - samtools
+  - bcftools
+  - htslib
+  - pip
+# Example only: no fully solved environment was installed in this task.

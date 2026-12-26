@@ -1,0 +1,233 @@
+{
+  "health_risk": {
+    "name_cn": "健康风险",
+    "categories": [
+      {
+        "id": 1,
+        "name_en": "oncology",
+        "name_cn": "恶性肿瘤",
+        "count": "20",
+        "traits": [
+          {
+            "trait_id": "lung_cancer",
+            "name_cn": "肺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "gastric_cancer",
+            "name_cn": "胃癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "liver_cancer",
+            "name_cn": "肝癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "colorectal_cancer",
+            "name_cn": "结直肠癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "esophageal_cancer",
+            "name_cn": "食管癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pancreatic_cancer",
+            "name_cn": "胰腺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "thyroid_cancer",
+            "name_cn": "甲状腺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "breast_cancer",
+            "name_cn": "乳腺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "prostate_cancer",
+            "name_cn": "前列腺癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "nasopharyngeal_cancer",
+            "name_cn": "鼻咽癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "laryngeal_cancer",
+            "name_cn": "喉癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "oral_cancer",
+            "name_cn": "口腔癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "renal_cancer",
+            "name_cn": "肾癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bladder_cancer",
+            "name_cn": "膀胱癌",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "melanoma",
+            "name_cn": "黑色素瘤",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "neuroblastoma",
+            "name_cn": "神经母细胞瘤",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lymphoma",
+            "name_cn": "淋巴瘤",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "leukemia",
+            "name_cn": "白血病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "multiple_myeloma",
+            "name_cn": "多发性骨髓瘤",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "gallbladder_cancer",
+            "name_cn": "胆囊癌",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_en": "neuro_psychiatric",
+        "name_cn": "神经/精神",
+        "count": "15",
+        "traits": [
+          {
+            "trait_id": "alzheimers_disease",
+            "name_cn": "阿尔茨海默病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "parkinsons_disease",
+            "name_cn": "帕金森病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "schizophrenia",
+            "name_cn": "精神分裂症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bipolar_disorder",
+            "name_cn": "双相情感障碍",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "major_depressive_disorder",
+            "name_cn": "重度抑郁症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "anxiety_disorder",
+            "name_cn": "焦虑症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ocd",
+            "name_cn": "强迫症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "autism",
+            "name_cn": "自闭症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "adhd",
+            "name_cn": "多动症",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "epilepsy",
+            "name_cn": "癫痫",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "migraine",
+            "name_cn": "偏头痛",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dyslexia",
+            "name_cn": "阅读障碍",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "narcolepsy",
+            "name_cn": "发作性睡病",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "restless_legs_syndrome",
+            "name_cn": "不宁腿综合征",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "als",
+            "name_cn": "ALS(渐冻症)",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

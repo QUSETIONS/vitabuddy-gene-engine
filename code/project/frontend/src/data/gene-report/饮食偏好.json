@@ -1,0 +1,783 @@
+{
+  "food_preferences": {
+    "name_cn": "饮食偏好",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "碳水化合物与谷物",
+        "name_en": "Carbohydrates and Grains",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "croissant",
+            "name_cn": "可颂偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pizza",
+            "name_cn": "披萨偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "french_fries",
+            "name_cn": "薯条偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "potato_chips",
+            "name_cn": "薯片偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "oatmeal",
+            "name_cn": "燕麦粥偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "corn_flakes",
+            "name_cn": "玉米片偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "white_bread",
+            "name_cn": "白面包偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "savory_crackers",
+            "name_cn": "咸味饼干偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "whole_grain_cereal",
+            "name_cn": "全谷物麦片偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pretzel",
+            "name_cn": "咸碱水结面包偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "popcorn",
+            "name_cn": "爆米花偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pasta",
+            "name_cn": "意面偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "rice",
+            "name_cn": "米饭偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "glutinous_rice",
+            "name_cn": "糯米类食物偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "energy_bar",
+            "name_cn": "能量棒/代餐棒偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "doughnut",
+            "name_cn": "甜甜圈偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "waffle",
+            "name_cn": "华夫饼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "buckwheat_noodles",
+            "name_cn": "荞麦/粗粮面偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bagel",
+            "name_cn": "贝果偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "baked_potato",
+            "name_cn": "烤马铃薯偏好",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "肉类与蛋白质",
+        "name_en": "Meat and Protein",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "bacon",
+            "name_cn": "培根偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ham",
+            "name_cn": "火腿偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fried_chicken",
+            "name_cn": "炸鸡偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "roast_chicken",
+            "name_cn": "烤鸡偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "beef",
+            "name_cn": "牛肉偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pork",
+            "name_cn": "猪肉偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lamb",
+            "name_cn": "羊肉偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sausage",
+            "name_cn": "香肠偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "egg",
+            "name_cn": "鸡蛋偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bbq_meat",
+            "name_cn": "烧烤肉类偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "salami",
+            "name_cn": "萨拉米香肠偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "duck",
+            "name_cn": "鸭肉偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "foie_gras",
+            "name_cn": "鹅肝/动物内脏偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "jerky",
+            "name_cn": "肉脯/肉干偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "plant_based_meat",
+            "name_cn": "植物肉（人造肉）偏好",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "水产品",
+        "name_en": "Seafood",
+        "trait_count": 15,
+        "traits": [
+          {
+            "trait_id": "shrimp",
+            "name_cn": "明虾偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fried_fish",
+            "name_cn": "炸鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "smoked_fish",
+            "name_cn": "熏鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mackerel",
+            "name_cn": "鲭鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "herring",
+            "name_cn": "鲱鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "salmon",
+            "name_cn": "三文鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pollock",
+            "name_cn": "明太鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sardine",
+            "name_cn": "沙丁鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "haddock",
+            "name_cn": "黑线鳕偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "canned_tuna",
+            "name_cn": "罐装金枪鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "crab_lobster",
+            "name_cn": "螃蟹/龙虾偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "scallop_oyster",
+            "name_cn": "扇贝/生蚝偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "octopus_squid",
+            "name_cn": "章鱼/鱿鱼偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "kelp_seaweed",
+            "name_cn": "海带/紫菜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "caviar",
+            "name_cn": "鱼籽偏好",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "蔬菜与菌类",
+        "name_en": "Vegetables and Fungi",
+        "trait_count": 30,
+        "traits": [
+          {
+            "trait_id": "garlic",
+            "name_cn": "大蒜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "onion",
+            "name_cn": "洋葱偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "artichoke",
+            "name_cn": "洋蓟偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bell_pepper",
+            "name_cn": "甜椒偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "tomato",
+            "name_cn": "番茄偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "turnip",
+            "name_cn": "芜菁偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "asparagus",
+            "name_cn": "芦笋偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "eggplant",
+            "name_cn": "茄子偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cauliflower",
+            "name_cn": "菜花偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "spinach",
+            "name_cn": "菠菜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mushroom",
+            "name_cn": "蘑菇偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fava_bean",
+            "name_cn": "蚕豆偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cilantro",
+            "name_cn": "香菜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cucumber",
+            "name_cn": "黄瓜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cabbage",
+            "name_cn": "卷心菜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "broccoli",
+            "name_cn": "西兰花偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "green_olive",
+            "name_cn": "青橄榄偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "black_olive",
+            "name_cn": "黑橄榄偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pumpkin",
+            "name_cn": "奶油南瓜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "carrot",
+            "name_cn": "生胡萝卜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "beetroot",
+            "name_cn": "甜菜根偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bitter_melon",
+            "name_cn": "苦瓜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "celery",
+            "name_cn": "芹菜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "leek",
+            "name_cn": "韭菜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "radish",
+            "name_cn": "萝卜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bean_sprout",
+            "name_cn": "豆芽偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lentil_pea",
+            "name_cn": "扁豆/豌豆偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "okra",
+            "name_cn": "秋葵偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "kale",
+            "name_cn": "羽衣甘蓝偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "agaric",
+            "name_cn": "木耳偏好",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "name_cn": "水果与果干",
+        "name_en": "Fruits and Dried Fruits",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "dried_fruit",
+            "name_cn": "干果偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "plum",
+            "name_cn": "李子偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lemon",
+            "name_cn": "柠檬偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pear",
+            "name_cn": "梨子偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cherry",
+            "name_cn": "樱桃偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "orange",
+            "name_cn": "橙子偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "apple",
+            "name_cn": "苹果偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "grapefruit",
+            "name_cn": "西柚偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "banana",
+            "name_cn": "香蕉偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "avocado",
+            "name_cn": "牛油果偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "grape",
+            "name_cn": "葡萄偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "strawberry",
+            "name_cn": "草莓偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "blueberry",
+            "name_cn": "蓝莓偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mango",
+            "name_cn": "芒果偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pineapple",
+            "name_cn": "菠萝偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "peach",
+            "name_cn": "桃子偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "melon",
+            "name_cn": "甜瓜/哈密瓜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "kiwi",
+            "name_cn": "猕猴桃偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pomegranate",
+            "name_cn": "石榴偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "raspberry",
+            "name_cn": "覆盆子偏好",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "name_cn": "甜点、乳品与零食",
+        "name_en": "Desserts, Dairy and Snacks",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "cake",
+            "name_cn": "蛋糕偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "honey",
+            "name_cn": "蜂蜜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "ice_cream",
+            "name_cn": "冰淇淋偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "marzipan",
+            "name_cn": "杏仁膏偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "goat_cheese",
+            "name_cn": "山羊奶酪偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cheesecake",
+            "name_cn": "芝士蛋糕偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "blue_cheese",
+            "name_cn": "蓝纹奶酪偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "frosting",
+            "name_cn": "蛋糕糖霜偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "dark_chocolate",
+            "name_cn": "黑巧克力偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "milk_chocolate",
+            "name_cn": "牛奶巧克力偏好",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name_cn": "饮品与调味品",
+        "name_en": "Beverages and Condiments",
+        "trait_count": 10,
+        "traits": [
+          {
+            "trait_id": "juice",
+            "name_cn": "橙汁/苹果汁偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "tea",
+            "name_cn": "加糖/无糖茶偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "coffee",
+            "name_cn": "加糖/无糖咖啡偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "wine",
+            "name_cn": "威士忌/红白葡萄酒偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "beer",
+            "name_cn": "拉格/艾尔啤酒偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "soda",
+            "name_cn": "碳酸饮料偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "curry",
+            "name_cn": "咖喱偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "spicy",
+            "name_cn": "辣椒/芥末偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vinegar_salt",
+            "name_cn": "醋/盐偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sauce",
+            "name_cn": "沙拉酱/番茄酱偏好",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

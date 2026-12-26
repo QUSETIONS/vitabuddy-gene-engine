@@ -1,0 +1,19 @@
+{
+  "schema_version": "apoe-technical-validation-config-v1",
+  "required_diplotypes": [
+    "e2/e2",
+    "e2/e3",
+    "e2/e4",
+    "e3/e3",
+    "e3/e4",
+    "e4/e4"
+  ],
+  "minimum_independent_controls_per_diplotype": 1,
+  "engineering_target_independent_controls_per_diplotype": 3,
+  "minimum_known_reference_diplotype_concordance": 1.0,
+  "minimum_known_reference_g_concordance": 1.0,
+  "minimum_repeatability": 1.0,
+  "accepted_depth_bin": ">=20",
+  "reject_interpretable_boundary_controls": true,
+  "scope": "technical_chain_validation_not_clinical_performance"
+}

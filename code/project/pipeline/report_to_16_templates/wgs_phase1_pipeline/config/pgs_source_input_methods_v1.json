@@ -1,0 +1,43 @@
+{
+  "schema_version": "public-PGS-source-input-methods-v1",
+  "review_date": "2026-10-02",
+  "scope": "method_audit_only_not_scoring_or_commercial_authorization",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1371/journal.pmed.1004534.s001",
+      "sha256": "0f7b000b20127b1978821d2d394c144d17b233a5d56786bd9297a81b6112e2e1",
+      "verified_render_page": 1
+    },
+    {
+      "url": "https://doi.org/10.1371/journal.pmed.1004534.s002",
+      "sha256": "3684f2c95259aada769095be0227d0d1697b175f16846506369c018b0acc8b88",
+      "verified_render_page": 2
+    }
+  ],
+  "shared_cohort_methods": {
+    "array": "custom_Affymetrix_Axiom_CKB_approximately_800000_markers",
+    "autosomal_phasing": "SHAPEIT3",
+    "autosomal_imputation": "IMPUTE4",
+    "reference_panel": "1000_Genomes_phase3",
+    "score_software": "PLINK1.9",
+    "reported_score_command": "--score sum with default parameters",
+    "score_input_conversion_and_hardcall_threshold": "not_fully_reported_in_S1_S2",
+    "individual_score_locus_imputation_quality_threshold": "not_reported_in_S1_S2",
+    "GWAS_summary_INFO_0_3_is_not_individual_imputation_QC": true,
+    "software_mean_imputation_default": "documented_by_PLINK_not_evidence_of_actual_missingness",
+    "software_default_source": "https://www.cog-genomics.org/plink/1.9/score",
+    "project_policy": "complete_qualified_hardcalls_only_no_mean_fill_no_partial_sum"
+  },
+  "models": [
+    {
+      "source_pgs_id": "PGS005160",
+      "cohort_input": "array_phased_imputed",
+      "score_encoding": "risk_allele_dosage_reported_final_continuous_vs_hardcall_encoding_unspecified"
+    },
+    {
+      "source_pgs_id": "PGS005163",
+      "cohort_input": "array_phased_imputed",
+      "score_encoding": "risk_allele_dosage_reported_final_continuous_vs_hardcall_encoding_unspecified"
+    }
+  ]
+}

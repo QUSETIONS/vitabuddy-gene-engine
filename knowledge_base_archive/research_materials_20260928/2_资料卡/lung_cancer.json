@@ -1,0 +1,1564 @@
+{
+ "card_schema": "vitabuddy-risk-data-card-v1",
+ "generated_at": "2026-09-27",
+ "trait_id": "lung_cancer",
+ "name_cn": "肺癌",
+ "group": "oncology",
+ "outcome_candidate": "首次发生原发性肺癌（ICD-10 C33–C34）",
+ "outcome_definition": {
+  "status": "draft",
+  "note": "结局名称与预测期限仍为草案，需与临床/流行病学审核人共同锁定后才能进入建模。",
+  "horizon": null
+ },
+ "applicability": {
+  "status": "gap",
+  "note": "适用地区/年龄/性别或器官条件/祖源/既往病史规则尚未逐病种锁定。",
+  "gene_hints_to_check": []
+ },
+ "baseline": {
+  "has_china_baseline": true,
+  "has_age_specific_incidence": true,
+  "measure_type": "incidence",
+  "china_2022_estimate": {
+   "new_cases": 1060584,
+   "cumulative_risk_0_74_percent": 4.9,
+   "deaths": 733291,
+   "five_year_prevalence_cases": 1412775,
+   "national_rank_by_cases": 1,
+   "globocan_label": "Lung",
+   "note": null
+  },
+  "source": {
+   "source_name": "GLOBOCAN 2022 中国情况表（IARC Global Cancer Observatory）",
+   "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/160-china-fact-sheet.pdf",
+   "version": "Globocan 2022 (version 1.1) - 08.02.2024",
+   "incidence_source": "919 个次国家级登记处的最近期率加权/简单平均后应用于 2022 年人口",
+   "mortality_source": "无中国登记死亡数据，由发病估计经生存模型推导的死亡/发病比建模得到",
+   "population": "中国，2022，全年龄"
+  },
+  "ncc_source": {
+   "source_name": "国家癌症中心《2022 年中国恶性肿瘤流行情况分析》(Zheng RS, et al. 中华肿瘤杂志 2024; JNCC 2024)",
+   "url": "https://doi.org/10.1016/j.jncc.2024.01.006",
+   "pmid": "38468501",
+   "method": "700 个肿瘤登记处 2018 年数据 + 106 个连续监测登记处 2010–2018 年数据，按性别、城乡分层建立年龄-时期-队列模型外推 2022 年率，再乘以 2022 年人口",
+   "nature": "全国模型估计值，非逐个体观测值；国家癌症中心与 IARC GLOBOCAN 2022 中国数据同步发布且口径一致",
+   "population": "中国大陆全人群，2022 年",
+   "limitation": "年龄标准化率不能当作某个人的年龄别率；23 类癌种以外未单独估计"
+  },
+  "age_specific": {
+   "status": "complete",
+   "has_5year_age_band_rates": true,
+   "age_groups": [
+    "0-4",
+    "5-9",
+    "10-14",
+    "15-19",
+    "20-24",
+    "25-29",
+    "30-34",
+    "35-39",
+    "40-44",
+    "45-49",
+    "50-54",
+    "55-59",
+    "60-64",
+    "65-69",
+    "70-74",
+    "75+"
+   ],
+   "source": {
+    "source_name": "IARC Global Cancer Observatory（GLOBOCAN 2022 v1.1）官方 API",
+    "endpoint": "/data/rate/{types}/{sexes}/{populations}/{cancers}/?ages_group={start}_{end}",
+    "retrieved_at_utc": "2026-09-27T16:49:43Z",
+    "unit": "每 10 万人年（crude rate）",
+    "note": "GLOBOCAN 2022 中国数据为基于登记处数据的模型估计值，非直接观测；全国口径，不分城乡、不分省份。"
+   },
+   "incidence_rate_per_100k": {
+    "0|0": {
+     "0-4": {
+      "cases": 58,
+      "population": 61357618,
+      "rate_per_100k": 0.09
+     },
+     "5-9": {
+      "cases": 50,
+      "population": 89439256,
+      "rate_per_100k": 0.06
+     },
+     "10-14": {
+      "cases": 133,
+      "population": 89656877,
+      "rate_per_100k": 0.15
+     },
+     "15-19": {
+      "cases": 176,
+      "population": 77217723,
+      "rate_per_100k": 0.23
+     },
+     "20-24": {
+      "cases": 522,
+      "population": 72226979,
+      "rate_per_100k": 0.72
+     },
+     "25-29": {
+      "cases": 1693,
+      "population": 83526353,
+      "rate_per_100k": 2.03
+     },
+     "30-34": {
+      "cases": 4980,
+      "population": 115097913,
+      "rate_per_100k": 4.33
+     },
+     "35-39": {
+      "cases": 8837,
+      "population": 106845689,
+      "rate_per_100k": 8.27
+     },
+     "40-44": {
+      "cases": 15617,
+      "population": 96240220,
+      "rate_per_100k": 16.23
+     },
+     "45-49": {
+      "cases": 35227,
+      "population": 102989746,
+      "rate_per_100k": 34.2
+     },
+     "50-54": {
+      "cases": 91812,
+      "population": 124558145,
+      "rate_per_100k": 73.71
+     },
+     "55-59": {
+      "cases": 117372,
+      "population": 115239326,
+      "rate_per_100k": 101.85
+     },
+     "60-64": {
+      "cases": 130137,
+      "population": 69109028,
+      "rate_per_100k": 188.31
+     },
+     "65-69": {
+      "cases": 199576,
+      "population": 77900608,
+      "rate_per_100k": 256.19
+     },
+     "70-74": {
+      "cases": 177659,
+      "population": 56593463,
+      "rate_per_100k": 313.92
+     },
+     "75+": {
+      "cases": 276735,
+      "population": 73751062,
+      "rate_per_100k": 375.23
+     }
+    },
+    "0|1": {
+     "0-4": {
+      "cases": 16,
+      "population": 32119805,
+      "rate_per_100k": 0.05
+     },
+     "5-9": {
+      "cases": 27,
+      "population": 47320238,
+      "rate_per_100k": 0.06
+     },
+     "10-14": {
+      "cases": 103,
+      "population": 47906771,
+      "rate_per_100k": 0.22
+     },
+     "15-19": {
+      "cases": 88,
+      "population": 41446383,
+      "rate_per_100k": 0.21
+     },
+     "20-24": {
+      "cases": 283,
+      "population": 38468244,
+      "rate_per_100k": 0.74
+     },
+     "25-29": {
+      "cases": 791,
+      "population": 43963680,
+      "rate_per_100k": 1.8
+     },
+     "30-34": {
+      "cases": 1993,
+      "population": 59597721,
+      "rate_per_100k": 3.34
+     },
+     "35-39": {
+      "cases": 3653,
+      "population": 54894672,
+      "rate_per_100k": 6.65
+     },
+     "40-44": {
+      "cases": 6924,
+      "population": 49368805,
+      "rate_per_100k": 14.03
+     },
+     "45-49": {
+      "cases": 18362,
+      "population": 52527554,
+      "rate_per_100k": 34.96
+     },
+     "50-54": {
+      "cases": 52519,
+      "population": 62939059,
+      "rate_per_100k": 83.44
+     },
+     "55-59": {
+      "cases": 73057,
+      "population": 57826022,
+      "rate_per_100k": 126.34
+     },
+     "60-64": {
+      "cases": 85388,
+      "population": 34403876,
+      "rate_per_100k": 248.19
+     },
+     "65-69": {
+      "cases": 132486,
+      "population": 38269903,
+      "rate_per_100k": 346.19
+     },
+     "70-74": {
+      "cases": 116493,
+      "population": 27257737,
+      "rate_per_100k": 427.38
+     },
+     "75+": {
+      "cases": 166539,
+      "population": 32696542,
+      "rate_per_100k": 509.35
+     }
+    },
+    "0|2": {
+     "0-4": {
+      "cases": 42,
+      "population": 29237813,
+      "rate_per_100k": 0.14
+     },
+     "5-9": {
+      "cases": 23,
+      "population": 42119018,
+      "rate_per_100k": 0.05
+     },
+     "10-14": {
+      "cases": 30,
+      "population": 41750106,
+      "rate_per_100k": 0.07
+     },
+     "15-19": {
+      "cases": 88,
+      "population": 35771340,
+      "rate_per_100k": 0.25
+     },
+     "20-24": {
+      "cases": 239,
+      "population": 33758735,
+      "rate_per_100k": 0.71
+     },
+     "25-29": {
+      "cases": 902,
+      "population": 39562673,
+      "rate_per_100k": 2.28
+     },
+     "30-34": {
+      "cases": 2987,
+      "population": 55500192,
+      "rate_per_100k": 5.38
+     },
+     "35-39": {
+      "cases": 5184,
+      "population": 51951017,
+      "rate_per_100k": 9.98
+     },
+     "40-44": {
+      "cases": 8693,
+      "population": 46871415,
+      "rate_per_100k": 18.55
+     },
+     "45-49": {
+      "cases": 16865,
+      "population": 50462192,
+      "rate_per_100k": 33.42
+     },
+     "50-54": {
+      "cases": 39293,
+      "population": 61619086,
+      "rate_per_100k": 63.77
+     },
+     "55-59": {
+      "cases": 44315,
+      "population": 57413304,
+      "rate_per_100k": 77.19
+     },
+     "60-64": {
+      "cases": 44749,
+      "population": 34705152,
+      "rate_per_100k": 128.94
+     },
+     "65-69": {
+      "cases": 67090,
+      "population": 39630705,
+      "rate_per_100k": 169.29
+     },
+     "70-74": {
+      "cases": 61166,
+      "population": 29335726,
+      "rate_per_100k": 208.5
+     },
+     "75+": {
+      "cases": 110196,
+      "population": 41054520,
+      "rate_per_100k": 268.41
+     }
+    }
+   },
+   "mortality_rate_per_100k": {
+    "1|0": {
+     "0-4": {
+      "cases": 13,
+      "population": 61357618,
+      "rate_per_100k": 0.02
+     },
+     "5-9": {
+      "cases": 20,
+      "population": 89439256,
+      "rate_per_100k": 0.02
+     },
+     "10-14": {
+      "cases": 72,
+      "population": 89656877,
+      "rate_per_100k": 0.08
+     },
+     "15-19": {
+      "cases": 51,
+      "population": 77217723,
+      "rate_per_100k": 0.07
+     },
+     "20-24": {
+      "cases": 181,
+      "population": 72226979,
+      "rate_per_100k": 0.25
+     },
+     "25-29": {
+      "cases": 455,
+      "population": 83526353,
+      "rate_per_100k": 0.54
+     },
+     "30-34": {
+      "cases": 1515,
+      "population": 115097913,
+      "rate_per_100k": 1.32
+     },
+     "35-39": {
+      "cases": 2702,
+      "population": 106845689,
+      "rate_per_100k": 2.53
+     },
+     "40-44": {
+      "cases": 5872,
+      "population": 96240220,
+      "rate_per_100k": 6.1
+     },
+     "45-49": {
+      "cases": 15212,
+      "population": 102989746,
+      "rate_per_100k": 14.77
+     },
+     "50-54": {
+      "cases": 44682,
+      "population": 124558145,
+      "rate_per_100k": 35.87
+     },
+     "55-59": {
+      "cases": 61636,
+      "population": 115239326,
+      "rate_per_100k": 53.49
+     },
+     "60-64": {
+      "cases": 75618,
+      "population": 69109028,
+      "rate_per_100k": 109.42
+     },
+     "65-69": {
+      "cases": 131494,
+      "population": 77900608,
+      "rate_per_100k": 168.8
+     },
+     "70-74": {
+      "cases": 132810,
+      "population": 56593463,
+      "rate_per_100k": 234.67
+     },
+     "75+": {
+      "cases": 260958,
+      "population": 73751062,
+      "rate_per_100k": 353.84
+     }
+    },
+    "1|1": {
+     "0-4": {
+      "cases": 7,
+      "population": 32119805,
+      "rate_per_100k": 0.02
+     },
+     "5-9": {
+      "cases": 12,
+      "population": 47320238,
+      "rate_per_100k": 0.03
+     },
+     "10-14": {
+      "cases": 55,
+      "population": 47906771,
+      "rate_per_100k": 0.11
+     },
+     "15-19": {
+      "cases": 31,
+      "population": 41446383,
+      "rate_per_100k": 0.07
+     },
+     "20-24": {
+      "cases": 113,
+      "population": 38468244,
+      "rate_per_100k": 0.29
+     },
+     "25-29": {
+      "cases": 297,
+      "population": 43963680,
+      "rate_per_100k": 0.68
+     },
+     "30-34": {
+      "cases": 962,
+      "population": 59597721,
+      "rate_per_100k": 1.61
+     },
+     "35-39": {
+      "cases": 1666,
+      "population": 54894672,
+      "rate_per_100k": 3.03
+     },
+     "40-44": {
+      "cases": 3671,
+      "population": 49368805,
+      "rate_per_100k": 7.44
+     },
+     "45-49": {
+      "cases": 10103,
+      "population": 52527554,
+      "rate_per_100k": 19.23
+     },
+     "50-54": {
+      "cases": 31972,
+      "population": 62939059,
+      "rate_per_100k": 50.8
+     },
+     "55-59": {
+      "cases": 46627,
+      "population": 57826022,
+      "rate_per_100k": 80.63
+     },
+     "60-64": {
+      "cases": 57548,
+      "population": 34403876,
+      "rate_per_100k": 167.27
+     },
+     "65-69": {
+      "cases": 99144,
+      "population": 38269903,
+      "rate_per_100k": 259.07
+     },
+     "70-74": {
+      "cases": 96110,
+      "population": 27257737,
+      "rate_per_100k": 352.6
+     },
+     "75+": {
+      "cases": 167591,
+      "population": 32696542,
+      "rate_per_100k": 512.56
+     }
+    },
+    "1|2": {
+     "0-4": {
+      "cases": 6,
+      "population": 29237813,
+      "rate_per_100k": 0.02
+     },
+     "5-9": {
+      "cases": 8,
+      "population": 42119018,
+      "rate_per_100k": 0.02
+     },
+     "10-14": {
+      "cases": 17,
+      "population": 41750106,
+      "rate_per_100k": 0.04
+     },
+     "15-19": {
+      "cases": 20,
+      "population": 35771340,
+      "rate_per_100k": 0.06
+     },
+     "20-24": {
+      "cases": 68,
+      "population": 33758735,
+      "rate_per_100k": 0.2
+     },
+     "25-29": {
+      "cases": 158,
+      "population": 39562673,
+      "rate_per_100k": 0.4
+     },
+     "30-34": {
+      "cases": 553,
+      "population": 55500192,
+      "rate_per_100k": 1
+     },
+     "35-39": {
+      "cases": 1036,
+      "population": 51951017,
+      "rate_per_100k": 1.99
+     },
+     "40-44": {
+      "cases": 2201,
+      "population": 46871415,
+      "rate_per_100k": 4.7
+     },
+     "45-49": {
+      "cases": 5109,
+      "population": 50462192,
+      "rate_per_100k": 10.12
+     },
+     "50-54": {
+      "cases": 12710,
+      "population": 61619086,
+      "rate_per_100k": 20.63
+     },
+     "55-59": {
+      "cases": 15009,
+      "population": 57413304,
+      "rate_per_100k": 26.14
+     },
+     "60-64": {
+      "cases": 18070,
+      "population": 34705152,
+      "rate_per_100k": 52.07
+     },
+     "65-69": {
+      "cases": 32350,
+      "population": 39630705,
+      "rate_per_100k": 81.63
+     },
+     "70-74": {
+      "cases": 36700,
+      "population": 29335726,
+      "rate_per_100k": 125.1
+     },
+     "75+": {
+      "cases": 93367,
+      "population": 41054520,
+      "rate_per_100k": 227.42
+     }
+    }
+   },
+   "all_ages": {
+    "0|0": {
+     "cases": 1060584,
+     "population": 1411750006,
+     "rate_per_100k": 75.13
+    },
+    "0|1": {
+     "cases": 658722,
+     "population": 721007012,
+     "rate_per_100k": 91.36
+    },
+    "0|2": {
+     "cases": 401862,
+     "population": 690742994,
+     "rate_per_100k": 58.18
+    },
+    "1|0": {
+     "cases": 733291,
+     "population": 1411750006,
+     "rate_per_100k": 51.94
+    },
+    "1|1": {
+     "cases": 515909,
+     "population": 721007012,
+     "rate_per_100k": 71.55
+    },
+    "1|2": {
+     "cases": 217382,
+     "population": 690742994,
+     "rate_per_100k": 31.47
+    }
+   },
+   "all_cancer_reference": {
+    "source": {
+     "source_name": "国家癌症中心《2022 年中国恶性肿瘤流行情况分析》(Zheng RS, et al. 中华肿瘤杂志 2024; JNCC 2024)",
+     "url": "https://doi.org/10.1016/j.jncc.2024.01.006",
+     "pmid": "38468501",
+     "method": "700 个肿瘤登记处 2018 年数据 + 106 个连续监测登记处 2010–2018 年数据，按性别、城乡分层建立年龄-时期-队列模型外推 2022 年率，再乘以 2022 年人口",
+     "nature": "全国模型估计值，非逐个体观测值；国家癌症中心与 IARC GLOBOCAN 2022 中国数据同步发布且口径一致",
+     "population": "中国大陆全人群，2022 年",
+     "limitation": "年龄标准化率不能当作某个人的年龄别率；23 类癌种以外未单独估计"
+    },
+    "incidence": {
+     "0_34": "相对较低（原文未给单一数值）",
+     "35_39": 125.24,
+     "peak_age_group": "80–84",
+     "peak_rate": 1461.63,
+     "note": "男性 25–54 岁低于女性，60 岁以上高于女性"
+    },
+    "mortality": {
+     "rise_from": "40–44 岁组之后明显上升",
+     "peak_age_group": "85+",
+     "peak_rate": 1449.71
+    },
+    "unit": "per_100000"
+   },
+   "age_band_case_counts_2016": {
+    "source": {
+     "source_name": "国家癌症中心《Cancer incidence and mortality in China, 2016》(Zheng RS, et al. J Natl Cancer Cent 2022;2(1):1-9)",
+     "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000047",
+     "secondary_aggregation": "https://www.cancerfacts.cn/zh/cancer-burden-china-2016/",
+     "method": "682 个登记处提交、487 个质控合格（城市 287、农村 200）纳入，覆盖 3.82 亿人（占全国 27.6%）；全国数由登记处率外推",
+     "verification": "本轮的逐癌种数值来自公开二手汇总页（cancerfacts.cn）；总量（4,064,000 新发、2,413,500 死亡、ASIR 186.46）与原论文一致，但**逐癌种数值仍需回原论文表 2/表 3 逐条核对后才能入库**",
+     "note": "ASIR/ASMR 均按 Segi 世界标准人口；无中国 2000 标准人口口径"
+    },
+    "note": "2016 年报告的 5 个大年龄组（0-14/15-44/45-59/60-79/80+）分性别前 5 位癌种**新发病例数**；是病例数不是率，缺人口分母，只能用于量级核对。",
+    "male": {
+     "0-14": [
+      [
+       "leukemia",
+       4770
+      ],
+      [
+       "brain_cns",
+       2150
+      ],
+      [
+       "lymphoma",
+       1040
+      ],
+      [
+       "bone",
+       610
+      ],
+      [
+       "renal_cancer",
+       430
+      ]
+     ],
+     "15-44": [
+      [
+       "liver_cancer",
+       29070
+      ],
+      [
+       "thyroid_cancer",
+       22920
+      ],
+      [
+       "lung_cancer",
+       13980
+      ],
+      [
+       "colorectal_cancer",
+       12180
+      ],
+      [
+       "leukemia",
+       9810
+      ]
+     ],
+     "45-59": [
+      [
+       "lung_cancer",
+       123070
+      ],
+      [
+       "liver_cancer",
+       107780
+      ],
+      [
+       "gastric_cancer",
+       61970
+      ],
+      [
+       "colorectal_cancer",
+       60900
+      ],
+      [
+       "esophageal_cancer",
+       40780
+      ]
+     ],
+     "60-79": [
+      [
+       "lung_cancer",
+       338360
+      ],
+      [
+       "gastric_cancer",
+       171830
+      ],
+      [
+       "colorectal_cancer",
+       133990
+      ],
+      [
+       "liver_cancer",
+       129040
+      ],
+      [
+       "esophageal_cancer",
+       119270
+      ]
+     ],
+     "80+": [
+      [
+       "lung_cancer",
+       74260
+      ],
+      [
+       "gastric_cancer",
+       33800
+      ],
+      [
+       "colorectal_cancer",
+       31410
+      ],
+      [
+       "liver_cancer",
+       22550
+      ],
+      [
+       "prostate_cancer",
+       22310
+      ]
+     ]
+    },
+    "female": {
+     "0-14": [
+      [
+       "leukemia",
+       3470
+      ],
+      [
+       "brain_cns",
+       1510
+      ],
+      [
+       "lymphoma",
+       490
+      ],
+      [
+       "bone",
+       460
+      ],
+      [
+       "ovarian_cancer",
+       290
+      ]
+     ],
+     "15-44": [
+      [
+       "breast_cancer",
+       63140
+      ],
+      [
+       "thyroid_cancer",
+       60600
+      ],
+      [
+       "cervical_cancer",
+       26980
+      ],
+      [
+       "lung_cancer",
+       12600
+      ],
+      [
+       "ovarian_cancer",
+       10220
+      ]
+     ],
+     "45-59": [
+      [
+       "breast_cancer",
+       145540
+      ],
+      [
+       "thyroid_cancer",
+       66790
+      ],
+      [
+       "lung_cancer",
+       65260
+      ],
+      [
+       "cervical_cancer",
+       59360
+      ],
+      [
+       "colorectal_cancer",
+       40210
+      ]
+     ],
+     "60-79": [
+      [
+       "lung_cancer",
+       151020
+      ],
+      [
+       "colorectal_cancer",
+       90170
+      ],
+      [
+       "breast_cancer",
+       87750
+      ],
+      [
+       "gastric_cancer",
+       63610
+      ],
+      [
+       "liver_cancer",
+       53400
+      ]
+     ],
+     "80+": [
+      [
+       "lung_cancer",
+       49420
+      ],
+      [
+       "colorectal_cancer",
+       28880
+      ],
+      [
+       "gastric_cancer",
+       21680
+      ],
+      [
+       "liver_cancer",
+       17750
+      ],
+      [
+       "esophageal_cancer",
+       15610
+      ]
+     ]
+    }
+   }
+  },
+  "china_2016_by_sex": {
+   "source": {
+    "source_name": "国家癌症中心《Cancer incidence and mortality in China, 2016》(Zheng RS, et al. J Natl Cancer Cent 2022;2(1):1-9)",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2667005422000047",
+    "secondary_aggregation": "https://www.cancerfacts.cn/zh/cancer-burden-china-2016/",
+    "method": "682 个登记处提交、487 个质控合格（城市 287、农村 200）纳入，覆盖 3.82 亿人（占全国 27.6%）；全国数由登记处率外推",
+    "verification": "本轮的逐癌种数值来自公开二手汇总页（cancerfacts.cn）；总量（4,064,000 新发、2,413,500 死亡、ASIR 186.46）与原论文一致，但**逐癌种数值仍需回原论文表 2/表 3 逐条核对后才能入库**",
+    "note": "ASIR/ASMR 均按 Segi 世界标准人口；无中国 2000 标准人口口径"
+   },
+   "site_row": {
+    "cases": 828100,
+    "asir": 36.46,
+    "male_cases": 549800,
+    "male_asir": 49.78,
+    "female_cases": 278300,
+    "female_asir": 23.7,
+    "deaths": 657000,
+    "asmr": 28.09
+   },
+   "national_totals": {
+    "cases": 4064000,
+    "asir": 186.46,
+    "male_cases": 2234300,
+    "male_asir": 207.03,
+    "female_cases": 1829600,
+    "female_asir": 168.14,
+    "deaths": 2413500,
+    "asmr": 105.19
+   },
+   "note": "世界标化率（Segi）不能当个人年龄别率；用于与 2022 估计做趋势与量级交叉核对。"
+  },
+  "competing_mortality": {
+   "status": "partial",
+   "file": "raw/baseline/china_competing_mortality.json",
+   "readable": "raw/baseline/china_competing_mortality.md",
+   "source": "UN World Population Prospects 2024（经 Our World in Data 分发）",
+   "urls": [
+    "https://ourworldindata.org/grapher/deaths-by-age-group.csv",
+    "https://ourworldindata.org/grapher/population-by-five-year-age-group.csv"
+   ],
+   "granularity": "10 岁年龄组、男女合并、2015/2019/2023 三年",
+   "limitations": [
+    "10 岁组太粗，正式模型需要 5 岁组",
+    "未分性别",
+    "为 UN WPP 模型估计值，非中国官方登记死亡数据"
+   ],
+   "upgrade_path": "UN WPP 2024 生命表原始文件（5 岁组分性别 m_x）→ 中国死因监测数据集 → 七普生命表",
+   "example_2023_per_100000": {
+    "<9": 64.1,
+    "10-19": 28.8,
+    "20-29": 62.0,
+    "30-39": 92.9,
+    "40-49": 186.7,
+    "50-59": 499.0,
+    "60-69": 1372.5,
+    "70-79": 3415.0,
+    "80-89": 10713.8,
+    "90-99": 27605.0,
+    "100+": 58976.1
+   }
+  }
+ },
+ "lifestyle_factors": {
+  "status": "gap",
+  "note": "尚未取得该病种已验证联合模型中真实使用的因素定义、系数、参考组与缺失处理方案。"
+ },
+ "prs": {
+  "same_outcome_score_found": true,
+  "only_proxy_traits_available": false,
+  "same_outcome_score_count": 41,
+  "with_east_asian_evaluation": 10,
+  "ontology_traits_matched": [
+   {
+    "id": "MONDO_0005061",
+    "label": "lung adenocarcinoma"
+   },
+   {
+    "id": "MONDO_0005138",
+    "label": "lung carcinoma"
+   },
+   {
+    "id": "MONDO_0005233",
+    "label": "non-small cell lung carcinoma"
+   },
+   {
+    "id": "MONDO_0008903",
+    "label": "lung cancer"
+   },
+   {
+    "id": "MONDO_0021117",
+    "label": "lung neoplasm"
+   }
+  ],
+  "top_candidates": [
+   {
+    "pgs_id": "PGS000070",
+    "pgs_name": "PRS_LC_C",
+    "reported_trait": "Lung cancer",
+    "mapped_efo_label": "lung adenocarcinoma",
+    "match_class": "core_outcome",
+    "match_rule": "\\blung cancer\\b",
+    "n_variants": "19",
+    "weight_type": "ln(OR)",
+    "original_genome_build": "GRCh37",
+    "development_method": "Genomewide-significant SNPs, filtered to be specific to Chinese ancestry individuals",
+    "ancestry_gwas": "European:51.1|East Asian:48.9",
+    "ancestry_training": "",
+    "ancestry_evaluation": "East Asian:85.7|European:14.3",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000070/ScoringFiles/PGS000070.txt.gz",
+    "doi": "10.1016/S2213-2600(19)30144-4",
+    "PMID": "31326317",
+    "release_date": "2020-02-12",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS000109",
+      "n": "95408",
+      "cases": "1316.0",
+      "controls": "94092.0",
+      "ancestry_detail": "Chinese",
+      "country": "China",
+      "cohorts": "CKB",
+      "followup": "median:10.44;unit:years",
+      "phenotype": "Participants were followed-up for cancer events mainly through linkage with official death certificates, chronic disease registries, and the Chinese national health insurance system."
+     },
+     {
+      "sample_set": "PSS009987",
+      "n": "19546",
+      "cases": "10248.0",
+      "controls": "9298.0",
+      "ancestry_detail": "Chinese",
+      "country": "",
+      "cohorts": "",
+      "followup": "",
+      "phenotype": ""
+     },
+     {
+      "sample_set": "PSS011073",
+      "n": "381",
+      "cases": "",
+      "controls": "",
+      "ancestry_detail": "Chinese",
+      "country": "Singapore",
+      "cohorts": "SCHS",
+      "followup": "",
+      "phenotype": ""
+     },
+     {
+      "sample_set": "PSS011793",
+      "n": "100615",
+      "cases": "1392.0",
+      "controls": "99223.0",
+      "ancestry_detail": "Chinese",
+      "country": "China",
+      "cohorts": "CKB",
+      "followup": "",
+      "phenotype": ""
+     },
+     {
+      "sample_set": "PSS011835",
+      "n": "1090",
+      "cases": "48.0",
+      "controls": "1042.0",
+      "ancestry_detail": "Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "median:10.7;unit:years",
+      "phenotype": ""
+     },
+     {
+      "sample_set": "PSS011836",
+      "n": "1197",
+      "cases": "30.0",
+      "controls": "1167.0",
+      "ancestry_detail": "Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "median:10.0;unit:years",
+      "phenotype": ""
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS005169",
+    "pgs_name": "PRS25_LUAD",
+    "reported_trait": "Lung adenocarcinoma",
+    "mapped_efo_label": "lung adenocarcinoma",
+    "match_class": "core_outcome",
+    "match_rule": "\\blung adenocarcinoma\\b",
+    "n_variants": "25",
+    "weight_type": "log(OR)",
+    "original_genome_build": "GRCh37",
+    "development_method": "genome-wide significant SNPs",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS005169/ScoringFiles/PGS005169.txt.gz",
+    "doi": "10.1001/jamanetworkopen.2023.39254",
+    "PMID": "37955902",
+    "release_date": "2025-03-17",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS011947",
+      "n": "2048",
+      "cases": "1024.0",
+      "controls": "1024.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "GELAC",
+      "followup": "",
+      "phenotype": ""
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS005163",
+    "pgs_name": "PRS-LC",
+    "reported_trait": "Lung cancer",
+    "mapped_efo_label": "lung carcinoma",
+    "match_class": "core_outcome",
+    "match_rule": "\\blung cancer\\b",
+    "n_variants": "42",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh37",
+    "development_method": "Known susceptibility loci (genome-wide significant SNPs)",
+    "ancestry_gwas": "East Asian:90.6|European:9.4",
+    "ancestry_training": "",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS005163/ScoringFiles/PGS005163.txt.gz",
+    "doi": "10.1371/journal.pmed.1004534",
+    "PMID": "40019942",
+    "release_date": "2025-03-17",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS011939",
+      "n": "100219",
+      "cases": "1540.0",
+      "controls": "98679.0",
+      "ancestry_detail": "Chinese",
+      "country": "China",
+      "cohorts": "CKB",
+      "followup": "median:11.33;range:[10.18,12.26];unit:years",
+      "phenotype": "ICD-10: C33-34"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018520",
+    "pgs_name": "TPMI_165.1_Lassosum2",
+    "reported_trait": "Cancer of bronchus lung",
+    "mapped_efo_label": "bronchus cancer",
+    "match_class": "core_outcome",
+    "match_rule": "\\bcancer of bronchus\\b",
+    "n_variants": "1869",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "Lassosum2",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018520/ScoringFiles/PGS018520.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012418",
+      "n": "19875",
+      "cases": "512.0",
+      "controls": "19363.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "162, 209.21, 231.2, V10.11,C33, C34, C7A.090, D02.2, Z85.1"
+     }
+    ]
+   },
+   {
+    "pgs_id": "PGS018521",
+    "pgs_name": "TPMI_165.1_LDpred2",
+    "reported_trait": "Cancer of bronchus lung",
+    "mapped_efo_label": "bronchus cancer",
+    "match_class": "core_outcome",
+    "match_rule": "\\bcancer of bronchus\\b",
+    "n_variants": "939836",
+    "weight_type": "beta",
+    "original_genome_build": "GRCh38",
+    "development_method": "LDpred2",
+    "ancestry_gwas": "East Asian:100",
+    "ancestry_training": "East Asian:100",
+    "ancestry_evaluation": "East Asian:100",
+    "has_east_asian_development": true,
+    "has_east_asian_evaluation": true,
+    "ftp_scoring_file": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS018521/ScoringFiles/PGS018521.txt.gz",
+    "doi": "10.1038/s41586-025-09350-y",
+    "PMID": "41094136",
+    "release_date": "2026-07-29",
+    "license": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+    "east_asian_evaluation_samples": [
+     {
+      "sample_set": "PSS012417",
+      "n": "19875",
+      "cases": "512.0",
+      "controls": "19363.0",
+      "ancestry_detail": "Han Chinese",
+      "country": "Taiwan",
+      "cohorts": "TPMI",
+      "followup": "",
+      "phenotype": "162, 209.21, 231.2, V10.11,C33, C34, C7A.090, D02.2, Z85.1"
+     }
+    ]
+   }
+  ],
+  "east_asian_reported_performance": [
+   {
+    "pgs_id": "PGS000070",
+    "pgs_name": "PRS_LC_C",
+    "reported_trait": "Lung cancer",
+    "n": "95408",
+    "cases": "1316.0",
+    "controls": "94092.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "CKB",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "31326317",
+    "doi": "10.1016/S2213-2600(19)30144-4"
+   },
+   {
+    "pgs_id": "PGS000070",
+    "pgs_name": "PRS_LC_C",
+    "reported_trait": "Lung cancer",
+    "n": "19546",
+    "cases": "10248.0",
+    "controls": "9298.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "36265503",
+    "doi": "10.1016/s1470-2045(22)00600-3"
+   },
+   {
+    "pgs_id": "PGS000070",
+    "pgs_name": "PRS_LC_C",
+    "reported_trait": "Lung cancer",
+    "n": "19546",
+    "cases": "10248.0",
+    "controls": "9298.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "",
+    "OR": "2.36 [1.09,5.08]",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "36265503",
+    "doi": "10.1016/s1470-2045(22)00600-3"
+   },
+   {
+    "pgs_id": "PGS000070",
+    "pgs_name": "PRS_LC_C",
+    "reported_trait": "Lung cancer",
+    "n": "381",
+    "cases": "",
+    "controls": "",
+    "ancestry_detail": "Chinese",
+    "cohorts": "SCHS",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.68 [0.65,0.71]",
+    "C_index": "",
+    "PMID": "36971353",
+    "doi": "10.7554/elife.82608"
+   },
+   {
+    "pgs_id": "PGS000070",
+    "pgs_name": "PRS_LC_C",
+    "reported_trait": "Lung cancer",
+    "n": "100615",
+    "cases": "1392.0",
+    "controls": "99223.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "CKB",
+    "OR": "",
+    "HR": "1.19 [1.13,1.25]",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "37676847",
+    "doi": "10.1093/ije/dyad118"
+   },
+   {
+    "pgs_id": "PGS000070",
+    "pgs_name": "PRS_LC_C",
+    "reported_trait": "Lung cancer",
+    "n": "1197",
+    "cases": "30.0",
+    "controls": "1167.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "39348659",
+    "doi": "10.1200/po.24.00236"
+   },
+   {
+    "pgs_id": "PGS000070",
+    "pgs_name": "PRS_LC_C",
+    "reported_trait": "Lung cancer",
+    "n": "1090",
+    "cases": "48.0",
+    "controls": "1042.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "39348659",
+    "doi": "10.1200/po.24.00236"
+   },
+   {
+    "pgs_id": "PGS005169",
+    "pgs_name": "PRS25_LUAD",
+    "reported_trait": "Lung adenocarcinoma",
+    "n": "2048",
+    "cases": "1024.0",
+    "controls": "1024.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "GELAC",
+    "OR": "1.6 [1.46,1.75]",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "37955902",
+    "doi": "10.1001/jamanetworkopen.2023.39254"
+   },
+   {
+    "pgs_id": "PGS005169",
+    "pgs_name": "PRS25_LUAD",
+    "reported_trait": "Lung adenocarcinoma",
+    "n": "2048",
+    "cases": "1024.0",
+    "controls": "1024.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "GELAC",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "",
+    "C_index": "",
+    "PMID": "37955902",
+    "doi": "10.1001/jamanetworkopen.2023.39254"
+   },
+   {
+    "pgs_id": "PGS005163",
+    "pgs_name": "PRS-LC",
+    "reported_trait": "Lung cancer",
+    "n": "100219",
+    "cases": "1540.0",
+    "controls": "98679.0",
+    "ancestry_detail": "Chinese",
+    "cohorts": "CKB",
+    "OR": "",
+    "HR": "1.22 [1.16,1.28]",
+    "beta": "0.199",
+    "AUROC": "",
+    "C_index": "0.55",
+    "PMID": "40019942",
+    "doi": "10.1371/journal.pmed.1004534"
+   },
+   {
+    "pgs_id": "PGS018520",
+    "pgs_name": "TPMI_165.1_Lassosum2",
+    "reported_trait": "Cancer of bronchus lung",
+    "n": "19875",
+    "cases": "512.0",
+    "controls": "19363.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.60747412510329",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018521",
+    "pgs_name": "TPMI_165.1_LDpred2",
+    "reported_trait": "Cancer of bronchus lung",
+    "n": "19875",
+    "cases": "512.0",
+    "controls": "19363.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.621433173933533",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018522",
+    "pgs_name": "TPMI_165.1_MegaPRS",
+    "reported_trait": "Cancer of bronchus lung",
+    "n": "19875",
+    "cases": "512.0",
+    "controls": "19363.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.594242240355317",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018523",
+    "pgs_name": "TPMI_165.1_PRS-CS",
+    "reported_trait": "Cancer of bronchus lung",
+    "n": "19875",
+    "cases": "512.0",
+    "controls": "19363.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.621056630235501",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS018524",
+    "pgs_name": "TPMI_165.1_SBayesR",
+    "reported_trait": "Cancer of bronchus lung",
+    "n": "19875",
+    "cases": "512.0",
+    "controls": "19363.0",
+    "ancestry_detail": "Han Chinese",
+    "cohorts": "TPMI",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.615013774660435",
+    "C_index": "",
+    "PMID": "41094136",
+    "doi": "10.1038/s41586-025-09350-y"
+   },
+   {
+    "pgs_id": "PGS001392",
+    "pgs_name": "GBE_FH1001",
+    "reported_trait": "Family history of lung cancer",
+    "n": "1704",
+    "cases": "440.0",
+    "controls": "1264.0",
+    "ancestry_detail": "",
+    "cohorts": "UKB",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.585 [0.55514,0.61486]",
+    "C_index": "",
+    "PMID": "35324888",
+    "doi": "10.1371/journal.pgen.1010105"
+   },
+   {
+    "pgs_id": "PGS000721",
+    "pgs_name": "PRS_Lung",
+    "reported_trait": "Lung cancer",
+    "n": "181",
+    "cases": "",
+    "controls": "",
+    "ancestry_detail": "Chinese",
+    "cohorts": "SCHS",
+    "OR": "",
+    "HR": "",
+    "beta": "",
+    "AUROC": "0.69 [0.65,0.73]",
+    "C_index": "",
+    "PMID": "36971353",
+    "doi": "10.7554/elife.82608"
+   }
+  ],
+  "proxy_scores_if_no_same_outcome": [],
+  "full_score_list_file": "raw/pgs/pgs_by_disease.json#lung_cancer",
+  "gaps": [
+   "效应等位基因方向、参考基因组版本、位点匹配率与缺失率尚未对本项目 WGS 调用集核对",
+   "评分文件的 SHA-256、许可证与下载时间尚未逐文件登记",
+   "尚无模型预先声明的缺失位点/质控失败处理方案"
+  ]
+ },
+ "monogenic_evidence": {
+  "clingen_curation_count": 0,
+  "clingen_hint_gene_hits": 0,
+  "curations": [],
+  "gaps": [
+   "ClinVar 变异级分类（提交者、审核状态、冲突）尚未逐变异采集",
+   "年龄相关外显率/风险曲线资料尚未采集"
+  ]
+ },
+ "tier_thresholds": {
+  "status": "gap",
+  "note": "高/中/低两条界线尚无指南或决策分析依据，也未预先登记审核人与版本。"
+ },
+ "provenance": {
+  "data_files": [
+   "raw/pgs/pgs_all_metadata_scores.csv",
+   "raw/pgs/pgs_all_metadata_performance_metrics.csv",
+   "raw/pgs/pgs_all_metadata_evaluation_sample_sets.csv",
+   "raw/pgs/pgs_all_metadata_score_development_samples.csv",
+   "raw/clingen/gene_validity_download.txt"
+  ],
+  "collection_scripts": [
+   "scripts/disease_master.py",
+   "scripts/step1_trait_map.py",
+   "scripts/step2_pgs_slice.py",
+   "scripts/step3_clingen.py",
+   "scripts/baseline_china.py",
+   "scripts/step5_build_cards.py"
+  ],
+  "pgs_catalog_snapshot_note": "PGS Catalog 全量元数据导出，导出日期 2026-09-27；目录会持续更新，引用时须记录快照日期",
+  "clingen_snapshot_note": "ClinGen gene-disease validity 官网 download 端点导出，文件头标注 FILE CREATED: 2026-09-27",
+  "reviewer": null,
+  "version": "0.1-draft"
+ },
+ "conclusion": {
+  "verdict": "可进入验证",
+  "reason": "同结局评分、东亚评估证据、中国分癌种 × 5 岁年龄组发病率（GLOBOCAN 2022）均已取得；下一步需完成位点质控、目标人群校准、独立验证和两条界线审批，通过前仍不得发个人等级。基线为模型估计值，正式上线前应替换为中国登记口径，并补 75 岁以上分组。"
+ },
+ "readiness_checklist": [
+  {
+   "item": "算的病和时间范围说清楚了吗？",
+   "status": "部分",
+   "detail": "结局名称有 ICD 草案，但预测期限（未来几年、从几岁起算）尚未与临床审核人锁定。"
+  },
+  {
+   "item": "人群基线是中国目标人群、年龄别的新发率吗？",
+   "status": "是",
+   "detail": "已取得中国全国分癌种 × 5 岁年龄组发病率（GLOBOCAN 2022，逐年龄组含病例数与人口分母，各年龄组之和与全年龄合计完全吻合）。**待补**：GLOBOCAN 为模型估计值，正式上线前应替换为《中国肿瘤登记年报》或 GBD 2021 的中国观测口径，并补 75–79/80–84/85+ 的分组（当前 75+ 为合并组）。"
+  },
+  {
+   "item": "基因权重、效应等位基因、参考基因组和检测质控都对得上吗？",
+   "status": "否",
+   "detail": "目录层面的变异数/权重类型/构建版本已登记（见 prs 字段与评分文件登记表），但尚未对本项目 WGS 调用集做位点匹配率、等位基因方向与质控核对。"
+  },
+  {
+   "item": "生活因素的定义和模型系数来自同一适用模型吗？",
+   "status": "否",
+   "detail": "尚未取得任何病种的已验证联合模型系数与缺失处理方案。"
+  },
+  {
+   "item": "遗传分数、年龄基线和个人因素在同一目标人群有联合校准/独立验证吗？",
+   "status": "否",
+   "detail": "尚无联合模型，更无目标人群校准与独立验证。"
+  },
+  {
+   "item": "两条分级线有证据和对应行动吗？",
+   "status": "否",
+   "detail": "未取得任何指南或决策分析支持的 T1/T2 界线。"
+  },
+  {
+   "item": "任一用户结果都能追溯输入、数据、代码、阈值和版本吗？",
+   "status": "部分",
+   "detail": "采集包本身可追溯（脚本、快照日期、匹配日志、评分文件登记表齐全），但模型与阈值尚不存在。"
+  }
+ ],
+ "readiness_pass_count": 1
+}

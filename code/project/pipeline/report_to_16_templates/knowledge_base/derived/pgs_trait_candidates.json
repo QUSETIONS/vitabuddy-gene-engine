@@ -1,0 +1,5989 @@
+{
+  "dataset_id": "vitabuddy_pgs_trait_candidate_index",
+  "retrieved_at": "2026-09-27T07:18:26+00:00",
+  "source": "PGS Catalog REST API trait/search",
+  "source_url": "https://www.pgscatalog.org/rest/",
+  "method": "Exact matched ontology label for each declared disease alias; PGS IDs deduplicated within each condition.",
+  "caution": "Counts are discovery leads, not approved or validated models. Parent/child traits are not merged unless explicitly queried. Score-level license, ancestry, weight file, phenotype, independent validation and platform compatibility remain to be reviewed.",
+  "conditions": [
+    {
+      "condition_id": "lung_cancer",
+      "search_aliases": [
+        "lung cancer",
+        "lung carcinoma"
+      ],
+      "exact_trait_match_count": 2,
+      "unique_associated_pgs_id_count": 31,
+      "associated_pgs_ids": [
+        "PGS000078",
+        "PGS000156",
+        "PGS000388",
+        "PGS000389",
+        "PGS000390",
+        "PGS000391",
+        "PGS000392",
+        "PGS000393",
+        "PGS000394",
+        "PGS000395",
+        "PGS000396",
+        "PGS000397",
+        "PGS000721",
+        "PGS000740",
+        "PGS000789",
+        "PGS000880",
+        "PGS002270",
+        "PGS002808",
+        "PGS003391",
+        "PGS004164",
+        "PGS004165",
+        "PGS004246",
+        "PGS004325",
+        "PGS004442",
+        "PGS004512",
+        "PGS004691",
+        "PGS004860",
+        "PGS004884",
+        "PGS004955",
+        "PGS005163",
+        "PGS005397"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0008903",
+          "trait_label": "lung cancer",
+          "associated_pgs_ids": [
+            "PGS000388",
+            "PGS000389",
+            "PGS000390",
+            "PGS000391",
+            "PGS000392",
+            "PGS000393",
+            "PGS000394",
+            "PGS000395",
+            "PGS000396",
+            "PGS000397",
+            "PGS005397"
+          ],
+          "matched_aliases": [
+            "lung cancer"
+          ]
+        },
+        {
+          "trait_id": "MONDO_0005138",
+          "trait_label": "lung carcinoma",
+          "associated_pgs_ids": [
+            "PGS000078",
+            "PGS000156",
+            "PGS000721",
+            "PGS000740",
+            "PGS000789",
+            "PGS000880",
+            "PGS002270",
+            "PGS002808",
+            "PGS003391",
+            "PGS004164",
+            "PGS004165",
+            "PGS004246",
+            "PGS004325",
+            "PGS004442",
+            "PGS004512",
+            "PGS004691",
+            "PGS004860",
+            "PGS004884",
+            "PGS004955",
+            "PGS005163"
+          ],
+          "matched_aliases": [
+            "lung carcinoma"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "gastric_cancer",
+      "search_aliases": [
+        "gastric cancer",
+        "stomach cancer"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 8,
+      "associated_pgs_ids": [
+        "PGS002299",
+        "PGS005161",
+        "PGS018480",
+        "PGS018481",
+        "PGS018482",
+        "PGS018483",
+        "PGS018484",
+        "PGS019954"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0001056",
+          "trait_label": "gastric cancer",
+          "associated_pgs_ids": [
+            "PGS002299",
+            "PGS005161",
+            "PGS018480",
+            "PGS018481",
+            "PGS018482",
+            "PGS018483",
+            "PGS018484",
+            "PGS019954"
+          ],
+          "matched_aliases": [
+            "gastric cancer"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "liver_cancer",
+      "search_aliases": [
+        "liver cancer",
+        "hepatocellular carcinoma"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 10,
+      "associated_pgs_ids": [
+        "PGS018500",
+        "PGS018501",
+        "PGS018502",
+        "PGS018503",
+        "PGS018504",
+        "PGS018505",
+        "PGS018506",
+        "PGS018507",
+        "PGS018508",
+        "PGS018509"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0002691",
+          "trait_label": "liver cancer",
+          "associated_pgs_ids": [
+            "PGS018500",
+            "PGS018501",
+            "PGS018502",
+            "PGS018503",
+            "PGS018504",
+            "PGS018505",
+            "PGS018506",
+            "PGS018507",
+            "PGS018508",
+            "PGS018509"
+          ],
+          "matched_aliases": [
+            "liver cancer"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "colorectal_cancer",
+      "search_aliases": [
+        "colorectal cancer",
+        "colon cancer",
+        "rectal cancer"
+      ],
+      "exact_trait_match_count": 2,
+      "unique_associated_pgs_id_count": 55,
+      "associated_pgs_ids": [
+        "PGS000055",
+        "PGS000074",
+        "PGS000146",
+        "PGS000147",
+        "PGS000148",
+        "PGS000149",
+        "PGS000150",
+        "PGS000151",
+        "PGS000154",
+        "PGS000367",
+        "PGS000368",
+        "PGS000369",
+        "PGS000370",
+        "PGS000371",
+        "PGS000372",
+        "PGS000373",
+        "PGS000374",
+        "PGS000375",
+        "PGS000383",
+        "PGS000384",
+        "PGS000720",
+        "PGS000734",
+        "PGS000765",
+        "PGS000785",
+        "PGS000801",
+        "PGS000802",
+        "PGS001776",
+        "PGS001802",
+        "PGS002013",
+        "PGS002252",
+        "PGS002265",
+        "PGS002742",
+        "PGS002743",
+        "PGS002744",
+        "PGS002758",
+        "PGS003395",
+        "PGS003431",
+        "PGS003432",
+        "PGS003433",
+        "PGS003434",
+        "PGS003435",
+        "PGS003436",
+        "PGS003439",
+        "PGS003760",
+        "PGS003850",
+        "PGS003851",
+        "PGS003852",
+        "PGS004945",
+        "PGS005402",
+        "PGS012583",
+        "PGS018485",
+        "PGS018486",
+        "PGS018487",
+        "PGS018488",
+        "PGS018489"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005575",
+          "trait_label": "colorectal cancer",
+          "associated_pgs_ids": [
+            "PGS000055",
+            "PGS000074",
+            "PGS000146",
+            "PGS000147",
+            "PGS000148",
+            "PGS000149",
+            "PGS000150",
+            "PGS000151",
+            "PGS000154",
+            "PGS000367",
+            "PGS000368",
+            "PGS000369",
+            "PGS000370",
+            "PGS000371",
+            "PGS000372",
+            "PGS000373",
+            "PGS000374",
+            "PGS000375",
+            "PGS000720",
+            "PGS000734",
+            "PGS000765",
+            "PGS000785",
+            "PGS000801",
+            "PGS000802",
+            "PGS001776",
+            "PGS001802",
+            "PGS002013",
+            "PGS002252",
+            "PGS002265",
+            "PGS002742",
+            "PGS002743",
+            "PGS002744",
+            "PGS002758",
+            "PGS003395",
+            "PGS003431",
+            "PGS003432",
+            "PGS003433",
+            "PGS003434",
+            "PGS003435",
+            "PGS003436",
+            "PGS003439",
+            "PGS003760",
+            "PGS003850",
+            "PGS003851",
+            "PGS003852",
+            "PGS004945",
+            "PGS005402",
+            "PGS012583",
+            "PGS018485",
+            "PGS018486",
+            "PGS018487",
+            "PGS018488",
+            "PGS018489"
+          ],
+          "matched_aliases": [
+            "colorectal cancer"
+          ]
+        },
+        {
+          "trait_id": "MONDO_0006519",
+          "trait_label": "rectal cancer",
+          "associated_pgs_ids": [
+            "PGS000383",
+            "PGS000384"
+          ],
+          "matched_aliases": [
+            "rectal cancer"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "esophageal_cancer",
+      "search_aliases": [
+        "esophageal cancer",
+        "esophagus cancer"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 9,
+      "associated_pgs_ids": [
+        "PGS000363",
+        "PGS000364",
+        "PGS000365",
+        "PGS000366",
+        "PGS018475",
+        "PGS018476",
+        "PGS018477",
+        "PGS018478",
+        "PGS018479"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0007576",
+          "trait_label": "esophageal cancer",
+          "associated_pgs_ids": [
+            "PGS000363",
+            "PGS000364",
+            "PGS000365",
+            "PGS000366",
+            "PGS018475",
+            "PGS018476",
+            "PGS018477",
+            "PGS018478",
+            "PGS018479"
+          ],
+          "matched_aliases": [
+            "esophageal cancer"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "pancreatic_cancer",
+      "search_aliases": [
+        "pancreatic cancer",
+        "pancreatic carcinoma"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "thyroid_cancer",
+      "search_aliases": [
+        "thyroid cancer",
+        "thyroid carcinoma"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 5,
+      "associated_pgs_ids": [
+        "PGS018580",
+        "PGS018581",
+        "PGS018582",
+        "PGS018583",
+        "PGS018584"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0002108",
+          "trait_label": "thyroid cancer",
+          "associated_pgs_ids": [
+            "PGS018580",
+            "PGS018581",
+            "PGS018582",
+            "PGS018583",
+            "PGS018584"
+          ],
+          "matched_aliases": [
+            "thyroid cancer"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "breast_cancer",
+      "search_aliases": [
+        "breast cancer",
+        "breast carcinoma",
+        "female breast carcinoma"
+      ],
+      "exact_trait_match_count": 3,
+      "unique_associated_pgs_id_count": 160,
+      "associated_pgs_ids": [
+        "PGS000001",
+        "PGS000004",
+        "PGS000007",
+        "PGS000015",
+        "PGS000028",
+        "PGS000029",
+        "PGS000045",
+        "PGS000050",
+        "PGS000051",
+        "PGS000052",
+        "PGS000072",
+        "PGS000153",
+        "PGS000317",
+        "PGS000332",
+        "PGS000335",
+        "PGS000344",
+        "PGS000345",
+        "PGS000472",
+        "PGS000473",
+        "PGS000474",
+        "PGS000475",
+        "PGS000476",
+        "PGS000477",
+        "PGS000478",
+        "PGS000479",
+        "PGS000480",
+        "PGS000481",
+        "PGS000482",
+        "PGS000483",
+        "PGS000484",
+        "PGS000485",
+        "PGS000486",
+        "PGS000487",
+        "PGS000488",
+        "PGS000489",
+        "PGS000490",
+        "PGS000491",
+        "PGS000492",
+        "PGS000493",
+        "PGS000494",
+        "PGS000495",
+        "PGS000496",
+        "PGS000497",
+        "PGS000498",
+        "PGS000499",
+        "PGS000500",
+        "PGS000501",
+        "PGS000502",
+        "PGS000503",
+        "PGS000504",
+        "PGS000505",
+        "PGS000506",
+        "PGS000507",
+        "PGS000508",
+        "PGS000509",
+        "PGS000510",
+        "PGS000511",
+        "PGS000512",
+        "PGS000513",
+        "PGS000514",
+        "PGS000515",
+        "PGS000516",
+        "PGS000517",
+        "PGS000518",
+        "PGS000519",
+        "PGS000520",
+        "PGS000521",
+        "PGS000522",
+        "PGS000523",
+        "PGS000524",
+        "PGS000525",
+        "PGS000526",
+        "PGS000527",
+        "PGS000528",
+        "PGS000529",
+        "PGS000530",
+        "PGS000531",
+        "PGS000532",
+        "PGS000533",
+        "PGS000534",
+        "PGS000535",
+        "PGS000536",
+        "PGS000537",
+        "PGS000538",
+        "PGS000539",
+        "PGS000540",
+        "PGS000773",
+        "PGS000783",
+        "PGS000873",
+        "PGS001336",
+        "PGS001778",
+        "PGS001804",
+        "PGS002015",
+        "PGS002242",
+        "PGS002294",
+        "PGS003380",
+        "PGS003396",
+        "PGS003397",
+        "PGS003398",
+        "PGS003399",
+        "PGS003738",
+        "PGS003758",
+        "PGS003759",
+        "PGS003983",
+        "PGS003999",
+        "PGS004025",
+        "PGS004040",
+        "PGS004053",
+        "PGS004069",
+        "PGS004083",
+        "PGS004107",
+        "PGS004123",
+        "PGS004137",
+        "PGS004153",
+        "PGS004166",
+        "PGS004167",
+        "PGS004168",
+        "PGS004169",
+        "PGS004170",
+        "PGS004242",
+        "PGS004295",
+        "PGS004296",
+        "PGS004297",
+        "PGS004298",
+        "PGS004299",
+        "PGS004441",
+        "PGS004511",
+        "PGS004579",
+        "PGS004611",
+        "PGS004688",
+        "PGS004737",
+        "PGS004738",
+        "PGS004865",
+        "PGS004869",
+        "PGS004893",
+        "PGS005104",
+        "PGS005164",
+        "PGS005345",
+        "PGS005346",
+        "PGS005347",
+        "PGS005348",
+        "PGS005349",
+        "PGS005378",
+        "PGS005379",
+        "PGS005396",
+        "PGS018525",
+        "PGS018526",
+        "PGS018527",
+        "PGS018528",
+        "PGS018529",
+        "PGS018530",
+        "PGS018531",
+        "PGS018532",
+        "PGS018533",
+        "PGS018534",
+        "PGS018535",
+        "PGS018536",
+        "PGS018537",
+        "PGS018538",
+        "PGS018539"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0007254",
+          "trait_label": "breast cancer",
+          "associated_pgs_ids": [
+            "PGS018525",
+            "PGS018526",
+            "PGS018527",
+            "PGS018528",
+            "PGS018529",
+            "PGS018530",
+            "PGS018531",
+            "PGS018532",
+            "PGS018533",
+            "PGS018534"
+          ],
+          "matched_aliases": [
+            "breast cancer"
+          ]
+        },
+        {
+          "trait_id": "MONDO_0004989",
+          "trait_label": "breast carcinoma",
+          "associated_pgs_ids": [
+            "PGS000001",
+            "PGS000004",
+            "PGS000007",
+            "PGS000015",
+            "PGS000028",
+            "PGS000029",
+            "PGS000045",
+            "PGS000050",
+            "PGS000051",
+            "PGS000052",
+            "PGS000072",
+            "PGS000153",
+            "PGS000317",
+            "PGS000332",
+            "PGS000335",
+            "PGS000344",
+            "PGS000345",
+            "PGS000472",
+            "PGS000473",
+            "PGS000474",
+            "PGS000475",
+            "PGS000476",
+            "PGS000477",
+            "PGS000478",
+            "PGS000479",
+            "PGS000480",
+            "PGS000481",
+            "PGS000482",
+            "PGS000483",
+            "PGS000484",
+            "PGS000485",
+            "PGS000486",
+            "PGS000487",
+            "PGS000488",
+            "PGS000489",
+            "PGS000490",
+            "PGS000491",
+            "PGS000492",
+            "PGS000493",
+            "PGS000494",
+            "PGS000495",
+            "PGS000496",
+            "PGS000497",
+            "PGS000498",
+            "PGS000499",
+            "PGS000500",
+            "PGS000501",
+            "PGS000502",
+            "PGS000503",
+            "PGS000504",
+            "PGS000505",
+            "PGS000506",
+            "PGS000507",
+            "PGS000508",
+            "PGS000509",
+            "PGS000510",
+            "PGS000511",
+            "PGS000512",
+            "PGS000513",
+            "PGS000514",
+            "PGS000515",
+            "PGS000516",
+            "PGS000517",
+            "PGS000518",
+            "PGS000519",
+            "PGS000520",
+            "PGS000521",
+            "PGS000522",
+            "PGS000523",
+            "PGS000524",
+            "PGS000525",
+            "PGS000526",
+            "PGS000527",
+            "PGS000528",
+            "PGS000529",
+            "PGS000530",
+            "PGS000531",
+            "PGS000532",
+            "PGS000533",
+            "PGS000534",
+            "PGS000535",
+            "PGS000536",
+            "PGS000537",
+            "PGS000538",
+            "PGS000539",
+            "PGS000540",
+            "PGS000773",
+            "PGS000783",
+            "PGS000873",
+            "PGS001336",
+            "PGS001778",
+            "PGS001804",
+            "PGS002015",
+            "PGS002242",
+            "PGS002294",
+            "PGS003380",
+            "PGS003396",
+            "PGS003397",
+            "PGS003398",
+            "PGS003399",
+            "PGS003738",
+            "PGS003758",
+            "PGS003759",
+            "PGS003983",
+            "PGS003999",
+            "PGS004025",
+            "PGS004040",
+            "PGS004053",
+            "PGS004069",
+            "PGS004083",
+            "PGS004107",
+            "PGS004123",
+            "PGS004137",
+            "PGS004153",
+            "PGS004166",
+            "PGS004167",
+            "PGS004168",
+            "PGS004169",
+            "PGS004170",
+            "PGS004242",
+            "PGS004295",
+            "PGS004296",
+            "PGS004297",
+            "PGS004298",
+            "PGS004299",
+            "PGS004441",
+            "PGS004511",
+            "PGS004579",
+            "PGS004611",
+            "PGS004688",
+            "PGS004737",
+            "PGS004738",
+            "PGS004865",
+            "PGS004869",
+            "PGS004893",
+            "PGS005104",
+            "PGS005164",
+            "PGS005345",
+            "PGS005346",
+            "PGS005347",
+            "PGS005348",
+            "PGS005349",
+            "PGS005378",
+            "PGS005379",
+            "PGS005396"
+          ],
+          "matched_aliases": [
+            "breast carcinoma"
+          ]
+        },
+        {
+          "trait_id": "MONDO_0004379",
+          "trait_label": "female breast carcinoma",
+          "associated_pgs_ids": [
+            "PGS018535",
+            "PGS018536",
+            "PGS018537",
+            "PGS018538",
+            "PGS018539"
+          ],
+          "matched_aliases": [
+            "female breast carcinoma"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "prostate_cancer",
+      "search_aliases": [
+        "prostate cancer",
+        "prostate carcinoma"
+      ],
+      "exact_trait_match_count": 2,
+      "unique_associated_pgs_id_count": 100,
+      "associated_pgs_ids": [
+        "PGS000030",
+        "PGS000044",
+        "PGS000049",
+        "PGS000067",
+        "PGS000084",
+        "PGS000160",
+        "PGS000333",
+        "PGS000348",
+        "PGS000565",
+        "PGS000566",
+        "PGS000567",
+        "PGS000568",
+        "PGS000569",
+        "PGS000570",
+        "PGS000571",
+        "PGS000572",
+        "PGS000573",
+        "PGS000574",
+        "PGS000575",
+        "PGS000576",
+        "PGS000577",
+        "PGS000578",
+        "PGS000579",
+        "PGS000580",
+        "PGS000581",
+        "PGS000582",
+        "PGS000583",
+        "PGS000584",
+        "PGS000585",
+        "PGS000586",
+        "PGS000587",
+        "PGS000588",
+        "PGS000589",
+        "PGS000590",
+        "PGS000591",
+        "PGS000592",
+        "PGS000662",
+        "PGS000714",
+        "PGS000719",
+        "PGS000733",
+        "PGS000741",
+        "PGS000742",
+        "PGS000751",
+        "PGS000795",
+        "PGS000878",
+        "PGS000881",
+        "PGS001291",
+        "PGS001805",
+        "PGS002016",
+        "PGS002240",
+        "PGS002241",
+        "PGS002268",
+        "PGS002791",
+        "PGS002792",
+        "PGS002793",
+        "PGS002796",
+        "PGS002797",
+        "PGS002798",
+        "PGS002799",
+        "PGS003331",
+        "PGS003415",
+        "PGS003418",
+        "PGS003419",
+        "PGS003460",
+        "PGS003743",
+        "PGS003765",
+        "PGS003766",
+        "PGS003985",
+        "PGS004001",
+        "PGS004027",
+        "PGS004042",
+        "PGS004055",
+        "PGS004071",
+        "PGS004085",
+        "PGS004099",
+        "PGS004109",
+        "PGS004125",
+        "PGS004139",
+        "PGS004155",
+        "PGS004251",
+        "PGS004581",
+        "PGS004599",
+        "PGS004601",
+        "PGS004694",
+        "PGS004815",
+        "PGS004816",
+        "PGS004872",
+        "PGS005167",
+        "PGS005205",
+        "PGS005237",
+        "PGS005238",
+        "PGS005239",
+        "PGS005240",
+        "PGS005241",
+        "PGS005395",
+        "PGS018560",
+        "PGS018561",
+        "PGS018562",
+        "PGS018563",
+        "PGS018564"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0008315",
+          "trait_label": "prostate cancer",
+          "associated_pgs_ids": [
+            "PGS003418",
+            "PGS003419",
+            "PGS018560",
+            "PGS018561",
+            "PGS018562",
+            "PGS018563",
+            "PGS018564"
+          ],
+          "matched_aliases": [
+            "prostate cancer"
+          ]
+        },
+        {
+          "trait_id": "MONDO_0005159",
+          "trait_label": "prostate carcinoma",
+          "associated_pgs_ids": [
+            "PGS000030",
+            "PGS000044",
+            "PGS000049",
+            "PGS000067",
+            "PGS000084",
+            "PGS000160",
+            "PGS000333",
+            "PGS000348",
+            "PGS000565",
+            "PGS000566",
+            "PGS000567",
+            "PGS000568",
+            "PGS000569",
+            "PGS000570",
+            "PGS000571",
+            "PGS000572",
+            "PGS000573",
+            "PGS000574",
+            "PGS000575",
+            "PGS000576",
+            "PGS000577",
+            "PGS000578",
+            "PGS000579",
+            "PGS000580",
+            "PGS000581",
+            "PGS000582",
+            "PGS000583",
+            "PGS000584",
+            "PGS000585",
+            "PGS000586",
+            "PGS000587",
+            "PGS000588",
+            "PGS000589",
+            "PGS000590",
+            "PGS000591",
+            "PGS000592",
+            "PGS000662",
+            "PGS000714",
+            "PGS000719",
+            "PGS000733",
+            "PGS000741",
+            "PGS000742",
+            "PGS000751",
+            "PGS000795",
+            "PGS000878",
+            "PGS000881",
+            "PGS001291",
+            "PGS001805",
+            "PGS002016",
+            "PGS002240",
+            "PGS002241",
+            "PGS002268",
+            "PGS002791",
+            "PGS002792",
+            "PGS002793",
+            "PGS002796",
+            "PGS002797",
+            "PGS002798",
+            "PGS002799",
+            "PGS003331",
+            "PGS003415",
+            "PGS003460",
+            "PGS003743",
+            "PGS003765",
+            "PGS003766",
+            "PGS003985",
+            "PGS004001",
+            "PGS004027",
+            "PGS004042",
+            "PGS004055",
+            "PGS004071",
+            "PGS004085",
+            "PGS004099",
+            "PGS004109",
+            "PGS004125",
+            "PGS004139",
+            "PGS004155",
+            "PGS004251",
+            "PGS004581",
+            "PGS004599",
+            "PGS004601",
+            "PGS004694",
+            "PGS004815",
+            "PGS004816",
+            "PGS004872",
+            "PGS005167",
+            "PGS005205",
+            "PGS005237",
+            "PGS005238",
+            "PGS005239",
+            "PGS005240",
+            "PGS005241",
+            "PGS005395"
+          ],
+          "matched_aliases": [
+            "prostate carcinoma"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "nasopharyngeal_cancer",
+      "search_aliases": [
+        "nasopharyngeal cancer",
+        "nasopharyngeal carcinoma"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "laryngeal_cancer",
+      "search_aliases": [
+        "laryngeal cancer",
+        "laryngeal carcinoma"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "oral_cancer",
+      "search_aliases": [
+        "oral cancer",
+        "oral cavity cancer"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 10,
+      "associated_pgs_ids": [
+        "PGS000081",
+        "PGS000357",
+        "PGS000358",
+        "PGS000792",
+        "PGS012587",
+        "PGS018455",
+        "PGS018456",
+        "PGS018457",
+        "PGS018458",
+        "PGS018459"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005515",
+          "trait_label": "oral cavity cancer",
+          "associated_pgs_ids": [
+            "PGS000081",
+            "PGS000357",
+            "PGS000358",
+            "PGS000792",
+            "PGS012587",
+            "PGS018455",
+            "PGS018456",
+            "PGS018457",
+            "PGS018458",
+            "PGS018459"
+          ],
+          "matched_aliases": [
+            "oral cavity cancer"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "renal_cancer",
+      "search_aliases": [
+        "renal cancer",
+        "kidney cancer",
+        "renal cell carcinoma"
+      ],
+      "exact_trait_match_count": 2,
+      "unique_associated_pgs_id_count": 5,
+      "associated_pgs_ids": [
+        "PGS000076",
+        "PGS000605",
+        "PGS000606",
+        "PGS000787",
+        "PGS004245"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0002367",
+          "trait_label": "kidney cancer",
+          "associated_pgs_ids": [
+            "PGS000605",
+            "PGS000606"
+          ],
+          "matched_aliases": [
+            "kidney cancer"
+          ]
+        },
+        {
+          "trait_id": "MONDO_0005086",
+          "trait_label": "renal cell carcinoma",
+          "associated_pgs_ids": [
+            "PGS000076",
+            "PGS000787",
+            "PGS004245"
+          ],
+          "matched_aliases": [
+            "renal cell carcinoma"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "bladder_cancer",
+      "search_aliases": [
+        "bladder cancer",
+        "bladder carcinoma"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "melanoma",
+      "search_aliases": [
+        "melanoma",
+        "cutaneous melanoma"
+      ],
+      "exact_trait_match_count": 2,
+      "unique_associated_pgs_id_count": 54,
+      "associated_pgs_ids": [
+        "PGS000079",
+        "PGS000118",
+        "PGS000157",
+        "PGS000339",
+        "PGS000408",
+        "PGS000409",
+        "PGS000410",
+        "PGS000411",
+        "PGS000412",
+        "PGS000413",
+        "PGS000414",
+        "PGS000415",
+        "PGS000416",
+        "PGS000417",
+        "PGS000418",
+        "PGS000419",
+        "PGS000420",
+        "PGS000421",
+        "PGS000422",
+        "PGS000423",
+        "PGS000424",
+        "PGS000425",
+        "PGS000426",
+        "PGS000427",
+        "PGS000428",
+        "PGS000429",
+        "PGS000430",
+        "PGS000431",
+        "PGS000432",
+        "PGS000732",
+        "PGS000743",
+        "PGS000744",
+        "PGS000745",
+        "PGS000766",
+        "PGS000790",
+        "PGS000813",
+        "PGS001304",
+        "PGS002246",
+        "PGS002247",
+        "PGS002253",
+        "PGS002301",
+        "PGS003382",
+        "PGS003412",
+        "PGS003430",
+        "PGS003745",
+        "PGS004247",
+        "PGS004795",
+        "PGS004796",
+        "PGS004833",
+        "PGS004834",
+        "PGS004886",
+        "PGS004953",
+        "PGS005208",
+        "PGS019946"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005012",
+          "trait_label": "cutaneous melanoma",
+          "associated_pgs_ids": [
+            "PGS000339",
+            "PGS000766",
+            "PGS003382",
+            "PGS003745",
+            "PGS004247",
+            "PGS019946"
+          ],
+          "matched_aliases": [
+            "cutaneous melanoma"
+          ]
+        },
+        {
+          "trait_id": "MONDO_0005105",
+          "trait_label": "melanoma",
+          "associated_pgs_ids": [
+            "PGS000079",
+            "PGS000118",
+            "PGS000157",
+            "PGS000408",
+            "PGS000409",
+            "PGS000410",
+            "PGS000411",
+            "PGS000412",
+            "PGS000413",
+            "PGS000414",
+            "PGS000415",
+            "PGS000416",
+            "PGS000417",
+            "PGS000418",
+            "PGS000419",
+            "PGS000420",
+            "PGS000421",
+            "PGS000422",
+            "PGS000423",
+            "PGS000424",
+            "PGS000425",
+            "PGS000426",
+            "PGS000427",
+            "PGS000428",
+            "PGS000429",
+            "PGS000430",
+            "PGS000431",
+            "PGS000432",
+            "PGS000732",
+            "PGS000743",
+            "PGS000744",
+            "PGS000745",
+            "PGS000790",
+            "PGS000813",
+            "PGS001304",
+            "PGS002246",
+            "PGS002247",
+            "PGS002253",
+            "PGS002301",
+            "PGS003412",
+            "PGS003430",
+            "PGS004795",
+            "PGS004796",
+            "PGS004833",
+            "PGS004834",
+            "PGS004886",
+            "PGS004953",
+            "PGS005208"
+          ],
+          "matched_aliases": [
+            "melanoma"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "neuroblastoma",
+      "search_aliases": [
+        "neuroblastoma"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 1,
+      "associated_pgs_ids": [
+        "PGS002261"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005072",
+          "trait_label": "neuroblastoma",
+          "associated_pgs_ids": [
+            "PGS002261"
+          ],
+          "matched_aliases": [
+            "neuroblastoma"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "lymphoma",
+      "search_aliases": [
+        "lymphoma",
+        "non-hodgkin lymphoma",
+        "hodgkin lymphoma"
+      ],
+      "exact_trait_match_count": 2,
+      "unique_associated_pgs_id_count": 5,
+      "associated_pgs_ids": [
+        "PGS000080",
+        "PGS000641",
+        "PGS000642",
+        "PGS000791",
+        "PGS004248"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005062",
+          "trait_label": "lymphoma",
+          "associated_pgs_ids": [],
+          "matched_aliases": [
+            "lymphoma"
+          ]
+        },
+        {
+          "trait_id": "MONDO_0018908",
+          "trait_label": "non-Hodgkin lymphoma",
+          "associated_pgs_ids": [
+            "PGS000080",
+            "PGS000641",
+            "PGS000642",
+            "PGS000791",
+            "PGS004248"
+          ],
+          "matched_aliases": [
+            "non-hodgkin lymphoma"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "leukemia",
+      "search_aliases": [
+        "leukemia",
+        "leukaemia"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005059",
+          "trait_label": "leukemia",
+          "associated_pgs_ids": [],
+          "matched_aliases": [
+            "leukemia"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "multiple_myeloma",
+      "search_aliases": [
+        "multiple myeloma"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "gallbladder_cancer",
+      "search_aliases": [
+        "gallbladder cancer",
+        "gallbladder carcinoma"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "alzheimers_disease",
+      "search_aliases": [
+        "alzheimer disease",
+        "alzheimer's disease"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 57,
+      "associated_pgs_ids": [
+        "PGS000025",
+        "PGS000026",
+        "PGS000779",
+        "PGS000811",
+        "PGS000812",
+        "PGS000823",
+        "PGS000876",
+        "PGS000898",
+        "PGS000945",
+        "PGS001348",
+        "PGS001349",
+        "PGS001775",
+        "PGS001828",
+        "PGS002249",
+        "PGS002280",
+        "PGS002731",
+        "PGS002753",
+        "PGS003440",
+        "PGS003441",
+        "PGS003574",
+        "PGS003953",
+        "PGS003954",
+        "PGS003955",
+        "PGS003956",
+        "PGS003957",
+        "PGS003958",
+        "PGS003992",
+        "PGS004008",
+        "PGS004034",
+        "PGS004062",
+        "PGS004092",
+        "PGS004116",
+        "PGS004146",
+        "PGS004227",
+        "PGS004228",
+        "PGS004229",
+        "PGS004285",
+        "PGS004286",
+        "PGS004287",
+        "PGS004288",
+        "PGS004289",
+        "PGS004588",
+        "PGS004589",
+        "PGS004590",
+        "PGS004600",
+        "PGS004863",
+        "PGS004898",
+        "PGS005389",
+        "PGS005390",
+        "PGS005391",
+        "PGS012548",
+        "PGS012590",
+        "PGS018906",
+        "PGS018907",
+        "PGS018908",
+        "PGS018909",
+        "PGS018910"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0004975",
+          "trait_label": "Alzheimer disease",
+          "associated_pgs_ids": [
+            "PGS000025",
+            "PGS000026",
+            "PGS000779",
+            "PGS000811",
+            "PGS000812",
+            "PGS000823",
+            "PGS000876",
+            "PGS000898",
+            "PGS000945",
+            "PGS001348",
+            "PGS001349",
+            "PGS001775",
+            "PGS001828",
+            "PGS002249",
+            "PGS002280",
+            "PGS002731",
+            "PGS002753",
+            "PGS003440",
+            "PGS003441",
+            "PGS003574",
+            "PGS003953",
+            "PGS003954",
+            "PGS003955",
+            "PGS003956",
+            "PGS003957",
+            "PGS003958",
+            "PGS003992",
+            "PGS004008",
+            "PGS004034",
+            "PGS004062",
+            "PGS004092",
+            "PGS004116",
+            "PGS004146",
+            "PGS004227",
+            "PGS004228",
+            "PGS004229",
+            "PGS004285",
+            "PGS004286",
+            "PGS004287",
+            "PGS004288",
+            "PGS004289",
+            "PGS004588",
+            "PGS004589",
+            "PGS004590",
+            "PGS004600",
+            "PGS004863",
+            "PGS004898",
+            "PGS005389",
+            "PGS005390",
+            "PGS005391",
+            "PGS012548",
+            "PGS012590",
+            "PGS018906",
+            "PGS018907",
+            "PGS018908",
+            "PGS018909",
+            "PGS018910"
+          ],
+          "matched_aliases": [
+            "alzheimer disease"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "parkinsons_disease",
+      "search_aliases": [
+        "parkinson disease",
+        "parkinson's disease"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 12,
+      "associated_pgs_ids": [
+        "PGS000056",
+        "PGS000123",
+        "PGS000211",
+        "PGS000750",
+        "PGS000777",
+        "PGS000902",
+        "PGS000903",
+        "PGS001353",
+        "PGS001774",
+        "PGS003763",
+        "PGS004924",
+        "PGS012584"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005180",
+          "trait_label": "Parkinson disease",
+          "associated_pgs_ids": [
+            "PGS000056",
+            "PGS000123",
+            "PGS000211",
+            "PGS000750",
+            "PGS000777",
+            "PGS000902",
+            "PGS000903",
+            "PGS001353",
+            "PGS001774",
+            "PGS003763",
+            "PGS004924",
+            "PGS012584"
+          ],
+          "matched_aliases": [
+            "parkinson disease"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "schizophrenia",
+      "search_aliases": [
+        "schizophrenia"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 5,
+      "associated_pgs_ids": [
+        "PGS000133",
+        "PGS000134",
+        "PGS000135",
+        "PGS000136",
+        "PGS002785"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005090",
+          "trait_label": "schizophrenia",
+          "associated_pgs_ids": [
+            "PGS000133",
+            "PGS000134",
+            "PGS000135",
+            "PGS000136",
+            "PGS002785"
+          ],
+          "matched_aliases": [
+            "schizophrenia"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "bipolar_disorder",
+      "search_aliases": [
+        "bipolar disorder"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 1,
+      "associated_pgs_ids": [
+        "PGS002786"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0004985",
+          "trait_label": "bipolar disorder",
+          "associated_pgs_ids": [
+            "PGS002786"
+          ],
+          "matched_aliases": [
+            "bipolar disorder"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "major_depressive_disorder",
+      "search_aliases": [
+        "major depressive disorder",
+        "major depression"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 24,
+      "associated_pgs_ids": [
+        "PGS000138",
+        "PGS000139",
+        "PGS000145",
+        "PGS000193",
+        "PGS000767",
+        "PGS000907",
+        "PGS002759",
+        "PGS002789",
+        "PGS003333",
+        "PGS003442",
+        "PGS003576",
+        "PGS003577",
+        "PGS003578",
+        "PGS003579",
+        "PGS003580",
+        "PGS003581",
+        "PGS003582",
+        "PGS003583",
+        "PGS003584",
+        "PGS003585",
+        "PGS004591",
+        "PGS004759",
+        "PGS004760",
+        "PGS004885"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0002009",
+          "trait_label": "major depressive disorder",
+          "associated_pgs_ids": [
+            "PGS000138",
+            "PGS000139",
+            "PGS000145",
+            "PGS000193",
+            "PGS000767",
+            "PGS000907",
+            "PGS002759",
+            "PGS002789",
+            "PGS003333",
+            "PGS003442",
+            "PGS003576",
+            "PGS003577",
+            "PGS003578",
+            "PGS003579",
+            "PGS003580",
+            "PGS003581",
+            "PGS003582",
+            "PGS003583",
+            "PGS003584",
+            "PGS003585",
+            "PGS004591",
+            "PGS004759",
+            "PGS004760",
+            "PGS004885"
+          ],
+          "matched_aliases": [
+            "major depressive disorder"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "anxiety_disorder",
+      "search_aliases": [
+        "anxiety disorder"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 2,
+      "associated_pgs_ids": [
+        "PGS004451",
+        "PGS004521"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005618",
+          "trait_label": "anxiety disorder",
+          "associated_pgs_ids": [
+            "PGS004451",
+            "PGS004521"
+          ],
+          "matched_aliases": [
+            "anxiety disorder"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "ocd",
+      "search_aliases": [
+        "obsessive-compulsive disorder",
+        "obsessive compulsive disorder"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "autism",
+      "search_aliases": [
+        "autism",
+        "autism spectrum disorder"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 2,
+      "associated_pgs_ids": [
+        "PGS000327",
+        "PGS002790"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005258",
+          "trait_label": "autism spectrum disorder",
+          "associated_pgs_ids": [
+            "PGS000327",
+            "PGS002790"
+          ],
+          "matched_aliases": [
+            "autism spectrum disorder"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "adhd",
+      "search_aliases": [
+        "attention deficit hyperactivity disorder",
+        "adhd"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "epilepsy",
+      "search_aliases": [
+        "epilepsy"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 7,
+      "associated_pgs_ids": [
+        "PGS002760",
+        "PGS004881",
+        "PGS018991",
+        "PGS018992",
+        "PGS018993",
+        "PGS018994",
+        "PGS018995"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005027",
+          "trait_label": "epilepsy",
+          "associated_pgs_ids": [
+            "PGS002760",
+            "PGS004881",
+            "PGS018991",
+            "PGS018992",
+            "PGS018993",
+            "PGS018994",
+            "PGS018995"
+          ],
+          "matched_aliases": [
+            "epilepsy"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "migraine",
+      "search_aliases": [
+        "migraine",
+        "migraine disorder"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 11,
+      "associated_pgs_ids": [
+        "PGS001281",
+        "PGS001282",
+        "PGS004797",
+        "PGS004798",
+        "PGS004799",
+        "PGS004800",
+        "PGS018986",
+        "PGS018987",
+        "PGS018988",
+        "PGS018989",
+        "PGS018990"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0005277",
+          "trait_label": "migraine disorder",
+          "associated_pgs_ids": [
+            "PGS001281",
+            "PGS001282",
+            "PGS004797",
+            "PGS004798",
+            "PGS004799",
+            "PGS004800",
+            "PGS018986",
+            "PGS018987",
+            "PGS018988",
+            "PGS018989",
+            "PGS018990"
+          ],
+          "matched_aliases": [
+            "migraine disorder"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "dyslexia",
+      "search_aliases": [
+        "dyslexia",
+        "developmental dyslexia"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "narcolepsy",
+      "search_aliases": [
+        "narcolepsy"
+      ],
+      "exact_trait_match_count": 1,
+      "unique_associated_pgs_id_count": 3,
+      "associated_pgs_ids": [
+        "PGS000926",
+        "PGS001995",
+        "PGS002212"
+      ],
+      "matched_traits": [
+        {
+          "trait_id": "MONDO_0021107",
+          "trait_label": "narcolepsy",
+          "associated_pgs_ids": [
+            "PGS000926",
+            "PGS001995",
+            "PGS002212"
+          ],
+          "matched_aliases": [
+            "narcolepsy"
+          ]
+        }
+      ],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "restless_legs_syndrome",
+      "search_aliases": [
+        "restless legs syndrome"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    },
+    {
+      "condition_id": "als",
+      "search_aliases": [
+        "amyotrophic lateral sclerosis",
+        "als"
+      ],
+      "exact_trait_match_count": 0,
+      "unique_associated_pgs_id_count": 0,
+      "associated_pgs_ids": [],
+      "matched_traits": [],
+      "search_errors": [],
+      "status": "discovery_only_not_model_reviewed"
+    }
+  ],
+  "unique_score_index": [
+    {
+      "pgs_id": "PGS000001",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000001/"
+    },
+    {
+      "pgs_id": "PGS000004",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000004/"
+    },
+    {
+      "pgs_id": "PGS000007",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000007/"
+    },
+    {
+      "pgs_id": "PGS000015",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000015/"
+    },
+    {
+      "pgs_id": "PGS000025",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000025/"
+    },
+    {
+      "pgs_id": "PGS000026",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000026/"
+    },
+    {
+      "pgs_id": "PGS000028",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000028/"
+    },
+    {
+      "pgs_id": "PGS000029",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000029/"
+    },
+    {
+      "pgs_id": "PGS000030",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000030/"
+    },
+    {
+      "pgs_id": "PGS000044",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000044/"
+    },
+    {
+      "pgs_id": "PGS000045",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000045/"
+    },
+    {
+      "pgs_id": "PGS000049",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000049/"
+    },
+    {
+      "pgs_id": "PGS000050",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000050/"
+    },
+    {
+      "pgs_id": "PGS000051",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000051/"
+    },
+    {
+      "pgs_id": "PGS000052",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000052/"
+    },
+    {
+      "pgs_id": "PGS000055",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000055/"
+    },
+    {
+      "pgs_id": "PGS000056",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000056/"
+    },
+    {
+      "pgs_id": "PGS000067",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000067/"
+    },
+    {
+      "pgs_id": "PGS000072",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000072/"
+    },
+    {
+      "pgs_id": "PGS000074",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000074/"
+    },
+    {
+      "pgs_id": "PGS000076",
+      "matched_condition_trait_ids": [
+        "MONDO_0005086"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000076/"
+    },
+    {
+      "pgs_id": "PGS000078",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000078/"
+    },
+    {
+      "pgs_id": "PGS000079",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000079/"
+    },
+    {
+      "pgs_id": "PGS000080",
+      "matched_condition_trait_ids": [
+        "MONDO_0018908"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000080/"
+    },
+    {
+      "pgs_id": "PGS000081",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000081/"
+    },
+    {
+      "pgs_id": "PGS000084",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000084/"
+    },
+    {
+      "pgs_id": "PGS000118",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000118/"
+    },
+    {
+      "pgs_id": "PGS000123",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000123/"
+    },
+    {
+      "pgs_id": "PGS000133",
+      "matched_condition_trait_ids": [
+        "MONDO_0005090"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000133/"
+    },
+    {
+      "pgs_id": "PGS000134",
+      "matched_condition_trait_ids": [
+        "MONDO_0005090"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000134/"
+    },
+    {
+      "pgs_id": "PGS000135",
+      "matched_condition_trait_ids": [
+        "MONDO_0005090"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000135/"
+    },
+    {
+      "pgs_id": "PGS000136",
+      "matched_condition_trait_ids": [
+        "MONDO_0005090"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000136/"
+    },
+    {
+      "pgs_id": "PGS000138",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000138/"
+    },
+    {
+      "pgs_id": "PGS000139",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000139/"
+    },
+    {
+      "pgs_id": "PGS000145",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000145/"
+    },
+    {
+      "pgs_id": "PGS000146",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000146/"
+    },
+    {
+      "pgs_id": "PGS000147",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000147/"
+    },
+    {
+      "pgs_id": "PGS000148",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000148/"
+    },
+    {
+      "pgs_id": "PGS000149",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000149/"
+    },
+    {
+      "pgs_id": "PGS000150",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000150/"
+    },
+    {
+      "pgs_id": "PGS000151",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000151/"
+    },
+    {
+      "pgs_id": "PGS000153",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000153/"
+    },
+    {
+      "pgs_id": "PGS000154",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000154/"
+    },
+    {
+      "pgs_id": "PGS000156",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000156/"
+    },
+    {
+      "pgs_id": "PGS000157",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000157/"
+    },
+    {
+      "pgs_id": "PGS000160",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000160/"
+    },
+    {
+      "pgs_id": "PGS000193",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000193/"
+    },
+    {
+      "pgs_id": "PGS000211",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000211/"
+    },
+    {
+      "pgs_id": "PGS000317",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000317/"
+    },
+    {
+      "pgs_id": "PGS000327",
+      "matched_condition_trait_ids": [
+        "MONDO_0005258"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000327/"
+    },
+    {
+      "pgs_id": "PGS000332",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000332/"
+    },
+    {
+      "pgs_id": "PGS000333",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000333/"
+    },
+    {
+      "pgs_id": "PGS000335",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000335/"
+    },
+    {
+      "pgs_id": "PGS000339",
+      "matched_condition_trait_ids": [
+        "MONDO_0005012"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000339/"
+    },
+    {
+      "pgs_id": "PGS000344",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000344/"
+    },
+    {
+      "pgs_id": "PGS000345",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000345/"
+    },
+    {
+      "pgs_id": "PGS000348",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000348/"
+    },
+    {
+      "pgs_id": "PGS000357",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000357/"
+    },
+    {
+      "pgs_id": "PGS000358",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000358/"
+    },
+    {
+      "pgs_id": "PGS000363",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000363/"
+    },
+    {
+      "pgs_id": "PGS000364",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000364/"
+    },
+    {
+      "pgs_id": "PGS000365",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000365/"
+    },
+    {
+      "pgs_id": "PGS000366",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000366/"
+    },
+    {
+      "pgs_id": "PGS000367",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000367/"
+    },
+    {
+      "pgs_id": "PGS000368",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000368/"
+    },
+    {
+      "pgs_id": "PGS000369",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000369/"
+    },
+    {
+      "pgs_id": "PGS000370",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000370/"
+    },
+    {
+      "pgs_id": "PGS000371",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000371/"
+    },
+    {
+      "pgs_id": "PGS000372",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000372/"
+    },
+    {
+      "pgs_id": "PGS000373",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000373/"
+    },
+    {
+      "pgs_id": "PGS000374",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000374/"
+    },
+    {
+      "pgs_id": "PGS000375",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000375/"
+    },
+    {
+      "pgs_id": "PGS000383",
+      "matched_condition_trait_ids": [
+        "MONDO_0006519"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000383/"
+    },
+    {
+      "pgs_id": "PGS000384",
+      "matched_condition_trait_ids": [
+        "MONDO_0006519"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000384/"
+    },
+    {
+      "pgs_id": "PGS000388",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000388/"
+    },
+    {
+      "pgs_id": "PGS000389",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000389/"
+    },
+    {
+      "pgs_id": "PGS000390",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000390/"
+    },
+    {
+      "pgs_id": "PGS000391",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000391/"
+    },
+    {
+      "pgs_id": "PGS000392",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000392/"
+    },
+    {
+      "pgs_id": "PGS000393",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000393/"
+    },
+    {
+      "pgs_id": "PGS000394",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000394/"
+    },
+    {
+      "pgs_id": "PGS000395",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000395/"
+    },
+    {
+      "pgs_id": "PGS000396",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000396/"
+    },
+    {
+      "pgs_id": "PGS000397",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000397/"
+    },
+    {
+      "pgs_id": "PGS000408",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000408/"
+    },
+    {
+      "pgs_id": "PGS000409",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000409/"
+    },
+    {
+      "pgs_id": "PGS000410",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000410/"
+    },
+    {
+      "pgs_id": "PGS000411",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000411/"
+    },
+    {
+      "pgs_id": "PGS000412",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000412/"
+    },
+    {
+      "pgs_id": "PGS000413",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000413/"
+    },
+    {
+      "pgs_id": "PGS000414",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000414/"
+    },
+    {
+      "pgs_id": "PGS000415",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000415/"
+    },
+    {
+      "pgs_id": "PGS000416",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000416/"
+    },
+    {
+      "pgs_id": "PGS000417",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000417/"
+    },
+    {
+      "pgs_id": "PGS000418",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000418/"
+    },
+    {
+      "pgs_id": "PGS000419",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000419/"
+    },
+    {
+      "pgs_id": "PGS000420",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000420/"
+    },
+    {
+      "pgs_id": "PGS000421",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000421/"
+    },
+    {
+      "pgs_id": "PGS000422",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000422/"
+    },
+    {
+      "pgs_id": "PGS000423",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000423/"
+    },
+    {
+      "pgs_id": "PGS000424",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000424/"
+    },
+    {
+      "pgs_id": "PGS000425",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000425/"
+    },
+    {
+      "pgs_id": "PGS000426",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000426/"
+    },
+    {
+      "pgs_id": "PGS000427",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000427/"
+    },
+    {
+      "pgs_id": "PGS000428",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000428/"
+    },
+    {
+      "pgs_id": "PGS000429",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000429/"
+    },
+    {
+      "pgs_id": "PGS000430",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000430/"
+    },
+    {
+      "pgs_id": "PGS000431",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000431/"
+    },
+    {
+      "pgs_id": "PGS000432",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000432/"
+    },
+    {
+      "pgs_id": "PGS000472",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000472/"
+    },
+    {
+      "pgs_id": "PGS000473",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000473/"
+    },
+    {
+      "pgs_id": "PGS000474",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000474/"
+    },
+    {
+      "pgs_id": "PGS000475",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000475/"
+    },
+    {
+      "pgs_id": "PGS000476",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000476/"
+    },
+    {
+      "pgs_id": "PGS000477",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000477/"
+    },
+    {
+      "pgs_id": "PGS000478",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000478/"
+    },
+    {
+      "pgs_id": "PGS000479",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000479/"
+    },
+    {
+      "pgs_id": "PGS000480",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000480/"
+    },
+    {
+      "pgs_id": "PGS000481",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000481/"
+    },
+    {
+      "pgs_id": "PGS000482",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000482/"
+    },
+    {
+      "pgs_id": "PGS000483",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000483/"
+    },
+    {
+      "pgs_id": "PGS000484",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000484/"
+    },
+    {
+      "pgs_id": "PGS000485",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000485/"
+    },
+    {
+      "pgs_id": "PGS000486",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000486/"
+    },
+    {
+      "pgs_id": "PGS000487",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000487/"
+    },
+    {
+      "pgs_id": "PGS000488",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000488/"
+    },
+    {
+      "pgs_id": "PGS000489",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000489/"
+    },
+    {
+      "pgs_id": "PGS000490",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000490/"
+    },
+    {
+      "pgs_id": "PGS000491",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000491/"
+    },
+    {
+      "pgs_id": "PGS000492",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000492/"
+    },
+    {
+      "pgs_id": "PGS000493",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000493/"
+    },
+    {
+      "pgs_id": "PGS000494",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000494/"
+    },
+    {
+      "pgs_id": "PGS000495",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000495/"
+    },
+    {
+      "pgs_id": "PGS000496",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000496/"
+    },
+    {
+      "pgs_id": "PGS000497",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000497/"
+    },
+    {
+      "pgs_id": "PGS000498",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000498/"
+    },
+    {
+      "pgs_id": "PGS000499",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000499/"
+    },
+    {
+      "pgs_id": "PGS000500",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000500/"
+    },
+    {
+      "pgs_id": "PGS000501",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000501/"
+    },
+    {
+      "pgs_id": "PGS000502",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000502/"
+    },
+    {
+      "pgs_id": "PGS000503",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000503/"
+    },
+    {
+      "pgs_id": "PGS000504",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000504/"
+    },
+    {
+      "pgs_id": "PGS000505",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000505/"
+    },
+    {
+      "pgs_id": "PGS000506",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000506/"
+    },
+    {
+      "pgs_id": "PGS000507",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000507/"
+    },
+    {
+      "pgs_id": "PGS000508",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000508/"
+    },
+    {
+      "pgs_id": "PGS000509",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000509/"
+    },
+    {
+      "pgs_id": "PGS000510",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000510/"
+    },
+    {
+      "pgs_id": "PGS000511",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000511/"
+    },
+    {
+      "pgs_id": "PGS000512",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000512/"
+    },
+    {
+      "pgs_id": "PGS000513",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000513/"
+    },
+    {
+      "pgs_id": "PGS000514",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000514/"
+    },
+    {
+      "pgs_id": "PGS000515",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000515/"
+    },
+    {
+      "pgs_id": "PGS000516",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000516/"
+    },
+    {
+      "pgs_id": "PGS000517",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000517/"
+    },
+    {
+      "pgs_id": "PGS000518",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000518/"
+    },
+    {
+      "pgs_id": "PGS000519",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000519/"
+    },
+    {
+      "pgs_id": "PGS000520",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000520/"
+    },
+    {
+      "pgs_id": "PGS000521",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000521/"
+    },
+    {
+      "pgs_id": "PGS000522",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000522/"
+    },
+    {
+      "pgs_id": "PGS000523",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000523/"
+    },
+    {
+      "pgs_id": "PGS000524",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000524/"
+    },
+    {
+      "pgs_id": "PGS000525",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000525/"
+    },
+    {
+      "pgs_id": "PGS000526",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000526/"
+    },
+    {
+      "pgs_id": "PGS000527",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000527/"
+    },
+    {
+      "pgs_id": "PGS000528",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000528/"
+    },
+    {
+      "pgs_id": "PGS000529",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000529/"
+    },
+    {
+      "pgs_id": "PGS000530",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000530/"
+    },
+    {
+      "pgs_id": "PGS000531",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000531/"
+    },
+    {
+      "pgs_id": "PGS000532",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000532/"
+    },
+    {
+      "pgs_id": "PGS000533",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000533/"
+    },
+    {
+      "pgs_id": "PGS000534",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000534/"
+    },
+    {
+      "pgs_id": "PGS000535",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000535/"
+    },
+    {
+      "pgs_id": "PGS000536",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000536/"
+    },
+    {
+      "pgs_id": "PGS000537",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000537/"
+    },
+    {
+      "pgs_id": "PGS000538",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000538/"
+    },
+    {
+      "pgs_id": "PGS000539",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000539/"
+    },
+    {
+      "pgs_id": "PGS000540",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000540/"
+    },
+    {
+      "pgs_id": "PGS000565",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000565/"
+    },
+    {
+      "pgs_id": "PGS000566",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000566/"
+    },
+    {
+      "pgs_id": "PGS000567",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000567/"
+    },
+    {
+      "pgs_id": "PGS000568",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000568/"
+    },
+    {
+      "pgs_id": "PGS000569",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000569/"
+    },
+    {
+      "pgs_id": "PGS000570",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000570/"
+    },
+    {
+      "pgs_id": "PGS000571",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000571/"
+    },
+    {
+      "pgs_id": "PGS000572",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000572/"
+    },
+    {
+      "pgs_id": "PGS000573",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000573/"
+    },
+    {
+      "pgs_id": "PGS000574",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000574/"
+    },
+    {
+      "pgs_id": "PGS000575",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000575/"
+    },
+    {
+      "pgs_id": "PGS000576",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000576/"
+    },
+    {
+      "pgs_id": "PGS000577",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000577/"
+    },
+    {
+      "pgs_id": "PGS000578",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000578/"
+    },
+    {
+      "pgs_id": "PGS000579",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000579/"
+    },
+    {
+      "pgs_id": "PGS000580",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000580/"
+    },
+    {
+      "pgs_id": "PGS000581",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000581/"
+    },
+    {
+      "pgs_id": "PGS000582",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000582/"
+    },
+    {
+      "pgs_id": "PGS000583",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000583/"
+    },
+    {
+      "pgs_id": "PGS000584",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000584/"
+    },
+    {
+      "pgs_id": "PGS000585",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000585/"
+    },
+    {
+      "pgs_id": "PGS000586",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000586/"
+    },
+    {
+      "pgs_id": "PGS000587",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000587/"
+    },
+    {
+      "pgs_id": "PGS000588",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000588/"
+    },
+    {
+      "pgs_id": "PGS000589",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000589/"
+    },
+    {
+      "pgs_id": "PGS000590",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000590/"
+    },
+    {
+      "pgs_id": "PGS000591",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000591/"
+    },
+    {
+      "pgs_id": "PGS000592",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000592/"
+    },
+    {
+      "pgs_id": "PGS000605",
+      "matched_condition_trait_ids": [
+        "MONDO_0002367"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000605/"
+    },
+    {
+      "pgs_id": "PGS000606",
+      "matched_condition_trait_ids": [
+        "MONDO_0002367"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000606/"
+    },
+    {
+      "pgs_id": "PGS000641",
+      "matched_condition_trait_ids": [
+        "MONDO_0018908"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000641/"
+    },
+    {
+      "pgs_id": "PGS000642",
+      "matched_condition_trait_ids": [
+        "MONDO_0018908"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000642/"
+    },
+    {
+      "pgs_id": "PGS000662",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000662/"
+    },
+    {
+      "pgs_id": "PGS000714",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000714/"
+    },
+    {
+      "pgs_id": "PGS000719",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000719/"
+    },
+    {
+      "pgs_id": "PGS000720",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000720/"
+    },
+    {
+      "pgs_id": "PGS000721",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000721/"
+    },
+    {
+      "pgs_id": "PGS000732",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000732/"
+    },
+    {
+      "pgs_id": "PGS000733",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000733/"
+    },
+    {
+      "pgs_id": "PGS000734",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000734/"
+    },
+    {
+      "pgs_id": "PGS000740",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000740/"
+    },
+    {
+      "pgs_id": "PGS000741",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000741/"
+    },
+    {
+      "pgs_id": "PGS000742",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000742/"
+    },
+    {
+      "pgs_id": "PGS000743",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000743/"
+    },
+    {
+      "pgs_id": "PGS000744",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000744/"
+    },
+    {
+      "pgs_id": "PGS000745",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000745/"
+    },
+    {
+      "pgs_id": "PGS000750",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000750/"
+    },
+    {
+      "pgs_id": "PGS000751",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000751/"
+    },
+    {
+      "pgs_id": "PGS000765",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000765/"
+    },
+    {
+      "pgs_id": "PGS000766",
+      "matched_condition_trait_ids": [
+        "MONDO_0005012"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000766/"
+    },
+    {
+      "pgs_id": "PGS000767",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000767/"
+    },
+    {
+      "pgs_id": "PGS000773",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000773/"
+    },
+    {
+      "pgs_id": "PGS000777",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000777/"
+    },
+    {
+      "pgs_id": "PGS000779",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000779/"
+    },
+    {
+      "pgs_id": "PGS000783",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000783/"
+    },
+    {
+      "pgs_id": "PGS000785",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000785/"
+    },
+    {
+      "pgs_id": "PGS000787",
+      "matched_condition_trait_ids": [
+        "MONDO_0005086"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000787/"
+    },
+    {
+      "pgs_id": "PGS000789",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000789/"
+    },
+    {
+      "pgs_id": "PGS000790",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000790/"
+    },
+    {
+      "pgs_id": "PGS000791",
+      "matched_condition_trait_ids": [
+        "MONDO_0018908"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000791/"
+    },
+    {
+      "pgs_id": "PGS000792",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000792/"
+    },
+    {
+      "pgs_id": "PGS000795",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000795/"
+    },
+    {
+      "pgs_id": "PGS000801",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000801/"
+    },
+    {
+      "pgs_id": "PGS000802",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000802/"
+    },
+    {
+      "pgs_id": "PGS000811",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000811/"
+    },
+    {
+      "pgs_id": "PGS000812",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000812/"
+    },
+    {
+      "pgs_id": "PGS000813",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000813/"
+    },
+    {
+      "pgs_id": "PGS000823",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000823/"
+    },
+    {
+      "pgs_id": "PGS000873",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000873/"
+    },
+    {
+      "pgs_id": "PGS000876",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000876/"
+    },
+    {
+      "pgs_id": "PGS000878",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000878/"
+    },
+    {
+      "pgs_id": "PGS000880",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000880/"
+    },
+    {
+      "pgs_id": "PGS000881",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000881/"
+    },
+    {
+      "pgs_id": "PGS000898",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000898/"
+    },
+    {
+      "pgs_id": "PGS000902",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000902/"
+    },
+    {
+      "pgs_id": "PGS000903",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000903/"
+    },
+    {
+      "pgs_id": "PGS000907",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000907/"
+    },
+    {
+      "pgs_id": "PGS000926",
+      "matched_condition_trait_ids": [
+        "MONDO_0021107"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000926/"
+    },
+    {
+      "pgs_id": "PGS000945",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS000945/"
+    },
+    {
+      "pgs_id": "PGS001281",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001281/"
+    },
+    {
+      "pgs_id": "PGS001282",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001282/"
+    },
+    {
+      "pgs_id": "PGS001291",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001291/"
+    },
+    {
+      "pgs_id": "PGS001304",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001304/"
+    },
+    {
+      "pgs_id": "PGS001336",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001336/"
+    },
+    {
+      "pgs_id": "PGS001348",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001348/"
+    },
+    {
+      "pgs_id": "PGS001349",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001349/"
+    },
+    {
+      "pgs_id": "PGS001353",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001353/"
+    },
+    {
+      "pgs_id": "PGS001774",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001774/"
+    },
+    {
+      "pgs_id": "PGS001775",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001775/"
+    },
+    {
+      "pgs_id": "PGS001776",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001776/"
+    },
+    {
+      "pgs_id": "PGS001778",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001778/"
+    },
+    {
+      "pgs_id": "PGS001802",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001802/"
+    },
+    {
+      "pgs_id": "PGS001804",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001804/"
+    },
+    {
+      "pgs_id": "PGS001805",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001805/"
+    },
+    {
+      "pgs_id": "PGS001828",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001828/"
+    },
+    {
+      "pgs_id": "PGS001995",
+      "matched_condition_trait_ids": [
+        "MONDO_0021107"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS001995/"
+    },
+    {
+      "pgs_id": "PGS002013",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002013/"
+    },
+    {
+      "pgs_id": "PGS002015",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002015/"
+    },
+    {
+      "pgs_id": "PGS002016",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002016/"
+    },
+    {
+      "pgs_id": "PGS002212",
+      "matched_condition_trait_ids": [
+        "MONDO_0021107"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002212/"
+    },
+    {
+      "pgs_id": "PGS002240",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002240/"
+    },
+    {
+      "pgs_id": "PGS002241",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002241/"
+    },
+    {
+      "pgs_id": "PGS002242",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002242/"
+    },
+    {
+      "pgs_id": "PGS002246",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002246/"
+    },
+    {
+      "pgs_id": "PGS002247",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002247/"
+    },
+    {
+      "pgs_id": "PGS002249",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002249/"
+    },
+    {
+      "pgs_id": "PGS002252",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002252/"
+    },
+    {
+      "pgs_id": "PGS002253",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002253/"
+    },
+    {
+      "pgs_id": "PGS002261",
+      "matched_condition_trait_ids": [
+        "MONDO_0005072"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002261/"
+    },
+    {
+      "pgs_id": "PGS002265",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002265/"
+    },
+    {
+      "pgs_id": "PGS002268",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002268/"
+    },
+    {
+      "pgs_id": "PGS002270",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002270/"
+    },
+    {
+      "pgs_id": "PGS002280",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002280/"
+    },
+    {
+      "pgs_id": "PGS002294",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002294/"
+    },
+    {
+      "pgs_id": "PGS002299",
+      "matched_condition_trait_ids": [
+        "MONDO_0001056"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002299/"
+    },
+    {
+      "pgs_id": "PGS002301",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002301/"
+    },
+    {
+      "pgs_id": "PGS002731",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002731/"
+    },
+    {
+      "pgs_id": "PGS002742",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002742/"
+    },
+    {
+      "pgs_id": "PGS002743",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002743/"
+    },
+    {
+      "pgs_id": "PGS002744",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002744/"
+    },
+    {
+      "pgs_id": "PGS002753",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002753/"
+    },
+    {
+      "pgs_id": "PGS002758",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002758/"
+    },
+    {
+      "pgs_id": "PGS002759",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002759/"
+    },
+    {
+      "pgs_id": "PGS002760",
+      "matched_condition_trait_ids": [
+        "MONDO_0005027"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002760/"
+    },
+    {
+      "pgs_id": "PGS002785",
+      "matched_condition_trait_ids": [
+        "MONDO_0005090"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002785/"
+    },
+    {
+      "pgs_id": "PGS002786",
+      "matched_condition_trait_ids": [
+        "MONDO_0004985"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002786/"
+    },
+    {
+      "pgs_id": "PGS002789",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002789/"
+    },
+    {
+      "pgs_id": "PGS002790",
+      "matched_condition_trait_ids": [
+        "MONDO_0005258"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002790/"
+    },
+    {
+      "pgs_id": "PGS002791",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002791/"
+    },
+    {
+      "pgs_id": "PGS002792",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002792/"
+    },
+    {
+      "pgs_id": "PGS002793",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002793/"
+    },
+    {
+      "pgs_id": "PGS002796",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002796/"
+    },
+    {
+      "pgs_id": "PGS002797",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002797/"
+    },
+    {
+      "pgs_id": "PGS002798",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002798/"
+    },
+    {
+      "pgs_id": "PGS002799",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002799/"
+    },
+    {
+      "pgs_id": "PGS002808",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS002808/"
+    },
+    {
+      "pgs_id": "PGS003331",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003331/"
+    },
+    {
+      "pgs_id": "PGS003333",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003333/"
+    },
+    {
+      "pgs_id": "PGS003380",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003380/"
+    },
+    {
+      "pgs_id": "PGS003382",
+      "matched_condition_trait_ids": [
+        "MONDO_0005012"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003382/"
+    },
+    {
+      "pgs_id": "PGS003391",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003391/"
+    },
+    {
+      "pgs_id": "PGS003395",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003395/"
+    },
+    {
+      "pgs_id": "PGS003396",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003396/"
+    },
+    {
+      "pgs_id": "PGS003397",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003397/"
+    },
+    {
+      "pgs_id": "PGS003398",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003398/"
+    },
+    {
+      "pgs_id": "PGS003399",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003399/"
+    },
+    {
+      "pgs_id": "PGS003412",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003412/"
+    },
+    {
+      "pgs_id": "PGS003415",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003415/"
+    },
+    {
+      "pgs_id": "PGS003418",
+      "matched_condition_trait_ids": [
+        "MONDO_0008315"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003418/"
+    },
+    {
+      "pgs_id": "PGS003419",
+      "matched_condition_trait_ids": [
+        "MONDO_0008315"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003419/"
+    },
+    {
+      "pgs_id": "PGS003430",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003430/"
+    },
+    {
+      "pgs_id": "PGS003431",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003431/"
+    },
+    {
+      "pgs_id": "PGS003432",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003432/"
+    },
+    {
+      "pgs_id": "PGS003433",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003433/"
+    },
+    {
+      "pgs_id": "PGS003434",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003434/"
+    },
+    {
+      "pgs_id": "PGS003435",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003435/"
+    },
+    {
+      "pgs_id": "PGS003436",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003436/"
+    },
+    {
+      "pgs_id": "PGS003439",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003439/"
+    },
+    {
+      "pgs_id": "PGS003440",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003440/"
+    },
+    {
+      "pgs_id": "PGS003441",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003441/"
+    },
+    {
+      "pgs_id": "PGS003442",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003442/"
+    },
+    {
+      "pgs_id": "PGS003460",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003460/"
+    },
+    {
+      "pgs_id": "PGS003574",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003574/"
+    },
+    {
+      "pgs_id": "PGS003576",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003576/"
+    },
+    {
+      "pgs_id": "PGS003577",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003577/"
+    },
+    {
+      "pgs_id": "PGS003578",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003578/"
+    },
+    {
+      "pgs_id": "PGS003579",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003579/"
+    },
+    {
+      "pgs_id": "PGS003580",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003580/"
+    },
+    {
+      "pgs_id": "PGS003581",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003581/"
+    },
+    {
+      "pgs_id": "PGS003582",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003582/"
+    },
+    {
+      "pgs_id": "PGS003583",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003583/"
+    },
+    {
+      "pgs_id": "PGS003584",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003584/"
+    },
+    {
+      "pgs_id": "PGS003585",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003585/"
+    },
+    {
+      "pgs_id": "PGS003738",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003738/"
+    },
+    {
+      "pgs_id": "PGS003743",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003743/"
+    },
+    {
+      "pgs_id": "PGS003745",
+      "matched_condition_trait_ids": [
+        "MONDO_0005012"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003745/"
+    },
+    {
+      "pgs_id": "PGS003758",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003758/"
+    },
+    {
+      "pgs_id": "PGS003759",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003759/"
+    },
+    {
+      "pgs_id": "PGS003760",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003760/"
+    },
+    {
+      "pgs_id": "PGS003763",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003763/"
+    },
+    {
+      "pgs_id": "PGS003765",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003765/"
+    },
+    {
+      "pgs_id": "PGS003766",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003766/"
+    },
+    {
+      "pgs_id": "PGS003850",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003850/"
+    },
+    {
+      "pgs_id": "PGS003851",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003851/"
+    },
+    {
+      "pgs_id": "PGS003852",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003852/"
+    },
+    {
+      "pgs_id": "PGS003953",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003953/"
+    },
+    {
+      "pgs_id": "PGS003954",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003954/"
+    },
+    {
+      "pgs_id": "PGS003955",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003955/"
+    },
+    {
+      "pgs_id": "PGS003956",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003956/"
+    },
+    {
+      "pgs_id": "PGS003957",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003957/"
+    },
+    {
+      "pgs_id": "PGS003958",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003958/"
+    },
+    {
+      "pgs_id": "PGS003983",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003983/"
+    },
+    {
+      "pgs_id": "PGS003985",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003985/"
+    },
+    {
+      "pgs_id": "PGS003992",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003992/"
+    },
+    {
+      "pgs_id": "PGS003999",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS003999/"
+    },
+    {
+      "pgs_id": "PGS004001",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004001/"
+    },
+    {
+      "pgs_id": "PGS004008",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004008/"
+    },
+    {
+      "pgs_id": "PGS004025",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004025/"
+    },
+    {
+      "pgs_id": "PGS004027",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004027/"
+    },
+    {
+      "pgs_id": "PGS004034",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004034/"
+    },
+    {
+      "pgs_id": "PGS004040",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004040/"
+    },
+    {
+      "pgs_id": "PGS004042",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004042/"
+    },
+    {
+      "pgs_id": "PGS004053",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004053/"
+    },
+    {
+      "pgs_id": "PGS004055",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004055/"
+    },
+    {
+      "pgs_id": "PGS004062",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004062/"
+    },
+    {
+      "pgs_id": "PGS004069",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004069/"
+    },
+    {
+      "pgs_id": "PGS004071",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004071/"
+    },
+    {
+      "pgs_id": "PGS004083",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004083/"
+    },
+    {
+      "pgs_id": "PGS004085",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004085/"
+    },
+    {
+      "pgs_id": "PGS004092",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004092/"
+    },
+    {
+      "pgs_id": "PGS004099",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004099/"
+    },
+    {
+      "pgs_id": "PGS004107",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004107/"
+    },
+    {
+      "pgs_id": "PGS004109",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004109/"
+    },
+    {
+      "pgs_id": "PGS004116",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004116/"
+    },
+    {
+      "pgs_id": "PGS004123",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004123/"
+    },
+    {
+      "pgs_id": "PGS004125",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004125/"
+    },
+    {
+      "pgs_id": "PGS004137",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004137/"
+    },
+    {
+      "pgs_id": "PGS004139",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004139/"
+    },
+    {
+      "pgs_id": "PGS004146",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004146/"
+    },
+    {
+      "pgs_id": "PGS004153",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004153/"
+    },
+    {
+      "pgs_id": "PGS004155",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004155/"
+    },
+    {
+      "pgs_id": "PGS004164",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004164/"
+    },
+    {
+      "pgs_id": "PGS004165",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004165/"
+    },
+    {
+      "pgs_id": "PGS004166",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004166/"
+    },
+    {
+      "pgs_id": "PGS004167",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004167/"
+    },
+    {
+      "pgs_id": "PGS004168",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004168/"
+    },
+    {
+      "pgs_id": "PGS004169",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004169/"
+    },
+    {
+      "pgs_id": "PGS004170",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004170/"
+    },
+    {
+      "pgs_id": "PGS004227",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004227/"
+    },
+    {
+      "pgs_id": "PGS004228",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004228/"
+    },
+    {
+      "pgs_id": "PGS004229",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004229/"
+    },
+    {
+      "pgs_id": "PGS004242",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004242/"
+    },
+    {
+      "pgs_id": "PGS004245",
+      "matched_condition_trait_ids": [
+        "MONDO_0005086"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004245/"
+    },
+    {
+      "pgs_id": "PGS004246",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004246/"
+    },
+    {
+      "pgs_id": "PGS004247",
+      "matched_condition_trait_ids": [
+        "MONDO_0005012"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004247/"
+    },
+    {
+      "pgs_id": "PGS004248",
+      "matched_condition_trait_ids": [
+        "MONDO_0018908"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004248/"
+    },
+    {
+      "pgs_id": "PGS004251",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004251/"
+    },
+    {
+      "pgs_id": "PGS004285",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004285/"
+    },
+    {
+      "pgs_id": "PGS004286",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004286/"
+    },
+    {
+      "pgs_id": "PGS004287",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004287/"
+    },
+    {
+      "pgs_id": "PGS004288",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004288/"
+    },
+    {
+      "pgs_id": "PGS004289",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004289/"
+    },
+    {
+      "pgs_id": "PGS004295",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004295/"
+    },
+    {
+      "pgs_id": "PGS004296",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004296/"
+    },
+    {
+      "pgs_id": "PGS004297",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004297/"
+    },
+    {
+      "pgs_id": "PGS004298",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004298/"
+    },
+    {
+      "pgs_id": "PGS004299",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004299/"
+    },
+    {
+      "pgs_id": "PGS004325",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004325/"
+    },
+    {
+      "pgs_id": "PGS004441",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004441/"
+    },
+    {
+      "pgs_id": "PGS004442",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004442/"
+    },
+    {
+      "pgs_id": "PGS004451",
+      "matched_condition_trait_ids": [
+        "MONDO_0005618"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004451/"
+    },
+    {
+      "pgs_id": "PGS004511",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004511/"
+    },
+    {
+      "pgs_id": "PGS004512",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004512/"
+    },
+    {
+      "pgs_id": "PGS004521",
+      "matched_condition_trait_ids": [
+        "MONDO_0005618"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004521/"
+    },
+    {
+      "pgs_id": "PGS004579",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004579/"
+    },
+    {
+      "pgs_id": "PGS004581",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004581/"
+    },
+    {
+      "pgs_id": "PGS004588",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004588/"
+    },
+    {
+      "pgs_id": "PGS004589",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004589/"
+    },
+    {
+      "pgs_id": "PGS004590",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004590/"
+    },
+    {
+      "pgs_id": "PGS004591",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004591/"
+    },
+    {
+      "pgs_id": "PGS004599",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004599/"
+    },
+    {
+      "pgs_id": "PGS004600",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004600/"
+    },
+    {
+      "pgs_id": "PGS004601",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004601/"
+    },
+    {
+      "pgs_id": "PGS004611",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004611/"
+    },
+    {
+      "pgs_id": "PGS004688",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004688/"
+    },
+    {
+      "pgs_id": "PGS004691",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004691/"
+    },
+    {
+      "pgs_id": "PGS004694",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004694/"
+    },
+    {
+      "pgs_id": "PGS004737",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004737/"
+    },
+    {
+      "pgs_id": "PGS004738",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004738/"
+    },
+    {
+      "pgs_id": "PGS004759",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004759/"
+    },
+    {
+      "pgs_id": "PGS004760",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004760/"
+    },
+    {
+      "pgs_id": "PGS004795",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004795/"
+    },
+    {
+      "pgs_id": "PGS004796",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004796/"
+    },
+    {
+      "pgs_id": "PGS004797",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004797/"
+    },
+    {
+      "pgs_id": "PGS004798",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004798/"
+    },
+    {
+      "pgs_id": "PGS004799",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004799/"
+    },
+    {
+      "pgs_id": "PGS004800",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004800/"
+    },
+    {
+      "pgs_id": "PGS004815",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004815/"
+    },
+    {
+      "pgs_id": "PGS004816",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004816/"
+    },
+    {
+      "pgs_id": "PGS004833",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004833/"
+    },
+    {
+      "pgs_id": "PGS004834",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004834/"
+    },
+    {
+      "pgs_id": "PGS004860",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004860/"
+    },
+    {
+      "pgs_id": "PGS004863",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004863/"
+    },
+    {
+      "pgs_id": "PGS004865",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004865/"
+    },
+    {
+      "pgs_id": "PGS004869",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004869/"
+    },
+    {
+      "pgs_id": "PGS004872",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004872/"
+    },
+    {
+      "pgs_id": "PGS004881",
+      "matched_condition_trait_ids": [
+        "MONDO_0005027"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004881/"
+    },
+    {
+      "pgs_id": "PGS004884",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004884/"
+    },
+    {
+      "pgs_id": "PGS004885",
+      "matched_condition_trait_ids": [
+        "MONDO_0002009"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004885/"
+    },
+    {
+      "pgs_id": "PGS004886",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004886/"
+    },
+    {
+      "pgs_id": "PGS004893",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004893/"
+    },
+    {
+      "pgs_id": "PGS004898",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004898/"
+    },
+    {
+      "pgs_id": "PGS004924",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004924/"
+    },
+    {
+      "pgs_id": "PGS004945",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004945/"
+    },
+    {
+      "pgs_id": "PGS004953",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004953/"
+    },
+    {
+      "pgs_id": "PGS004955",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS004955/"
+    },
+    {
+      "pgs_id": "PGS005104",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005104/"
+    },
+    {
+      "pgs_id": "PGS005161",
+      "matched_condition_trait_ids": [
+        "MONDO_0001056"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005161/"
+    },
+    {
+      "pgs_id": "PGS005163",
+      "matched_condition_trait_ids": [
+        "MONDO_0005138"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005163/"
+    },
+    {
+      "pgs_id": "PGS005164",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005164/"
+    },
+    {
+      "pgs_id": "PGS005167",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005167/"
+    },
+    {
+      "pgs_id": "PGS005205",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005205/"
+    },
+    {
+      "pgs_id": "PGS005208",
+      "matched_condition_trait_ids": [
+        "MONDO_0005105"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005208/"
+    },
+    {
+      "pgs_id": "PGS005237",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005237/"
+    },
+    {
+      "pgs_id": "PGS005238",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005238/"
+    },
+    {
+      "pgs_id": "PGS005239",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005239/"
+    },
+    {
+      "pgs_id": "PGS005240",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005240/"
+    },
+    {
+      "pgs_id": "PGS005241",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005241/"
+    },
+    {
+      "pgs_id": "PGS005345",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005345/"
+    },
+    {
+      "pgs_id": "PGS005346",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005346/"
+    },
+    {
+      "pgs_id": "PGS005347",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005347/"
+    },
+    {
+      "pgs_id": "PGS005348",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005348/"
+    },
+    {
+      "pgs_id": "PGS005349",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005349/"
+    },
+    {
+      "pgs_id": "PGS005378",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005378/"
+    },
+    {
+      "pgs_id": "PGS005379",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005379/"
+    },
+    {
+      "pgs_id": "PGS005389",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005389/"
+    },
+    {
+      "pgs_id": "PGS005390",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005390/"
+    },
+    {
+      "pgs_id": "PGS005391",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005391/"
+    },
+    {
+      "pgs_id": "PGS005395",
+      "matched_condition_trait_ids": [
+        "MONDO_0005159"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005395/"
+    },
+    {
+      "pgs_id": "PGS005396",
+      "matched_condition_trait_ids": [
+        "MONDO_0004989"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005396/"
+    },
+    {
+      "pgs_id": "PGS005397",
+      "matched_condition_trait_ids": [
+        "MONDO_0008903"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005397/"
+    },
+    {
+      "pgs_id": "PGS005402",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS005402/"
+    },
+    {
+      "pgs_id": "PGS012548",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS012548/"
+    },
+    {
+      "pgs_id": "PGS012583",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS012583/"
+    },
+    {
+      "pgs_id": "PGS012584",
+      "matched_condition_trait_ids": [
+        "MONDO_0005180"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS012584/"
+    },
+    {
+      "pgs_id": "PGS012587",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS012587/"
+    },
+    {
+      "pgs_id": "PGS012590",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS012590/"
+    },
+    {
+      "pgs_id": "PGS018455",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018455/"
+    },
+    {
+      "pgs_id": "PGS018456",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018456/"
+    },
+    {
+      "pgs_id": "PGS018457",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018457/"
+    },
+    {
+      "pgs_id": "PGS018458",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018458/"
+    },
+    {
+      "pgs_id": "PGS018459",
+      "matched_condition_trait_ids": [
+        "MONDO_0005515"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018459/"
+    },
+    {
+      "pgs_id": "PGS018475",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018475/"
+    },
+    {
+      "pgs_id": "PGS018476",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018476/"
+    },
+    {
+      "pgs_id": "PGS018477",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018477/"
+    },
+    {
+      "pgs_id": "PGS018478",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018478/"
+    },
+    {
+      "pgs_id": "PGS018479",
+      "matched_condition_trait_ids": [
+        "MONDO_0007576"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018479/"
+    },
+    {
+      "pgs_id": "PGS018480",
+      "matched_condition_trait_ids": [
+        "MONDO_0001056"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018480/"
+    },
+    {
+      "pgs_id": "PGS018481",
+      "matched_condition_trait_ids": [
+        "MONDO_0001056"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018481/"
+    },
+    {
+      "pgs_id": "PGS018482",
+      "matched_condition_trait_ids": [
+        "MONDO_0001056"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018482/"
+    },
+    {
+      "pgs_id": "PGS018483",
+      "matched_condition_trait_ids": [
+        "MONDO_0001056"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018483/"
+    },
+    {
+      "pgs_id": "PGS018484",
+      "matched_condition_trait_ids": [
+        "MONDO_0001056"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018484/"
+    },
+    {
+      "pgs_id": "PGS018485",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018485/"
+    },
+    {
+      "pgs_id": "PGS018486",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018486/"
+    },
+    {
+      "pgs_id": "PGS018487",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018487/"
+    },
+    {
+      "pgs_id": "PGS018488",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018488/"
+    },
+    {
+      "pgs_id": "PGS018489",
+      "matched_condition_trait_ids": [
+        "MONDO_0005575"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018489/"
+    },
+    {
+      "pgs_id": "PGS018500",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018500/"
+    },
+    {
+      "pgs_id": "PGS018501",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018501/"
+    },
+    {
+      "pgs_id": "PGS018502",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018502/"
+    },
+    {
+      "pgs_id": "PGS018503",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018503/"
+    },
+    {
+      "pgs_id": "PGS018504",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018504/"
+    },
+    {
+      "pgs_id": "PGS018505",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018505/"
+    },
+    {
+      "pgs_id": "PGS018506",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018506/"
+    },
+    {
+      "pgs_id": "PGS018507",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018507/"
+    },
+    {
+      "pgs_id": "PGS018508",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018508/"
+    },
+    {
+      "pgs_id": "PGS018509",
+      "matched_condition_trait_ids": [
+        "MONDO_0002691"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018509/"
+    },
+    {
+      "pgs_id": "PGS018525",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018525/"
+    },
+    {
+      "pgs_id": "PGS018526",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018526/"
+    },
+    {
+      "pgs_id": "PGS018527",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018527/"
+    },
+    {
+      "pgs_id": "PGS018528",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018528/"
+    },
+    {
+      "pgs_id": "PGS018529",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018529/"
+    },
+    {
+      "pgs_id": "PGS018530",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018530/"
+    },
+    {
+      "pgs_id": "PGS018531",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018531/"
+    },
+    {
+      "pgs_id": "PGS018532",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018532/"
+    },
+    {
+      "pgs_id": "PGS018533",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018533/"
+    },
+    {
+      "pgs_id": "PGS018534",
+      "matched_condition_trait_ids": [
+        "MONDO_0007254"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018534/"
+    },
+    {
+      "pgs_id": "PGS018535",
+      "matched_condition_trait_ids": [
+        "MONDO_0004379"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018535/"
+    },
+    {
+      "pgs_id": "PGS018536",
+      "matched_condition_trait_ids": [
+        "MONDO_0004379"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018536/"
+    },
+    {
+      "pgs_id": "PGS018537",
+      "matched_condition_trait_ids": [
+        "MONDO_0004379"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018537/"
+    },
+    {
+      "pgs_id": "PGS018538",
+      "matched_condition_trait_ids": [
+        "MONDO_0004379"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018538/"
+    },
+    {
+      "pgs_id": "PGS018539",
+      "matched_condition_trait_ids": [
+        "MONDO_0004379"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018539/"
+    },
+    {
+      "pgs_id": "PGS018560",
+      "matched_condition_trait_ids": [
+        "MONDO_0008315"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018560/"
+    },
+    {
+      "pgs_id": "PGS018561",
+      "matched_condition_trait_ids": [
+        "MONDO_0008315"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018561/"
+    },
+    {
+      "pgs_id": "PGS018562",
+      "matched_condition_trait_ids": [
+        "MONDO_0008315"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018562/"
+    },
+    {
+      "pgs_id": "PGS018563",
+      "matched_condition_trait_ids": [
+        "MONDO_0008315"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018563/"
+    },
+    {
+      "pgs_id": "PGS018564",
+      "matched_condition_trait_ids": [
+        "MONDO_0008315"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018564/"
+    },
+    {
+      "pgs_id": "PGS018580",
+      "matched_condition_trait_ids": [
+        "MONDO_0002108"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018580/"
+    },
+    {
+      "pgs_id": "PGS018581",
+      "matched_condition_trait_ids": [
+        "MONDO_0002108"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018581/"
+    },
+    {
+      "pgs_id": "PGS018582",
+      "matched_condition_trait_ids": [
+        "MONDO_0002108"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018582/"
+    },
+    {
+      "pgs_id": "PGS018583",
+      "matched_condition_trait_ids": [
+        "MONDO_0002108"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018583/"
+    },
+    {
+      "pgs_id": "PGS018584",
+      "matched_condition_trait_ids": [
+        "MONDO_0002108"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018584/"
+    },
+    {
+      "pgs_id": "PGS018906",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018906/"
+    },
+    {
+      "pgs_id": "PGS018907",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018907/"
+    },
+    {
+      "pgs_id": "PGS018908",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018908/"
+    },
+    {
+      "pgs_id": "PGS018909",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018909/"
+    },
+    {
+      "pgs_id": "PGS018910",
+      "matched_condition_trait_ids": [
+        "MONDO_0004975"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018910/"
+    },
+    {
+      "pgs_id": "PGS018986",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018986/"
+    },
+    {
+      "pgs_id": "PGS018987",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018987/"
+    },
+    {
+      "pgs_id": "PGS018988",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018988/"
+    },
+    {
+      "pgs_id": "PGS018989",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018989/"
+    },
+    {
+      "pgs_id": "PGS018990",
+      "matched_condition_trait_ids": [
+        "MONDO_0005277"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018990/"
+    },
+    {
+      "pgs_id": "PGS018991",
+      "matched_condition_trait_ids": [
+        "MONDO_0005027"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018991/"
+    },
+    {
+      "pgs_id": "PGS018992",
+      "matched_condition_trait_ids": [
+        "MONDO_0005027"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018992/"
+    },
+    {
+      "pgs_id": "PGS018993",
+      "matched_condition_trait_ids": [
+        "MONDO_0005027"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018993/"
+    },
+    {
+      "pgs_id": "PGS018994",
+      "matched_condition_trait_ids": [
+        "MONDO_0005027"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018994/"
+    },
+    {
+      "pgs_id": "PGS018995",
+      "matched_condition_trait_ids": [
+        "MONDO_0005027"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS018995/"
+    },
+    {
+      "pgs_id": "PGS019946",
+      "matched_condition_trait_ids": [
+        "MONDO_0005012"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS019946/"
+    },
+    {
+      "pgs_id": "PGS019954",
+      "matched_condition_trait_ids": [
+        "MONDO_0001056"
+      ],
+      "metadata_url": "https://www.pgscatalog.org/rest/score/PGS019954/"
+    }
+  ]
+}

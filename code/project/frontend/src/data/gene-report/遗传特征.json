@@ -1,0 +1,639 @@
+{
+  "genetic_profile": {
+    "name_cn": "遗传特征",
+    "categories": [
+      {
+        "id": 1,
+        "name_cn": "外貌与体质",
+        "name_en": "Appearance & Physique",
+        "trait_count": 25,
+        "traits": [
+          {
+            "trait_id": "earwax_type",
+            "name_cn": "耳垢类型",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "alcohol_flushing",
+            "name_cn": "酒精性脸红",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "body_odor_tendency",
+            "name_cn": "腋臭（狐臭）倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "freckles_tendency",
+            "name_cn": "雀斑倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skin_color",
+            "name_cn": "肤色深浅",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sunburn_sensitivity",
+            "name_cn": "晒伤敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "male_pattern_baldness",
+            "name_cn": "男性型脱发风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hair_curl",
+            "name_cn": "头发卷曲度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hair_thickness",
+            "name_cn": "头发粗细",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hair_color",
+            "name_cn": "发色深浅",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "premature_graying",
+            "name_cn": "早期白发倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "eye_color",
+            "name_cn": "眼睛颜色",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "iris_pattern",
+            "name_cn": "虹膜纹路",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skin_wrinkle_resistance",
+            "name_cn": "皮肤抗皱能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skin_glycation_resistance",
+            "name_cn": "皮肤抗糖化能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skin_elasticity",
+            "name_cn": "皮肤弹性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "stretch_marks_tendency",
+            "name_cn": "妊娠纹倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "scar_healing",
+            "name_cn": "瘢痕修复能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fingerprint_pattern",
+            "name_cn": "指纹模式",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "digit_ratio",
+            "name_cn": "指长比",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "adult_height_potential",
+            "name_cn": "成年身高潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "whr_tendency",
+            "name_cn": "腰臀比倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "leg_length_ratio",
+            "name_cn": "腿长比例倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "tooth_development",
+            "name_cn": "牙齿发育排列",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "skeleton_size",
+            "name_cn": "骨架大小倾向",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name_cn": "感官与口味",
+        "name_en": "Senses & Taste",
+        "trait_count": 20,
+        "traits": [
+          {
+            "trait_id": "bitter_taste_sensitivity",
+            "name_cn": "苦味敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cilantro_taste",
+            "name_cn": "香菜味觉",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sweet_preference",
+            "name_cn": "甜味偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "salt_taste_threshold",
+            "name_cn": "咸味觉阈值",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "umami_sensitivity",
+            "name_cn": "鲜味敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fat_taste_sensitivity",
+            "name_cn": "脂肪味觉敏感",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "alcohol_tolerance",
+            "name_cn": "酒精耐受度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "caffeine_sensitivity",
+            "name_cn": "咖啡因敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "achoo_syndrome",
+            "name_cn": "见光喷嚏",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "olfactory_sensitivity",
+            "name_cn": "嗅觉灵敏度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "perfect_pitch",
+            "name_cn": "绝对音准",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "rhythm_sense",
+            "name_cn": "节奏感",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "myopia_tendency",
+            "name_cn": "近视遗传倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "astigmatism_tendency",
+            "name_cn": "散光倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "blue_light_sensitivity",
+            "name_cn": "蓝光伤害敏感",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "motion_sickness",
+            "name_cn": "晕车/晕船倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "acrophobia",
+            "name_cn": "恐高症倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "pain_sensitivity",
+            "name_cn": "痛感敏感度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "mosquito_attraction",
+            "name_cn": "蚊子叮咬偏好",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "temperature_tolerance",
+            "name_cn": "环境温差耐受力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name_cn": "心理、行为与认知",
+        "name_en": "Psychology, Behavior & Cognition",
+        "trait_count": 25,
+        "traits": [
+          {
+            "trait_id": "smoking_addiction_risk",
+            "name_cn": "吸烟成瘾风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "error_avoidance",
+            "name_cn": "避错倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "risk_taking",
+            "name_cn": "风险追求/冒险精神",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "stress_coping",
+            "name_cn": "压力应对能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "social_empathy",
+            "name_cn": "社交能力/共情力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "memory_potential",
+            "name_cn": "记忆力潜能",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "math_logic_potential",
+            "name_cn": "数学逻辑潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "language_expression",
+            "name_cn": "语言表达能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "creative_thinking",
+            "name_cn": "创造性思维",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "perfectionism_tendency",
+            "name_cn": "完美主义倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "optimism_tendency",
+            "name_cn": "乐观/悲观倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "eating_self_control",
+            "name_cn": "进食自控力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "substance_dependence",
+            "name_cn": "物质依赖倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "focus_adhd",
+            "name_cn": "专注力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "morning_person",
+            "name_cn": "晨型人倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "night_person",
+            "name_cn": "夜型人倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "procrastination",
+            "name_cn": "拖延症倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "anger_control",
+            "name_cn": "愤怒控制能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "frustration_resilience",
+            "name_cn": "抗挫折能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "perfect_pitch_ability",
+            "name_cn": "绝对音准能力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "spatial_imagination",
+            "name_cn": "空间想象力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "reading_comprehension",
+            "name_cn": "阅读理解潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "motor_learning_speed",
+            "name_cn": "动作学习速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "loneliness_tendency",
+            "name_cn": "孤独感倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "multitasking",
+            "name_cn": "多任务处理能力",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name_cn": "生理、睡眠与运动",
+        "name_en": "Physiology, Sleep & Sports",
+        "trait_count": 30,
+        "traits": [
+          {
+            "trait_id": "deep_sleep_duration",
+            "name_cn": "深度睡眠时长",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bruxism",
+            "name_cn": "磨牙倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sleep_mobility",
+            "name_cn": "睡眠移动倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "sleep_need",
+            "name_cn": "睡眠需求量",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "explosive_potential",
+            "name_cn": "爆发力潜能",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "endurance_performance",
+            "name_cn": "耐力表现",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "muscle_strength_potential",
+            "name_cn": "肌肉力量潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "soft_tissue_injury_risk",
+            "name_cn": "软组织损伤风险",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "exercise_motivation",
+            "name_cn": "运动积极性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "recovery_speed",
+            "name_cn": "运动后恢复速度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bone_density",
+            "name_cn": "骨密度基础",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "core_stability",
+            "name_cn": "核心稳定性",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vo2_max_potential",
+            "name_cn": "最大摄氧量潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "bmr",
+            "name_cn": "基础代谢率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "fasting_glucose",
+            "name_cn": "空腹血糖水平",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "abo_blood_type",
+            "name_cn": "ABO 血型",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "rh_blood_type",
+            "name_cn": "Rh 血型",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "apoe_genotype",
+            "name_cn": "APOE 分型",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "hemoglobin_level",
+            "name_cn": "血红蛋白水平倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "cholesterol_level",
+            "name_cn": "胆固醇基础水平",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "triglycerides_level",
+            "name_cn": "甘油三酯基础水平",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "uric_acid_level",
+            "name_cn": "尿酸水平倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "blood_pressure",
+            "name_cn": "血压基础水平",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "vital_capacity",
+            "name_cn": "肺活量潜力",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "resting_heart_rate",
+            "name_cn": "基础心率",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "grip_strength",
+            "name_cn": "握力强度",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "lifespan_tendency",
+            "name_cn": "寿命倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "menopause_age",
+            "name_cn": "绝经年龄倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "testosterone_level",
+            "name_cn": "睾酮水平倾向",
+            "level": "",
+            "analysis": ""
+          },
+          {
+            "trait_id": "thyroid_hormone",
+            "name_cn": "甲状腺激素基础",
+            "level": "",
+            "analysis": ""
+          }
+        ]
+      }
+    ]
+  }
+}

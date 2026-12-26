@@ -1,0 +1,724 @@
+{
+  "schema_version": "health-risk-model-registry-v2",
+  "audit_date": "2026-09-27",
+  "note": "Registry evidence is separated by prediction type. A catalog association is not a selected or validated model. No entry currently authorizes user-level grading.",
+  "inventory_scope": {
+    "health_risk_items": 35,
+    "source": "VitaBuddy health_risk template and repository model/evidence audit",
+    "relative_catalog_screen_date": "2026-09-25",
+    "limits": "The 34 non-breast items received exact-English-label metadata screening only; this is discovery, not model curation. Repository search found no approved absolute-risk model."
+  },
+  "inventory": {
+    "lung_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 11,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "gastric_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 8,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "liver_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 10,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "colorectal_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 53,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "esophageal_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 9,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "pancreatic_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "thyroid_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 5,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "breast_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "research_candidate_only",
+        "discovery_scope": "score reproduction candidate only; not a validated personal risk model",
+        "candidate": {
+          "pgs_id": "PGS002294",
+          "pgs_name": "PRS111",
+          "scoring_file_sha256": "fb644977fb43c7d014da21f989703c4c983b237dafb7202ea995f0ed023d6e28",
+          "variant_count": 111,
+          "source_build": "GRCh37",
+          "harmonized_build": "GRCh38",
+          "catalog_weight_type": "NR",
+          "use_status": "research_only_not_for_personal_tiering",
+          "audit_reference": "../../PGS002294_MODEL_ADMISSION.md",
+          "source": "https://www.pgscatalog.org/score/PGS002294/",
+          "publication": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2790174"
+        },
+        "research_comparators": [
+          {
+            "candidate_id": "CKB_2025_BREAST_PRS4",
+            "score_name": "CKB breast PRS4",
+            "variant_count": 66,
+            "overlap_with_pgs002294_rsids": 27,
+            "score_file": "scores/CKB_2025_BREAST_PRS4_GRCh37.tsv",
+            "score_file_sha256": "d081aea6d779be028e8370d539137d199018009a673e3378a57f596f616e9439",
+            "score_file_build": "GRCh37_supported_by_60_exact_SNV_coordinate_and_allele_matches_to_Ensembl;_6_indel_representations_pending",
+            "grch37_snv_coordinate_allele_confirmed_count": 60,
+            "grch38_snv_mapping_count": 60,
+            "indel_harmonization_pending_count": 6,
+            "shared_pgs002294_indel_count": 4,
+            "coordinate_crosswalk_file": "scores/CKB_2025_BREAST_PRS4_Ensembl_coordinate_crosswalk.tsv",
+            "coordinate_crosswalk_sha256": "59ff31be592e4eaedc828ef50364c1b21a851b872cf0c889b3e8737fb2e1cc37",
+            "source_build": "GRCh37",
+            "published_reference": "https://doi.org/10.1371/journal.pmed.1004534",
+            "weights_reference": "https://doi.org/10.1371/journal.pmed.1004534.s039",
+            "weights_source_sha256": "a1149ae189228718e1ad889452c89bfbb095917a6de0ca1eaa949edb5308331c",
+            "evaluation_population": "China Kadoorie Biobank prospective cohort",
+            "evaluation_n_total": 100219,
+            "breast_cancer_events": 486,
+            "c_index": 0.596,
+            "hazard_ratio_per_sd": 1.41,
+            "hazard_ratio_per_sd_ci": [1.29, 1.54],
+            "selection_note": "Selected as best of seven score-construction strategies and evaluated in the same CKB cohort; not independent external validation.",
+            "use_status": "research_only_not_for_personal_tiering"
+          },
+          {
+            "candidate_id": "PGS000873",
+            "score_name": "SNP143",
+            "variant_count": 143,
+            "source_build": "GRCh37",
+            "published_reference": "https://doi.org/10.7554/eLife.82608",
+            "scoring_reference": "https://www.pgscatalog.org/score/PGS000873/",
+            "evaluation_population": "Singapore Chinese Health Study",
+            "evaluation_n": 495,
+            "auc": 0.60,
+            "use_status": "research_only_not_for_personal_tiering"
+          }
+        ]
+      }
+    },
+    "prostate_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 7,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "nasopharyngeal_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "laryngeal_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "oral_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "renal_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "bladder_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "melanoma": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 48,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "neuroblastoma": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 1,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "lymphoma": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "leukemia": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "multiple_myeloma": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "gallbladder_cancer": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "alzheimers_disease": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 57,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "parkinsons_disease": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "schizophrenia": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 5,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "bipolar_disorder": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 1,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "major_depressive_disorder": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 24,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "anxiety_disorder": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 2,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "ocd": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "autism": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 2,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "adhd": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "epilepsy": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 7,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "migraine": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "dyslexia": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "narcolepsy": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "catalog_associations_unreviewed",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 3,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "Metadata hit count only; associated PGS IDs were not individually selected or validated."
+        }
+      }
+    },
+    "restless_legs_syndrome": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    },
+    "als": {
+      "absolute_risk": {
+        "status": "no_approved_model_found_in_repository"
+      },
+      "relative_genetic_risk": {
+        "status": "no_exact_label_hit_in_limited_screen",
+        "discovery": {
+          "source": "PGS Catalog exact English ontology-label screen",
+          "screen_date": "2026-09-25",
+          "exact_label_associated_score_count": 0,
+          "model_selected": false,
+          "scoring_files_reviewed": false,
+          "ancestry_validation_reviewed": false,
+          "absolute_risk_calibration_reviewed": false,
+          "tier_thresholds_reviewed": false,
+          "note": "No exact-label hit in this bounded screen; this does not establish that no relevant score or model exists."
+        }
+      }
+    }
+  },
+  "absolute_risk_models": {},
+  "relative_genetic_models": {}
+}

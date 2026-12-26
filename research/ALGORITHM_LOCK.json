@@ -1,0 +1,25 @@
+{
+  "rule_contract": "VB_SPARSE_MARKER_COUNTS_V1",
+  "release_tag": "vitabuddy-report-policy-r29-frozen",
+  "deploy_source_commit": "1a6f8baf5dcc394298afaccbfc2ef6223c5b32ba",
+  "computational_rule_tag": "vitabuddy-marker-hit-v1-r27",
+  "thresholds": {
+    "midAtLeast": "3/5",
+    "low": "0 < hits/listed < 3/5",
+    "zero": "unrated"
+  },
+  "scope": "separate non-risk marker-count grade, within unchanged R27 eligibility",
+  "guards": "unique loci, complete confirmed QC, matching project/model/sample evidence; preserve assigned and specialized results",
+  "numerator": "distinct sites carrying the designated scoring allele",
+  "denominator": "all listed distinct positions",
+  "decision_and_producer": {
+    "eligibility_and_grade_function_sha256": "aa351e1fe87a4a2211f35d137258913632b02a0a3955479e51811a3eb9d65020",
+    "count_evidence_producer_sha256": "b2a0e982b67e5a88567427c0cffa4e9583e58cf0ebe4ee138919c4f4b25013b8"
+  },
+  "deployed_entry": "js/index-v3TXHZEu.js",
+  "deployed_index_sha256": "3cc91a8f7686f79dbf413a5b79be9642484a7e7acaa930be41214bf8fba572e3",
+  "deployed_policy_assets": {
+    "assets/geneUserResultCopy.BzfDFbT1.js": "9f2dc125224a9f552b89c469ad15cb06e0ac83ec58dc58841be6f7b95a825e4b"
+  },
+  "source_thresholds_preserved": true
+}
